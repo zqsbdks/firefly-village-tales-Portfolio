@@ -1,0 +1,218 @@
+{
+ "note": "红蜻蜓（第三版名单 036）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 253,143）。腹部分两截，前后翅图画的就是右侧的样子，不翻转；翅膀切件时做成半透明烟灰（--smoky）。前足图的膝往上弯、整只图里膝往外弯，前足写 flip_y。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  253,
+  143
+ ],
+ "body": 342,
+ "front": 118,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -38,
+  44,
+  63
+ ],
+ "belly_joints": [
+  [
+   19,
+   -56
+  ],
+  [
+   19,
+   -30
+  ],
+  [
+   13,
+   -5
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_036_rig_thorax.png",
+   "pivot": [
+    55,
+    133
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_036_rig_head.png",
+   "pivot": [
+    58,
+    88
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    -73
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_036_rig_abdomen.png",
+   "pivot": [
+    40,
+    3
+   ],
+   "tip": [
+    40,
+    208
+   ],
+   "scale": 0.46,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_036_rig_abdomen_2.png",
+   "pivot": [
+    29,
+    3
+   ],
+   "tip": [
+    29,
+    236
+   ],
+   "scale": 0.54
+  },
+  "elytron": {
+   "file": "insect_v3_036_rig_elytron.png",
+   "pivot": [
+    5,
+    60
+   ],
+   "scale": 0.634,
+   "rot": -5.2,
+   "at": [
+    25,
+    -35
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_036_rig_hindwing.png",
+   "pivot": [
+    6,
+    26
+   ],
+   "scale": 0.655,
+   "rot": 7.3,
+   "at": [
+    25,
+    -8
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_036_rig_leg_front.png",
+   "pivot": [
+    8,
+    36
+   ],
+   "knee": [
+    144,
+    8
+   ],
+   "tip": [
+    266,
+    87
+   ],
+   "scale": 0.34,
+   "flip_y": true,
+   "at": [
+    25,
+    -50
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_036_rig_leg_mid.png",
+   "pivot": [
+    12,
+    36
+   ],
+   "knee": [
+    169,
+    8
+   ],
+   "tip": [
+    358,
+    98
+   ],
+   "scale": 0.39,
+   "at": [
+    18,
+    2
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_036_rig_leg_hind.png",
+   "pivot": [
+    12,
+    61
+   ],
+   "knee": [
+    222,
+    7
+   ],
+   "tip": [
+    459,
+    114
+   ],
+   "scale": 0.36,
+   "at": [
+    12,
+    7
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_036_rig_head_belly.png",
+   "pivot": [
+    64,
+    96
+   ],
+   "scale": 0.6
+  },
+  "thorax_belly": {
+   "file": "insect_v3_036_rig_thorax_belly.png",
+   "pivot": [
+    69,
+    212
+   ],
+   "scale": 0.36,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_036_rig_abdomen_belly.png",
+   "pivot": [
+    48,
+    2
+   ],
+   "scale": 0.4,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_036_rig_abdomen_2_belly.png",
+   "pivot": [
+    36,
+    2
+   ],
+   "scale": 0.48
+  }
+ },
+ "v3_name": "红蜻蜓"
+}

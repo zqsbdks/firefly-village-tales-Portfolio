@@ -1,0 +1,42 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://tools/art/map_format/tilesets/ground_data_icons.res" id="1_sv324"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fb8sr"]
+texture = ExtResource("1_sv324")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/custom_data_0 = "grass"
+0:0/0/custom_data_1 = "草"
+1:0/0 = 0
+1:0/0/custom_data_0 = "lush"
+1:0/0/custom_data_1 = "深草"
+2:0/0 = 0
+2:0/0/custom_data_0 = "dirt"
+2:0/0/custom_data_1 = "泥路"
+3:0/0 = 0
+3:0/0/custom_data_0 = "soil"
+3:0/0/custom_data_1 = "菜地"
+4:0/0 = 0
+4:0/0/custom_data_0 = "stone"
+4:0/0/custom_data_1 = "石板"
+5:0/0 = 0
+5:0/0/custom_data_0 = "river"
+5:0/0/custom_data_1 = "河水"
+6:0/0 = 0
+6:0/0/custom_data_0 = "pond"
+6:0/0/custom_data_1 = "池塘"
+7:0/0 = 0
+7:0/0/custom_data_0 = "sea"
+7:0/0/custom_data_1 = "海水"
+0:1/0 = 0
+0:1/0/custom_data_0 = "hotspring"
+0:1/0/custom_data_1 = "温泉"
+
+[resource]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "id"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "name"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_fb8sr")

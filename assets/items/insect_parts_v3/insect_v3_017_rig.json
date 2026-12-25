@@ -1,0 +1,237 @@
+{
+ "note": "虎甲（第三版名单 017）手工骨架：单位是整只参考图的像素，原点在鞘翅基部中点（整只图的 179,181）。胸用取图框只留绿色前胸背板加一窄条红色中胸（整只图里鞘翅前面露出这一条），下面灰色那截被鞘翅盖住。大颚是左颚的图，右侧镜像（flip）；接点在颚根内侧，tip 在颚尖。原图第二排后足顶端贴着整只图底边，切件时先把后足往下挪 15 像素再切。部件图的问题：鞘翅单片画得太宽太短（长宽比约 2.4，整只图里约 3.5），按长宽折中缩放，比整只图胖一圈、短一截。",
+ "motion": "stag",
+ "whole_origin": [
+  179,
+  181
+ ],
+ "body": 316,
+ "front": 178,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -11,
+  10,
+  40
+ ],
+ "belly_joints": [
+  [
+   70,
+   -25
+  ],
+  [
+   70,
+   40
+  ],
+  [
+   42,
+   98
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_017_rig_thorax_pn.png",
+   "region": [
+    0,
+    0,
+    143,
+    132
+   ],
+   "pivot": [
+    72,
+    130
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_017_rig_head.png",
+   "pivot": [
+    79,
+    104
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -60
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_017_rig_mandible.png",
+   "pivot": [
+    58,
+    128
+   ],
+   "tip": [
+    112,
+    3
+   ],
+   "scale": 0.48,
+   "rot": 15,
+   "flip": true,
+   "open": 35,
+   "at": [
+    24,
+    -54
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_017_rig_antenna.png",
+   "pivot": [
+    6,
+    62
+   ],
+   "tip": [
+    273,
+    42
+   ],
+   "scale": 0.46,
+   "rot": -23,
+   "at": [
+    42,
+    -48
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_017_rig_abdomen.png",
+   "pivot": [
+    64,
+    4
+   ],
+   "scale": 0.92,
+   "at": [
+    0,
+    -4
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_017_rig_elytron.png",
+   "pivot": [
+    100,
+    4
+   ],
+   "scale": 0.7,
+   "at": [
+    1,
+    -6
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_017_rig_hindwing.png",
+   "pivot": [
+    18,
+    12
+   ],
+   "scale": 0.72,
+   "rot": 38,
+   "at": [
+    8,
+    -2
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_017_rig_leg_front.png",
+   "pivot": [
+    14,
+    48
+   ],
+   "knee": [
+    106,
+    10
+   ],
+   "tip": [
+    231,
+    147
+   ],
+   "scale": 0.5,
+   "flip_y": true,
+   "at": [
+    20,
+    -31
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_017_rig_leg_mid.png",
+   "pivot": [
+    12,
+    48
+   ],
+   "knee": [
+    119,
+    10
+   ],
+   "tip": [
+    254,
+    148
+   ],
+   "scale": 0.75,
+   "at": [
+    8,
+    22
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_017_rig_leg_hind.png",
+   "pivot": [
+    14,
+    68
+   ],
+   "knee": [
+    156,
+    6
+   ],
+   "tip": [
+    349,
+    171
+   ],
+   "scale": 0.72,
+   "at": [
+    10,
+    48
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_017_rig_head_belly.png",
+   "pivot": [
+    86,
+    5
+   ],
+   "scale": 0.6,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_017_rig_thorax_belly.png",
+   "pivot": [
+    104,
+    3
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -60
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_017_rig_abdomen_belly.png",
+   "pivot": [
+    81,
+    4
+   ],
+   "scale": 0.65,
+   "at": [
+    0,
+    40
+   ]
+  }
+ },
+ "v3_name": "虎甲"
+}

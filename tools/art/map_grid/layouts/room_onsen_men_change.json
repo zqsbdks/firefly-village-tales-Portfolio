@@ -1,0 +1,305 @@
+{
+ "id": "room_onsen_men_change",
+ "title": "汤屋·男更衣室",
+ "size": [
+  15,
+  11
+ ],
+ "farm": false,
+ "start": [
+  6,
+  6
+ ],
+ "rows": [
+  "###############",
+  "###############",
+  "#LLLLoo_LLLL###",
+  "#___________###",
+  "#L________L___#",
+  "#L______L_LLLL#",
+  "#_____________#",
+  "#____#o#____L##",
+  "#L_L_###L____##",
+  "###############",
+  "###############"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    6,
+    7
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "room_onsen_bath",
+   "text": "回大堂",
+   "arrive": [
+    6.5,
+    6.5
+   ],
+   "point": "男汤门帘",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    5,
+    2
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_onsen_men",
+   "text": "浴场",
+   "arrive": [
+    6.0,
+    3.5
+   ],
+   "point": "进门",
+   "arrive_name": "浴场口"
+  }
+ ],
+ "spots": {
+  "男更衣处": [
+   3.5,
+   3.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "C",
+   "name": "男更衣室",
+   "rect": [
+    1,
+    2,
+    11,
+    2
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": -1
+  },
+  {
+   "key": "C",
+   "name": "男更衣室",
+   "rect": [
+    1,
+    4,
+    11,
+    3
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 4
+  },
+  {
+   "key": "C",
+   "name": "男更衣室",
+   "rect": [
+    12,
+    4,
+    2,
+    3
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 1
+  },
+  {
+   "key": "C",
+   "name": "男更衣室",
+   "rect": [
+    1,
+    7,
+    4,
+    2
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 7
+  },
+  {
+   "key": "C",
+   "name": "男更衣室",
+   "rect": [
+    8,
+    7,
+    5,
+    2
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 7
+  }
+ ],
+ "gaps": [],
+ "furniture": [
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   2.8,
+   1.22
+  ],
+  [
+   "w",
+   "onsen_noren_blue",
+   6.0,
+   2.12
+  ],
+  [
+   "w",
+   "window_narrow",
+   9.2,
+   1.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   11.5,
+   1.22
+  ],
+  [
+   "f",
+   "onsen_locker_row",
+   1,
+   2,
+   4,
+   1
+  ],
+  [
+   "f",
+   "onsen_locker_row",
+   8,
+   2,
+   4,
+   1
+  ],
+  [
+   "f",
+   "onsen_lobby_bench",
+   1,
+   4,
+   1,
+   2
+  ],
+  [
+   "f",
+   "onsen_lobby_bench",
+   10,
+   4,
+   1,
+   2
+  ],
+  [
+   "f",
+   "f_basket",
+   8,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   11,
+   5,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/snack_box",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   12.0,
+   6
+  ],
+  [
+   "f",
+   "iv/lamp_floor_brass_tripod",
+   13,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "towel_rack",
+   12,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_corner_two",
+   1,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_8",
+   3,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   8,
+   8,
+   1,
+   1
+  ]
+ ]
+}

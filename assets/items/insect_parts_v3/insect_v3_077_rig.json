@@ -1,0 +1,215 @@
+{
+ "note": "白蚁兵蚁（第三版名单 077）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 159.5,248）。头图自带一对大颚，另用单独的大颚件；大颚件是褐色的，整只图和头图里的大颚是蓝黑色。胸图画了四节（整只图只看得到前胸、中胸两节），只取前两节；腹面胸图裁掉后面多出的一节。前足图膝往前弯，用 flip_y 翻成膝朝外。2026-11-11 大图复查：头前缘原来被取图框切成直边；改用 make_head.py 擦掉自带大颚的头图 head_nojaw（头前缘、两侧小鼓包完整），颚根缺口由单独的大颚件盖住。",
+ "motion": "ant",
+ "whole_origin": [
+  159.5,
+  248
+ ],
+ "body": 372,
+ "front": 246,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -25,
+  -13,
+  37
+ ],
+ "belly_joints": [
+  [
+   35,
+   -54
+  ],
+  [
+   35,
+   -15
+  ],
+  [
+   31,
+   16
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_077_rig_thorax.png",
+   "region": [
+    0,
+    0,
+    115,
+    112
+   ],
+   "pivot": [
+    57,
+    110
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_077_rig_head_nojaw.png",
+   "pivot": [
+    79,
+    222
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    -71
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_077_rig_abdomen.png",
+   "pivot": [
+    82,
+    6
+   ],
+   "scale": 0.73,
+   "at": [
+    0,
+    -8
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_077_rig_mandible.png",
+   "pivot": [
+    20,
+    105
+   ],
+   "tip": [
+    93,
+    3
+   ],
+   "scale": 0.68,
+   "flip": true,
+   "rot": 12,
+   "open": 35,
+   "at": [
+    47.5,
+    -96
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_077_rig_antenna.png",
+   "pivot": [
+    6,
+    40
+   ],
+   "tip": [
+    216,
+    20
+   ],
+   "scale": 0.46,
+   "rot": -31,
+   "at": [
+    50,
+    -92
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_077_rig_leg_front.png",
+   "pivot": [
+    4,
+    40
+   ],
+   "knee": [
+    107,
+    7
+   ],
+   "tip": [
+    189,
+    102
+   ],
+   "scale": 0.55,
+   "flip_y": true,
+   "at": [
+    25.5,
+    -58
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_077_rig_leg_mid.png",
+   "pivot": [
+    4,
+    45
+   ],
+   "knee": [
+    100,
+    7
+   ],
+   "tip": [
+    213,
+    104
+   ],
+   "scale": 0.61,
+   "at": [
+    25.5,
+    -21
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_077_rig_leg_hind.png",
+   "pivot": [
+    4,
+    65
+   ],
+   "knee": [
+    130,
+    7
+   ],
+   "tip": [
+    265,
+    114
+   ],
+   "scale": 0.665,
+   "at": [
+    25.5,
+    -6
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_077_rig_head_belly.png",
+   "pivot": [
+    85,
+    235
+   ],
+   "scale": 0.7
+  },
+  "thorax_belly": {
+   "file": "insect_v3_077_rig_thorax_belly.png",
+   "region": [
+    0,
+    0,
+    165,
+    205
+   ],
+   "pivot": [
+    81,
+    5
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -82
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_077_rig_abdomen_belly.png",
+   "pivot": [
+    95,
+    5
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    26
+   ]
+  }
+ },
+ "v3_name": "白蚁"
+}

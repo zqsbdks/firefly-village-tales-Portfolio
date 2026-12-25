@@ -1,0 +1,237 @@
+{
+ "note": "蜜蜂（第三版名单 072）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 208,210）。整只图前后翅是平摊的，静止姿势照它摆；前足图膝往前弯，用 flip_y 翻成膝朝外、跗节向前，和整只图的走向一致；大颚很小，藏在头前缘下面只露尖。腹面头图画的是正脸带伸出的喙。2026-11-11 大图复查（体长放到约 600 像素）：毛尖一圈紫红残边——全部件加 --membrane 重切，再用 fix_fringe.py 把边上偏蓝紫、偏粉的像素去色；两片小大颚的尖从头前缘露出、交叉成一个小圈，颚根往后挪藏进头下。",
+ "motion": "wasp",
+ "whole_origin": [
+  208,
+  210
+ ],
+ "body": 335,
+ "front": 165,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  5,
+  30,
+  40
+ ],
+ "belly_joints": [
+  [
+   28,
+   -98
+  ],
+  [
+   34,
+   -71
+  ],
+  [
+   34,
+   -39
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_072_rig_thorax.png",
+   "pivot": [
+    79,
+    168
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_072_rig_head.png",
+   "pivot": [
+    71,
+    100
+   ],
+   "scale": 0.73,
+   "at": [
+    0,
+    -92
+   ]
+  },
+  "abdomen_tucked": {
+   "note": "腹部弯到身下、尾针从头前探出的专用图（2026-11-17 Codex 出，art_work/body_moves_20261117），蜂蛰时换上，接点是短腹上沿（同 abdomen 的接点）",
+   "file": "insect_v3_072_rig_abdomen_tucked.png",
+   "pivot": [109, 340],
+   "scale": 0.44
+  },
+  "abdomen": {
+   "file": "insect_v3_072_rig_abdomen.png",
+   "pivot": [
+    70,
+    3
+   ],
+   "scale": 0.77,
+   "at": [
+    0,
+    -25
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_072_rig_mandible.png",
+   "pivot": [
+    16,
+    70
+   ],
+   "tip": [
+    98,
+    10
+   ],
+   "scale": 0.25,
+   "flip": true,
+   "rot": 27,
+   "open": 30,
+   "at": [
+    9,
+    -45
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_072_rig_antenna.png",
+   "pivot": [
+    16,
+    52
+   ],
+   "tip": [
+    224,
+    30
+   ],
+   "scale": 0.43,
+   "rot": -27,
+   "at": [
+    24,
+    -64
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_072_rig_elytron.png",
+   "pivot": [
+    18,
+    85
+   ],
+   "scale": 0.71,
+   "rot": 37,
+   "open": 40,
+   "at": [
+    42,
+    -58
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_072_rig_hindwing.png",
+   "pivot": [
+    12,
+    52
+   ],
+   "scale": 0.71,
+   "rot": 42,
+   "at": [
+    38,
+    -42
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_072_rig_leg_front.png",
+   "pivot": [
+    6,
+    26
+   ],
+   "knee": [
+    78,
+    14
+   ],
+   "tip": [
+    170,
+    112
+   ],
+   "scale": 0.53,
+   "flip_y": true,
+   "at": [
+    32,
+    -82
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_072_rig_leg_mid.png",
+   "pivot": [
+    6,
+    50
+   ],
+   "knee": [
+    88,
+    12
+   ],
+   "tip": [
+    238,
+    150
+   ],
+   "scale": 0.78,
+   "at": [
+    38,
+    -62
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_072_rig_leg_hind.png",
+   "pivot": [
+    6,
+    62
+   ],
+   "knee": [
+    102,
+    26
+   ],
+   "tip": [
+    275,
+    180
+   ],
+   "scale": 0.72,
+   "at": [
+    30,
+    -6
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_072_rig_head_belly.png",
+   "pivot": [
+    87,
+    8
+   ],
+   "scale": 0.62,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_072_rig_thorax_belly.png",
+   "pivot": [
+    101,
+    5
+   ],
+   "scale": 0.45,
+   "at": [
+    0,
+    -108
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_072_rig_abdomen_belly.png",
+   "pivot": [
+    84,
+    5
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    10
+   ]
+  }
+ },
+ "v3_name": "蜜蜂"
+}

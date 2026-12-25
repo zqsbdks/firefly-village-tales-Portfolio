@@ -1,0 +1,2408 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clear-farm:schema:daily-mail:design-v1.3",
+  "title": "清透农场 V1.3 日常 NPC 邮件目录（策划交接，尚未接入引擎）",
+  "description": "校验已写邮件、附件、普通会面、普通委托、条件 DSL 和未绑定地图候选。数组长度不固定为当前 165；不替代语义、内容审阅或运行时验收。",
+  "$comment": "JSON Schema 的 uniqueItems 仅排除完全相同条目，不能保证对象 id/dedupe_key 按字段唯一。独立验证器必须检查全部实体 ID、局部 action/attachment ID、引用完整性、NPC 归属、recipe_ 与 recipe_id 对应、补买关联与价格防套利、条件覆盖、分钟起止及未成年时段、coverage 与正文实际数量。未知 root 字段被允许且不被本 schema 自动背书；状态转移及事务语义在专门校验器另审。",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "package_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "runtime_enabled": {
+      "$ref": "#/$defs/runtime_disabled"
+    },
+    "content_complete_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "policy": {
+      "$ref": "#/$defs/policy"
+    },
+    "letters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/letter"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "invitations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/invitation"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "commissions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/commission"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "location_bindings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/location_binding"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "service_triggers": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/local_id"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/service_trigger_definition"
+      }
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "recipe_recovery": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe_recovery"
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "state_transitions": {
+      "$ref": "#/$defs/state_transitions"
+    },
+    "ui_text": {
+      "$ref": "#/$defs/ui_text"
+    }
+  },
+  "required": [
+    "schema_version",
+    "package_version",
+    "runtime_enabled",
+    "content_complete_scope",
+    "policy",
+    "letters",
+    "invitations",
+    "commissions",
+    "location_bindings",
+    "service_triggers",
+    "coverage",
+    "provenance",
+    "recipe_recovery",
+    "state_transitions",
+    "ui_text"
+  ],
+  "additionalProperties": true,
+  "$defs": {
+    "nonempty_string": {
+      "type": "string",
+      "minLength": 1
+    },
+    "npc_id": {
+      "type": "string",
+      "enum": [
+        "npc.asakura_chinatsu",
+        "npc.asakura_masaomi",
+        "npc.asakura_nao",
+        "npc.fujino_harue",
+        "npc.fujino_sohei",
+        "npc.hamano_konagi",
+        "npc.hamano_minato",
+        "npc.hamano_shokichi",
+        "npc.hanai_kano",
+        "npc.hanai_shogo",
+        "npc.hanai_yu",
+        "npc.hanai_yui",
+        "npc.hayase_azusa",
+        "npc.hayase_itsuki",
+        "npc.hayase_seiichi",
+        "npc.kashiwagi_miki",
+        "npc.kashiwagi_nobuhiko",
+        "npc.kashiwagi_saho",
+        "npc.kashiwagi_suzu",
+        "npc.katagiri_gaku",
+        "npc.katayama_fumi",
+        "npc.katayama_tatsuo",
+        "npc.kuno_saku",
+        "npc.kurokawa_genzo",
+        "npc.kurokawa_suzune",
+        "npc.kuze_kozumi",
+        "npc.kuze_moriichi",
+        "npc.matsubara_haruto",
+        "npc.matsubara_kosuke",
+        "npc.matsubara_noriko",
+        "npc.matsubara_rio",
+        "npc.matsubara_yota",
+        "npc.mizusawa_nao",
+        "npc.mizusawa_shugo",
+        "npc.mizusawa_toru",
+        "npc.morita_fumie",
+        "npc.morita_maho",
+        "npc.morita_tetsuo",
+        "npc.nanjo_ritsu",
+        "npc.nomura_keisuke",
+        "npc.nomura_miho",
+        "npc.nomura_momo",
+        "npc.oribe_anzu",
+        "npc.oribe_saya",
+        "npc.saegusa_toshi",
+        "npc.saegusa_wataru",
+        "npc.saeki_shiro",
+        "npc.sakaki_reiji",
+        "npc.tachibana_yuma",
+        "npc.tadokoro_hiyori",
+        "npc.tadokoro_jin",
+        "npc.tadokoro_sumie",
+        "npc.takahashi_osamu",
+        "npc.takahashi_yuki",
+        "npc.urata_iwao",
+        "npc.urata_minoru"
+      ],
+      "description": "仅采用本线程 NPC V4.1 的 56 个稳定 ID；不是仓库旧显示名。"
+    },
+    "mail_id": {
+      "type": "string",
+      "pattern": "^mail\\.daily\\.[a-z0-9_]+(?:\\.[a-z0-9_]+)*$"
+    },
+    "invitation_id": {
+      "type": "string",
+      "pattern": "^mailvisit\\.[a-z0-9_]+(?:\\.[a-z0-9_]+)*$"
+    },
+    "commission_id": {
+      "type": "string",
+      "pattern": "^mailquest\\.daily\\.[a-z0-9_]+(?:\\.[a-z0-9_]+)*$"
+    },
+    "location_id": {
+      "type": "string",
+      "pattern": "^mail_location\\.[a-z0-9_]+(?:\\.[a-z0-9_]+)*$"
+    },
+    "recovery_id": {
+      "type": "string",
+      "pattern": "^mailcopy\\.[a-z0-9_]+(?:\\.[a-z0-9_]+)*$"
+    },
+    "item_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*(?::[a-z0-9_]+)*$"
+    },
+    "recipe_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "local_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "mail_kind": {
+      "enum": [
+        "social",
+        "invitation",
+        "recipe",
+        "gift",
+        "commission_offer",
+        "commission_thanks",
+        "service_notice"
+      ]
+    },
+    "runtime_disabled": {
+      "const": false,
+      "description": "此交接目录尚未接入引擎；Schema 通过不是运行时就绪证明。"
+    },
+    "condition_group": {
+      "type": "object",
+      "properties": {
+        "all": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/condition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "all"
+      ],
+      "additionalProperties": false
+    },
+    "condition": {
+      "type": "object",
+      "required": [
+        "op"
+      ],
+      "properties": {
+        "op": {
+          "enum": [
+            "adapter_ready",
+            "npc_met",
+            "hearts_at_least",
+            "mail_not_delivered",
+            "location_ready",
+            "npc_available_window",
+            "open_invites_below",
+            "recipe_not_known",
+            "recipe_page_not_owned_or_pending",
+            "commission_offerable",
+            "commission_reward_settled",
+            "service_trigger",
+            "normal_item_has_reachable_source",
+            "commission_not_completed"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "adapter_ready"
+            },
+            "capability": {
+              "type": "string",
+              "pattern": "^mail\\.[a-z][a-z0-9_.]*$"
+            }
+          },
+          "required": [
+            "op",
+            "capability"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "npc_met"
+            },
+            "npc_id": {
+              "$ref": "#/$defs/npc_id"
+            }
+          },
+          "required": [
+            "op",
+            "npc_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "hearts_at_least"
+            },
+            "npc_id": {
+              "$ref": "#/$defs/npc_id"
+            },
+            "value": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 20
+            }
+          },
+          "required": [
+            "op",
+            "npc_id",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "mail_not_delivered"
+            },
+            "mail_id": {
+              "$ref": "#/$defs/mail_id"
+            }
+          },
+          "required": [
+            "op",
+            "mail_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "location_ready"
+            },
+            "binding_id": {
+              "$ref": "#/$defs/location_id"
+            }
+          },
+          "required": [
+            "op",
+            "binding_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "npc_available_window"
+            },
+            "npc_id": {
+              "$ref": "#/$defs/npc_id"
+            }
+          },
+          "required": [
+            "op",
+            "npc_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "open_invites_below"
+            },
+            "value": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "op",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "recipe_not_known"
+            },
+            "recipe_id": {
+              "$ref": "#/$defs/recipe_id"
+            }
+          },
+          "required": [
+            "op",
+            "recipe_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "recipe_page_not_owned_or_pending"
+            },
+            "recipe_id": {
+              "$ref": "#/$defs/recipe_id"
+            }
+          },
+          "required": [
+            "op",
+            "recipe_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "commission_offerable"
+            },
+            "commission_id": {
+              "$ref": "#/$defs/commission_id"
+            }
+          },
+          "required": [
+            "op",
+            "commission_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "commission_reward_settled"
+            },
+            "commission_id": {
+              "$ref": "#/$defs/commission_id"
+            }
+          },
+          "required": [
+            "op",
+            "commission_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "service_trigger"
+            },
+            "trigger": {
+              "$ref": "#/$defs/local_id"
+            }
+          },
+          "required": [
+            "op",
+            "trigger"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "normal_item_has_reachable_source"
+            },
+            "item_id": {
+              "$ref": "#/$defs/item_id"
+            }
+          },
+          "required": [
+            "op",
+            "item_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "commission_not_completed"
+            },
+            "commission_id": {
+              "$ref": "#/$defs/commission_id"
+            }
+          },
+          "required": [
+            "op",
+            "commission_id"
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "仅允许目录已使用的 14 种条件操作及各自参数；未知 op 必须拒绝，不得静默放宽。跨对象引用及执行语义由专门校验器处理。"
+    },
+    "action": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "archive_mail"
+            }
+          },
+          "required": [
+            "id",
+            "type"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "defer_action"
+            }
+          },
+          "required": [
+            "id",
+            "type"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "propose_visit"
+            },
+            "invitation_id": {
+              "$ref": "#/$defs/invitation_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "invitation_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "reschedule_visit"
+            },
+            "invitation_id": {
+              "$ref": "#/$defs/invitation_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "invitation_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "decline_visit"
+            },
+            "invitation_id": {
+              "$ref": "#/$defs/invitation_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "invitation_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "claim_attachment"
+            },
+            "attachment_id": {
+              "$ref": "#/$defs/local_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "attachment_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "accept_commission"
+            },
+            "commission_id": {
+              "$ref": "#/$defs/commission_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "commission_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "decline_commission"
+            },
+            "commission_id": {
+              "$ref": "#/$defs/commission_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "commission_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/local_id"
+            },
+            "type": {
+              "const": "repurchase_recipe_copy"
+            },
+            "recovery_id": {
+              "$ref": "#/$defs/recovery_id"
+            }
+          },
+          "required": [
+            "id",
+            "type",
+            "recovery_id"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "schedule": {
+      "type": "object",
+      "properties": {
+        "delay_after_eligible_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "priority": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "qualification": {
+          "const": "current_state_recheck_at_queue_and_delivery"
+        },
+        "delivery_clock": {
+          "const": "game_day_start"
+        },
+        "rng": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "delay_after_eligible_days",
+        "priority",
+        "qualification",
+        "delivery_clock",
+        "rng"
+      ],
+      "additionalProperties": false
+    },
+    "attachment": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/local_id"
+        },
+        "item_id": {
+          "$ref": "#/$defs/item_id"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "grant_type": {
+          "const": "inventory_item"
+        },
+        "claim_key_scope": {
+          "const": "save_id/mail_instance_id/attachment_id"
+        },
+        "full_inventory_policy": {
+          "const": "keep_entire_attachment_pending"
+        },
+        "quality": {
+          "const": "normal"
+        },
+        "runtime_enabled": {
+          "$ref": "#/$defs/runtime_disabled"
+        },
+        "auto_claim_on_read": {
+          "const": false
+        },
+        "recipe_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/recipe_id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duplicate_recipe_policy": {
+          "anyOf": [
+            {
+              "const": "known_or_page_owned_no_duplicate_grant"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "item_id",
+        "quantity",
+        "grant_type",
+        "claim_key_scope",
+        "full_inventory_policy",
+        "quality",
+        "runtime_enabled",
+        "auto_claim_on_read",
+        "recipe_id",
+        "duplicate_recipe_policy"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "recipe_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "recipe_id"
+            ]
+          },
+          "then": {
+            "properties": {
+              "item_id": {
+                "type": "string",
+                "pattern": "^recipe_[a-z][a-z0-9_]*$"
+              },
+              "quantity": {
+                "const": 1
+              },
+              "duplicate_recipe_policy": {
+                "const": "known_or_page_owned_no_duplicate_grant"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "duplicate_recipe_policy": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "recipe_requirements": {
+      "type": "object",
+      "properties": {
+        "ingredients": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/$defs/item_id"
+          },
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "kitchen_id": {
+          "anyOf": [
+            {
+              "enum": [
+                "frying_pan",
+                "steamer",
+                "oven",
+                "clay_pot",
+                "dessert_table"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "house_level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        }
+      },
+      "required": [
+        "ingredients",
+        "kitchen_id",
+        "house_level"
+      ],
+      "additionalProperties": false
+    },
+    "letter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/mail_id"
+        },
+        "npc_id": {
+          "$ref": "#/$defs/npc_id"
+        },
+        "kind": {
+          "$ref": "#/$defs/mail_kind"
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "body": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "signoff": {
+          "type": "string",
+          "minLength": 1
+        },
+        "meeting_topic": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "arrival_line": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "finish_line": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "attachments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attachment"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "minimum_hearts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 20
+        },
+        "content_status": {
+          "const": "written_reviewable"
+        },
+        "runtime_enabled": {
+          "$ref": "#/$defs/runtime_disabled"
+        },
+        "locale": {
+          "const": "zh-CN"
+        },
+        "definition_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "repeat": {
+          "const": "once_per_save"
+        },
+        "dedupe_key": {
+          "$ref": "#/$defs/mail_id"
+        },
+        "channel_policy": {
+          "const": "current_spouse_home_note_if_supported_else_mailbox"
+        },
+        "dating_or_marriage_required": {
+          "const": false
+        },
+        "on_read_effects": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "on_delivery_effects": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "linked_wish_id": {
+          "type": "null"
+        },
+        "linked_event_id": {
+          "type": "null"
+        },
+        "conditions": {
+          "$ref": "#/$defs/condition_group"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/action"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "schedule": {
+          "$ref": "#/$defs/schedule"
+        },
+        "authorship": {
+          "const": "original_clear_farm_text_not_copied_from_reference_game"
+        },
+        "linked_invitation_id": {
+          "$ref": "#/$defs/invitation_id"
+        },
+        "linked_commission_id": {
+          "$ref": "#/$defs/commission_id"
+        },
+        "recipe_id": {
+          "$ref": "#/$defs/recipe_id"
+        },
+        "recipe_requirements": {
+          "$ref": "#/$defs/recipe_requirements"
+        },
+        "source_acquisition": {
+          "enum": [
+            "existing_shop_source",
+            "registered_item_without_live_acquisition_source_found"
+          ]
+        },
+        "service_trigger": {
+          "$ref": "#/$defs/local_id"
+        }
+      },
+      "required": [
+        "id",
+        "npc_id",
+        "kind",
+        "subject",
+        "body",
+        "signoff",
+        "meeting_topic",
+        "arrival_line",
+        "finish_line",
+        "attachments",
+        "minimum_hearts",
+        "content_status",
+        "runtime_enabled",
+        "locale",
+        "definition_version",
+        "repeat",
+        "dedupe_key",
+        "channel_policy",
+        "dating_or_marriage_required",
+        "on_read_effects",
+        "on_delivery_effects",
+        "linked_wish_id",
+        "linked_event_id",
+        "conditions",
+        "actions",
+        "schedule",
+        "authorship"
+      ],
+      "additionalProperties": true,
+      "description": "当前中性日常邮件正文，不自动推进恋爱/剧情/心愿。新增补买元数据可扩展，但已定义字段仍严格校验。",
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "invitation"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "linked_invitation_id"
+            ],
+            "properties": {
+              "meeting_topic": {
+                "type": "string",
+                "minLength": 1
+              },
+              "arrival_line": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finish_line": {
+                "type": "string",
+                "minLength": 1
+              },
+              "attachments": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "not": {
+                  "const": "invitation"
+                }
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "meeting_topic": {
+                "type": "null"
+              },
+              "arrival_line": {
+                "type": "null"
+              },
+              "finish_line": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "recipe"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "recipe_id",
+              "recipe_requirements",
+              "source_acquisition"
+            ],
+            "properties": {
+              "attachments": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 1,
+                "items": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/attachment"
+                    },
+                    {
+                      "properties": {
+                        "recipe_id": {
+                          "$ref": "#/$defs/recipe_id"
+                        },
+                        "quantity": {
+                          "const": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "gift"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "attachments": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/attachment"
+                    },
+                    {
+                      "properties": {
+                        "recipe_id": {
+                          "type": "null"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "social",
+                  "invitation",
+                  "commission_offer",
+                  "commission_thanks",
+                  "service_notice"
+                ]
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "attachments": {
+                "type": "array",
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "commission_offer",
+                  "commission_thanks"
+                ]
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "linked_commission_id"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "service_notice"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "required": [
+              "service_trigger"
+            ]
+          }
+        }
+      ]
+    },
+    "visit_choice": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "const": "listen"
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "next": {
+              "const": "finish_line"
+            }
+          },
+          "required": [
+            "id",
+            "label",
+            "next"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "const": "leave"
+            },
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "next": {
+              "const": "leave_without_completion"
+            }
+          },
+          "required": [
+            "id",
+            "label",
+            "next"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "invitation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/invitation_id"
+        },
+        "npc_id": {
+          "$ref": "#/$defs/npc_id"
+        },
+        "mail_id": {
+          "$ref": "#/$defs/mail_id"
+        },
+        "location_binding_id": {
+          "$ref": "#/$defs/location_id"
+        },
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arrival_line": {
+          "type": "string",
+          "minLength": 1
+        },
+        "finish_line": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_type": {
+          "const": "neutral_social_conversation"
+        },
+        "duration_candidate_game_minutes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "duration_status": {
+          "const": "candidate_replaceable"
+        },
+        "advance_time_automatically": {
+          "const": false
+        },
+        "dialogue_sequence": {
+          "const": [
+            "arrival_line",
+            "finish_line"
+          ]
+        },
+        "player_choices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/visit_choice"
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "allOf": [
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "listen"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            },
+            {
+              "contains": {
+                "properties": {
+                  "id": {
+                    "const": "leave"
+                  }
+                },
+                "required": [
+                  "id"
+                ]
+              }
+            }
+          ]
+        },
+        "completion": {
+          "const": "explicit_listen_choice_then_finish_line_acknowledged"
+        },
+        "on_complete_effects": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "normal_chat_slots_consumed": {
+          "const": 0
+        },
+        "friendship_points": {
+          "const": 0
+        },
+        "player_chosen_opinion_required": {
+          "const": false
+        },
+        "minor_daytime_public_required": {
+          "type": "boolean"
+        },
+        "reservation_status": {
+          "const": "offer_has_no_hold_accept_requires_atomic_schedule_reservation"
+        },
+        "repeat": {
+          "const": "one_completed_visit_per_save_reschedule_unlimited"
+        },
+        "deadline": {
+          "type": "null"
+        },
+        "runtime_enabled": {
+          "$ref": "#/$defs/runtime_disabled"
+        }
+      },
+      "required": [
+        "id",
+        "npc_id",
+        "mail_id",
+        "location_binding_id",
+        "topic",
+        "arrival_line",
+        "finish_line",
+        "content_type",
+        "duration_candidate_game_minutes",
+        "duration_status",
+        "advance_time_automatically",
+        "dialogue_sequence",
+        "player_choices",
+        "completion",
+        "on_complete_effects",
+        "normal_chat_slots_consumed",
+        "friendship_points",
+        "player_chosen_opinion_required",
+        "minor_daytime_public_required",
+        "reservation_status",
+        "repeat",
+        "deadline",
+        "runtime_enabled"
+      ],
+      "additionalProperties": true,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "npc_id": {
+                "enum": [
+                  "npc.hamano_konagi",
+                  "npc.hanai_yu",
+                  "npc.hayase_itsuki",
+                  "npc.kashiwagi_suzu",
+                  "npc.matsubara_yota",
+                  "npc.nomura_momo"
+                ]
+              }
+            },
+            "required": [
+              "npc_id"
+            ]
+          },
+          "then": {
+            "properties": {
+              "minor_daytime_public_required": {
+                "const": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "commission_objective": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "deliver_item"
+        },
+        "item_id": {
+          "$ref": "#/$defs/item_id"
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quality_policy": {
+          "const": "normal_only"
+        },
+        "consume": {
+          "const": true
+        },
+        "partial_delivery": {
+          "const": false
+        },
+        "substitutions": {
+          "type": "array",
+          "maxItems": 0
+        }
+      },
+      "required": [
+        "type",
+        "item_id",
+        "quantity",
+        "quality_policy",
+        "consume",
+        "partial_delivery",
+        "substitutions"
+      ],
+      "additionalProperties": false
+    },
+    "commission_reward": {
+      "type": "object",
+      "properties": {
+        "gold": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "friendship_points": {
+          "const": 0
+        },
+        "items": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "balance_status": {
+          "const": "candidate_requires_playtest"
+        }
+      },
+      "required": [
+        "gold",
+        "friendship_points",
+        "items",
+        "balance_status"
+      ],
+      "additionalProperties": false
+    },
+    "commission": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/commission_id"
+        },
+        "npc_id": {
+          "$ref": "#/$defs/npc_id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin": {
+          "const": "new_ordinary_commission_not_odd_heart_wish"
+        },
+        "offer_mail_id": {
+          "$ref": "#/$defs/mail_id"
+        },
+        "thanks_mail_id": {
+          "$ref": "#/$defs/mail_id"
+        },
+        "objective": {
+          "$ref": "#/$defs/commission_objective"
+        },
+        "reward": {
+          "$ref": "#/$defs/commission_reward"
+        },
+        "deadline": {
+          "type": "null"
+        },
+        "repeat": {
+          "const": "once_per_save"
+        },
+        "heart_gate_effect": {
+          "type": "null"
+        },
+        "event_effect": {
+          "type": "null"
+        },
+        "allow_cancel": {
+          "const": true
+        },
+        "reaccept_same_id": {
+          "const": true
+        },
+        "delivery_line": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runtime_enabled": {
+          "$ref": "#/$defs/runtime_disabled"
+        },
+        "implementation_status": {
+          "const": "requires_new_mail_commission_adapter"
+        },
+        "delivery_location_binding_id": {
+          "$ref": "#/$defs/location_id"
+        },
+        "eligibility": {
+          "$ref": "#/$defs/condition_group"
+        },
+        "max_active_policy": {
+          "const": "shared_ordinary_commission_cap_3_requires_host_adapter"
+        },
+        "settlement": {
+          "const": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt"
+        },
+        "reward_key": {
+          "type": "string",
+          "pattern": "^commission_reward/mailquest\\.daily\\.[a-z0-9_.]+$"
+        },
+        "accepted_source": {
+          "const": "explicit_button_only"
+        },
+        "delivery_while_sender_busy": {
+          "const": "disable_and_offer_reschedule_no_deadline"
+        },
+        "item_ownership": {
+          "const": "player_selected_inventory_only_no_auto_chest_withdrawal"
+        },
+        "quality_ui_warning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "npc_id",
+        "title",
+        "origin",
+        "offer_mail_id",
+        "thanks_mail_id",
+        "objective",
+        "reward",
+        "deadline",
+        "repeat",
+        "heart_gate_effect",
+        "event_effect",
+        "allow_cancel",
+        "reaccept_same_id",
+        "delivery_line",
+        "runtime_enabled",
+        "implementation_status",
+        "delivery_location_binding_id",
+        "eligibility",
+        "max_active_policy",
+        "settlement",
+        "reward_key",
+        "accepted_source",
+        "delivery_while_sender_busy",
+        "item_ownership",
+        "quality_ui_warning"
+      ],
+      "additionalProperties": true
+    },
+    "candidate_window": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1440
+        },
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1440
+        }
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2,
+      "$comment": "起止先后、未成年白天范围和真实日程可达性由语义校验器检查；这只是候选分钟窗口。"
+    },
+    "location_binding": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/location_id"
+        },
+        "npc_id": {
+          "$ref": "#/$defs/npc_id"
+        },
+        "status": {
+          "const": "candidate_replaceable_unbound"
+        },
+        "functional_type": {
+          "const": "accessible_public_social_area"
+        },
+        "map_id": {
+          "type": "null"
+        },
+        "area_id": {
+          "type": "null"
+        },
+        "display_name": {
+          "type": "null"
+        },
+        "player_anchor": {
+          "type": "null"
+        },
+        "npc_anchor": {
+          "type": "null"
+        },
+        "path_id": {
+          "type": "null"
+        },
+        "coordinates": {
+          "type": "null"
+        },
+        "is_public_required": {
+          "const": true
+        },
+        "candidate_window_minutes": {
+          "$ref": "#/$defs/candidate_window"
+        },
+        "window_status": {
+          "const": "candidate_replaceable_not_final_schedule"
+        },
+        "actual_schedule_and_path_validation_required": {
+          "const": true
+        },
+        "forbid_festival_schedule_override": {
+          "const": true
+        }
+      },
+      "required": [
+        "id",
+        "npc_id",
+        "status",
+        "functional_type",
+        "map_id",
+        "area_id",
+        "display_name",
+        "player_anchor",
+        "npc_anchor",
+        "path_id",
+        "coordinates",
+        "is_public_required",
+        "candidate_window_minutes",
+        "window_status",
+        "actual_schedule_and_path_validation_required",
+        "forbid_festival_schedule_override"
+      ],
+      "additionalProperties": true,
+      "description": "未定稿地图交接：地点、坐标、站位与路径保持 null；不可把候选配置当成已绑定场地。真实绑定需另行受审版本。"
+    },
+    "recipe_recovery": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/recovery_id"
+        },
+        "mail_id": {
+          "$ref": "#/$defs/mail_id"
+        },
+        "recipe_id": {
+          "$ref": "#/$defs/recipe_id"
+        },
+        "item_id": {
+          "type": "string",
+          "pattern": "^recipe_[a-z][a-z0-9_]*$"
+        },
+        "quantity": {
+          "const": 1
+        },
+        "price_gold": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "price_status": {
+          "enum": [
+            "existing_shop_price_snapshot",
+            "new_candidate_price_requires_balance_review"
+          ]
+        },
+        "known_shipping_price_gold_snapshot": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "guards": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "letter_delivered",
+              "initial_attachment_resolved",
+              "recipe_unknown",
+              "no_recipe_page_in_any_owned_storage_or_pending_mail_or_shipping",
+              "repurchase_price_at_least_current_shipping_price",
+              "inventory_has_capacity",
+              "gold_sufficient"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 7,
+          "maxItems": 7
+        },
+        "transaction": {
+          "const": "currency_debit_and_one_recipe_page_credit_and_purchase_receipt_atomic"
+        },
+        "idempotency": {
+          "const": "unique_action_nonce_persisted_no_double_debit_or_credit"
+        },
+        "location_required": {
+          "const": false
+        },
+        "friendship_recheck": {
+          "const": false
+        },
+        "sender_relation_recheck": {
+          "const": false
+        },
+        "ui_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runtime_enabled": {
+          "$ref": "#/$defs/runtime_disabled"
+        }
+      },
+      "required": [
+        "id",
+        "mail_id",
+        "recipe_id",
+        "item_id",
+        "quantity",
+        "price_gold",
+        "price_status",
+        "known_shipping_price_gold_snapshot",
+        "guards",
+        "transaction",
+        "idempotency",
+        "location_required",
+        "friendship_recheck",
+        "sender_relation_recheck",
+        "ui_label",
+        "runtime_enabled"
+      ],
+      "additionalProperties": false,
+      "description": "已投递配方信的补买副本设计；全部七项守卫必须具备。尚未实现，不是已可调用的引擎事务。",
+      "$comment": "语义校验器另查 id/mail_id/recipe_id/item_id 同一配方、被动作引用、价格不低于出货价及商店快照来源；实际事务执行时必须重查当前出货价格。数组条数不固定为当前 11。"
+    },
+    "state_transition": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "$ref": "#/$defs/local_id"
+        },
+        "on": {
+          "$ref": "#/$defs/local_id"
+        },
+        "to": {
+          "$ref": "#/$defs/local_id"
+        },
+        "guard": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "from",
+        "on",
+        "to",
+        "effects"
+      ],
+      "additionalProperties": true
+    },
+    "state_transitions": {
+      "type": "object",
+      "properties": {
+        "delivery": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/state_transition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "reading": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/state_transition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "attachment": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/state_transition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "invitation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/state_transition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "commission": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/state_transition"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "delivery",
+        "reading",
+        "attachment",
+        "invitation",
+        "commission"
+      ],
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "#/$defs/state_transition"
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "description": "状态转移合同的基本形状；转移可达性、守卫语义和原子副作用不由 Schema 执行或背书。"
+    },
+    "ui_text": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/local_id"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "policy_read_effects": {
+      "type": "object",
+      "properties": {
+        "accept_task": {
+          "const": false
+        },
+        "learn_recipe": {
+          "const": false
+        },
+        "complete_story": {
+          "const": false
+        },
+        "set_choice_flags": {
+          "const": false
+        },
+        "friendship": {
+          "const": 0
+        },
+        "consume_daily_chat": {
+          "const": false
+        },
+        "auto_take_items": {
+          "const": false
+        }
+      },
+      "required": [
+        "accept_task",
+        "learn_recipe",
+        "complete_story",
+        "set_choice_flags",
+        "friendship",
+        "consume_daily_chat",
+        "auto_take_items"
+      ],
+      "additionalProperties": false
+    },
+    "old_save_policy": {
+      "type": "object",
+      "properties": {
+        "migrate_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "persist_baseline_day": {
+          "const": true
+        },
+        "keep_existing_letter_read_log": {
+          "const": true
+        },
+        "map_legacy_npc_display_names_automatically": {
+          "const": false
+        },
+        "new_social_catalog": {
+          "type": "string",
+          "minLength": 1
+        },
+        "new_recipe_catalog": {
+          "type": "string",
+          "minLength": 1
+        },
+        "old_event_or_wish_thanks": {
+          "type": "string",
+          "minLength": 1
+        },
+        "newplayer_welcome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "migration_notice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unknown_reward_history": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "migrate_version",
+        "persist_baseline_day",
+        "keep_existing_letter_read_log",
+        "map_legacy_npc_display_names_automatically",
+        "new_social_catalog",
+        "new_recipe_catalog",
+        "old_event_or_wish_thanks",
+        "newplayer_welcome",
+        "migration_notice",
+        "unknown_reward_history"
+      ],
+      "additionalProperties": true
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "design_complete_for_first_catalog_engine_not_implemented"
+        },
+        "runtime_enabled": {
+          "$ref": "#/$defs/runtime_disabled"
+        },
+        "authoritative_identity_source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "new_gameplay_ids_namespaced": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "worldview": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catalog_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "thresholds_status": {
+          "const": "candidate_design_values_not_original_confirmed_numbers"
+        },
+        "unknown_condition": {
+          "const": "not_eligible_with_diagnostic_never_relax_hard_gate"
+        },
+        "daily_delivery_limit": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "per_sender_per_day": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sender_nonurgent_cooldown_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cooldown_exempt_kinds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mail_kind"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "max_outstanding_unresolved_social_invitations": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "priority_order": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mail_kind"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "fairness": {
+          "type": "string",
+          "minLength": 1
+        },
+        "queue_bound": {
+          "type": "string",
+          "minLength": 1
+        },
+        "festival_notice_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "qualification_clock": {
+          "type": "string",
+          "minLength": 1
+        },
+        "replay_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "channel_policy": {
+          "type": "object",
+          "properties": {
+            "spouse": {
+              "type": "string",
+              "minLength": 1
+            },
+            "dedupe": {
+              "const": "one_receipt_across_channels"
+            },
+            "cohabitation": {
+              "const": "married_same_day_on_farm"
+            }
+          },
+          "required": [
+            "spouse",
+            "dedupe",
+            "cohabitation"
+          ],
+          "additionalProperties": true
+        },
+        "read_effects": {
+          "$ref": "#/$defs/policy_read_effects"
+        },
+        "delivery_state": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "queued",
+              "delivered",
+              "suppressed"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "read_state": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "unread",
+              "read"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "archive_state": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "in_inbox",
+              "archived"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "attachment_state": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "pending",
+              "claimed",
+              "satisfied_elsewhere"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "invitation_state": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "offered",
+              "scheduled",
+              "needs_reschedule",
+              "in_conversation",
+              "completed",
+              "declined"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "commission_state": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "available",
+              "active",
+              "completed",
+              "cancelled"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "mail_deletion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "atomic_claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_learning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_source_preservation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_dedupe_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_already_known_after_delivery": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_page_owned_after_delivery": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_page_loss_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repeat_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "old_save": {
+          "$ref": "#/$defs/old_save_policy"
+        },
+        "npc_mutation_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "non_goals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "status",
+        "runtime_enabled",
+        "authoritative_identity_source",
+        "new_gameplay_ids_namespaced",
+        "worldview",
+        "catalog_scope",
+        "thresholds_status",
+        "unknown_condition",
+        "daily_delivery_limit",
+        "per_sender_per_day",
+        "sender_nonurgent_cooldown_days",
+        "cooldown_exempt_kinds",
+        "max_outstanding_unresolved_social_invitations",
+        "priority_order",
+        "fairness",
+        "queue_bound",
+        "festival_notice_policy",
+        "qualification_clock",
+        "replay_policy",
+        "channel_policy",
+        "read_effects",
+        "delivery_state",
+        "read_state",
+        "archive_state",
+        "attachment_state",
+        "invitation_state",
+        "commission_state",
+        "mail_deletion",
+        "atomic_claim",
+        "recipe_learning",
+        "recipe_source_preservation",
+        "recipe_dedupe_scope",
+        "recipe_already_known_after_delivery",
+        "recipe_page_owned_after_delivery",
+        "recipe_page_loss_policy",
+        "repeat_policy",
+        "old_save",
+        "npc_mutation_policy",
+        "non_goals"
+      ],
+      "additionalProperties": true,
+      "description": "主要政策字段校验；允许增加补买与事务约定。所有参数仍是候选设计值，不能因此开启运行时。"
+    },
+    "service_trigger_definition": {
+      "type": "object",
+      "properties": {
+        "all": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "once": {
+          "const": true
+        }
+      },
+      "required": [
+        "all",
+        "once"
+      ],
+      "additionalProperties": true
+    },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "npc_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "letter_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kinds": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/mail_kind"
+          },
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "each_npc_social_and_invitation": {
+          "type": "boolean"
+        },
+        "ordinary_romance_variants_written": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "original_story_specific_daily_mails_written": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "original_wish_specific_daily_mails_written": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "npc_count",
+        "letter_count",
+        "kinds",
+        "each_npc_social_and_invitation",
+        "ordinary_romance_variants_written",
+        "original_story_specific_daily_mails_written",
+        "original_wish_specific_daily_mails_written"
+      ],
+      "additionalProperties": true
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "canonical_npc_version": {
+          "const": "4.1"
+        },
+        "festival_base": {
+          "type": "string",
+          "minLength": 1
+        },
+        "local_runtime_audit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stardew_reference": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "reference_use": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "canonical_npc_version",
+        "festival_base",
+        "local_runtime_audit",
+        "stardew_reference",
+        "reference_use"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

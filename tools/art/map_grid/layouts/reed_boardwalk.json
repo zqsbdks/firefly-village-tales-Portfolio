@@ -1,0 +1,259 @@
+{
+ "id": "reed_boardwalk",
+ "title": "芦花栈道",
+ "size": [
+  80,
+  40
+ ],
+ "farm": false,
+ "start": [
+  42,
+  37
+ ],
+ "rows": [
+  "fffffffffffffffffffffffffffgfgwwwwwooowwwwwwwwwwwwwwwwwwwwwwgggggggggggfffffffff",
+  "gfffgfggfffffffffffffffffgggggwwwwwBBwwwwwwwwwwwwwwwwwwwwwwwgggggggggggfffffffff",
+  "gffffggggggfggfggfggfggffgggggwwwwwBBwwwwwwwwwwwwwwwwwwwwwwwgggggggggggfffffffff",
+  "gfffffggggggggggggggggggggggggwwwwwBBwwwwwwwwwwwwwwwwwwwwwwwgggggggggggfffffffff",
+  "fffffffgggggggggggggggggggggggwwwwwBBwwwwwwwwwwwwwwwwwwwwwwwgggggggggggffffffffg",
+  "fgggggggggggggggggggggggggggggggwwwBBwwwwwwwwwwwwwwwwwwwwwwwgggggggggggffffffffg",
+  "ffffgggggggggggggggggrrrrrrrrrgggggBBwwwwwwwwwwwwwwwwwwwwggggggggggggggfffffffff",
+  "fffffggggggggggggggggrrrrrrrrrrrrrrggrrrrrrrrwwrwwwwggggggggggggggggggffffffffff",
+  "fffffggggggggggggggggrrrrrrrrrrrrrrggrrrrrrrwwwrrrrrrrrrrrggggggggggggffffffffff",
+  "ffffffgggggggggggggggrrrrrrrrrrrrrrggrrrrrrrwwwrrrrrrrrrrrggggggggggggfffffffffg",
+  "ffffffggggggggggggggrrrrrrrrrrrggggggrrrrrrrwwrrrrrrrrrrrrrgggggggggggfffffffffg",
+  "ffffffggggggggggggggrrrrrrrrrrrggggggrrrrrrrwwrrrrrrrrrrrrrggggggggggfffffffffff",
+  "ffffffggggggggggggggrrrhhhrrrhrggrrrrrrrrrrrwwrrrrrrrrrrrrrggggggggggffffffffffg",
+  "ffffffggggggggggggggrrrrrhhhhhrggrrrrrrrrrrwwwrrrrrrrrrrrrrrgggggggggffffffffffg",
+  "ffffffggggggcgggggggrrrrrrrrrrrggrrrrrrrrrrwwwrrrrrrrrrrrrrrgggggggggfffffffffff",
+  "fffffgggggggggggggggrrrrrrrrrrrggrrrrrrrrrrwwrrrrrrrrrrrrrrrggggcggggfffffffffff",
+  "ffffffggggggggggggggrrrrrrrrrrrggrrrrrrrrrrwwrrrrrrrrrrrrrrrgggggggggfffffffffff",
+  "ffffffggggggggggggggrrrrrrrrrrrggggggggggrrwwwrrhhhhhhhrrrrrrggggggggfffffffffff",
+  "ffffffggggggyyyygggrrrrrrrrrrrrggggggggggrrrwwrrhhrrrrhhhrrrrggggggggfffffffffff",
+  "ffffffggggyyyyyyyygrrrrrrrrrrrrggggggggggrrrwwwrrrrrrrrrhhrrrgggggggggfffffffffg",
+  "ffffffgggyyyyyyyyyyrrrrrrrrrrrrggggggggggggggBBgggggrrrhhhhrrrggggggggffffffffgg",
+  "ffffffgggyyyyyyyyyyrrrrrrrrrrrrggggggggggggggBBgggggrrhhhhhrrrggggggggffffffffff",
+  "ffffffgggyyyyyyyyyyrrrrrhrrrrrrggrrrrrrrrrrrrwwwrrrrrrrhhhrrrrggggggggffffffffff",
+  "ffffffgggyyyyyyyyyygrrrrhhhhhrrggrrrrrrrrrrrrrwwrrrrrrrrrrrrrrggggggggffffffffff",
+  "gfffffggggyyyyyyyygggrrrrhhhhhrggrrrrrrrrrrrrrwwwrrrrrrrrrrrrrggggggggffffffffff",
+  "fffffgggggggyyyyggggggrrrrrrrrrgggggggrrrrrrrrrwwrrrrrrrrrrrrgggggggggffffffffff",
+  "gffffggggggggggggggggggrrrrrrrrgggggggrrrrrrrrrwwrrrrrrrrrrrrggggggggfffffffffff",
+  "ffffggggggggggggggggggggrrrrrrrrrrrrggrrrrrrrrwwwrrrrrrrrrrrrggggggggffffffffffg",
+  "fffffgggggggggcgggggggggrrrrrrrrrrrrggrrrrrrrrwwwrrrrrrrrrrrrgggggggfffffffffffg",
+  "fffffggggggggggggggggggggrrrrrrrrrrrggrrrrrrrrwwrrrrrrrrrrrrrgggggggffffffffffgg",
+  "fffffgggggggggggggggggggggrhhrrrrrrrggrrrrrrrrwwrrrrrrrrrrrrrgcgggggfffffffffffg",
+  "fffffggggggggggggggggggggghhhhrrrrrrggrrrrrrrwwwrrrrrrrrrrrrrggggggfffffffffffff",
+  "ffffggggggggggggggggcgggggghhrrrrrrrgggggggrrwwwrrrrrrrrrrrrgggggggfffffffffffff",
+  "ffffgggggggggggggggggggggggggrrrrrrrgggggggrrwwrrrrrrrrrrrrrggggggffffffffffffff",
+  "ffffgggggggggggggggggggggggggggggrrrrrrrrggrrwwwrrrrrrrrrrrrggggggffffffffffffff",
+  "ffggggggggggggggggggggggggggggggcgggggggrggrrrwwrrrrggggggggggggggfffffffffffffg",
+  "fgggggggggggggggggggggggggggggggggggggggggggghwwwhgggggggggggggggfffffffffffffgg",
+  "ffffgggfffffffffffffffffffffgggggggggggggggggghwwwhgggffffffffffffffffffffffffgg",
+  "ffggfggfgffggfggffgfgggggffggggggggggggggggggghhwwhhgggffgfggfggfggfggfggfggfggg",
+  "gggggggggggggggggggggggggggggggggggggggggoooggghwwwhgggggggggggggggggggggggggggg"
+ ],
+ "codes": {
+  "y": {
+   "name": "捕虫草地（高草）",
+   "color": "86bd5c",
+   "ground": "lush",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "meadow",
+   "till": false
+  },
+  "h": {
+   "name": "浅水",
+   "color": "a9d3ef",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": true,
+   "area": "waterside",
+   "till": false
+  },
+  "f": {
+   "name": "林子（装饰，砍不动）",
+   "color": "4f7a46",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "w": {
+   "name": "深水（河、池塘）",
+   "color": "5d9fd6",
+   "ground": "river",
+   "walk": false,
+   "place": false,
+   "fish": true,
+   "area": "waterside",
+   "till": false
+  },
+  "g": {
+   "name": "草地",
+   "color": "b9dc8c",
+   "ground": "grass",
+   "walk": true,
+   "place": true,
+   "fish": false,
+   "area": "waterside",
+   "till": false
+  },
+  "c": {
+   "name": "能砍的树",
+   "color": "6f9e4f",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "B": {
+   "name": "桥",
+   "color": "a8763e",
+   "ground": "river",
+   "walk": true,
+   "place": false,
+   "fish": true,
+   "area": "waterside",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "waterside",
+   "till": false
+  },
+  "r": {
+   "name": "芦苇",
+   "color": "c9c27a",
+   "ground": "lush",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "waterside",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    35,
+    0
+   ],
+   "size": [
+    3,
+    1
+   ],
+   "to": "mirror_lake",
+   "text": "天镜湖",
+   "arrive": [
+    36,
+    2
+   ]
+  },
+  {
+   "at": [
+    41,
+    39
+   ],
+   "size": [
+    3,
+    1
+   ],
+   "to": "cedar_forest",
+   "text": "千年杉林",
+   "arrive": [
+    42,
+    37
+   ]
+  }
+ ],
+ "spots": {
+  "钓台": [
+   44,
+   21
+  ],
+  "芦苇丛里的旧小船": [
+   54,
+   30
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "version": "v2_20261124_r3",
+ "wood": {
+  "12,14": "zelkova",
+  "14,28": "chestnut",
+  "20,32": "chestnut",
+  "32,35": "zelkova",
+  "64,15": "chestnut",
+  "62,30": "chestnut"
+ },
+ "debris_zones": [
+  {
+   "kind": "land",
+   "rect": [
+    11,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    7,
+    17,
+    3,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    12,
+    29,
+    4,
+    3
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    61,
+    11,
+    4,
+    3
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    61,
+    17,
+    3,
+    2
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    61,
+    32,
+    3,
+    2
+   ]
+  }
+ ]
+}

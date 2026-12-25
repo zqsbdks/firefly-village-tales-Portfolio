@@ -1,0 +1,430 @@
+{
+ "id": "room_fruit_store",
+ "title": "日向坡果仓",
+ "size": [
+  21,
+  16
+ ],
+ "farm": false,
+ "start": [
+  7,
+  14
+ ],
+ "rows": [
+  "#####################",
+  "#####################",
+  "#####################",
+  "#LLLL_LLLLLLL#LL_LLL#",
+  "#____________#______#",
+  "#____________#______#",
+  "#L___________#______#",
+  "#L___LLLL____#______#",
+  "#____LL_________LL__#",
+  "#LL______________L__#",
+  "#____________#______#",
+  "#LL__________#_____L#",
+  "#____________#______#",
+  "#LL______LLL_#_LL_LL#",
+  "#____________#______#",
+  "#######o#############"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    7,
+    15
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "hinata_slope",
+   "text": "出门",
+   "arrive": [
+    7.5,
+    14.5
+   ],
+   "point": "果仓门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_A",
+   "name": "果仓主库",
+   "rect": [
+    1,
+    3,
+    12,
+    12
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "0_B",
+   "name": "工具记账角",
+   "rect": [
+    14,
+    3,
+    6,
+    12
+   ],
+   "wall": "wall_boards",
+   "floor": "floor_doma",
+   "beam": 0
+  }
+ ],
+ "gaps": [
+  [
+   13,
+   8
+  ],
+  [
+   13,
+   9
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "iv/shelf_store_three",
+   1,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   3,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/honey_jar_shelf",
+   6,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/produce_stand",
+   8,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/library_ladder",
+   10,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/shelf_store_three",
+   11,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/veg_basket",
+   1,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/grain_sacks",
+   1,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   1,
+   9,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/soy_barrel",
+   1,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   2,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/pickle_jars_three",
+   1,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/water_jar_doma",
+   2,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/produce_stand",
+   5,
+   7,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   7,
+   7,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/veg_basket",
+   5,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   6,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/scale_platform",
+   9,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/veg_basket",
+   10,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/grain_sacks",
+   11,
+   13,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/dried_goods_string",
+   4.0,
+   2.2
+  ],
+  [
+   "w",
+   "window_narrow",
+   5.5,
+   2.4
+  ],
+  [
+   "w",
+   "iv/lamp_wall_ship",
+   7.0,
+   2.0
+  ],
+  [
+   "w",
+   "window_narrow",
+   8.5,
+   2.4
+  ],
+  [
+   "f",
+   "iv/farm_tools_lean",
+   14,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/broom_rack",
+   15,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/library_ladder",
+   17,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   18,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/writing_desk",
+   16,
+   8,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/abacus",
+   "extra/furniture/writing_desk",
+   16.5,
+   9,
+   22.0
+  ],
+  [
+   "on",
+   "extra/desk/fruit_bowl",
+   "extra/furniture/writing_desk",
+   17.5,
+   9,
+   22.0
+  ],
+  [
+   "f",
+   "iv/work_stool_tall",
+   17,
+   9,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_wood_bucket",
+   19,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/rope_coil",
+   15,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/broom_dustpan",
+   16,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "parts_crate_stack",
+   18,
+   13,
+   2,
+   1
+  ],
+  [
+   "w",
+   "iv/farm_tool_wall",
+   15.5,
+   2.0
+  ],
+  [
+   "w",
+   "iv/tool_board_saws",
+   18.5,
+   2.0
+  ]
+ ]
+}

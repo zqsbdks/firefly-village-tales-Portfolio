@@ -1,0 +1,261 @@
+{
+ "note": "巨脉蜻蜓（第三版名单 093）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 241,163）。切件时第二排没分对：leg_front 那张图里是前足（x 0～200）和中足（x 228～477）两条腿，leg_mid 那张图里是后足（x 0～290）和一根触角（x 300～489），都用取图框分开；leg_hind 那张图其实是几块零碎小件（颚片、上唇、尾须），没用。整只图四翅平展，写 wings_spread；前后翅切件时做成半透明烟灰（翅痣留橙色），整只图只去紫边。整只图里前足收在头两侧往前上举、膝朝里，中后足压在翅下顺着身体往后伸，三对足都写 flip_y。头图是正脸，按两眼宽度定比例。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  241,
+  163
+ ],
+ "body": 336,
+ "front": 125,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -38.2,
+  80,
+  91.6
+ ],
+ "belly_joints": [
+  [
+   22,
+   -67
+  ],
+  [
+   24,
+   -43
+  ],
+  [
+   20,
+   -26
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_093_rig_thorax.png",
+   "pivot": [
+    63,
+    200
+   ],
+   "scale": 0.47,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_093_rig_head.png",
+   "pivot": [
+    65,
+    100
+   ],
+   "scale": 0.57,
+   "at": [
+    0,
+    -80
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_093_rig_abdomen.png",
+   "pivot": [
+    46,
+    3
+   ],
+   "tip": [
+    46,
+    200
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_093_rig_abdomen_2.png",
+   "pivot": [
+    38,
+    2
+   ],
+   "tip": [
+    38,
+    256
+   ],
+   "scale": 0.44
+  },
+  "antenna": {
+   "file": "insect_v3_093_rig_leg_mid.png",
+   "region": [
+    300,
+    0,
+    189,
+    176
+   ],
+   "pivot": [
+    18,
+    85
+   ],
+   "tip": [
+    185,
+    70
+   ],
+   "scale": 0.33,
+   "rot": -30,
+   "at": [
+    9,
+    -41
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_093_rig_elytron.png",
+   "pivot": [
+    6,
+    60
+   ],
+   "scale": 0.6,
+   "rot": -2.8,
+   "at": [
+    21,
+    -51
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_093_rig_hindwing.png",
+   "pivot": [
+    5,
+    38
+   ],
+   "scale": 0.64,
+   "rot": 11,
+   "at": [
+    21,
+    -8
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_093_rig_leg_front.png",
+   "region": [
+    0,
+    0,
+    200,
+    152
+   ],
+   "pivot": [
+    10,
+    75
+   ],
+   "knee": [
+    100,
+    28
+   ],
+   "tip": [
+    182,
+    135
+   ],
+   "scale": 0.3,
+   "flip_y": true,
+   "at": [
+    25,
+    -67
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_093_rig_leg_front.png",
+   "region": [
+    228,
+    0,
+    249,
+    152
+   ],
+   "pivot": [
+    26,
+    63
+   ],
+   "knee": [
+    118,
+    13
+   ],
+   "tip": [
+    240,
+    146
+   ],
+   "scale": 0.61,
+   "flip_y": true,
+   "at": [
+    21,
+    -21
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_093_rig_leg_mid.png",
+   "region": [
+    0,
+    0,
+    292,
+    176
+   ],
+   "pivot": [
+    12,
+    80
+   ],
+   "knee": [
+    128,
+    8
+   ],
+   "tip": [
+    283,
+    165
+   ],
+   "scale": 0.52,
+   "flip_y": true,
+   "at": [
+    21,
+    -7
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_093_rig_head_belly.png",
+   "pivot": [
+    77,
+    130
+   ],
+   "scale": 0.49
+  },
+  "thorax_belly": {
+   "file": "insect_v3_093_rig_thorax_belly.png",
+   "pivot": [
+    80,
+    235
+   ],
+   "scale": 0.37,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_093_rig_abdomen_belly.png",
+   "pivot": [
+    60,
+    3
+   ],
+   "scale": 0.39,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_093_rig_abdomen_2_belly.png",
+   "pivot": [
+    45,
+    3
+   ],
+   "scale": 0.39
+  }
+ },
+ "v3_name": "巨脉蜻蜓"
+}

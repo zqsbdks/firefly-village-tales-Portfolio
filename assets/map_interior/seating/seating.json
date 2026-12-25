@@ -1,0 +1,1271 @@
+{
+ "school": {
+  "note": "樱坂小学校课桌椅拆分（2026-11-16）：课桌不带椅，学生椅四向。chair_xy 是椅子图左上角在桌子画布（64×76，锚点底边正中）里的坐标（收进位置），pull 是拉出来的偏移（源像素，朝向的反方向 32）。",
+  "desks": {
+   "a": {
+    "path": "res://assets/map_interior/seating/school_desk_a.png",
+    "canvas_px": [
+     64,
+     76
+    ],
+    "anchor_px": [
+     32,
+     75
+    ],
+    "k": 0.1649
+   },
+   "b": {
+    "path": "res://assets/map_interior/seating/school_desk_b.png",
+    "canvas_px": [
+     64,
+     76
+    ],
+    "anchor_px": [
+     32,
+     75
+    ],
+    "k": 0.1654
+   }
+  },
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/school_chair_down.png",
+    "size_px": [
+     35,
+     51
+    ],
+    "anchor_px": [
+     17,
+     50
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/school_chair_up.png",
+    "size_px": [
+     33,
+     50
+    ],
+    "anchor_px": [
+     16,
+     49
+    ],
+    "front": "res://assets/map_interior/seating/school_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/school_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/school_chair_left.png",
+    "size_px": [
+     32,
+     52
+    ],
+    "anchor_px": [
+     16,
+     51
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/school_chair_right.png",
+    "size_px": [
+     32,
+     52
+    ],
+    "anchor_px": [
+     16,
+     51
+    ]
+   }
+  },
+  "chair_scale": 0.1419,
+  "chair_xy": [
+   18,
+   26
+  ],
+  "chair_order": "over",
+  "chair_anchor_xy": [
+   34,
+   75
+  ],
+  "pull": {
+   "up": [
+    0,
+    32
+   ],
+   "down": [
+    0,
+    -32
+   ],
+   "left": [
+    32,
+    0
+   ],
+   "right": [
+    -32,
+    0
+   ]
+  }
+ },
+ "restaurant": {
+  "note": "花井餐馆餐桌拆分（2026-11-16）：餐桌不带凳，木凳一种四面通用。stools 是两只凳的左上角坐标（收进位置，在 128×123 桌子画布里），order：over＝凳子画在桌子前面，under＝凳子在桌子后面；pull 向下 32（吃饭的人朝上）。",
+  "table": {
+   "path": "res://assets/map_interior/seating/restaurant_table.png",
+   "canvas_px": [
+    128,
+    123
+   ],
+   "anchor_px": [
+    64,
+    122
+   ],
+   "k": 0.0882
+  },
+  "stool": {
+   "path": "res://assets/map_interior/seating/restaurant_stool.png",
+   "size_px": [
+    41,
+    51
+   ],
+   "anchor_px": [
+    20,
+    50
+   ]
+  },
+  "stools": [
+   {
+    "xy": [
+     19,
+     74
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     68,
+     74
+    ],
+    "order": "over"
+   }
+  ],
+  "pull": [
+   0,
+   32
+  ]
+ },
+ "office": {
+  "note": "办公桌（村务所、公共房教员桌、会议长桌共用）办公椅：椅子朝下坐在桌后（原图椅背露在桌后）；chair_xy 是朝下椅子图左上角在桌子画布里的坐标；pull 向上 32 拉出来。",
+  "desk": {
+   "path": "res://assets/map_interior/seating/office_desk.png",
+   "canvas_px": [
+    128,
+    96
+   ],
+   "anchor_px": [
+    64,
+    95
+   ],
+   "k": 0.1645
+  },
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/office_chair_down.png",
+    "size_px": [
+     50,
+     73
+    ],
+    "anchor_px": [
+     25,
+     72
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/office_chair_up.png",
+    "size_px": [
+     50,
+     72
+    ],
+    "anchor_px": [
+     25,
+     71
+    ],
+    "front": "res://assets/map_interior/seating/office_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/office_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/office_chair_left.png",
+    "size_px": [
+     47,
+     74
+    ],
+    "anchor_px": [
+     23,
+     73
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/office_chair_right.png",
+    "size_px": [
+     47,
+     74
+    ],
+    "anchor_px": [
+     23,
+     73
+    ]
+   }
+  },
+  "chair_xy": [
+   43,
+   0
+  ],
+  "chair_order": "under",
+  "chair_w_px": 50,
+  "pull": {
+   "up": [
+    0,
+    32
+   ],
+   "down": [
+    0,
+    -32
+   ],
+   "left": [
+    32,
+    0
+   ],
+   "right": [
+    -32,
+    0
+   ]
+  }
+ },
+ "meeting": {
+  "note": "公共房会议长桌（三把椅在桌后朝下）和教员办公桌（一把椅在桌后朝下），椅子用 office_chair_*（同一套四向，教员桌那把按 chair_scale 放大后使用，不单画）；xy 是椅子左上角在桌子画布里的坐标，pull 向上 32。",
+  "meeting_table": {
+   "path": "res://assets/map_interior/seating/meeting_table.png",
+   "canvas_px": [
+    184,
+    106
+   ],
+   "anchor_px": [
+    92,
+    105
+   ],
+   "k": 0.2255
+  },
+  "meeting_chairs": [
+   {
+    "xy": [
+     21,
+     -7
+    ],
+    "order": "under",
+    "w_px": 42
+   },
+   {
+    "xy": [
+     74,
+     -7
+    ],
+    "order": "under",
+    "w_px": 42
+   },
+   {
+    "xy": [
+     120,
+     -7
+    ],
+    "order": "under",
+    "w_px": 42
+   }
+  ],
+  "teacher_desk": {
+   "path": "res://assets/map_interior/seating/teacher_desk.png",
+   "canvas_px": [
+    123,
+    121
+   ],
+   "anchor_px": [
+    61,
+    120
+   ],
+   "k": 0.2099
+  },
+  "teacher_chair": {
+   "xy": [
+    32,
+    2
+   ],
+   "order": "under",
+   "w_px": 52
+  },
+  "pull": {
+   "up": [
+    0,
+    32
+   ],
+   "down": [
+    0,
+    -32
+   ],
+   "left": [
+    32,
+    0
+   ],
+   "right": [
+    -32,
+    0
+   ]
+  }
+ },
+ "lab": {
+  "note": "研究住处研究桌（不带凳）和圆凳（四面通用）：stool_xy 是凳子左上角在桌子画布里的坐标；朝上坐，pull 向下 32。",
+  "table": {
+   "path": "res://assets/map_interior/seating/lab_desk.png",
+   "canvas_px": [
+    192,
+    143
+   ],
+   "anchor_px": [
+    96,
+    142
+   ],
+   "k": 0.176
+  },
+  "stool": {
+   "path": "res://assets/map_interior/seating/lab_stool.png",
+   "size_px": [
+    46,
+    49
+   ],
+   "anchor_px": [
+    23,
+    48
+   ]
+  },
+  "stool_xy": [
+   64,
+   93
+  ],
+  "stool_order": "over",
+  "pull": [
+   0,
+   32
+  ]
+ },
+ "desks": {
+  "note": "研究住处、柏木家、三枝家、共用住处的四张书桌（不带椅）和共用木椅四向（wood_chair_*）：椅子朝上坐在桌前，chair_xy 是朝上椅子图左上角在桌子画布里的坐标；pull 向下 32；朝上椅有 _front（椅背）和 _base 两层。",
+  "desks": {
+   "desk_research": {
+    "table": {
+     "path": "res://assets/map_interior/seating/desk_research.png",
+     "canvas_px": [
+      123,
+      122
+     ],
+     "anchor_px": [
+      61,
+      121
+     ],
+     "k": 0.2139
+    },
+    "chair_xy": [
+     30,
+     62
+    ],
+    "chair_order": "over"
+   },
+   "desk_puzzle": {
+    "table": {
+     "path": "res://assets/map_interior/seating/desk_puzzle.png",
+     "canvas_px": [
+      123,
+      118
+     ],
+     "anchor_px": [
+      61,
+      117
+     ],
+     "k": 0.215
+    },
+    "chair_xy": [
+     23,
+     59
+    ],
+    "chair_order": "over"
+   },
+   "desk_ledger": {
+    "table": {
+     "path": "res://assets/map_interior/seating/desk_ledger.png",
+     "canvas_px": [
+      123,
+      122
+     ],
+     "anchor_px": [
+      61,
+      121
+     ],
+     "k": 0.2143
+    },
+    "chair_xy": [
+     23,
+     68
+    ],
+    "chair_order": "over"
+   },
+   "desk_route": {
+    "table": {
+     "path": "res://assets/map_interior/seating/desk_route.png",
+     "canvas_px": [
+      123,
+      119
+     ],
+     "anchor_px": [
+      61,
+      118
+     ],
+     "k": 0.2143
+    },
+    "chair_xy": [
+     30,
+     65
+    ],
+    "chair_order": "over"
+   }
+  },
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/wood_chair_down.png",
+    "size_px": [
+     38,
+     61
+    ],
+    "anchor_px": [
+     19,
+     60
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/wood_chair_up.png",
+    "size_px": [
+     36,
+     61
+    ],
+    "anchor_px": [
+     18,
+     60
+    ],
+    "front": "res://assets/map_interior/seating/wood_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/wood_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/wood_chair_left.png",
+    "size_px": [
+     36,
+     63
+    ],
+    "anchor_px": [
+     18,
+     62
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/wood_chair_right.png",
+    "size_px": [
+     35,
+     63
+    ],
+    "anchor_px": [
+     17,
+     62
+    ]
+   }
+  },
+  "chair_w_px": 38,
+  "pull": {
+   "up": [
+    0,
+    32
+   ],
+   "down": [
+    0,
+    -32
+   ],
+   "left": [
+    32,
+    0
+   ],
+   "right": [
+    -32,
+    0
+   ]
+  }
+ },
+ "ranch": {
+  "note": "牧场家家常菜饭桌（不带凳）和小方凳（四面通用）：stools 是两只凳左上角坐标（收进位置，在桌子画布里），order under＝凳在桌子后面；朝上吃饭，pull 向下 32。",
+  "table": {
+   "path": "res://assets/map_interior/seating/ranch_table.png",
+   "canvas_px": [
+    123,
+    87
+   ],
+   "anchor_px": [
+    61,
+    86
+   ],
+   "k": 0.1166
+  },
+  "stool": {
+   "path": "res://assets/map_interior/seating/ranch_stool.png",
+   "size_px": [
+    34,
+    29
+   ],
+   "anchor_px": [
+    17,
+    28
+   ]
+  },
+  "stools": [
+   {
+    "xy": [
+     22,
+     59
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     67,
+     59
+    ],
+    "order": "over"
+   }
+  ],
+  "pull": [
+   0,
+   32
+  ]
+ },
+ "tatami": {
+  "note": "和室榻榻米矮桌（汤屋、云隐温泉共用）：tatami_mat 是空垫（256×107 同原图），矮桌 table_xy 放垫子上，坐垫 cushions 左右各一块（左上角坐标，over），不拉出，直接坐在坐垫上（跪坐朝桌）。",
+  "mat": {
+   "path": "res://assets/map_interior/seating/tatami_mat.png",
+   "canvas_px": [
+    256,
+    107
+   ],
+   "anchor_px": [
+    128,
+    106
+   ],
+   "k": 0.178
+  },
+  "table": {
+   "path": "res://assets/map_interior/seating/tatami_table.png",
+   "size_px": [
+    102,
+    66
+   ]
+  },
+  "table_xy": [
+   79,
+   9
+  ],
+  "cushion": {
+   "path": "res://assets/map_interior/seating/tatami_cushion.png",
+   "size_px": [
+    50,
+    34
+   ]
+  },
+  "cushions": [
+   {
+    "xy": [
+     27,
+     30
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     180,
+     30
+    ],
+    "order": "over"
+   }
+  ]
+ },
+ "cafe": {
+  "note": "村中心咖啡座（原图 131×120，春季；两处各用一套）：cafe_table 桌子（单柱，画在桌子位置 table_xy，相对原画布左上角），圆凳 stools 左右各一（xy、order，向外拉 32），遮阳伞 parasol 立在桌边（xy）。",
+  "table": {
+   "path": "res://assets/map_interior/seating/cafe_table.png",
+   "size_px": [
+    56,
+    56
+   ]
+  },
+  "table_xy": [
+   31,
+   60
+  ],
+  "stool": {
+   "path": "res://assets/map_interior/seating/cafe_stool.png",
+   "size_px": [
+    32,
+    38
+   ]
+  },
+  "stools": [
+   {
+    "xy": [
+     -10,
+     80
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     69,
+     81
+    ],
+    "order": "over"
+   }
+  ],
+  "parasol": {
+   "path": "res://assets/map_interior/seating/cafe_parasol.png",
+   "size_px": [
+    42,
+    110
+   ]
+  },
+  "parasol_xy": [
+   90,
+   1
+  ],
+  "canvas_px": [
+   131,
+   120
+  ],
+  "pull": 32,
+  "seasons": {
+   "summer": {
+    "table": {
+     "path": "res://assets/map_interior/seating/cafe_table_summer.png",
+     "size_px": [
+      53,
+      59
+     ]
+    },
+    "table_xy": [
+     32,
+     57
+    ],
+    "stool": {
+     "path": "res://assets/map_interior/seating/cafe_stool_summer.png",
+     "size_px": [
+      32,
+      38
+     ]
+    },
+    "stool_xy": [
+     [
+      -10,
+      80
+     ],
+     [
+      69,
+      81
+     ]
+    ],
+    "parasol": {
+     "path": "res://assets/map_interior/seating/cafe_parasol_summer.png",
+     "size_px": [
+      42,
+      110
+     ]
+    },
+    "parasol_xy": [
+     90,
+     1
+    ],
+    "stool_order": [
+     "over",
+     "over"
+    ]
+   },
+   "autumn": {
+    "table": {
+     "path": "res://assets/map_interior/seating/cafe_table_autumn.png",
+     "size_px": [
+      53,
+      60
+     ]
+    },
+    "table_xy": [
+     32,
+     56
+    ],
+    "stool": {
+     "path": "res://assets/map_interior/seating/cafe_stool_autumn.png",
+     "size_px": [
+      31,
+      40
+     ]
+    },
+    "stool_xy": [
+     [
+      -10,
+      78
+     ],
+     [
+      70,
+      79
+     ]
+    ],
+    "parasol": {
+     "path": "res://assets/map_interior/seating/cafe_parasol_autumn.png",
+     "size_px": [
+      42,
+      110
+     ]
+    },
+    "parasol_xy": [
+     90,
+     1
+    ],
+    "stool_order": [
+     "over",
+     "over"
+    ]
+   },
+   "winter": {
+    "table": {
+     "path": "res://assets/map_interior/seating/cafe_table_winter.png",
+     "size_px": [
+      53,
+      60
+     ]
+    },
+    "table_xy": [
+     32,
+     56
+    ],
+    "stool": {
+     "path": "res://assets/map_interior/seating/cafe_stool_winter.png",
+     "size_px": [
+      31,
+      40
+     ]
+    },
+    "stool_xy": [
+     [
+      -10,
+      78
+     ],
+     [
+      70,
+      79
+     ]
+    ],
+    "parasol": {
+     "path": "res://assets/map_interior/seating/cafe_parasol_winter.png",
+     "size_px": [
+      42,
+      110
+     ]
+    },
+    "parasol_xy": [
+     90,
+     1
+    ],
+    "stool_order": [
+     "over",
+     "over"
+    ]
+   }
+  },
+  "seasons_note": "夏、秋、冬三季（2026-11-16 补）：每季一套 cafe_table_<季>.png、cafe_stool_<季>.png、cafe_parasol_<季>.png；table_xy、stool_xy（左右两只）、parasol_xy 是按春季件的底边正中对齐后的左上角坐标（画布同样 131×120），凳的叠法 stool_order 同春季；拉出距离 pull 同春季。"
+ },
+ "banquet": {
+  "note": "节日宴席长矮桌（带蓝地毯，256×90，型号 4×1.4，11-21 比例尺重画）和坐垫（八块同款，不拉出）：cushions 是八块坐垫左上角坐标，上排在桌子后面（under），下排在桌子前面（over）。",
+  "table": {
+   "path": "res://assets/map_interior/seating/banquet_table.png",
+   "canvas_px": [
+    256,
+    90
+   ],
+   "anchor_px": [
+    128,
+    89
+   ],
+   "k": 0.1711
+  },
+  "cushion": {
+   "path": "res://assets/map_interior/seating/banquet_cushion.png",
+   "size_px": [
+    58,
+    38
+   ]
+  },
+  "cushions": [
+   {
+    "xy": [
+     9,
+     -8
+    ],
+    "order": "under"
+   },
+   {
+    "xy": [
+     69,
+     -8
+    ],
+    "order": "under"
+   },
+   {
+    "xy": [
+     129,
+     -8
+    ],
+    "order": "under"
+   },
+   {
+    "xy": [
+     189,
+     -8
+    ],
+    "order": "under"
+   },
+   {
+    "xy": [
+     9,
+     50
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     69,
+     50
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     129,
+     50
+    ],
+    "order": "over"
+   },
+   {
+    "xy": [
+     189,
+     50
+    ],
+    "order": "over"
+   }
+  ]
+ },
+ "grocery_radio": {
+  "note": "杂货店收音机编织凳（原图 61×54）：编织凳 stool、收音机连毛线球 radio；xy 是左上角坐标，order 叠法。编织凳不拉出。",
+  "canvas_px": [
+   61,
+   54
+  ],
+  "items": {
+   "stool": {
+    "path": "res://assets/map_interior/seating/grocery_stool.png",
+    "size_px": [
+     32,
+     32
+    ],
+    "xy": [
+     27,
+     24
+    ],
+    "order": "under"
+   },
+   "radio": {
+    "path": "res://assets/map_interior/seating/grocery_radio.png",
+    "size_px": [
+     42,
+     36
+    ],
+    "xy": [
+     3,
+     3
+    ],
+    "order": "over"
+   }
+  },
+  "pull": {}
+ },
+ "kuze_board": {
+  "note": "久世家观棋小凳和棋盘小几（原图 61×35）：几 table、紫坐垫小凳 stool（四面通用，向左拉 32 后坐）。",
+  "canvas_px": [
+   61,
+   35
+  ],
+  "items": {
+   "table": {
+    "path": "res://assets/map_interior/seating/kuze_board_table.png",
+    "size_px": [
+     34,
+     32
+    ],
+    "xy": [
+     27,
+     1
+    ],
+    "order": "over"
+   },
+   "stool": {
+    "path": "res://assets/map_interior/seating/kuze_board_stool.png",
+    "size_px": [
+     30,
+     32
+    ],
+    "xy": [
+     -1,
+     4
+    ],
+    "order": "over"
+   }
+  },
+  "pull": {
+   "stool": [
+    -32,
+    0
+   ]
+  }
+ },
+ "rocking_chair": {
+  "note": "牧场家广播摇椅（原图 61×54）：摇椅四向 rocking_chair_*（朝下坐，靠墙，不拉出）和带收音机的边几 ranch_sidetable；chair_xy 是朝下摇椅图左上角坐标。",
+  "canvas_px": [
+   61,
+   54
+  ],
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/rocking_chair_down.png",
+    "size_px": [
+     36,
+     53
+    ],
+    "anchor_px": [
+     18,
+     52
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/rocking_chair_up.png",
+    "size_px": [
+     36,
+     53
+    ],
+    "anchor_px": [
+     18,
+     52
+    ],
+    "front": "res://assets/map_interior/seating/rocking_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/rocking_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/rocking_chair_left.png",
+    "size_px": [
+     35,
+     53
+    ],
+    "anchor_px": [
+     17,
+     52
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/rocking_chair_right.png",
+    "size_px": [
+     35,
+     53
+    ],
+    "anchor_px": [
+     17,
+     52
+    ]
+   }
+  },
+  "chair_xy": [
+   24,
+   0
+  ],
+  "chair_order": "over",
+  "sidetable": {
+   "path": "res://assets/map_interior/seating/ranch_sidetable.png",
+   "size_px": [
+    26,
+    39
+   ],
+   "xy": [
+    0,
+    10
+   ],
+   "order": "over"
+  },
+  "pull": {}
+ },
+ "clinic_window_chair": {
+  "note": "诊所听风窗边椅（原图 61×84）：窗 rattan_window、藤椅四向 rattan_chair_*（朝下坐在窗前，靠窗放，不拉出），朝上椅有 _front/_base。毛巾不画（需要时另做挂件）。",
+  "canvas_px": [
+   61,
+   84
+  ],
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/rattan_chair_down.png",
+    "size_px": [
+     46,
+     57
+    ],
+    "anchor_px": [
+     23,
+     56
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/rattan_chair_up.png",
+    "size_px": [
+     42,
+     56
+    ],
+    "anchor_px": [
+     21,
+     55
+    ],
+    "front": "res://assets/map_interior/seating/rattan_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/rattan_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/rattan_chair_left.png",
+    "size_px": [
+     41,
+     56
+    ],
+    "anchor_px": [
+     20,
+     55
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/rattan_chair_right.png",
+    "size_px": [
+     41,
+     56
+    ],
+    "anchor_px": [
+     20,
+     55
+    ]
+   }
+  },
+  "chair_xy": [
+   7,
+   27
+  ],
+  "chair_order": "over",
+  "window": {
+   "path": "res://assets/map_interior/seating/rattan_window.png",
+   "size_px": [
+    56,
+    49
+   ],
+   "xy": [
+    3,
+    0
+   ],
+   "order": "under"
+  },
+  "pull": {}
+ },
+ "kuze_window_chair": {
+  "note": "久世家窗边望鸟椅（原图 61×78）：窗 armchair_window、绿扶手椅四向 armchair_chair_*（朝下坐，靠窗放，不拉出）、望远镜小几 armchair_binocular_table。",
+  "canvas_px": [
+   61,
+   78
+  ],
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/armchair_chair_down.png",
+    "size_px": [
+     48,
+     54
+    ],
+    "anchor_px": [
+     24,
+     53
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/armchair_chair_up.png",
+    "size_px": [
+     46,
+     53
+    ],
+    "anchor_px": [
+     23,
+     52
+    ],
+    "front": "res://assets/map_interior/seating/armchair_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/armchair_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/armchair_chair_left.png",
+    "size_px": [
+     40,
+     53
+    ],
+    "anchor_px": [
+     20,
+     52
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/armchair_chair_right.png",
+    "size_px": [
+     41,
+     53
+    ],
+    "anchor_px": [
+     20,
+     52
+    ]
+   }
+  },
+  "chair_xy": [
+   5,
+   23
+  ],
+  "chair_order": "over",
+  "window": {
+   "path": "res://assets/map_interior/seating/armchair_window.png",
+   "size_px": [
+    56,
+    49
+   ],
+   "xy": [
+    1,
+    0
+   ],
+   "order": "under"
+  },
+  "pull": {},
+  "binocular_table": {
+   "path": "res://assets/map_interior/seating/armchair_binocular_table.png",
+   "size_px": [
+    20,
+    23
+   ],
+   "xy": [
+    41,
+    37
+   ],
+   "order": "under"
+  }
+ },
+ "mayor_chair": {
+  "note": "村长家球赛收音机座椅（原图 61×74）：绿圈椅四向 mayor_chair_*（朝下坐，靠墙放，不拉出）、格子靠垫 mayor_cushion、便携收音机 mayor_radio；xy 是它们放在朝下椅子上的位置（相对原画布）。",
+  "canvas_px": [
+   61,
+   74
+  ],
+  "chairs": {
+   "down": {
+    "path": "res://assets/map_interior/seating/mayor_chair_down.png",
+    "size_px": [
+     60,
+     73
+    ],
+    "anchor_px": [
+     30,
+     72
+    ]
+   },
+   "up": {
+    "path": "res://assets/map_interior/seating/mayor_chair_up.png",
+    "size_px": [
+     60,
+     73
+    ],
+    "anchor_px": [
+     30,
+     72
+    ],
+    "front": "res://assets/map_interior/seating/mayor_chair_up_front.png",
+    "base": "res://assets/map_interior/seating/mayor_chair_up_base.png"
+   },
+   "left": {
+    "path": "res://assets/map_interior/seating/mayor_chair_left.png",
+    "size_px": [
+     52,
+     73
+    ],
+    "anchor_px": [
+     26,
+     72
+    ]
+   },
+   "right": {
+    "path": "res://assets/map_interior/seating/mayor_chair_right.png",
+    "size_px": [
+     52,
+     73
+    ],
+    "anchor_px": [
+     26,
+     72
+    ]
+   }
+  },
+  "chair_xy": [
+   0,
+   0
+  ],
+  "chair_order": "over",
+  "cushion": {
+   "path": "res://assets/map_interior/seating/mayor_cushion.png",
+   "size_px": [
+    26,
+    24
+   ],
+   "xy": [
+    10,
+    20
+   ],
+   "order": "over"
+  },
+  "radio": {
+   "path": "res://assets/map_interior/seating/mayor_radio.png",
+   "size_px": [
+    26,
+    26
+   ],
+   "xy": [
+    31,
+    24
+   ],
+   "order": "over"
+  },
+  "pull": {}
+ },
+ "restaurant_bar": {
+  "note": "花井餐馆吧台凳（2026-11-16）：高脚圆凳，无靠背，四面一样；4 只，格子 (6,11)、(7,11)、(9,11)、(10,11)；朝上坐（背对镜头、面朝柜台），往南拉出来。",
+  "bar_stool": {
+   "path": "res://assets/map_interior/seating/restaurant_bar_stool.png",
+   "size_px": [
+    32,
+    60
+   ],
+   "anchor_px": [
+    16,
+    59
+   ]
+  }
+ }
+}

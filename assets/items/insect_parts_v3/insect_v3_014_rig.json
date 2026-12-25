@@ -1,0 +1,217 @@
+{
+ "note": "圣甲虫（第三版名单 014）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 187,178）。胸用取图框只留前胸背板，下面那截中胸在整只图里被鞘翅盖住。粪球（prop）切成单独一件 insect_014_rig_prop.png，骨架组件还不认道具件，没挂上；原图里粪球比第一、三排的空隙还高，切件时先把它单独抠出来再切其余部件。",
+ "motion": "beetle",
+ "whole_origin": [
+  187,
+  178
+ ],
+ "body": 370,
+ "front": 177,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  4,
+  10,
+  39
+ ],
+ "belly_joints": [
+  [
+   80,
+   -38
+  ],
+  [
+   80,
+   36
+  ],
+  [
+   44,
+   82
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_014_rig_thorax_pn.png",
+   "region": [
+    0,
+    0,
+    182,
+    122
+   ],
+   "pivot": [
+    91,
+    117
+   ],
+   "scale": 0.92,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_014_rig_head.png",
+   "pivot": [
+    90,
+    126
+   ],
+   "scale": 0.85,
+   "at": [
+    0,
+    -72
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_014_rig_antenna.png",
+   "pivot": [
+    6,
+    34
+   ],
+   "tip": [
+    158,
+    14
+   ],
+   "scale": 0.55,
+   "rot": -28,
+   "at": [
+    57,
+    -28
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_014_rig_abdomen.png",
+   "pivot": [
+    75,
+    4
+   ],
+   "scale": 1.05,
+   "at": [
+    0,
+    8
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_014_rig_elytron.png",
+   "pivot": [
+    106,
+    4
+   ],
+   "scale": 0.78,
+   "at": [
+    1,
+    -12
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_014_rig_hindwing.png",
+   "pivot": [
+    14,
+    12
+   ],
+   "scale": 0.72,
+   "rot": 40,
+   "at": [
+    10,
+    -2
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_014_rig_leg_front.png",
+   "pivot": [
+    14,
+    60
+   ],
+   "knee": [
+    114,
+    10
+   ],
+   "tip": [
+    176,
+    136
+   ],
+   "scale": 0.5,
+   "flip_y": true,
+   "at": [
+    47,
+    -48
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_014_rig_leg_mid.png",
+   "pivot": [
+    14,
+    34
+   ],
+   "knee": [
+    113,
+    10
+   ],
+   "tip": [
+    228,
+    124
+   ],
+   "scale": 0.77,
+   "at": [
+    31,
+    18
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_014_rig_leg_hind.png",
+   "pivot": [
+    12,
+    68
+   ],
+   "knee": [
+    147,
+    15
+   ],
+   "tip": [
+    288,
+    160
+   ],
+   "scale": 0.74,
+   "at": [
+    5,
+    55
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_014_rig_head_belly.png",
+   "pivot": [
+    92,
+    150
+   ],
+   "scale": 0.75
+  },
+  "thorax_belly": {
+   "file": "insect_v3_014_rig_thorax_belly.png",
+   "pivot": [
+    110,
+    3
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    -80
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_014_rig_abdomen_belly.png",
+   "pivot": [
+    90,
+    4
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    30
+   ]
+  }
+ },
+ "v3_name": "圣甲虫"
+}

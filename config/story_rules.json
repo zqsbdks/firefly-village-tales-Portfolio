@@ -1,0 +1,591 @@
+{
+ "schema": "story_rules",
+ "note": "主线与收集的规则（2026-11-15 规则表统一第二轮，原 runtime/main_story.gd、game_achievements.gd、museum.gd、grandparents.gd、game_letters.gd 和会话里按名字写的部分，键名和代码里一样）。谢礼、附件、奖励、要交的按物品运行编号写（当时按名字查到的）；遗物说明牌和要带的虫照旧按名字（剧情里按名字认）。读表经 runtime/rule_tables.gd 的 story()。",
+ "main_story": {
+  "note": "主线（runtime/main_story.gd）。RUIN_NEEDS：惊蛰宫各处修复的额外前置（2026-11-12 主管定，暂定；relic 由第 trial 层考验者交出的古代遗物，name 是物品名）；CAGE_SINGERS：带给小澄看的会叫的虫；RELIC_NOTES：宝物殿、博物馆古物的说明牌（佐伯史郎口吻，按物品名）；TIER_REWARDS：三年评价四档纪念品。",
+  "RUIN_NEEDS": {
+   "ruin_04": [
+    {
+     "kind": "relic",
+     "name": "木雕虫神像",
+     "trial": 10
+    },
+    {
+     "kind": "altar",
+     "altar": "grass"
+    }
+   ],
+   "ruin_05": [
+    {
+     "kind": "lore",
+     "ids": [
+      "stone.gate_stele",
+      "stone.sacred_tree",
+      "stone.spring_legend"
+     ]
+    }
+   ],
+   "ruin_06": [
+    {
+     "kind": "task",
+     "task": "cages"
+    }
+   ],
+   "ruin_07": [
+    {
+     "kind": "relic",
+     "name": "虫纹铜铃",
+     "trial": 20
+    }
+   ],
+   "ruin_08": [
+    {
+     "kind": "relic",
+     "name": "古祭器",
+     "trial": 30
+    }
+   ],
+   "ruin_09": [
+    {
+     "kind": "task",
+     "task": "yard"
+    }
+   ],
+   "ruin_10": [
+    {
+     "kind": "task",
+     "task": "lamps"
+    }
+   ],
+   "ruin_11": [
+    {
+     "kind": "relic",
+     "name": "碑文拓片",
+     "trial": 50
+    },
+    {
+     "kind": "altars",
+     "count": 3
+    }
+   ]
+  },
+  "CAGE_SINGERS": [
+   "蟋蟀",
+   "金钟儿",
+   "纺织娘",
+   "蝈蝈",
+   "蝉",
+   "蝼蛄"
+  ],
+  "RELIC_NOTES": {
+   "绳文土器碎片": "绳纹压得很深。这一带很早就有人住，至于多早，我还不敢写数字。",
+   "土偶": "手掌大的泥人，肚子上划着几道线。是祈愿用的还是孩子的玩具，两种说法都有人提。",
+   "埴轮": "空心的陶筒，原先大概成排立着。排在哪里、围着什么，还没找到。",
+   "勾玉": "磨得很润的弯玉，穿孔里留着绳子磨出的痕迹，是有人长年戴过的。",
+   "铜铎": "没有铃舌的铜铎，敲起来声音发闷。也许本来就不是拿来听响的。",
+   "铜镜": "镜背铸了一圈小虫，数下来是十二只。为什么是十二，我先留个空格。",
+   "磨制石斧": "刃口磨得很细，柄早就烂没了。砍过树还是挖过土，得看刃上的划痕，我还在看。",
+   "黑曜石刀片": "这里不产黑曜石，是从别处带进来的。很早以前，这座山谷就和外面有来往。",
+   "虫纹铜铃": "铃身上绕着一圈虫纹。守一说，他小时候听过这种铃声，是在钟楼的檐角下。",
+   "碑文拓片": "不知是谁拓下来的，纸已经脆了。字只剩半行，剩下的我没有补，补了就不是它了。",
+   "古祭器": "浅浅的铜盘，盘底有被什么小东西长年爬过的细痕。这是我的观察，还不是结论。",
+   "木雕虫神像": "一只伏着的虫，刀工很旧，背上被手摸得发亮。从前常有人摸它，这一点可以肯定。",
+   "古蜻蜓翅印": "石片上印着一片翅膀，翅脉一根没少。比现在的蜻蜓大出不少，具体多大要等另一半石片。",
+   "古蝉化石": "整只蝉都在，连腹下发声的地方也在。它叫起来是什么声音，可惜石头不会告诉我。",
+   "贝壳化石": "山里挖出贝壳，说明这里很久以前泡在水里。是海还是湖，要看是哪种贝，我还在对图谱。",
+   "鱼化石": "一条完整的小鱼，鳞一片片数得清。律说像溪里的某种鱼；我说，像，不等于是。"
+  },
+  "TIER_REWARDS": {
+   "1": "decor_village_painting",
+   "2": "decor_village_bench",
+   "3": "decor_memorial_clock",
+   "4": "decor_harvest_monument"
+  }
+ },
+ "achievements": {
+  "note": "成就（档案 §21，27 项）：[编号, 名字, 条件说明, 计数项, 要到多少, 谢礼 {物品编号: 数量}]；达成后第二天早上村务所来信附上谢礼（runtime/game_letters.gd）。谢礼原来写物品名（几组候选），表里是当时取到的那一组。",
+  "LIST": [
+   [
+    "museum_all",
+    "流萤村的博物学者",
+    "把每一种都捐进博物馆",
+    "museum_all",
+    1,
+    {
+     "furn_17_4": 1
+    }
+   ],
+   [
+    "grandpa_notes",
+    "爷爷的笔记",
+    "集齐爷爷旧笔记的 24 页散页",
+    "grandpa_pages",
+    24,
+    {
+     "keepsake_magnifier": 1
+    }
+   ],
+   [
+    "first_harvest",
+    "第一份收获",
+    "收获第一个作物",
+    "harvested",
+    1,
+    {
+     "fertilizer_normal": 10
+    }
+   ],
+   [
+    "harvest_300",
+    "丰收的农夫",
+    "累计收获 300 个作物",
+    "harvested",
+    300,
+    {
+     "petmisc_03_3": 1
+    }
+   ],
+   [
+    "income_10k",
+    "小有积蓄",
+    "出货收入累计 10000G",
+    "shipped",
+    10000,
+    {
+     "chest": 1
+    }
+   ],
+   [
+    "income_100k",
+    "富甲一方",
+    "出货收入累计 100000G",
+    "shipped",
+    100000,
+    {
+     "furn_10_3": 1
+    }
+   ],
+   [
+    "first_fish",
+    "第一条鱼",
+    "钓到一条鱼",
+    "fish",
+    1,
+    {
+     "bait": 20
+    }
+   ],
+   [
+    "fish_100",
+    "钓鱼大师",
+    "累计钓到 100 条鱼",
+    "fish",
+    100,
+    {
+     "petmisc_03_4": 1
+    }
+   ],
+   [
+    "insects_10",
+    "小小昆虫学家",
+    "图鉴登记 10 种虫子",
+    "insect_species",
+    10,
+    {
+     "insect_jelly": 5
+    }
+   ],
+   [
+    "insects_all",
+    "虫类大全",
+    "图鉴登记所有虫子",
+    "insects_all",
+    1,
+    {
+     "furn_11_5": 1
+    }
+   ],
+   [
+    "battle_10",
+    "斗盆新星",
+    "斗虫胜利 10 场",
+    "battles_won",
+    10,
+    {
+     "life_jelly": 5
+    }
+   ],
+   [
+    "bug_cup",
+    "斗虫大会冠军",
+    "赢得斗虫大会",
+    "bug_cup",
+    1,
+    {
+     "petmisc_03_5": 1
+    }
+   ],
+   [
+    "beat_laojin",
+    "新一代斗虫王",
+    "登上斗虫塔第十层，击败名人战守关人久世守一",
+    "laojin",
+    1,
+    {
+     "furn_11_4": 1
+    }
+   ],
+   [
+    "cook_10",
+    "小厨师",
+    "做 10 道料理",
+    "cooked",
+    10,
+    {
+     "seasoning_01_3": 3,
+     "seasoning_01_4": 3
+    }
+   ],
+   [
+    "friend_8",
+    "挚友",
+    "和一位村民达到 8 心",
+    "max_stars",
+    8,
+    {
+     "petmisc_06_5": 1
+    }
+   ],
+   [
+    "village_4",
+    "流萤村的一员",
+    "和所有村民达到 4 心",
+    "min_stars",
+    4,
+    {
+     "decor_03_4": 1
+    }
+   ],
+   [
+    "notes_done",
+    "笔记补完",
+    "补完博物笔记的全部章节",
+    "notes",
+    5,
+    {
+     "furn_12_2": 1
+    }
+   ],
+   [
+    "altars_done",
+    "祭坛齐全",
+    "完成惊蛰宫的全部祭坛",
+    "altars",
+    5,
+    {
+     "relic_05_1": 1
+    }
+   ],
+   [
+    "chronicle_done",
+    "风物志出版",
+    "写完流萤风物志的五篇",
+    "chronicle",
+    5,
+    {
+     "furn_10_1": 1
+    }
+   ],
+   [
+    "valley",
+    "通往溪谷",
+    "修好去青叶峡的断桥",
+    "valley",
+    1,
+    {
+     "decor_d17": 1
+    }
+   ],
+   [
+    "greenhouse",
+    "四季如春",
+    "修复旧温室",
+    "greenhouse",
+    1,
+    {
+     "equip_02_2": 2
+    }
+   ],
+   [
+    "second_year",
+    "一年过去了",
+    "迎来第二年",
+    "day",
+    113,
+    {
+     "decor_07_3": 1
+    }
+   ],
+   [
+    "trial_100",
+    "通过虫神的考验",
+    "打赢试炼之窟第 100 层的考验者",
+    "trial",
+    1,
+    {
+     "diamond": 1
+    }
+   ],
+   [
+    "ancient",
+    "远古的回响",
+    "复苏一只远古虫子",
+    "ancient",
+    1,
+    {
+     "relic_08_4": 1
+    }
+   ],
+   [
+    "minerals_20",
+    "矿物收藏家",
+    "收集 20 种不同的矿石、宝石和岩石",
+    "minerals",
+    20,
+    {
+     "mineral_09_4": 1
+    }
+   ],
+   [
+    "urgent_5",
+    "说到做到",
+    "完成 5 个加急委托",
+    "urgent",
+    5,
+    {
+     "petmisc_02_5": 3
+    }
+   ],
+   [
+    "orders_4",
+    "一年四季",
+    "完成 4 张季节大订单",
+    "orders",
+    4,
+    {
+     "equip_01_4": 2
+    }
+   ],
+   [
+    "fish_all",
+    "两本合一本",
+    "钓齐所有种类的鱼，补完鱼谱",
+    "fish_all",
+    1,
+    {
+     "furn_12_1": 1
+    }
+   ],
+   [
+    "on_time",
+    "如期修复",
+    "在 336 天期限内修好惊蛰宫（2026-11-07 主线）",
+    "on_time",
+    1,
+    {
+     "relic_04_5": 1
+    }
+   ]
+  ]
+ },
+ "museum": {
+  "note": "博物馆（docs/gameplay/博物馆.md，暂定）：TOTAL_REWARDS 捐满总数的奖励 [件数, 钱, {物品编号: 数量}]；HALL_REWARDS 一个展厅集齐给的主题小摆件。",
+  "TOTAL_REWARDS": [
+   [
+    10,
+    500,
+    {}
+   ],
+   [
+    30,
+    0,
+    {
+     "furn_12_4": 1
+    }
+   ],
+   [
+    60,
+    0,
+    {
+     "veg_10_5_seed": 5,
+     "melon_seed": 5
+    }
+   ],
+   [
+    100,
+    2000,
+    {}
+   ],
+   [
+    200,
+    0,
+    {
+     "furn_11_5": 1
+    }
+   ],
+   [
+    300,
+    3000,
+    {}
+   ],
+   [
+    400,
+    0,
+    {
+     "furn_12_2": 1
+    }
+   ],
+   [
+    570,
+    4000,
+    {}
+   ]
+  ],
+  "HALL_REWARDS": {
+   "fish": {
+    "furn_12_1": 1
+   },
+   "insect": {
+    "decor_d09": 1
+   },
+   "crop": {
+    "decor_d01": 1
+   },
+   "forage": {
+    "decor_d18": 1
+   },
+   "mineral": {
+    "decor_d03": 1
+   },
+   "relic": {
+    "furn_f02_03": 1
+   },
+   "food": {
+    "furn_f07_03": 1
+   }
+  }
+ },
+ "grandparents": {
+  "note": "祖父母线（runtime/grandparents.gd）：DIGS 谜题页去哪挖、挖出什么（items [物品编号, 数量]）、翻出哪几页旧记；RECIPES 奶奶的菜谱学会哪道料理。",
+  "DIGS": {
+   "note.grandpa_12": {
+    "area": "shiomi_harbor",
+    "point": "码头",
+    "offset": [
+     0,
+     32
+    ],
+    "items": [
+     [
+      "relic_02_2",
+      3
+     ]
+    ],
+    "lore": [
+     "photo.06"
+    ],
+    "found": "木桩下的石缝里塞着一个旧铁盒，里面是一张照片和几枚旧铜钱。"
+   },
+   "note.grandpa_15": {
+    "area": "farm",
+    "point": "林中老树洞",
+    "offset": [
+     -24,
+     24
+    ],
+    "items": [
+     [
+      "watermelon_seed",
+      5
+     ]
+    ],
+    "lore": [],
+    "found": "挖了不深就碰到一个陶罐，封口的油纸里是一包种子，罐壁上刻着一个“种”字。"
+   },
+   "note.grandpa_19": {
+    "area": "misake",
+    "point": "ruin_01",
+    "offset": [
+     0,
+     32
+    ],
+    "items": [
+     [
+      "petmisc_03_2",
+      1
+     ]
+    ],
+    "lore": [],
+    "found": "石缝里塞着一个褪了色的小布包，里面是一枚旧护身符。"
+   },
+   "note.grandpa_23": {
+    "area": "farm",
+    "point": "水井",
+    "offset": [
+     112,
+     0
+    ],
+    "items": [],
+    "lore": [
+     "photo.12"
+    ],
+    "found": "铲子碰到一个扁铁盒，里面是一个空相框，背面贴着一张纸条。"
+   }
+  },
+  "RECIPES": {
+   "grandma_recipe.chestnut_rice": "chestnut_rice",
+   "grandma_recipe.red_bean_rice": "food_03_3",
+   "grandma_recipe.chikuzen": "food_07_2",
+   "grandma_recipe.taro_stew": "food_12_3",
+   "grandma_recipe.pumpkin_stew": "food_12_4",
+   "grandma_recipe.zoni": "food_07_1",
+   "grandma_recipe.sakura_mochi": "food_16_1",
+   "grandma_recipe.ume_juice": "food_20_5"
+  }
+ },
+ "letters": {
+  "savings_thresholds": [1000, 3000, 5000, 10000, 20000, 40000, 80000, 150000],
+  "note": "村里来信的附件（runtime/game_letters.gd 的 LETTERS）：信的编号 → {物品编号: 数量}。原来写物品名（几组候选），表里是当时取到的那一组。",
+  "ATTACHMENTS": {
+   "matsubara_cooking": {
+    "recipe_food_09_5": 1
+   },
+   "mayor_welcome": {
+    "turnip_seed": 10
+   },
+   "kuze_quartz": {
+    "quartz": 2
+   },
+   "mayor_chronicle": {
+    "insect_jelly": 3
+   }
+  }
+ },
+ "world_gates": {
+  "note": "关卡要交的东西（runtime/clear_world.gd 的 GATES、BOAT；数量照档案 §19 原来修桥的，修船开发定（用户 2026-11-09 授权））：GATE_NEEDS 关卡 → {物品编号: 数量}；BOAT_NEEDS 修天镜湖旧船的几套材料（有一套齐就行）。原来写物品名，表里是当时取到的那一套。钱、格子、开哪几张图照旧在代码里的关卡登记。",
+  "GATE_NEEDS": {
+   "aoba_bridge": {
+    "wood": 150,
+    "stone": 100,
+    "iron_ore": 10
+   }
+  },
+  "BOAT_NEEDS": [
+   {
+    "plank": 30,
+    "steel_nail": 20,
+    "processed_02_5": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clear Farm festival design v1",
+  "type": "object",
+  "required": [
+    "festival_id",
+    "name",
+    "runtime_enabled",
+    "calendar",
+    "host_npc_id",
+    "attendance",
+    "map",
+    "flow",
+    "mechanics",
+    "shows",
+    "dialogue_ids",
+    "rewards",
+    "mail",
+    "edges"
+  ],
+  "properties": {
+    "festival_id": {
+      "type": "string",
+      "pattern": "^festival\\."
+    },
+    "name": {
+      "type": "string"
+    },
+    "runtime_enabled": {
+      "type": "boolean"
+    },
+    "host_npc_id": {
+      "type": "string",
+      "pattern": "^npc\\."
+    },
+    "calendar": {
+      "type": "object",
+      "required": [
+        "season",
+        "date_confirmed",
+        "day_candidate"
+      ],
+      "properties": {
+        "season": {
+          "enum": [
+            "spring",
+            "summer",
+            "autumn",
+            "winter"
+          ]
+        },
+        "date_confirmed": {
+          "type": "boolean"
+        },
+        "day_candidate": {
+          "oneOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "const": "last_day"
+            }
+          ]
+        }
+      }
+    },
+    "attendance": {
+      "type": "array",
+      "minItems": 56,
+      "maxItems": 56,
+      "items": {
+        "type": "object",
+        "required": [
+          "npc_id",
+          "attendance",
+          "core_activity",
+          "placement_anchor"
+        ],
+        "properties": {
+          "npc_id": {
+            "type": "string"
+          },
+          "attendance": {
+            "const": "required"
+          },
+          "core_activity": {
+            "type": "boolean"
+          },
+          "placement_anchor": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "map": {
+      "type": "object",
+      "required": [
+        "status",
+        "anchors",
+        "routes",
+        "variants"
+      ],
+      "properties": {
+        "status": {
+          "const": "candidate_replaceable"
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "map_id",
+              "position",
+              "status"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "map_id": {
+                "type": [
+                  "null",
+                  "string"
+                ]
+              },
+              "position": {
+                "type": [
+                  "null",
+                  "object",
+                  "array"
+                ]
+              },
+              "status": {
+                "const": "candidate_replaceable"
+              }
+            }
+          }
+        },
+        "variants": {
+          "type": "object",
+          "required": [
+            "ruined",
+            "fully_restored"
+          ],
+          "maxProperties": 2
+        }
+      }
+    },
+    "flow": {
+      "type": "array",
+      "minItems": 6
+    },
+    "mechanics": {
+      "type": "object",
+      "required": [
+        "mode",
+        "rules",
+        "parameters"
+      ]
+    },
+    "shows": {
+      "type": "array",
+      "minItems": 3
+    },
+    "dialogue_ids": {
+      "type": "array",
+      "minItems": 10,
+      "uniqueItems": true
+    },
+    "rewards": {
+      "type": "object"
+    },
+    "mail": {
+      "type": "object",
+      "required": [
+        "id",
+        "body",
+        "dedupe_key"
+      ]
+    },
+    "edges": {
+      "type": "array",
+      "minItems": 3
+    }
+  }
+}

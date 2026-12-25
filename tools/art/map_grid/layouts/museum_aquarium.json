@@ -1,0 +1,259 @@
+{
+ "id": "museum_aquarium",
+ "title": "流萤村博物馆 水族馆",
+ "size": [
+  32,
+  19
+ ],
+ "farm": false,
+ "start": [
+  16,
+  17
+ ],
+ "rows": [
+  "################################",
+  "################################",
+  "#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#",
+  "#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#",
+  "#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#",
+  "#______________________________#",
+  "#______________________________#",
+  "#_LLLLLLLLLL_________LLLLLLLLLL#",
+  "#_LLLLLLLLLL__LLLLLL_LLLLLLLLLL#",
+  "#_LLLLLLLLLL__LLLLLL_LLLLLLLLLL#",
+  "#______________________________#",
+  "#______________________________#",
+  "#__LLLLLL__LLLLLL__LLLLLL_LL_LL#",
+  "#__LLLLLL__LLLLLL__LLLLLL_LL_LL#",
+  "#______________________________#",
+  "#_____LL______________LL_______#",
+  "#______________________________#",
+  "#L____________________________L#",
+  "################o###############"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    16,
+    18
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "museum_1f",
+   "text": "出门",
+   "arrive": [
+    16.5,
+    17.5
+   ],
+   "point": "水族馆门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "exhibit_ocean": [
+   16.5,
+   5.5
+  ],
+  "exhibit_reef": [
+   7.5,
+   10.5
+  ],
+  "exhibit_seabed": [
+   17.5,
+   10.5
+  ],
+  "exhibit_river": [
+   26.5,
+   10.5
+  ],
+  "exhibit_stream": [
+   6.5,
+   14.5
+  ],
+  "exhibit_lake": [
+   14.5,
+   14.5
+  ],
+  "exhibit_pond": [
+   22.5,
+   14.5
+  ],
+  "exhibit_hotspring": [
+   27.5,
+   14.5
+  ],
+  "exhibit_cave": [
+   30.5,
+   14.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "A",
+   "name": "水族馆",
+   "rect": [
+    1,
+    2,
+    30,
+    16
+   ],
+   "wall": "wall_coastal",
+   "floor": "floor_slate",
+   "beam": -1
+  }
+ ],
+ "gaps": [],
+ "furniture": [
+  [
+   "cell",
+   "展柜:ocean",
+   1,
+   2,
+   30,
+   3
+  ],
+  [
+   "cell",
+   "展柜:reef",
+   2,
+   7,
+   10,
+   3
+  ],
+  [
+   "cell",
+   "展柜:seabed",
+   14,
+   8,
+   6,
+   2
+  ],
+  [
+   "cell",
+   "展柜:river",
+   21,
+   7,
+   10,
+   3
+  ],
+  [
+   "cell",
+   "展柜:stream",
+   3,
+   12,
+   6,
+   2
+  ],
+  [
+   "cell",
+   "展柜:lake",
+   11,
+   12,
+   6,
+   2
+  ],
+  [
+   "cell",
+   "展柜:pond",
+   19,
+   12,
+   6,
+   2
+  ],
+  [
+   "cell",
+   "展柜:hotspring",
+   26,
+   12,
+   2,
+   2
+  ],
+  [
+   "cell",
+   "展柜:cave",
+   29,
+   12,
+   2,
+   2
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   6,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   22,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   1,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   30,
+   17,
+   1,
+   1
+  ]
+ ]
+}

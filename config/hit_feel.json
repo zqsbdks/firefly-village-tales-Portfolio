@@ -1,0 +1,53 @@
+{
+ "schema": "hit_feel",
+ "note": "砍树、敲石头、割草的打击感（2026-11-15 用户：没有打击感；主管定做法，规则不变只改反馈）。读表 ui/clear_farm/hit_feel.gd、ui/components/impact_fx.gd（经 runtime/rule_tables.gd），说明 docs/gameplay/工具交互规则.md“打击反馈”。只管表现，不碰结算。数值暂定，开发定。",
+ "fields": {
+  "fps": "顿帧按这个帧率换成秒",
+  "targets": "被打的东西分几类（kinds 是地上物件、野树阶段的种类名）。hit_y 打中点离树根（图里最下面）往上几个世界单位（不超过图高 45%，工具的冲击闪光和碎屑都从这里出）。每类两个数的都是 [普通一下, 最后一下]：hitstop 顿几帧、shake 震屏冲击量（0～1，加到冲击量上）、recoil 工具回弹几个世界单位、sound 材料层音效编号、sound_db 材料层加几分贝；chips [碎屑种类, 普通一下几片, 最后一下几片]；sparks [普通, 最后] 几粒火星；leaves [普通, 最后] 几片叶子；flash 被打的东西闪白几秒（减少闪烁时不闪）；wobble 晃的样子 tree/stone/none 和力度；topple 草被割开倒下；fell 树倒下；shatter 石头碎开",
+  "shake": "震屏：px 冲击量 1 时最多偏几个世界单位（按冲击量的平方），decay 冲击量每秒掉多少，freq 来回几次的快慢（弧度/秒），side 横着偏的比例；设置“震屏”关掉或“减少动态效果”打开时不震",
+  "recoil": "工具回弹：press 顿帧时往前压几成，time 弹回去用几秒",
+  "bounce": "工具等级不够（2026-11-16 用户照星露谷）：照常挥下去，打中那一刻顿 hitstop 帧、震屏 shake，工具（干活图整体）往回弹 back 个世界单位（back_time 秒），人左右抖 shakes 次、幅度 shake_px、共 shake_time 秒；被打的东西轻晃 wobble，不掉血、不出碎屑；声音按材料：hard_targets 里的类（石头、矿）用 sound.hard，别的（木头）用 sound.wood，比正常打中闷；头顶冒“工具＋向上箭头”的小气泡 icon_time 秒。只用 recoil 偏移，不靠逐帧画的弹回图，新旧两套干活动作都接得上。声音暂借斗虫格挡声，待音效会话换专用的",
+  "fell": "树倒下：cut 树桩断口离树根几个世界单位（倒下的只是断口以上那段，绕断口转，下面留树桩），land_at 开倒后几秒落地（和 impact_fx.gd 的倒下动画一致），land_shake 落地的震屏冲击量，land_sound 落地音效",
+  "sound_gap": "同一个材料层音效几秒内只响一次（镰刀一下割一片时不叠成一大声）",
+  "chip_art": "碎屑的图：新图在 dir（assets/map_format/fx/chips/），格子大小和格数照同目录 chips.json：chip_wood、chip_stone、chip_stone_spark 火星、chip_dust 尘土、chip_grass_<季节>、chip_leaf_<树种>_<季节>（树种是 wild_species 的键，leaf_alias 把农场开局的橡树对到麻栎），按源像素除以 4 显示；没有新图时用 fallback 里现有图的区域（[x, y, 宽, 高] 源像素），tint 是染色，按 size（长边几个世界单位）缩放；scale 是新图在“除以 4”之外再乘的倍数、fly 是飞出去速度（飞多远）的倍数（2026-11-16 用户试玩嫌木屑太大：木屑最大一片原来 10 单位，缩到 5，不超过半格；石屑、草屑一起缩）；火星、尘土、针叶只有兜底",
+  "rumble": "手柄震动（2026-11-15 玩家体验接上，设置“手柄震动”关掉不震、无界面运行不震）：每一下按这一下的震屏冲击量算——弱马达 weak + 冲击量×weak_per_shake，强马达 冲击量×strong_per_shake，时长 time + 冲击量×time_per_shake 秒；树倒地 landed [弱, 强, 秒]",
+  "soil_mine": "targets 里 soil 是锄头开垦（2026-11-15，碎土块照旧由 hit_fx 出，这里只管顿帧、震屏、回弹、压低的草声一层、震动；chips 只是登记，不另出）；mine 是矿洞里敲矿点（矿洞是单独的画面，碎屑、裂开由 mine_view.gd 出，chips 只是登记；这里只管顿帧、材料层声音、整个画面震、手柄震动）；砍果树用 tree 那一行",
+  "physics": "碎屑：gravity 重力（世界单位/秒²），speed 飞出去的速度范围，ground 落地线在打中点下方的范围，bounce 落地弹起剩几成，rest 落地后几秒淡完，life 最长几秒"
+ },
+ "fps": 60,
+ "targets": {
+  "tree": {"kinds": ["tree", "oak", "maple", "cedar"], "hit_y": 10, "hitstop": [3, 7], "shake": [0.3, 0.7], "recoil": [1.2, 0.8], "sound": ["hit_wood", "fin_wood"], "sound_db": [-1.0, 0.0], "chips": ["wood", 5, 8], "leaves": [4, 6], "flash": 0.06, "wobble": ["tree", 1.0], "fell": true},
+  "stump": {"kinds": ["stump", "tree_stump", "big_stump", "log", "ancient_root", "thunder_log"], "hit_y": 5, "hitstop": [3, 6], "shake": [0.28, 0.6], "recoil": [1.2, 0.8], "sound": ["hit_wood", "fin_wood"], "sound_db": [0.0, 0.0], "chips": ["wood", 5, 9], "flash": 0.06, "wobble": ["stone", 0.6], "dust": [0, 6]},
+  "young": {"kinds": ["young", "tree_young"], "hit_y": 7, "hitstop": [2, 4], "shake": [0.15, 0.35], "recoil": [0.8, 0.5], "sound": ["hit_wood", "fin_wood"], "sound_db": [-3.0, -4.0], "chips": ["wood", 3, 5], "leaves": [2, 4], "flash": 0.05, "wobble": ["tree", 1.4], "topple": true},
+  "twig": {"kinds": ["twig"], "hit_y": 2, "hitstop": [2, 3], "shake": [0.0, 0.15], "recoil": [0.6, 0.4], "sound": ["hit_wood", "hit_wood"], "sound_db": [-3.0, -2.0], "chips": ["wood", 3, 5], "flash": 0.05, "wobble": ["stone", 0.5], "shatter": true},
+  "sapling": {"kinds": ["sapling", "sprout", "tree_sprout"], "hit_y": 2, "hitstop": [2, 2], "shake": [0.0, 0.0], "recoil": [0.0, 0.0], "sound": ["hit_grass", "hit_grass"], "sound_db": [0.0, 0.0], "chips": ["grass", 4, 5], "flash": 0.0, "wobble": ["none", 0.0], "topple": true},
+  "rock": {"kinds": ["rock", "pebble"], "hit_y": 4, "hitstop": [3, 6], "shake": [0.3, 0.6], "recoil": [1.4, 0.9], "sound": ["hit_stone", "fin_stone"], "sound_db": [0.0, 0.0], "chips": ["stone", 4, 7], "sparks": [3, 4], "flash": 0.05, "wobble": ["stone", 1.0], "shatter": true},
+  "boulder": {"kinds": ["boulder", "obsidian_boulder", "meteorite"], "hit_y": 8, "hitstop": [4, 8], "shake": [0.35, 0.8], "recoil": [1.6, 1.0], "sound": ["hit_stone", "fin_stone"], "sound_db": [1.0, 1.5], "chips": ["stone", 5, 9], "sparks": [3, 5], "flash": 0.05, "wobble": ["stone", 0.7], "shatter": true},
+  "grass": {"kinds": ["grass", "weeds", "tallgrass"], "hit_y": 3, "hitstop": [2, 2], "shake": [0.0, 0.0], "recoil": [0.0, 0.0], "sound": ["hit_grass", "hit_grass"], "sound_db": [0.0, 0.0], "chips": ["grass", 6, 6], "flash": 0.0, "wobble": ["none", 0.0], "topple": true},
+  "soil": {"kinds": ["soil"], "hitstop": [2, 2], "shake": [0.12, 0.12], "recoil": [0.8, 0.8], "sound": ["hit_grass", "hit_grass"], "sound_db": [-8.0, -8.0], "chips": ["grass", 2, 2], "flash": 0.0, "wobble": ["none", 0.0]},
+  "mine": {"kinds": ["mine_node"], "hitstop": [3, 6], "shake": [0.25, 0.55], "recoil": [1.2, 0.8], "sound": ["hit_stone", "fin_stone"], "sound_db": [0.0, 0.0], "chips": ["stone", 6, 10], "flash": 0.0, "wobble": ["none", 0.0]}
+ },
+ "shake": {"px": 1.6, "decay": 3.2, "freq": 46.0, "side": 0.35},
+ "rumble": {"weak": 0.15, "weak_per_shake": 0.6, "strong_per_shake": 0.9, "time": 0.05, "time_per_shake": 0.12, "landed": [0.3, 0.8, 0.18]},
+ "recoil": {"press": 0.35, "time": 0.1},
+ "bounce": {"hitstop": 3, "shake": 0.12, "back": 3.2, "back_time": 0.14, "shakes": 3, "shake_px": 1.1, "shake_time": 0.22, "wobble": 0.35,
+  "sound": {"hard": "battle_block_0", "wood": "battle_block_1"}, "sound_db": {"hard": -3.0, "wood": -5.0}, "hard_targets": ["rock", "boulder", "mine"], "icon_time": 1.4},
+ "fell": {"land_at": 0.95, "cut": 8.0, "land_shake": 0.55, "land_sound": "land_thud"},
+ "sound_gap": 0.06,
+ "chip_art": {
+  "dir": "res://assets/map_format/fx/chips/",
+  "leaf_alias": {"oak": "sawtooth_oak", "tree": "sawtooth_oak"},
+  "scale": {"wood": 0.5, "stone": 0.6, "grass": 0.75},
+  "fly": {"wood": 0.6, "stone": 0.7, "grass": 0.8},
+  "size": {"wood": 4.0, "stone": 3.6, "grass": 4.2, "leaf": 4.6, "needle": 3.4, "spark": 3.0, "dust": 8.0},
+  "fallback": {
+   "wood": {"image": "res://assets/characters/fx/hit_axe.png", "rects": [[141, 27, 33, 34], [110, 39, 28, 26], [154, 52, 21, 15], [258, 30, 26, 16], [253, 49, 31, 18], [331, 24, 32, 17], [349, 51, 25, 16]], "tint": "ffffff"},
+   "stone": {"image": "res://assets/characters/fx/hit_pickaxe.png", "rects": [[141, 29, 28, 27], [117, 47, 23, 20], [206, 47, 24, 20], [333, 38, 23, 17], [309, 49, 20, 18], [246, 60, 13, 11]], "tint": "ffffff"},
+   "spark": {"image": "res://assets/characters/fx/hit_pickaxe.png", "rects": [[216, 12, 15, 24], [205, 17, 22, 20], [258, 45, 26, 15], [112, 34, 16, 11], [160, 49, 19, 12]], "tint": "ffffff"},
+   "grass": {"image": "res://assets/characters/fx/hit_scythe.png", "rects": [[142, 27, 30, 21], [114, 45, 31, 23], [252, 34, 31, 11], [194, 45, 39, 23], [252, 48, 32, 16], [314, 31, 39, 20], [303, 50, 24, 16]], "tint": "ffffff"},
+   "needle": {"image": "res://assets/characters/fx/hit_scythe.png", "rects": [[252, 34, 31, 11], [252, 48, 32, 16], [151, 45, 26, 11]], "tint": "5d8a4e"},
+   "dust": {"image": "res://assets/minigames/investigate/dust_1.png", "rects": [[0, 0, 90, 79]], "tint": "d8c6a4"}
+  }
+ },
+ "physics": {"gravity": 230.0, "speed": [24.0, 48.0], "ground": [-1.0, 7.0], "bounce": 0.3, "rest": 0.45, "life": 1.6}
+}

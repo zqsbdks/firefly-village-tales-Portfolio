@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "errands": [
+    {
+      "id": "yota_lost_marble_bag",
+      "npc": "npc.matsubara_yota",
+      "title": "叶太滚进草丛的玻璃弹珠袋",
+      "clue": "算我赢——哎不对，刚才在樱坂公园蹲着比试弹珠，装王牌弹珠的小布袋滚没影了！",
+      "kind": "find",
+      "place": "sakurazaka/公园",
+      "hand_in": "room_grocery/店里",
+      "weather": [
+        "sun"
+      ]
+    },
+    {
+      "id": "yu_bamboo_for_cups",
+      "npc": "npc.hanai_yu",
+      "title": "给悠削制练习竹杯的竹材",
+      "clue": "差一点点就能破纪录，我想请真帆姐帮我车几只耐摔的竹叠杯，能帮我送两根竹子吗？",
+      "kind": "deliver",
+      "items": {
+        "竹子": 2
+      },
+      "hand_in": "room_restaurant/座位1"
+    },
+    {
+      "id": "suzu_missing_signboard",
+      "npc": "npc.kashiwagi_suzu",
+      "title": "铃被风吹跑的纸镇小门牌",
+      "clue": "请看这边！我带去商店街广场比量尺寸的纸板钟楼小门牌，被一阵风刮到长椅那头了。",
+      "kind": "find",
+      "place": "shop_street/广场",
+      "hand_in": "room_kashiwagi/家里",
+      "weather": [
+        "sun",
+        "wind"
+      ]
+    },
+    {
+      "id": "konagi_tidepool_notebook",
+      "npc": "npc.hamano_konagi",
+      "title": "小凪落在潮池石边的贝壳记事册",
+      "clue": "第、第一条备忘！刚才蹲在潮音滩潮池数寄居蟹，把夹着海螺名片的小册子落石头上了。",
+      "kind": "find",
+      "place": "shionone_beach/潮池",
+      "hand_in": "room_hamano/家里",
+      "weather": [
+        "sun"
+      ]
+    },
+    {
+      "id": "itsuki_charcoal_pencils",
+      "npc": "npc.hayase_itsuki",
+      "title": "树速写云影用的细木炭",
+      "clue": "（往后退半步小声说）画速写本的炭条快磨平了，要是顺路的话，能带两块木炭到护林屋吗？",
+      "kind": "deliver",
+      "items": {
+        "木炭": 2
+      },
+      "hand_in": "room_forester/家里"
+    },
+    {
+      "id": "momo_lost_crayon_tin",
+      "npc": "npc.nomura_momo",
+      "title": "桃遗落在巴士站牌的短蜡笔盒",
+      "clue": "再画一张嘛……早上送爸爸去巴士站牌等车时，装满短头蜡笔的小铁盒掉在长凳底下了。",
+      "kind": "find",
+      "place": "bus_stop/巴士站牌",
+      "hand_in": "room_nomura/家里"
+    },
+    {
+      "id": "reiji_creek_windscreen",
+      "npc": "npc.sakaki_reiji",
+      "title": "怜司落在溪湾的麦克风防风毛套",
+      "clue": "嘘，你听……昨晚去萤火虫溪湾录夜水声，收线太急，把灰色防风毛套落水边石头上了。",
+      "kind": "find",
+      "place": "cicada_forest/萤火虫溪湾",
+      "hand_in": "room_bug_shop/柜台后"
+    },
+    {
+      "id": "yuma_gorge_compass_tag",
+      "npc": "npc.tachibana_yuma",
+      "title": "悠真在吊桥吹落的行李铜牌",
+      "clue": "听好了！本大爷在青叶峡吊桥顶风勘察路线时，背包上那枚刻字黄铜行李牌掉桥头了！",
+      "kind": "find",
+      "place": "aoba_gorge/吊桥",
+      "hand_in": "room_post/柜台后"
+    },
+    {
+      "id": "ritsu_magnifying_loupe",
+      "npc": "npc.nanjo_ritsu",
+      "title": "南条律遗失在古树下的折叠放大镜",
+      "clue": "记在本子上——刚才在蝉鸣森古树下测量甲虫鞘翅，随身那枚铜框折叠放大镜滑进苔藓里了。",
+      "kind": "find",
+      "place": "cicada_forest/古树下",
+      "hand_in": "room_research/研究桌前"
+    },
+    {
+      "id": "shiro_meadow_vial_case",
+      "npc": "npc.saeki_shiro",
+      "title": "佐伯老师落在草坡的空标本管袋",
+      "clue": "奇了，真奇了！方才在日向坂捕虫草地趴着看姬蜂筑巢，装空玻璃管的小帆布袋忘在草丛边了。",
+      "kind": "find",
+      "place": "hinata_slope/捕虫草地",
+      "hand_in": "room_research/家里",
+      "weather": [
+        "sun"
+      ]
+    },
+    {
+      "id": "saku_trail_plumb_bob",
+      "npc": "npc.kuno_saku",
+      "title": "久野朔留在观景点的测绘铅锤",
+      "clue": "风向变了，从九曲山道观景点收图纸下山时，系着红棉线的黄铜测绘铅锤忘在石桩旁了。",
+      "kind": "find",
+      "place": "kyokyoku_trail/观景点",
+      "hand_in": "room_kuno/家里"
+    },
+    {
+      "id": "nobuhiko_museum_fountain_pen",
+      "npc": "npc.kashiwagi_nobuhiko",
+      "title": "柏木老师落在博物馆长椅的旧钢笔",
+      "clue": "别急，慢慢来；下午带学生去博物馆一楼抄展牌，那支暗绿杆旧钢笔大概滑在长椅旁了。",
+      "kind": "find",
+      "place": "museum_1f/长椅旁",
+      "hand_in": "room_school/讲台"
+    },
+    {
+      "id": "chinatsu_bell_tower_puppet_hat",
+      "npc": "npc.asakura_chinatsu",
+      "title": "千夏掉在钟楼下的布偶小乌纱帽",
+      "clue": "神明大人刚才跟我说——哎呀其实是我在钟楼下练腹语，布偶头上那顶小绒帽滚进石缝啦！",
+      "kind": "find",
+      "place": "misake/钟楼下",
+      "hand_in": "room_shrine_office/柜台后"
+    },
+    {
+      "id": "kozumi_courtyard_broom_tie",
+      "npc": "npc.kuze_kozumi",
+      "title": "小澄遗落在惊蛰宫庭院的竹扫帚束带",
+      "clue": "……晨起清扫惊蛰宫庭院落叶时，绑竹枝的靛蓝麻布束带松脱了，若在石灯笼旁见到请捎回。",
+      "kind": "find",
+      "place": "misake/惊蛰宫庭院",
+      "hand_in": "room_kuze/家里"
+    },
+    {
+      "id": "osamu_footbath_towel_case",
+      "npc": "npc.takahashi_osamu",
+      "title": "高桥修忘在足汤边的竹编皂盒",
+      "clue": "不赶这一会儿，方才在云岫温泉足汤泡脚打了个盹，回屋才发觉竹编小皂盒忘在木沿上了。",
+      "kind": "find",
+      "place": "cloud_onsen/足汤·1",
+      "hand_in": "room_takahashi/家里"
+    },
+    {
+      "id": "hiyori_bugshop_stopwatch",
+      "npc": "npc.tadokoro_hiyori",
+      "title": "日和掉在斗虫店门口的掐秒表",
+      "clue": "再来一局！刚才在斗虫用品店门口跟人比试甲虫推力，挂绳断了，铁壳秒表准掉在门阶边。",
+      "kind": "find",
+      "place": "shop_street/斗虫用品店门口",
+      "hand_in": "room_ranch/柜台前"
+    },
+    {
+      "id": "nao_well_swatch_ring",
+      "npc": "npc.mizusawa_nao",
+      "title": "奈绪落在共用水井边的色卡铜环",
+      "clue": "我掐过点，早上路过风铃巷共用水井比对苔藓绿和青砖色时，串色卡的小铜环滑进井台边了。",
+      "kind": "find",
+      "place": "furinkoji/共用水井",
+      "hand_in": "room_clinic/柜台后"
+    },
+    {
+      "id": "toshi_herb_slope_shears",
+      "npc": "npc.saegusa_toshi",
+      "title": "登志婆婆忘在药草坡的修枝剪",
+      "clue": "老身记得是那年——咳，其实是今早在日向坂药草坡采露叶，把包红布条的小修枝剪落草坡上了。",
+      "kind": "find",
+      "place": "hinata_slope/药草坡",
+      "hand_in": "room_saegusa/家里",
+      "weather": [
+        "sun"
+      ]
+    },
+    {
+      "id": "minoru_clay_for_pot",
+      "npc": "npc.urata_minoru",
+      "title": "浦田实补塑育苗盆底的黏土",
+      "clue": "挺好，真的；窗台那盆新分株的小葱苗根系长满了，想自己捏个深底盆，能匀我三团黏土吗？",
+      "kind": "deliver",
+      "items": {
+        "黏土": 3
+      },
+      "hand_in": "room_boat/家里"
+    },
+    {
+      "id": "yuki_washi_for_roster",
+      "npc": "npc.takahashi_yuki",
+      "title": "高桥由纪誊抄排班表的和纸",
+      "clue": "按规矩来，下周集会所值日和社务所帮工的签到表得重新装订，请送两张平整和纸到我屋里。",
+      "kind": "deliver",
+      "items": {
+        "和纸": 2
+      },
+      "hand_in": "room_takahashi/家里"
+    },
+    {
+      "id": "keisuke_oil_for_gate",
+      "npc": "npc.nomura_keisuke",
+      "title": "野村圭介润滑站牌铁匣的菜籽油",
+      "clue": "还有三分钟——回车场时刻表铁匣的合页被雨淋得发涩，麻烦带一瓶菜籽油来给我抹顺它。",
+      "kind": "deliver",
+      "items": {
+        "菜籽油": 1
+      },
+      "hand_in": "room_nomura/家里"
+    },
+    {
+      "id": "miho_tofu_for_supper",
+      "npc": "npc.nomura_miho",
+      "title": "野村美穗晚饭煮汤用的嫩豆腐",
+      "clue": "别站着，快坐；今晚想给圭介和桃炖一锅清淡热乎的蔬菜豆腐汤，能帮我捎两块豆腐回家吗？",
+      "kind": "deliver",
+      "items": {
+        "豆腐": 2
+      },
+      "hand_in": "room_nomura/家里"
+    },
+    {
+      "id": "miki_chalk_stone_props",
+      "npc": "npc.kashiwagi_miki",
+      "title": "柏木美纪压野餐词卡的扁石头",
+      "clue": "要是这么看呢？我想在公园草地上摆一圈不怕风吹的接龙词卡阵，请帮我挑四块干净石头来！",
+      "kind": "deliver",
+      "items": {
+        "石头": 4
+      },
+      "hand_in": "room_kashiwagi/家里"
+    },
+    {
+      "id": "saho_green_tea_leaves",
+      "npc": "npc.kashiwagi_saho",
+      "title": "纱穗备在教员桌角的绿茶叶",
+      "clue": "我没生气……只是批改算术卷子到傍晚容易犯困，要是手头有富余的绿茶叶，麻烦捎两份来学校。",
+      "kind": "deliver",
+      "items": {
+        "绿茶叶": 2
+      },
+      "hand_in": "room_school/讲台旁"
+    },
+    {
+      "id": "sohei_board_repair_nails",
+      "npc": "npc.fujino_sohei",
+      "title": "村长加固集会所木架的铁钉",
+      "clue": "哈哈，说来话长，村务所档案架最底下那层隔板有点松晃，顺路的话劳驾带三把钉子到办公桌。",
+      "kind": "deliver",
+      "items": {
+        "钉子": 3
+      },
+      "hand_in": "room_office/办公桌"
+    },
+    {
+      "id": "harue_roasted_tea_chat",
+      "npc": "npc.fujino_harue",
+      "title": "春枝招待串门老姐妹的焙茶叶",
+      "clue": "老头子真是的，光顾着招呼客人也不看茶罐见了底，好孩子，能帮我送两份焙茶叶到家里吗？",
+      "kind": "deliver",
+      "items": {
+        "焙茶叶": 2
+      },
+      "hand_in": "room_mayor/家里"
+    },
+    {
+      "id": "masaomi_offering_salt",
+      "npc": "npc.asakura_masaomi",
+      "title": "正臣清理神前案几用的净盐",
+      "clue": "愿山风护佑，明日清晨替拜殿更换供案器皿需用净盐擦洗铜盘，烦请送两份盐到社务所。",
+      "kind": "deliver",
+      "items": {
+        "盐": 2
+      },
+      "hand_in": "room_shrine_office/办公桌"
+    },
+    {
+      "id": "nao_asakura_lamp_wax",
+      "npc": "npc.asakura_nao",
+      "title": "直央保养竹骨纸灯笼的蜂蜡",
+      "clue": "有意思，回廊下那排防风纸灯笼的竹骨接口该涂蜡防潮了，可否劳驾送两块蜂蜡到社务所？",
+      "kind": "deliver",
+      "items": {
+        "蜂蜡": 2
+      },
+      "hand_in": "room_shrine_office/柜台前"
+    },
+    {
+      "id": "fumie_color_test_plank",
+      "npc": "npc.morita_fumie",
+      "title": "森田文枝试涂撞色漆样的木板",
+      "clue": "差点味道，我想把茜红和松石绿并排刷在木纹上看看跳不跳色，能送两块平木板来工坊吗？",
+      "kind": "deliver",
+      "items": {
+        "木板": 2
+      },
+      "hand_in": "room_carpenter/家里"
+    },
+    {
+      "id": "haruto_twine_for_tags",
+      "npc": "npc.matsubara_haruto",
+      "title": "松原晴人穿挂种子木牌的细绳",
+      "clue": "包在我身上，我去说——答应帮几家街坊把分装好的花籽木牌串起来，手边正好差两捆绳子。",
+      "kind": "deliver",
+      "items": {
+        "绳子": 2
+      },
+      "hand_in": "room_grocery/柜台前"
+    },
+    {
+      "id": "tatsuo_stage_frame_bamboo",
+      "npc": "npc.katayama_tatsuo",
+      "title": "辰夫爷爷扎纸偶小戏台用的竹篾",
+      "clue": "想当年——咳，老头子我想把桌上那座折叠纸偶戏台的边框重新扎紧，劳驾送三份竹篾来家里。",
+      "kind": "deliver",
+      "items": {
+        "竹篾": 3
+      },
+      "hand_in": "room_katayama/家里"
+    },
+    {
+      "id": "fumi_sweet_soy_snack",
+      "npc": "npc.katayama_fumi",
+      "title": "文婆婆烤制棋盘零嘴用的酱油",
+      "clue": "你那步走错了；下午约了老街坊在牌桌复盘将棋，烤米果还少一瓶提味酱油，顺手捎来吧。",
+      "kind": "deliver",
+      "items": {
+        "酱油": 1
+      },
+      "hand_in": "room_katayama/牌桌"
+    }
+  ]
+}

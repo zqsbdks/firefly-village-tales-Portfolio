@@ -1,0 +1,228 @@
+{
+ "motion": "beetle",
+ "whole_origin": [
+  146,
+  198
+ ],
+ "body": 363,
+ "front": 135,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -9,
+  0,
+  40
+ ],
+ "belly_joints": [
+  [
+   52,
+   -51
+  ],
+  [
+   58,
+   0
+  ],
+  [
+   52,
+   55
+  ]
+ ],
+ "note": "可爱版的斗虫骨架初稿（2026-11-12）：从写实版 022 的手工骨架迁移（from_real.py：接点按件里的相对位置换算，位置和缩放按两张整只图的比例换算），再看预览手调。可爱版去掉的件：无。单位是整只可爱版图的像素。 看预览后手调：abdomen 缩放 ×0.72；abdomen_belly 缩放 ×0.72；abdomen_2 缩放 ×0.72；abdomen_2_belly 缩放 ×0.72；leg_hind 缩放 ×0.8。",
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_022_rig_thorax.png",
+   "pivot": [
+    84,
+    115
+   ],
+   "scale": 0.605,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_022_rig_head.png",
+   "pivot": [
+    80,
+    7
+   ],
+   "scale": 0.5,
+   "flip_y": true,
+   "at": [
+    0,
+    -64
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_022_rig_antenna.png",
+   "pivot": [
+    7,
+    61
+   ],
+   "tip": [
+    363,
+    7
+   ],
+   "scale": 0.36,
+   "rot": -36,
+   "at": [
+    27,
+    -53
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_022_rig_abdomen.png",
+   "pivot": [
+    70,
+    4
+   ],
+   "tip": [
+    70,
+    218
+   ],
+   "scale": 0.537,
+   "at": [
+    0,
+    11
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_022_rig_abdomen.png",
+   "pivot": [
+    70,
+    4
+   ],
+   "scale": 0.537
+  },
+  "elytron": {
+   "file": "insect_v3_022_rig_elytron.png",
+   "pivot": [
+    11,
+    12
+   ],
+   "scale": 0.436,
+   "at": [
+    0,
+    -6
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_022_rig_hindwing.png",
+   "pivot": [
+    11,
+    11
+   ],
+   "scale": 0.757,
+   "rot": 60,
+   "at": [
+    6,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_022_rig_leg_front.png",
+   "pivot": [
+    7,
+    45
+   ],
+   "knee": [
+    70,
+    4
+   ],
+   "tip": [
+    149,
+    85
+   ],
+   "scale": 0.613,
+   "flip_y": true,
+   "at": [
+    19,
+    -56
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_022_rig_leg_mid.png",
+   "pivot": [
+    8,
+    42
+   ],
+   "knee": [
+    94,
+    3
+   ],
+   "tip": [
+    216,
+    101
+   ],
+   "scale": 0.663,
+   "at": [
+    8,
+    25
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_022_rig_leg_hind.png",
+   "pivot": [
+    10,
+    61
+   ],
+   "knee": [
+    112,
+    3
+   ],
+   "tip": [
+    276,
+    137
+   ],
+   "scale": 0.515,
+   "at": [
+    8,
+    69
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_022_rig_head_belly.png",
+   "pivot": [
+    85,
+    7
+   ],
+   "scale": 0.515,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_022_rig_thorax_belly.png",
+   "pivot": [
+    108,
+    3
+   ],
+   "scale": 0.577,
+   "at": [
+    0,
+    -70
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_022_rig_abdomen_belly.png",
+   "pivot": [
+    79,
+    -32
+   ],
+   "scale": 0.504
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_022_rig_abdomen_belly.png",
+   "pivot": [
+    79,
+    3
+   ],
+   "scale": 0.504
+  }
+ },
+ "v3_name": "隐翅虫"
+}

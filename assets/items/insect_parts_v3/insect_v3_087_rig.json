@@ -1,0 +1,226 @@
+{
+ "note": "晶石蝎（第三版名单 087）的斗虫骨架，11-11 部件表重画后重切、重拼，手工逐件看图定：单位是整只参考图的像素，原点在头胸甲后缘中点（整只图的 182,208）。head 是挂大钳的空节点。尾巴 abdomen_2（两节尾节连晶刺，一整件，11-12 单独重画的俯视直尾，竖着画、根在上，不用转）接在前腹 abdomen 的 tip（后缘中点）上朝正后方，pivot 在根部关节环中间；缩放照整只图的尾巴定（整只图里尾巴宽约 39、长约 141，取 0.31）。四对足按头胸甲腹面画的四对基节挂在头胸甲两侧（真蝎的足都长在前体上；整只图把后两对画在前腹两侧），静止方向对着整只图的足尖。大钳部件是直的一整只（臂＋钳掌＋两指），整只图里钳臂有肘、钳掌竖起，单张图摆不出肘弯，按钳根到钳掌顶的方向摆，flip_y 让晶簇朝外。尾巴部件 11-12 已重画成俯视直尾（原图 ../insect_parts_20261110/raw/ip3_087_tail.png，cut_087_tail.py 切）；骨架组件只弯 abdomen_2 这一节，所以挂的是整条，单独的三节没挂。",
+ "motion": "spider",
+ "whole_origin": [
+  182,
+  208
+ ],
+ "body": 235,
+ "front": 205,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_4"
+ ],
+ "leg_base": [
+  -17,
+  5,
+  27,
+  50
+ ],
+ "belly_joints": [
+  [
+   32,
+   -63
+  ],
+  [
+   34,
+   -46
+  ],
+  [
+   34,
+   -28
+  ],
+  [
+   30,
+   -13
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_087_rig_thorax.png",
+   "pivot": [
+    81,
+    178
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "at": [
+    0,
+    -60
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_087_rig_abdomen.png",
+   "pivot": [
+    103,
+    6
+   ],
+   "tip": [
+    103,
+    322
+   ],
+   "scale": 0.52,
+   "at": [
+    0,
+    -4
+   ]
+  },
+  "abdomen_2_up": {
+   "note": "尾巴翻起举过背、尾刺朝前的专用图（2026-11-17 Codex 出，art_work/body_moves_20261117），蝎蛰时换上，接在尾根（同 abdomen_2 的接点）",
+   "file": "insect_v3_087_rig_abdomen_2_up.png",
+   "pivot": [57, 499],
+   "scale": 0.49
+  },
+  "abdomen_2": {
+   "file": "insect_v3_087_rig_abdomen_2.png",
+   "pivot": [
+    72,
+    14
+   ],
+   "tip": [
+    72,
+    446
+   ],
+   "scale": 0.31
+  },
+  "mandible": {
+   "file": "insect_v3_087_rig_mandible.png",
+   "pivot": [
+    10,
+    55
+   ],
+   "tip": [
+    362,
+    62
+   ],
+   "scale": 0.52,
+   "rot": -52,
+   "flip_y": true,
+   "at": [
+    22,
+    32
+   ],
+   "open": 25
+  },
+  "leg_1": {
+   "file": "insect_v3_087_rig_leg_1.png",
+   "pivot": [
+    8,
+    55
+   ],
+   "knee": [
+    118,
+    12
+   ],
+   "tip": [
+    195,
+    150
+   ],
+   "scale": 0.73,
+   "at": [
+    14,
+    -20
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_087_rig_leg_2.png",
+   "pivot": [
+    8,
+    60
+   ],
+   "knee": [
+    110,
+    10
+   ],
+   "tip": [
+    185,
+    148
+   ],
+   "scale": 0.8,
+   "at": [
+    16,
+    0
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_087_rig_leg_3.png",
+   "pivot": [
+    8,
+    55
+   ],
+   "knee": [
+    130,
+    10
+   ],
+   "tip": [
+    195,
+    140
+   ],
+   "scale": 0.76,
+   "at": [
+    14,
+    22
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_087_rig_leg_4.png",
+   "pivot": [
+    8,
+    55
+   ],
+   "knee": [
+    150,
+    8
+   ],
+   "tip": [
+    237,
+    140
+   ],
+   "scale": 0.72,
+   "at": [
+    12,
+    42
+   ]
+  },
+  "thorax_belly": {
+   "file": "insect_v3_087_rig_thorax_belly.png",
+   "pivot": [
+    102,
+    240
+   ],
+   "scale": 0.38,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_087_rig_abdomen_belly.png",
+   "pivot": [
+    103,
+    5
+   ],
+   "scale": 0.52,
+   "at": [
+    0,
+    -4
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_087_rig_abdomen_2_belly.png",
+   "pivot": [
+    72,
+    14
+   ],
+   "scale": 0.31
+  }
+ },
+ "v3_name": "晶石蝎"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "authored_fixed_text_review_draft_not_runtime_implemented",
+  "assignment_path": "F:/codex/2026-11-02/referenced-chatgpt-conversation-this-is-an/work/mail_v14/assignment_boat_harvest_fishing.json",
+  "assignment_sha256": "1e8ec63229796e1ca1fb335feaf32a9e4fb8c20b1147e10e3d6b0fee5f0ff062",
+  "voice_source": "work/mail_v14/original_voice_samples.json",
+  "voice_sha256": "e617e965d94e3c1d2e0e2c6a44954af1bad85c08155b2a9d62c8e78cb906e111",
+  "source_events_compared_to_v12": "125 event objects exactly match previously fully reviewed original assignment",
+  "read_scope": "19人物完整口吻、关系、禁写、125心愿目标/原对白/条件、125剧情大纲/必经和可选分支",
+  "written_letters": 500,
+  "expected_letters": 500,
+  "complete": true,
+  "counts_by_kind": {
+    "wish_offer": 125,
+    "wish_progress": 125,
+    "wish_thanks": 125,
+    "story_invitation": 125
+  },
+  "written_npc_ids": [
+    "npc.hamano_konagi",
+    "npc.hamano_minato",
+    "npc.hamano_shokichi",
+    "npc.hayase_azusa",
+    "npc.hayase_itsuki",
+    "npc.hayase_seiichi",
+    "npc.kashiwagi_miki",
+    "npc.kashiwagi_nobuhiko",
+    "npc.kashiwagi_saho",
+    "npc.kashiwagi_suzu",
+    "npc.katagiri_gaku",
+    "npc.kurokawa_genzo",
+    "npc.kurokawa_suzune",
+    "npc.morita_fumie",
+    "npc.morita_maho",
+    "npc.morita_tetsuo",
+    "npc.tadokoro_hiyori",
+    "npc.tadokoro_jin",
+    "npc.tadokoro_sumie"
+  ],
+  "length_issues": [],
+  "conditions_policy": "继承每条原目标与关系条件；11/13心文案兼容合法晚看；不自行提高或放宽门槛。",
+  "thanks_policy": "仅在真实完成原心愿后投递；不据此推定偶数事件、可选接触、实际吃过饭或具体玩家选项。",
+  "story_policy": "仅真实ready发送；前导邀请不剧透意外结果；地图与窗口为可替换占位；儿童白天公共。",
+  "progress_policy": "仅active阶段一次友善提醒，无催促、倒计时或新目标。",
+  "gaps": "原心愿目标仍有editorial_interaction及item_id=null，本文不补造可执行映射、报酬或引擎实现。",
+  "validation": {
+    "all_source_targets_matched": true,
+    "unique_kind_target_pairs": true,
+    "no_duplicate_complete_bodies": true,
+    "correct_source_npc_ownership": true,
+    "two_paragraphs_per_letter": true,
+    "exact_story_placeholders": true,
+    "no_attachments_or_new_tasks_or_rewards": true
+  },
+  "premise_review": [
+    "铃音物品目标仅确认原物品已交付；不默认切吃苹果、花已摆、鱼已烹饪。",
+    "铃音扣件/包装/命名/陪读按原交互目标；不借心愿感谢触发8/10事业事实。",
+    "源藏和铃音邀请不提前和解；岳不恢复当下对铃音暧昧。",
+    "14心邀请兼容交往或婚后晚看，16/18/20照源农场共居。",
+    "儿童及含儿童活动使用白天公共/可公开活动场景占位；不涉及恋爱或新增抚养。",
+    "感谢不指名玩家选择，不添加身体接触、奖励或自动推进。",
+    "剧情只作自然前导，不揭示尚未发生的错误、胜负和结果。"
+  ]
+}

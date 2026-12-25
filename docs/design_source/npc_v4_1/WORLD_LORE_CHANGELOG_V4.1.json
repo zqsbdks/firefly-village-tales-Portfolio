@@ -1,0 +1,519 @@
+{
+  "version": "V4.1",
+  "world_source": "世界观与主线剧情_增量修订V1.1",
+  "npc_checked": 56,
+  "characters_touched": 13,
+  "details": [
+    {
+      "npc_id": "npc.saeki_shiro",
+      "name": "佐伯史郎",
+      "id": "npc.saeki_shiro.dialogue.D054",
+      "action": "added",
+      "text": "“很快就变成化石”这话，得先问清楚说的是哪一种变化。表面结上一层矿物，和形成完整化石，可不是一回事。",
+      "note": "已确认的矿物包裹/快速局部矿化知识伏笔；低频非必听"
+    },
+    {
+      "npc_id": "npc.saeki_shiro",
+      "name": "佐伯史郎",
+      "id": "npc.saeki_shiro.dialogue.D055",
+      "action": "added",
+      "text": "某些环境里，昆虫遗骸可能较快被矿物覆盖，也可能局部矿物化。但保存得好不好，得看具体条件，不能一概而论。",
+      "note": "化石知识伏笔，不能说普遍快速化石化"
+    },
+    {
+      "npc_id": "npc.saeki_shiro",
+      "name": "佐伯史郎",
+      "id": "npc.saeki_shiro.dialogue.D056",
+      "action": "added",
+      "text": "看见石上的细痕，先把形状、位置记下来。像不像虫子挖的，等有了对照再说。",
+      "note": "引导观察，不剧透石门/泉眼"
+    },
+    {
+      "npc_id": "npc.saeki_shiro",
+      "name": "佐伯史郎",
+      "id": "npc.saeki_shiro.dialogue.D057",
+      "action": "added",
+      "text": "那份旧标本记录我还不能下结论。年代、来历、保存方式都要分开查，传闻可不能替代证据。",
+      "note": "6心后续；替换泛泛的剧情反馈"
+    },
+    {
+      "npc_id": "npc.nanjo_ritsu",
+      "name": "南条律",
+      "id": "npc.nanjo_ritsu.dialogue.D088",
+      "action": "added",
+      "text": "昆虫刨过的表面，痕迹方向可能很有特点。不过，要认出来，最好先找能确定来源的样本比对。",
+      "note": "与爷爷笔记的观察方法呼应，非揭示真相"
+    },
+    {
+      "npc_id": "npc.nanjo_ritsu",
+      "name": "南条律",
+      "id": "npc.nanjo_ritsu.dialogue.D089",
+      "action": "added",
+      "text": "同一块石壁，刮痕、裂隙和水流留下的纹路不能混成一个类别。我会先分别画下来。",
+      "note": "研究助手的分类观察"
+    },
+    {
+      "npc_id": "npc.nanjo_ritsu",
+      "name": "南条律",
+      "id": "npc.nanjo_ritsu.dialogue.D090",
+      "action": "added",
+      "text": "标本上附着矿物，不代表它一定属于很久远的年代。标签上最好别省掉“推测”两个字。",
+      "note": "矿化知识辅助线索"
+    },
+    {
+      "npc_id": "npc.kuno_saku",
+      "name": "久野朔",
+      "id": "npc.kuno_saku.dialogue.D088",
+      "action": "added",
+      "text": "地下有水，不等于我就能说它从哪儿来。得看岩层、地势和实际水流。",
+      "note": "测绘员职业口吻，不冒充确定连通证明"
+    },
+    {
+      "npc_id": "npc.kuno_saku",
+      "name": "久野朔",
+      "id": "npc.kuno_saku.dialogue.D089",
+      "action": "added",
+      "text": "一张旧图上画着的线，未必还和现在的水道一致。能确认的我会标实线，推测的留虚线。",
+      "note": "地形线索的谨慎态度"
+    },
+    {
+      "npc_id": "npc.kuze_moriichi",
+      "name": "久世守一",
+      "id": "npc.kuze_moriichi.dialogue.D054",
+      "action": "added",
+      "text": "庙里留下些旧纸，字迹缺得比完整的还多。你若问我是哪一年的，我只能老实摇头。",
+      "note": "惊蛰宫保存少量残缺记录，年代不确定"
+    },
+    {
+      "npc_id": "npc.kuze_moriichi",
+      "name": "久世守一",
+      "id": "npc.kuze_moriichi.dialogue.D055",
+      "action": "added",
+      "text": "有人说这里的旧东西藏着惊天秘密。我看啊，多半得先把灰擦干净，才知道是什么。",
+      "note": "轻微幽默，非知情阴谋"
+    },
+    {
+      "npc_id": "npc.kuze_moriichi",
+      "name": "久世守一",
+      "id": "npc.kuze_moriichi.dialogue.D056",
+      "action": "added",
+      "text": "我相信这里供奉的并非坏东西。至于当年究竟帮过谁，旧纸上可没写得那么明白。",
+      "note": "信仰不等于掌握历史真相"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D088",
+      "action": "added",
+      "text": "有些旧物一直放在庙里。不是每件都记得最初干什么用的，我也不会随便编个来历。",
+      "note": "守护者不知钥匙用途"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D089",
+      "action": "added",
+      "text": "你想知道庙究竟有多老？那你得先找到能信的记载。凭我说一句可不算。",
+      "note": "不假定精确年代"
+    },
+    {
+      "npc_id": "npc.asakura_masaomi",
+      "name": "朝仓正臣",
+      "id": "npc.asakura_masaomi.dialogue.D054",
+      "action": "added",
+      "text": "神社保存的祭祀记录有缺页。旧事可以敬重，具体是哪一年发生的，我不会拿猜测充数。",
+      "note": "宫司不知泉眼出现具体年代"
+    },
+    {
+      "npc_id": "npc.asakura_masaomi",
+      "name": "朝仓正臣",
+      "id": "npc.asakura_masaomi.dialogue.D055",
+      "action": "added",
+      "text": "我常说传统要认真对待，但与旧友谈起来，才发现一段传说可以有几种说法。",
+      "note": "与守一无教派敌对"
+    },
+    {
+      "npc_id": "npc.asakura_nao",
+      "name": "朝仓直央",
+      "id": "npc.asakura_nao.dialogue.D088",
+      "action": "added",
+      "text": "要核对古老仪式的年代？现存文字只有零零碎碎几页。下结论之前，不如先承认不知道。",
+      "note": "神社禰宜不掌握古代确切年份"
+    },
+    {
+      "npc_id": "npc.asakura_nao",
+      "name": "朝仓直央",
+      "id": "npc.asakura_nao.dialogue.D089",
+      "action": "added",
+      "text": "你觉得两座神社过去一定互相争过什么？这个推论，证据还欠着呢。",
+      "note": "两座神社没有预设宗教冲突"
+    },
+    {
+      "npc_id": "npc.asakura_chinatsu",
+      "name": "朝仓千夏",
+      "id": "npc.asakura_chinatsu.dialogue.D088",
+      "action": "added",
+      "text": "你听过几个版本的泉眼故事？我听过的可不只一个。别看着我，我也没法替古人作证呀。",
+      "note": "活泼口吻中的传说不确定性"
+    },
+    {
+      "npc_id": "npc.fujino_sohei",
+      "name": "藤野宗平",
+      "id": "npc.fujino_sohei.dialogue.D054",
+      "action": "added",
+      "text": "你祖父母以前说过，惊蛰宫供奉的不是坏神明。他们很认真，可也没说自己知道全部旧事。",
+      "note": "祖父母有限认知，不表示知道虫神创造泉眼"
+    },
+    {
+      "npc_id": "npc.fujino_sohei",
+      "name": "藤野宗平",
+      "id": "npc.fujino_sohei.dialogue.D055",
+      "action": "added",
+      "text": "我想让村里更有活力，也知道大家过得安稳一样重要。评个等级归评等级，生活不是考试。",
+      "note": "三年评价不强制限制游戏自由"
+    },
+    {
+      "npc_id": "npc.fujino_sohei",
+      "name": "藤野宗平",
+      "id": "npc.fujino_sohei.dialogue.D056",
+      "action": "added",
+      "text": "评价的纪念品是逐档留给你的。若一下达到最高档，前几档也不会漏掉。",
+      "note": "评价完成后才可出现；状态ID为接入占位，需主程序映射"
+    },
+    {
+      "npc_id": "npc.oribe_anzu",
+      "name": "织部杏",
+      "id": "npc.oribe_anzu.dialogue.D054",
+      "action": "added",
+      "text": "旧账本有缺的地方，我可不敢装作能推算出当年每场祭典是什么时候开始的。",
+      "note": "神社工作人员不掌握完整历史"
+    },
+    {
+      "npc_id": "npc.oribe_anzu",
+      "name": "织部杏",
+      "id": "npc.oribe_anzu.dialogue.D055",
+      "action": "added",
+      "text": "两座神社一起办活动，准备物品时要核对的东西也翻了倍。热闹是真热闹。",
+      "note": "普通结局联合祭典后；状态ID待主程序映射"
+    },
+    {
+      "npc_id": "npc.takahashi_yuki",
+      "name": "高桥由纪",
+      "id": "npc.takahashi_yuki.dialogue.D054",
+      "action": "added",
+      "text": "旧记录有缺页，我能整理现存的部分，不能凭空补上那些年份。",
+      "note": "神社事务人员知识边界"
+    },
+    {
+      "npc_id": "npc.takahashi_yuki",
+      "name": "高桥由纪",
+      "id": "npc.takahashi_yuki.dialogue.D055",
+      "action": "added",
+      "text": "联合祭典的清单已经归档。下回如果还一起办，至少不用从空白纸开始。",
+      "note": "普通结局联合祭典后；未来再次举办尚未确定"
+    },
+    {
+      "npc_id": "npc.tadokoro_hiyori",
+      "name": "田所日和",
+      "id": "npc.tadokoro_hiyori.dialogue.D088",
+      "action": "added",
+      "text": "新修好的神庙里要是办斗虫活动，我一定想去看看。说不定还能找到几个厉害对手。",
+      "note": "仅意愿，不提前断言已经开放"
+    },
+    {
+      "npc_id": "npc.tadokoro_hiyori",
+      "name": "田所日和",
+      "id": "npc.tadokoro_hiyori.dialogue.D089",
+      "action": "added",
+      "text": "那次两座神社一起办的祭典还挺有意思。斗虫活动我可没看够。",
+      "note": "普通结局后回忆"
+    },
+    {
+      "npc_id": "npc.hayase_azusa",
+      "name": "早濑梓",
+      "id": "npc.hayase_azusa.dialogue.D054",
+      "action": "added",
+      "text": "树林和石层都能留下旧痕迹，可别光看着它们就替过去编一个整整齐齐的年表。",
+      "note": "自然观察角度的谨慎说法"
+    },
+    {
+      "npc_id": "npc.saeki_shiro",
+      "name": "佐伯史郎",
+      "id": "npc.saeki_shiro.dialogue.D045",
+      "action": "revised",
+      "before": [
+        "上次「旧盒子没有给出答案」那件事，有些细节我后来又想了一想。"
+      ],
+      "text": "那只旧盒子里留下的只是材料和记录。至于传闻里说的那些，我还是得把“暂时不知道”写清楚。",
+      "note": "6心事件后续不泄露融合成因"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D008",
+      "action": "revised",
+      "before": [
+        "别把钥匙串想得太复杂。先看清楚。"
+      ],
+      "text": [
+        "别把日常钥匙扣想得太复杂。先看清楚。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D011",
+      "action": "revised",
+      "before": [
+        "关于钥匙串，我今天只想慢慢弄清楚。"
+      ],
+      "text": [
+        "关于日常钥匙扣，我今天只想慢慢弄清楚。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D017",
+      "action": "revised",
+      "before": [
+        "你不用为了钥匙串专门来找我，闲聊也可以。"
+      ],
+      "text": [
+        "你不用为了日常钥匙扣专门来找我，闲聊也可以。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D021",
+      "action": "revised",
+      "before": [
+        "钥匙串这事，下次再细说。"
+      ],
+      "text": [
+        "日常钥匙扣这事，下次再细说。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D039",
+      "action": "revised",
+      "before": [
+        "春天的空气很好，我想趁这阵子仔细看看钥匙串。"
+      ],
+      "text": [
+        "春天的空气很好，我想趁这阵子仔细看看日常钥匙扣。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D041",
+      "action": "revised",
+      "before": [
+        "天气热了，我想把钥匙串的事情安排得从容一点。"
+      ],
+      "text": [
+        "天气热了，我想把日常钥匙扣的事情安排得从容一点。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D043",
+      "action": "revised",
+      "before": [
+        "秋天静下来，我又想起了钥匙串。"
+      ],
+      "text": [
+        "秋天静下来，我又想起了日常钥匙扣。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.dialogue.D051",
+      "action": "revised",
+      "before": [
+        "阴天的光线很柔和，倒适合慢慢看看钥匙串。"
+      ],
+      "text": [
+        "阴天的光线很柔和，倒适合慢慢看看日常钥匙扣。"
+      ],
+      "note": "避免与伏流洞石门钥匙混淆"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.wish_05",
+      "action": "wish_text_disambiguation",
+      "before": {
+        "id": "npc.kuze_kozumi.wish_05",
+        "npc_id": "npc.kuze_kozumi",
+        "required_heart": 5,
+        "unlock_to_heart": 6,
+        "title": "钥匙串·小小试验",
+        "goal": {
+          "type": "editorial_interaction",
+          "description": "请玩家一起看看钥匙串，并给出一个实际建议",
+          "item_id": null,
+          "quantity": null,
+          "implementation_state": "requires_existing_gameplay_mapping"
+        },
+        "dialogue": {
+          "offer": [
+            "关于钥匙串，我想做个小试验。你愿不愿意帮我核对一下？"
+          ],
+          "progress": [
+            "我还在等你有空一起看看钥匙串。"
+          ],
+          "complete": [
+            "果然换个人来看，会发现我忽略的地方。谢谢。"
+          ]
+        },
+        "conditions": {
+          "relationship_status": [
+            "unpartnered"
+          ],
+          "spouse_npc_id": null
+        },
+        "status": "editorial_proposal_not_gameplay_implemented",
+        "event_independence": "does_not_require_even_heart_events_completed",
+        "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+      },
+      "after": {
+        "id": "npc.kuze_kozumi.wish_05",
+        "npc_id": "npc.kuze_kozumi",
+        "required_heart": 5,
+        "unlock_to_heart": 6,
+        "title": "日常钥匙扣·小小试验",
+        "goal": {
+          "type": "editorial_interaction",
+          "description": "请玩家一起看看日常钥匙扣，并给出一个实际建议",
+          "item_id": null,
+          "quantity": null,
+          "implementation_state": "requires_existing_gameplay_mapping"
+        },
+        "dialogue": {
+          "offer": [
+            "关于日常钥匙扣，我想做个小试验。你愿不愿意帮我核对一下？"
+          ],
+          "progress": [
+            "我还在等你有空一起看看日常钥匙扣。"
+          ],
+          "complete": [
+            "果然换个人来看，会发现我忽略的地方。谢谢。"
+          ]
+        },
+        "conditions": {
+          "relationship_status": [
+            "unpartnered"
+          ],
+          "spouse_npc_id": null
+        },
+        "status": "editorial_proposal_not_gameplay_implemented",
+        "event_independence": "does_not_require_even_heart_events_completed",
+        "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。",
+        "review_note_v4_1": "这是日常用品，不是封闭伏流洞的石门钥匙。"
+      },
+      "note": "心愿普通物品歧义修正"
+    },
+    {
+      "npc_id": "npc.kuze_kozumi",
+      "name": "久世小澄",
+      "id": "npc.kuze_kozumi.wish_15",
+      "action": "wish_text_disambiguation",
+      "before": {
+        "id": "npc.kuze_kozumi.wish_15",
+        "npc_id": "npc.kuze_kozumi",
+        "required_heart": 15,
+        "unlock_to_heart": 16,
+        "title": "钥匙串·家里的小角落",
+        "goal": {
+          "type": "editorial_interaction",
+          "description": "与同住农场的配偶一起整理或欣赏钥匙串相关的小事",
+          "item_id": null,
+          "quantity": null,
+          "implementation_state": "requires_existing_gameplay_mapping"
+        },
+        "dialogue": {
+          "offer": [
+            "我想找个不忙的时候，一起收拾一下钥匙串。你愿意陪我吗？"
+          ],
+          "progress": [
+            "关于钥匙串的事还没忙完。家里的事不必抢这一会儿。"
+          ],
+          "complete": [
+            "这样挺好。日子里这些不起眼的小事，和你一起做也很有意思。"
+          ]
+        },
+        "conditions": {
+          "relationship_status": [
+            "married"
+          ],
+          "spouse_npc_id": "must_match_npc"
+        },
+        "status": "editorial_proposal_not_gameplay_implemented",
+        "event_independence": "does_not_require_even_heart_events_completed",
+        "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+      },
+      "after": {
+        "id": "npc.kuze_kozumi.wish_15",
+        "npc_id": "npc.kuze_kozumi",
+        "required_heart": 15,
+        "unlock_to_heart": 16,
+        "title": "日常钥匙扣·家里的小角落",
+        "goal": {
+          "type": "editorial_interaction",
+          "description": "与同住农场的配偶一起整理或欣赏日常钥匙扣相关的小事",
+          "item_id": null,
+          "quantity": null,
+          "implementation_state": "requires_existing_gameplay_mapping"
+        },
+        "dialogue": {
+          "offer": [
+            "我想找个不忙的时候，一起收拾一下日常钥匙扣。你愿意陪我吗？"
+          ],
+          "progress": [
+            "关于日常钥匙扣的事还没忙完。家里的事不必抢这一会儿。"
+          ],
+          "complete": [
+            "这样挺好。日子里这些不起眼的小事，和你一起做也很有意思。"
+          ]
+        },
+        "conditions": {
+          "relationship_status": [
+            "married"
+          ],
+          "spouse_npc_id": "must_match_npc"
+        },
+        "status": "editorial_proposal_not_gameplay_implemented",
+        "event_independence": "does_not_require_even_heart_events_completed",
+        "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。",
+        "review_note_v4_1": "这是日常用品，不是封闭伏流洞的石门钥匙。"
+      },
+      "note": "心愿普通物品歧义修正"
+    }
+  ],
+  "action_counts": {
+    "added": 29,
+    "revised": 9,
+    "wish_text_disambiguation": 2
+  },
+  "dialogue_previous": 3593,
+  "dialogue_current": 3622,
+  "wishes_previous": 370,
+  "wishes_current": 370,
+  "original_even_events": 370,
+  "story_events_changed": 0,
+  "review_status": "editorial_draft_not_engine_tested"
+}

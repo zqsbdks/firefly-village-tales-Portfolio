@@ -1,0 +1,33 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://tools/art/map_format/tilesets/areas_icons.res" id="1_fewse"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p5bqt"]
+texture = ExtResource("1_fewse")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/custom_data_0 = "meadow"
+0:0/0/custom_data_1 = "草地"
+1:0/0 = 0
+1:0/0/custom_data_0 = "forest"
+1:0/0/custom_data_1 = "林地"
+2:0/0 = 0
+2:0/0/custom_data_0 = "waterside"
+2:0/0/custom_data_1 = "水边"
+3:0/0 = 0
+3:0/0/custom_data_0 = "town"
+3:0/0/custom_data_1 = "镇里"
+4:0/0 = 0
+4:0/0/custom_data_0 = "field"
+4:0/0/custom_data_1 = "田地"
+5:0/0 = 0
+5:0/0/custom_data_0 = "coast"
+5:0/0/custom_data_1 = "海边"
+
+[resource]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "id"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "name"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_p5bqt")

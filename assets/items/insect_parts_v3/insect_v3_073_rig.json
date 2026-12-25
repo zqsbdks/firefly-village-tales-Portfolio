@@ -1,0 +1,231 @@
+{
+ "note": "熊蜂（第三版名单 073）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 209,218）。腹部图前端带细腰和一圈黄毛，整只图里被胸挡住，所以腹的接点（细腰）放在胸里面；前足图膝往前弯，用 flip_y 翻成膝朝外；大颚藏在头前缘下面只露尖；腹面头图画的是正脸带伸出的喙。2026-11-11 大图复查：毛尖紫红残边——全部件加 --membrane 重切，再跑 072/fix_fringe.py 去色；大颚尖从头前缘露出交叉成小圈，颚根往后挪藏进头下。",
+ "motion": "wasp",
+ "whole_origin": [
+  209,
+  218
+ ],
+ "body": 335,
+ "front": 170,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -2,
+  22,
+  33
+ ],
+ "belly_joints": [
+  [
+   37,
+   -104
+  ],
+  [
+   40,
+   -64
+  ],
+  [
+   39,
+   -37
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_073_rig_thorax.png",
+   "pivot": [
+    90,
+    186
+   ],
+   "scale": 0.65,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_073_rig_head.png",
+   "pivot": [
+    74,
+    115
+   ],
+   "scale": 0.79,
+   "at": [
+    0,
+    -81
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_073_rig_abdomen.png",
+   "pivot": [
+    89,
+    3
+   ],
+   "scale": 0.95,
+   "at": [
+    0,
+    -76
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_073_rig_mandible.png",
+   "pivot": [
+    14,
+    70
+   ],
+   "tip": [
+    94,
+    10
+   ],
+   "scale": 0.25,
+   "flip": true,
+   "rot": 27,
+   "open": 30,
+   "at": [
+    9,
+    -63
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_073_rig_antenna.png",
+   "pivot": [
+    19,
+    52
+   ],
+   "tip": [
+    229,
+    34
+   ],
+   "scale": 0.42,
+   "rot": -27,
+   "at": [
+    23,
+    -85
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_073_rig_elytron.png",
+   "pivot": [
+    14,
+    84
+   ],
+   "scale": 0.725,
+   "rot": 34,
+   "open": 40,
+   "at": [
+    41,
+    -68
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_073_rig_hindwing.png",
+   "pivot": [
+    12,
+    48
+   ],
+   "scale": 0.72,
+   "rot": 40,
+   "at": [
+    37,
+    -55
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_073_rig_leg_front.png",
+   "pivot": [
+    4,
+    32
+   ],
+   "knee": [
+    89,
+    17
+   ],
+   "tip": [
+    168,
+    126
+   ],
+   "scale": 0.55,
+   "flip_y": true,
+   "at": [
+    40,
+    -96
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_073_rig_leg_mid.png",
+   "pivot": [
+    4,
+    58
+   ],
+   "knee": [
+    99,
+    11
+   ],
+   "tip": [
+    258,
+    158
+   ],
+   "scale": 0.72,
+   "at": [
+    41,
+    -53
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_073_rig_leg_hind.png",
+   "pivot": [
+    5,
+    72
+   ],
+   "knee": [
+    116,
+    25
+   ],
+   "tip": [
+    297,
+    194
+   ],
+   "scale": 0.66,
+   "at": [
+    29,
+    -10
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_073_rig_head_belly.png",
+   "pivot": [
+    99,
+    8
+   ],
+   "scale": 0.6,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_073_rig_thorax_belly.png",
+   "pivot": [
+    111,
+    5
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    -122
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_073_rig_abdomen_belly.png",
+   "pivot": [
+    105,
+    3
+   ],
+   "scale": 0.66,
+   "at": [
+    0,
+    8
+   ]
+  }
+ },
+ "v3_name": "熊蜂"
+}

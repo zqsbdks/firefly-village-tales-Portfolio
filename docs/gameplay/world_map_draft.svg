@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 1060" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <!-- 青叶村全图草案（2026-11-02，示意，不是正式美术）：方块大小大致按各地图格数（1 格≈2.4 像素）。 -->
+  <defs>
+    <marker id="flow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a7fc8"/></marker>
+  </defs>
+  <rect width="1420" height="1060" fill="#f4efe1"/>
+  <text x="40" y="34" font-size="26" font-weight="bold" fill="#4a3b22">青叶村全图（草案）</text>
+  <text x="330" y="34" font-size="14" fill="#7a6a4a">北在上 · 方块大小约按地图格数 · 线条为地图之间的出口</text>
+
+  <!-- 地形底色：北部群山、东南大海 -->
+  <path d="M20,50 L1060,50 L1060,330 L20,330 Z" fill="#dcd6c2" opacity="0.5"/>
+  <text x="560" y="72" font-size="13" fill="#8a7d5c" text-anchor="middle">▲ 北部群山 ▲</text>
+  <path d="M1000,1040 L1060,700 L1110,640 L1400,620 L1400,1040 Z" fill="#9cc7e8"/>
+  <text x="1250" y="980" font-size="18" fill="#2f6aa3" text-anchor="middle">大 海</text>
+
+  <!-- 地图之间的出口（先画线，再画方块盖住两端） -->
+  <g stroke="#6b5a3a" stroke-width="5" fill="none">
+    <line x1="190" y1="260" x2="190" y2="420"/>   <!-- 深杉森林—虫鸣森林 -->
+    <line x1="260" y1="170" x2="420" y2="170"/>   <!-- 深杉森林—山中湖泊 -->
+    <line x1="270" y1="460" x2="440" y2="460"/>   <!-- 虫鸣森林—泉水神社 -->
+    <line x1="200" y1="520" x2="220" y2="660"/>   <!-- 虫鸣森林—农场与田野 -->
+    <line x1="520" y1="520" x2="520" y2="640"/>   <!-- 泉水神社—村中心 -->
+    <line x1="330" y1="720" x2="440" y2="720"/>   <!-- 农场—村中心 -->
+    <line x1="230" y1="770" x2="230" y2="860"/>   <!-- 农场—居民巷 -->
+    <line x1="330" y1="900" x2="440" y2="900"/>   <!-- 居民巷—公共生活区 -->
+    <line x1="520" y1="790" x2="520" y2="850"/>   <!-- 村中心—公共生活区 -->
+    <line x1="610" y1="700" x2="760" y2="620"/>   <!-- 村中心—果林与山坡 -->
+    <line x1="880" y1="660" x2="880" y2="780"/>   <!-- 果林与山坡—海岸与鱼塘 -->
+    <line x1="610" y1="900" x2="760" y2="880"/>   <!-- 公共生活区—海岸与鱼塘 -->
+  </g>
+  <g stroke="#d9822b" stroke-width="5" fill="none" stroke-dasharray="12 8">
+    <line x1="610" y1="420" x2="780" y2="280"/>   <!-- 泉水神社—青叶溪谷（修桥后） -->
+    <line x1="880" y1="300" x2="880" y2="480"/>   <!-- 青叶溪谷—果林与山坡（修桥后） -->
+    <line x1="700" y1="210" x2="780" y2="210"/>   <!-- 山中湖泊—青叶溪谷（修桥后） -->
+  </g>
+  <g stroke="#7a4fb0" stroke-width="5" fill="none" stroke-dasharray="4 7">
+    <line x1="1000" y1="180" x2="1110" y2="180"/>  <!-- 青叶溪谷—地下水脉洞窟（石门） -->
+    <path d="M600,90 C760,30 1000,30 1150,110"/>   <!-- 山中湖泊—地下水脉洞窟（石门） -->
+  </g>
+
+  <!-- 地图方块 -->
+  <g font-size="13" fill="#3b2f1a">
+    <!-- 深杉森林 128×96 -->
+    <rect x="40" y="90" width="300" height="200" rx="10" fill="#3f7a4a" stroke="#2c5233" stroke-width="3"/>
+    <text x="60" y="118" font-size="18" font-weight="bold" fill="#fff">深杉森林</text>
+    <text x="60" y="140" fill="#e8f2e0">128×96 · 无建筑</text>
+    <text x="60" y="160" fill="#e8f2e0">稀有虫、深林采集</text>
+
+    <!-- 山中湖泊 144×112 -->
+    <rect x="420" y="90" width="280" height="230" rx="10" fill="#7fb07a" stroke="#4f7a4a" stroke-width="3"/>
+    <ellipse cx="540" cy="200" rx="95" ry="60" fill="#6fa6dc" stroke="#3a7fc8" stroke-width="2"/>
+    <text x="440" y="118" font-size="18" font-weight="bold">山中湖泊</text>
+    <text x="440" y="140">144×112 · 无建筑</text>
+    <text x="500" y="205" fill="#fff">湖（青叶溪源头）</text>
+
+    <!-- 青叶溪谷 128×96 -->
+    <rect x="780" y="90" width="220" height="220" rx="10" fill="#8fbf84" stroke="#4f7a4a" stroke-width="3"/>
+    <text x="800" y="118" font-size="18" font-weight="bold">青叶溪谷</text>
+    <text x="800" y="140">128×96 · 无建筑</text>
+    <text x="800" y="158">修桥后才能进（3 个入口）</text>
+    <text x="800" y="290" fill="#5a3f9a">石门 → 地下水脉洞窟</text>
+
+    <!-- 地下水脉洞窟 112×80（地下） -->
+    <rect x="1110" y="90" width="270" height="190" rx="10" fill="#6c6a78" stroke="#3d3b48" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="1130" y="118" font-size="18" font-weight="bold" fill="#fff">地下水脉洞窟</text>
+    <text x="1130" y="140" fill="#e4e2ee">112×80 · 地下 · 无建筑</text>
+    <text x="1130" y="160" fill="#e4e2ee">宝物殿找到石钥匙后</text>
+    <text x="1130" y="178" fill="#e4e2ee">开溪谷、湖泊的石门进入</text>
+    <text x="1130" y="200" fill="#e4e2ee">地下暗河、矿石、洞穴虫鱼</text>
+
+    <!-- 虫鸣森林 128×96 -->
+    <rect x="40" y="420" width="300" height="230" rx="10" fill="#5e9a58" stroke="#3b6a37" stroke-width="3"/>
+    <text x="60" y="448" font-size="18" font-weight="bold" fill="#fff">虫鸣森林</text>
+    <text x="60" y="470" fill="#eef6e8">128×96</text>
+    <rect x="160" y="480" width="150" height="110" fill="#b89a6a" stroke="#6b5a3a" stroke-width="2"/>
+    <text x="170" y="500" fill="#3b2f1a">虫神庙遗址</text>
+    <text x="170" y="518" font-size="11" fill="#3b2f1a">11 处修复 · 祭坛</text>
+    <text x="170" y="534" font-size="11" fill="#3b2f1a">试炼之窟入口</text>
+    <text x="170" y="550" font-size="11" fill="#3b2f1a">本殿 · 融合祭台</text>
+    <text x="60" y="610" font-size="12" fill="#eef6e8">01宅 老神官和孙女</text>
+    <text x="60" y="628" font-size="12" fill="#eef6e8">02 琥珀收藏家宅</text>
+
+    <!-- 泉水神社 80×80 -->
+    <rect x="440" y="340" width="190" height="180" rx="10" fill="#c9d8b0" stroke="#7a8a5a" stroke-width="3"/>
+    <circle cx="520" cy="430" r="14" fill="#6fa6dc" stroke="#3a7fc8"/>
+    <text x="455" y="368" font-size="18" font-weight="bold">泉水神社</text>
+    <text x="455" y="388">80×80</text>
+    <text x="545" y="434" font-size="11">泉眼</text>
+    <text x="455" y="470" font-size="11">03 本殿、拜殿、宫司家</text>
+    <text x="455" y="486" font-size="11">04 神官宿舍、05 参道住宅</text>
+
+    <!-- 果林与山坡 112×80 -->
+    <rect x="760" y="480" width="260" height="180" rx="10" fill="#b8cf8a" stroke="#7a8a4a" stroke-width="3"/>
+    <text x="780" y="508" font-size="18" font-weight="bold">果林与山坡</text>
+    <text x="780" y="530">112×80</text>
+    <text x="780" y="552" font-size="12">06 果园老板家、06仓 果仓</text>
+    <text x="780" y="570" font-size="12">07 花圃住宅</text>
+    <text x="780" y="590" font-size="12">果树、山坡采集</text>
+
+    <!-- 农场与田野 96×80（主角的家） -->
+    <rect x="110" y="660" width="230" height="190" rx="10" fill="#d7c178" stroke="#8a7838" stroke-width="4"/>
+    <text x="125" y="688" font-size="18" font-weight="bold">农场与田野 ★</text>
+    <text x="125" y="708">96×80 · 开局所在</text>
+    <text x="125" y="730" font-size="12">08 主角的家、仓棚、牧棚</text>
+    <text x="125" y="746" font-size="12">08温 旧温室（修复后）</text>
+    <text x="125" y="762" font-size="12">09 苏禾牧场、10 稻田老屋</text>
+    <ellipse cx="290" cy="815" rx="34" ry="20" fill="#6fa6dc" stroke="#3a7fc8"/>
+    <text x="270" y="820" font-size="11" fill="#fff">池塘</text>
+
+    <!-- 村中心 80×64 -->
+    <rect x="440" y="640" width="180" height="150" rx="10" fill="#e3b98a" stroke="#9a6a3a" stroke-width="3"/>
+    <text x="455" y="668" font-size="18" font-weight="bold">村中心</text>
+    <text x="455" y="688">80×64 · 广场、告示板</text>
+    <text x="455" y="708" font-size="11">11 米拉杂货店、12 老铁铁匠铺</text>
+    <text x="455" y="724" font-size="11">13 阿虎虫具店、14 竹木工坊</text>
+    <text x="455" y="740" font-size="11">23 食堂、24 维修铺</text>
+    <text x="455" y="760" font-size="11">节日广场、周六早市</text>
+
+    <!-- 居民巷 80×64 -->
+    <rect x="130" y="860" width="200" height="150" rx="10" fill="#d9b7a0" stroke="#9a6a50" stroke-width="3"/>
+    <text x="145" y="888" font-size="18" font-weight="bold">居民巷</text>
+    <text x="145" y="908">80×64</text>
+    <text x="145" y="928" font-size="11">19 老爷爷家、20 助产士家</text>
+    <text x="145" y="944" font-size="11">21、22 预留空屋、25 巷尾住宅</text>
+
+    <!-- 公共生活区 80×64 -->
+    <rect x="440" y="850" width="180" height="160" rx="10" fill="#d6c0d8" stroke="#8a6a8e" stroke-width="3"/>
+    <text x="455" y="878" font-size="18" font-weight="bold">公共生活区</text>
+    <text x="455" y="898">80×64</text>
+    <text x="455" y="918" font-size="11">15 村务所、村长家、16 诊所</text>
+    <text x="455" y="934" font-size="11">17 小学校、18 邮务站</text>
+    <text x="455" y="950" font-size="11">村外候车场（巴士）</text>
+
+    <!-- 海岸与鱼塘 128×80 -->
+    <rect x="760" y="780" width="250" height="190" rx="10" fill="#e8dcae" stroke="#9a8a5a" stroke-width="3"/>
+    <rect x="890" y="890" width="70" height="44" rx="6" fill="#6fa6dc" stroke="#3a7fc8"/>
+    <text x="775" y="808" font-size="18" font-weight="bold">海岸与鱼塘</text>
+    <text x="775" y="828">128×80 · 沙滩、码头</text>
+    <text x="775" y="848" font-size="11">26 艺术工作室、27 鱼塘老板家</text>
+    <text x="775" y="864" font-size="11">28 老周小屋、29 预留空屋</text>
+    <text x="900" y="916" font-size="11" fill="#fff">鱼塘</text>
+  </g>
+
+  <!-- 河道：山中湖泊 → 青叶溪（穿溪谷、沿果林东侧）→ 海岸入海；泉溪：泉水神社 → 村中心 → 公共生活区 → 海；深杉溪 → 山中湖泊 -->
+  <path d="M520,190 C600,170 640,140 700,150 C780,160 820,220 860,260 C900,300 960,340 990,420 C1020,500 1000,560 1030,640 C1050,700 1080,740 1120,790" fill="none" stroke="#3a7fc8" stroke-width="14" stroke-linecap="round" opacity="0.7" marker-end="url(#flow)"/>
+  <text x="840" y="210" font-size="13" fill="#2f6aa3">青叶溪</text>
+  <path d="M520,430 C515,500 525,560 520,640 C515,720 530,780 600,860 C700,930 900,930 1040,900" fill="none" stroke="#5a9ad8" stroke-width="8" stroke-linecap="round" opacity="0.7" marker-end="url(#flow)"/>
+  <text x="530" y="560" font-size="12" fill="#2f6aa3">泉溪</text>
+  <path d="M220,180 C300,200 360,190 430,190" fill="none" stroke="#5a9ad8" stroke-width="6" stroke-linecap="round" opacity="0.7" marker-end="url(#flow)"/>
+  <text x="290" y="175" font-size="12" fill="#2f6aa3">深杉溪</text>
+
+  <!-- 图例 -->
+  <g font-size="13" fill="#3b2f1a">
+    <rect x="1080" y="330" width="310" height="250" rx="8" fill="#fffaf0" stroke="#b8a888"/>
+    <text x="1095" y="356" font-size="16" font-weight="bold">图例</text>
+    <line x1="1095" y1="378" x2="1145" y2="378" stroke="#6b5a3a" stroke-width="5"/><text x="1155" y="383">直接相通的出口</text>
+    <line x1="1095" y1="404" x2="1145" y2="404" stroke="#d9822b" stroke-width="5" stroke-dasharray="12 8"/><text x="1155" y="409">修桥后才通（村子人气 20）</text>
+    <line x1="1095" y1="430" x2="1145" y2="430" stroke="#7a4fb0" stroke-width="5" stroke-dasharray="4 7"/><text x="1155" y="435">石门（宝物殿的石钥匙）</text>
+    <line x1="1095" y1="456" x2="1145" y2="456" stroke="#3a7fc8" stroke-width="10"/><text x="1155" y="461">河道（箭头为流向）</text>
+    <rect x="1095" y="474" width="50" height="22" fill="#6c6a78" stroke-dasharray="6 4" stroke="#3d3b48"/><text x="1155" y="490">地下地图</text>
+    <text x="1095" y="520" font-size="12">★ 开局所在 · 编号沿用设定的方案03</text>
+    <text x="1095" y="540" font-size="12">室内（各家、牧棚、温室）另画</text>
+    <text x="1095" y="560" font-size="12">方块位置是示意，按出口关系排布</text>
+  </g>
+</svg>

@@ -1,0 +1,215 @@
+{
+ "id": "home_lv1",
+ "title": "主角家（1级）",
+ "size": [
+  30,
+  14
+ ],
+ "farm": false,
+ "start": [
+  9,
+  12
+ ],
+ "rows": [
+  "##############################",
+  "##############################",
+  "#________LL________#_________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#____________________________#",
+  "#____________________________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#__________________#_______LL#",
+  "#__________________#_________#",
+  "#########oo###################"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    9,
+    13
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "farm",
+   "text": "出门",
+   "arrive": [
+    10.0,
+    11.875
+   ],
+   "point": "自己家门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "living",
+   "name": "起居室",
+   "rect": [
+    1,
+    2,
+    18,
+    11
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_wood_light",
+   "beam": -1
+  },
+  {
+   "key": "genkan",
+   "name": "玄关",
+   "rect": [
+    8,
+    11,
+    4,
+    2
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_doma",
+   "beam": 11
+  },
+  {
+   "key": "kitchen",
+   "name": "厨房",
+   "rect": [
+    20,
+    2,
+    9,
+    11
+   ],
+   "wall": "wall_kitchen",
+   "floor": "floor_pine",
+   "beam": -1
+  },
+  {
+   "key": "kitchen_doma",
+   "name": "灶台土间",
+   "rect": [
+    20,
+    2,
+    6,
+    3
+   ],
+   "wall": "wall_kitchen",
+   "floor": "floor_doma",
+   "beam": 2
+  }
+ ],
+ "gaps": [
+  [
+   9,
+   13
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   19,
+   6
+  ],
+  [
+   19,
+   7
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "iv/butsudan_grandparents",
+   9,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/sink_stone",
+   27,
+   11,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   4.5,
+   1.4
+  ],
+  [
+   "w",
+   "window_shoji",
+   12.25,
+   1.4
+  ],
+  [
+   "w",
+   "f_calendar",
+   8.5,
+   1.3
+  ],
+  [
+   "w",
+   "iv/kitchen_wallcab_bamboo",
+   22.5,
+   1.5
+  ],
+  [
+   "w",
+   "window_glass",
+   26.5,
+   1.4
+  ]
+ ]
+}

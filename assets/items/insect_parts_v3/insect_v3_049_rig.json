@@ -1,0 +1,210 @@
+{
+ "note": "仰泳蝽（第三版名单 049）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 158,210，小盾片尖）。后足长毛边上有品红，切件时给后足加了去紫边（--membrane 049:hindwing,leg_hind）。前翅翻面（flip）让凸边朝外，两片在中线略交叠成船形；胸图原来用取图框在 y182 一刀切，大图里是横的直边；11-11 复查改用 mask_thorax.py 只留前胸背板和小盾片三角（两条描边逐行看图读），前翅从两侧露出；腹部上移到 -40、放大到 0.72，展翅时接住胸。",
+ "motion": "waterbug",
+ "whole_origin": [
+  158,
+  210
+ ],
+ "body": 310,
+ "front": 150,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -18,
+  19,
+  55
+ ],
+ "belly_joints": [
+  [
+   39,
+   -84
+  ],
+  [
+   37,
+   -47
+  ],
+  [
+   32,
+   -14
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_049_rig_thorax_top.png",
+   "pivot": [
+    90,
+    180
+   ],
+   "scale": 0.61,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_049_rig_head.png",
+   "pivot": [
+    64,
+    80
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -95
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_049_rig_antenna.png",
+   "pivot": [
+    5,
+    52
+   ],
+   "tip": [
+    283,
+    40
+   ],
+   "scale": 0.47,
+   "rot": -23,
+   "at": [
+    22,
+    -55
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_049_rig_abdomen.png",
+   "pivot": [
+    80,
+    5
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    -40
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_049_rig_elytron.png",
+   "pivot": [
+    65,
+    5
+   ],
+   "scale": 0.8,
+   "flip": true,
+   "rot": 14,
+   "at": [
+    34,
+    -75
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_049_rig_hindwing.png",
+   "pivot": [
+    12,
+    12
+   ],
+   "scale": 0.6,
+   "rot": 70,
+   "at": [
+    30,
+    -70
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_049_rig_leg_front.png",
+   "pivot": [
+    12,
+    35
+   ],
+   "knee": [
+    135,
+    15
+   ],
+   "tip": [
+    215,
+    105
+   ],
+   "scale": 0.51,
+   "at": [
+    42,
+    -82
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_049_rig_leg_mid.png",
+   "pivot": [
+    15,
+    45
+   ],
+   "knee": [
+    140,
+    15
+   ],
+   "tip": [
+    268,
+    103
+   ],
+   "scale": 0.41,
+   "at": [
+    55,
+    -15
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_049_rig_leg_hind.png",
+   "pivot": [
+    15,
+    70
+   ],
+   "knee": [
+    168,
+    15
+   ],
+   "tip": [
+    440,
+    100
+   ],
+   "scale": 0.44,
+   "at": [
+    46,
+    58
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_049_rig_head_belly.png",
+   "pivot": [
+    71,
+    95
+   ],
+   "scale": 0.64
+  },
+  "thorax_belly": {
+   "file": "insect_v3_049_rig_thorax_belly.png",
+   "pivot": [
+    102,
+    3
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -110
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_049_rig_abdomen_belly.png",
+   "pivot": [
+    88,
+    5
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    20
+   ]
+  }
+ },
+ "v3_name": "仰泳蝽"
+}

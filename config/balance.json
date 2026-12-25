@@ -1,0 +1,216 @@
+{
+  "note": "基础数值表（2026-11-15 规则表统一：体力上限和成长、技能经验、虫子锻炼从代码搬来，数值没变）。读表 runtime/rule_tables.gd 的 balance()；CROPS、ITEMS、FEEDS、INSECTS、GIFTS、FISHING 几节是早期示例农场的旧数值，清透农场不读。",
+  "STAMINA": {
+    "note": "体力上限成长（用户 2026-11-13 定，起点 300 封顶 1000）：技能每升一级、惊蛰宫每修好一处、第一次吃到每道滋补料理各加多少；黑川源藏 9 心谢礼另在谢礼里写。start、legacy_start、cap 三项核心模块 core/world_clock.gd 也按这里取（2026-11-15 第二轮起只有这一份）。 tonic_dishes 写运行时编号（2026-11-15 统一检查查出：原来饭团、味噌汤、玉子烧、烤红薯、烤玉米写成了物品表的键 food_01_2 等，游戏里吃的是运行编号 onigiri 等，这 5 道吃了不加上限；改正）。",
+    "start": 300,
+    "legacy_start": 100,
+    "cap": 1000,
+    "per_skill_level": 5,
+    "per_ruin": 20,
+    "per_tonic": 10,
+    "tonic_dishes": [
+      "food_01_1",
+      "onigiri",
+      "miso_soup",
+      "tamagoyaki",
+      "food_13_1",
+      "food_13_3",
+      "baked_sweet_potato",
+      "grilled_corn",
+      "food_18_5",
+      "food_19_1"
+    ],
+    "food_scale": 3
+  },
+  "SKILLS": {
+    "note": "技能等级：经验到 thresholds 第 N 个数就是 N 级（档案 §22）；做事给的经验开发定（用户 2026-11-09 授权）。",
+    "thresholds": [
+      100,
+      250,
+      450,
+      700,
+      1000,
+      1400,
+      1900,
+      2500,
+      3200,
+      4000
+    ],
+    "xp_actions": {
+      "till": [
+        "farming",
+        1
+      ],
+      "water": [
+        "farming",
+        1
+      ],
+      "sow": [
+        "farming",
+        2
+      ],
+      "forage": [
+        "foraging",
+        5
+      ],
+      "turn_stone": [
+        "foraging",
+        2
+      ],
+      "shake_tree": [
+        "foraging",
+        2
+      ],
+      "animal_touch": [
+        "ranching",
+        3
+      ],
+      "animal_product": [
+        "ranching",
+        5
+      ],
+      "pet_care": [
+        "ranching",
+        3
+      ],
+      "insect_feed": [
+        "raising",
+        2
+      ],
+      "insect_mature": [
+        "raising",
+        15
+      ],
+      "insect_breed": [
+        "raising",
+        20
+      ],
+      "insect_teach": [
+        "raising",
+        15
+      ],
+      "battle_won": [
+        "raising",
+        10
+      ],
+      "mine_rock": [
+        "mining",
+        2
+      ],
+      "mine_mineral": [
+        "mining",
+        3
+      ],
+      "new_floor": [
+        "mining",
+        10
+      ]
+    },
+    "xp_harvest": {
+      "base": 5,
+      "per_quality": 3,
+      "mutated": 10
+    },
+    "xp_orchard_per_fruit": 3,
+    "xp_animal_collected": {
+      "base": 5,
+      "touched": 3
+    },
+    "xp_fish": {
+      "base": 5,
+      "per_star": 5,
+      "perfect": 10
+    },
+    "xp_insect": {
+      "base": 5,
+      "per_star": 5,
+      "first": 20
+    },
+    "xp_metamorphosis": 15
+  },
+  "INSECT_TRAINING": {
+    "note": "虫子锻炼（用户 2026-11-09 确认，数值暂定）：每只虫每天练一次，加这种打法的熟练度 gain（0～100）、给经验 xp。",
+    "gain": 10,
+    "xp": 4
+  },
+  "CROPS": {
+    "turnip": {
+      "yield": 2,
+      "stage_days": [
+        1,
+        1,
+        1
+      ]
+    },
+    "bean": {
+      "yield": 2,
+      "stage_days": [
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  "ITEMS": {
+    "turnip_seed": {
+      "buy": 5,
+      "sell": 1
+    },
+    "bean_seed": {
+      "buy": 8,
+      "sell": 2
+    },
+    "turnip": {
+      "sell": 14
+    },
+    "bean": {
+      "sell": 23
+    },
+    "bait": {
+      "buy": 2
+    },
+    "leaf_feed": {
+      "buy": 3
+    },
+    "fruit_feed": {
+      "buy": 6
+    }
+  },
+  "FEEDS": {
+    "leaf_feed": {
+      "growth": 1,
+      "attribute": 0
+    },
+    "fruit_feed": {
+      "growth": 2,
+      "attribute": 4
+    }
+  },
+  "INSECTS": {
+    "cricket": {
+      "mature_growth": 8,
+      "favorite": "leaf_feed"
+    },
+    "beetle": {
+      "mature_growth": 10,
+      "favorite": "fruit_feed"
+    },
+    "butterfly": {
+      "mature_growth": 6,
+      "favorite": "fruit_feed"
+    }
+  },
+  "GIFTS": {
+    "talk": 2,
+    "liked": 8,
+    "neutral": 3,
+    "disliked": -2
+  },
+  "FISHING": {
+    "speed": 2.7,
+    "radius": 0.12,
+    "hits_needed": 2,
+    "rounds": 3,
+    "timeout": 9.0
+  }
+}

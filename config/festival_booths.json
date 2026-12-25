@@ -1,0 +1,251 @@
+{
+ "version": 1,
+ "content_notice": "tools/art/festival_booths/cut_booths.py 生成；展台和图样卡的样子开发定·暂定（原件只定了节目内容和选项）。",
+ "booths": {
+  "festival.spring_circus": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_circus_b.png",
+    "name": "年度小节目展台（纸环与影子）",
+    "size": [
+     128,
+     129
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_circus_c.png",
+    "name": "年度小节目展台（倒序谢幕）",
+    "size": [
+     128,
+     129
+    ]
+   }
+  },
+  "festival.summer_insect_tournament": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_bugcup_b.png",
+    "name": "年度小节目展台（动作观察册）",
+    "size": [
+     128,
+     143
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_bugcup_c.png",
+    "name": "年度小节目展台（纹样应援牌）",
+    "size": [
+     128,
+     143
+    ]
+   }
+  },
+  "festival.spring_water_fireworks": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_fireworks_b.png",
+    "name": "年度小节目展台（折扇花纹）",
+    "size": [
+     128,
+     119
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_fireworks_c.png",
+    "name": "年度小节目展台（留白画框）",
+    "size": [
+     128,
+     119
+    ]
+   }
+  },
+  "festival.sea_boat_banquet": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_boat_b.png",
+    "name": "年度小节目展台（桌边故事卡）",
+    "size": [
+     128,
+     129
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_boat_c.png",
+    "name": "年度小节目展台（分餐色签）",
+    "size": [
+     128,
+     129
+    ]
+   }
+  },
+  "festival.autumn_harvest": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_harvest_b.png",
+    "name": "年度小节目展台（收成轮廓册）",
+    "size": [
+     128,
+     125
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_harvest_c.png",
+    "name": "年度小节目展台（田间便笺）",
+    "size": [
+     128,
+     125
+    ]
+   }
+  },
+  "festival.autumn_fishing": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_fishing_b.png",
+    "name": "年度小节目展台（水面观察卡）",
+    "size": [
+     128,
+     128
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_fishing_c.png",
+    "name": "年度小节目展台（器具示范台）",
+    "size": [
+     128,
+     129
+    ]
+   }
+  },
+  "festival.autumn_night_parade": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_parade_b.png",
+    "name": "年度小节目展台（影子换帽）",
+    "size": [
+     128,
+     134
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_parade_c.png",
+    "name": "年度小节目展台（纸面具表情）",
+    "size": [
+     128,
+     134
+    ]
+   }
+  },
+  "festival.winter_craft_exhibition": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_craft_b.png",
+    "name": "年度小节目展台（材料触感图）",
+    "size": [
+     128,
+     136
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_craft_c.png",
+    "name": "年度小节目展台（用途翻页牌）",
+    "size": [
+     128,
+     127
+    ]
+   }
+  },
+  "festival.year_end_prayer": {
+   "B": {
+    "texture": "res://assets/minigames/festival/annual/booth_prayer_b.png",
+    "name": "年度小节目展台（留白年笺）",
+    "size": [
+     128,
+     129
+    ]
+   },
+   "C": {
+    "texture": "res://assets/minigames/festival/annual/booth_prayer_c.png",
+    "name": "年度小节目展台（灯影书签）",
+    "size": [
+     128,
+     129
+    ]
+   }
+  }
+ },
+ "venue_booths": {
+  "festival.summer_insect_tournament": {
+   "area": "misake",
+   "foot_tile": [118, 54],
+   "texture": "res://assets/minigames/festival/annual/venue_bugcup.png"
+  },
+  "festival.spring_water_fireworks": {
+   "area": "misake",
+   "foot_tile": [56, 46],
+   "texture": "res://assets/minigames/festival/annual/venue_fireworks.png"
+  },
+  "festival.autumn_fishing": {
+   "area": "mirror_lake",
+   "foot_tile": [13, 55],
+   "texture": "res://assets/minigames/festival/annual/venue_fishing.png"
+  },
+  "festival.year_end_prayer": {
+   "area": "misake",
+   "foot_tile": [34, 45],
+   "texture": "res://assets/minigames/festival/annual/venue_prayer.png"
+  }
+ },
+ "card_overrides": {
+  "festival.summer_insect_tournament.annual.B.start": "res://assets/minigames/festival/annual/card_bugcup_b_start_v2.png",
+  "festival.summer_insect_tournament.annual.B.turn": "res://assets/minigames/festival/annual/card_bugcup_b_turn_v2.png",
+  "festival.summer_insect_tournament.annual.B.stop": "res://assets/minigames/festival/annual/card_bugcup_b_stop_v2.png"
+ },
+ "cards": {
+  "festival.spring_circus.annual.B.ring": "res://assets/minigames/festival/annual/card_circus_b_ring.png",
+  "festival.spring_circus.annual.B.bird": "res://assets/minigames/festival/annual/card_circus_b_bird.png",
+  "festival.spring_circus.annual.B.flower": "res://assets/minigames/festival/annual/card_circus_b_flower.png",
+  "festival.spring_circus.annual.C.bouquet": "res://assets/minigames/festival/annual/card_circus_c_bouquet.png",
+  "festival.spring_circus.annual.C.bird": "res://assets/minigames/festival/annual/card_circus_c_bird.png",
+  "festival.spring_circus.annual.C.ball": "res://assets/minigames/festival/annual/card_circus_c_ball.png",
+  "festival.summer_insect_tournament.annual.B.start": "res://assets/minigames/festival/annual/card_bugcup_b_start.png",
+  "festival.summer_insect_tournament.annual.B.turn": "res://assets/minigames/festival/annual/card_bugcup_b_turn.png",
+  "festival.summer_insect_tournament.annual.B.stop": "res://assets/minigames/festival/annual/card_bugcup_b_stop.png",
+  "festival.summer_insect_tournament.annual.C.leaf": "res://assets/minigames/festival/annual/card_bugcup_c_leaf.png",
+  "festival.summer_insect_tournament.annual.C.dot": "res://assets/minigames/festival/annual/card_bugcup_c_dot.png",
+  "festival.summer_insect_tournament.annual.C.line": "res://assets/minigames/festival/annual/card_bugcup_c_line.png",
+  "festival.spring_water_fireworks.annual.B.wave": "res://assets/minigames/festival/annual/card_fireworks_b_wave.png",
+  "festival.spring_water_fireworks.annual.B.fan": "res://assets/minigames/festival/annual/card_fireworks_b_fan.png",
+  "festival.spring_water_fireworks.annual.B.dot": "res://assets/minigames/festival/annual/card_fireworks_b_dot.png",
+  "festival.spring_water_fireworks.annual.C.wide": "res://assets/minigames/festival/annual/card_fireworks_c_wide.png",
+  "festival.spring_water_fireworks.annual.C.narrow": "res://assets/minigames/festival/annual/card_fireworks_c_narrow.png",
+  "festival.spring_water_fireworks.annual.C.round": "res://assets/minigames/festival/annual/card_fireworks_c_round.png",
+  "festival.sea_boat_banquet.annual.B.wind": "res://assets/minigames/festival/annual/card_boat_b_wind.png",
+  "festival.sea_boat_banquet.annual.B.tableware": "res://assets/minigames/festival/annual/card_boat_b_tableware.png",
+  "festival.sea_boat_banquet.annual.B.homeward": "res://assets/minigames/festival/annual/card_boat_b_homeward.png",
+  "festival.sea_boat_banquet.annual.C.leaf": "res://assets/minigames/festival/annual/card_boat_c_leaf.png",
+  "festival.sea_boat_banquet.annual.C.check": "res://assets/minigames/festival/annual/card_boat_c_check.png",
+  "festival.sea_boat_banquet.annual.C.plain": "res://assets/minigames/festival/annual/card_boat_c_plain.png",
+  "festival.autumn_harvest.annual.B.long": "res://assets/minigames/festival/annual/card_harvest_b_long.png",
+  "festival.autumn_harvest.annual.B.round": "res://assets/minigames/festival/annual/card_harvest_b_round.png",
+  "festival.autumn_harvest.annual.B.bent": "res://assets/minigames/festival/annual/card_harvest_b_bent.png",
+  "festival.autumn_harvest.annual.C.water": "res://assets/minigames/festival/annual/card_harvest_c_water.png",
+  "festival.autumn_harvest.annual.C.wait": "res://assets/minigames/festival/annual/card_harvest_c_wait.png",
+  "festival.autumn_harvest.annual.C.pick": "res://assets/minigames/festival/annual/card_harvest_c_pick.png",
+  "festival.autumn_fishing.annual.B.flat": "res://assets/minigames/festival/annual/card_fishing_b_flat.png",
+  "festival.autumn_fishing.annual.B.fine": "res://assets/minigames/festival/annual/card_fishing_b_fine.png",
+  "festival.autumn_fishing.annual.B.circle": "res://assets/minigames/festival/annual/card_fishing_b_circle.png",
+  "festival.autumn_fishing.annual.C.float": "res://assets/minigames/festival/annual/card_fishing_c_float.png",
+  "festival.autumn_fishing.annual.C.reel": "res://assets/minigames/festival/annual/card_fishing_c_reel.png",
+  "festival.autumn_fishing.annual.C.release": "res://assets/minigames/festival/annual/card_fishing_c_release.png",
+  "festival.autumn_night_parade.annual.B.round": "res://assets/minigames/festival/annual/card_parade_b_round.png",
+  "festival.autumn_night_parade.annual.B.point": "res://assets/minigames/festival/annual/card_parade_b_point.png",
+  "festival.autumn_night_parade.annual.B.wide": "res://assets/minigames/festival/annual/card_parade_b_wide.png",
+  "festival.autumn_night_parade.annual.C.smile": "res://assets/minigames/festival/annual/card_parade_c_smile.png",
+  "festival.autumn_night_parade.annual.C.sleepy": "res://assets/minigames/festival/annual/card_parade_c_sleepy.png",
+  "festival.autumn_night_parade.annual.C.surprise": "res://assets/minigames/festival/annual/card_parade_c_surprise.png",
+  "festival.winter_craft_exhibition.annual.B.wood": "res://assets/minigames/festival/annual/card_craft_b_wood.png",
+  "festival.winter_craft_exhibition.annual.B.cloth": "res://assets/minigames/festival/annual/card_craft_b_cloth.png",
+  "festival.winter_craft_exhibition.annual.B.hammer": "res://assets/minigames/festival/annual/card_craft_b_hammer.png",
+  "festival.winter_craft_exhibition.annual.C.hold": "res://assets/minigames/festival/annual/card_craft_c_hold.png",
+  "festival.winter_craft_exhibition.annual.C.grip": "res://assets/minigames/festival/annual/card_craft_c_grip.png",
+  "festival.winter_craft_exhibition.annual.C.decorate": "res://assets/minigames/festival/annual/card_craft_c_decorate.png",
+  "festival.year_end_prayer.annual.B.line": "res://assets/minigames/festival/annual/card_prayer_b_line.png",
+  "festival.year_end_prayer.annual.B.dot": "res://assets/minigames/festival/annual/card_prayer_b_dot.png",
+  "festival.year_end_prayer.annual.B.plain": "res://assets/minigames/festival/annual/card_prayer_b_plain.png",
+  "festival.year_end_prayer.annual.C.leaf": "res://assets/minigames/festival/annual/card_prayer_c_leaf.png",
+  "festival.year_end_prayer.annual.C.arc": "res://assets/minigames/festival/annual/card_prayer_c_arc.png",
+  "festival.year_end_prayer.annual.C.square": "res://assets/minigames/festival/annual/card_prayer_c_square.png"
+ }
+}

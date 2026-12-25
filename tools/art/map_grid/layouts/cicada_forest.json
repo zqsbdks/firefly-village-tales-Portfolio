@@ -1,0 +1,746 @@
+{
+ "id": "cicada_forest",
+ "title": "蝉时雨森林",
+ "size": [
+  120,
+  96
+ ],
+ "farm": false,
+ "start": [
+  40,
+  93
+ ],
+ "rows": [
+  "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffgooogffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffggddgbffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbgddggffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbgddggffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffbbgbggddgbffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "fffffffffffffffffffffffffffbbgbgbgbgbffffffffffgbgbgbgbggggdddgggggbgbffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffgbgbgbgggggggggggggggggggggggggggggggdddggggggggbgbgbgbgffffffffffffffffffffffffffffffffffffffffff",
+  "fbbgbgbffffffffffggggggggggggggggggggggggggggggggggggggggggddggggcccggggggggggbgbbffffffffffffffffffbgbgbgbgbgbgffffffff",
+  "fffgggggggbgbgbgbggggggggggggggggggggggggggggggggggggggggggddggggcccgggggggggggggbgbgbffffffgbgbgbggggggggggggggbgbbbbbf",
+  "ffffgggggggggggggggggggggggggggggggggggggggggggggggggggggggddggggggggggggggggggggggggggggggbgggggggggggggggggggggggbffff",
+  "ffffbggggggggggggggggggggggggggggggggggggggggggggggggggggggddggggggggggggggggggggggggggggggggggggggggggggggggggggggfffff",
+  "ffffbggggggggggggggggggggggggggggggggggggggggggggggggggggggddgggggggggggggggggggggggggggggggggggggggggggggggggggggbfffff",
+  "ffffgggggggggggggggggccggggggggggggggggggggggggggggggggggggddgggggggggggggggggggggcgccgggggggggggggggggggggggggggggfffff",
+  "ffffgggggggggcgccgccgccgcgggggggggggggggggggggggggggggggggdddggggggggggggggccgccgccgccgggggggggggggggggggggggggggggfffff",
+  "ffffbgggggggggggggggggggggggggggggggggggggggggggggggggggggddggggggggggggggggggggggggggggggggggggggggggggggggggggggbfffff",
+  "ffffggggggccgccgccgccgccggggggggggggggggggggggggggggggggggddgggggggggggggccgccgccgccgccgcggggggggggggggggggggggggggfffff",
+  "ffffggggggccgccgccgccgccggggggggggggggggggggggggggggggggggddgggggggggggggccgccgccgccgccgcggggggggggggggggggggggggggfffff",
+  "ffffbggggggggggggggggggggggggggggggggggggggggggggggggggggdddggggggggggggggggggggggggggggggggggggggggggggggggggggggbgffff",
+  "ffffgggggggccgccgccgccgccgccggggggggggggcggggggggggggggggddggggggggggggggggggccgccgccgccgccgggggggggggggggggggggggggffff",
+  "ffffgbgggggccgccgccgccgccgccgcgggggggggggggggggggggggggggddggggggggggggggggggccgccgccgccgyyyyyyggggggggggggggggggggbffff",
+  "fffffgggggggggggggggggggggggggggggggggggggggggggggggggggdddgggggggcgggggggggggggggggggyyyyyyyyyyyyggggggggggggggggggffff",
+  "fffffggggccgccgccgccgccgccgccgggggggggggggggggggggggggggddgggggggggggggggggccgccgccgcyyyyyyyyyyyyyygggggggggggggggggffff",
+  "fffffbgggccgccgccgccgccgccgccgggggggggggggggggggggggggggddggggcccggggggggggccgccgccgyyyyyyyyyyyyyyyyggggcggggggggggbffff",
+  "fffffggggggggggggggggggggggggggggggggggggggggggggggcccggddggggggggggggggggggggggggggyyyyyyyyyyyyyyyyggggggggggggggggffff",
+  "fffffgggcgccgccgccgccgccgccgggggggcgggggggggggggggggcggdddggggggggggggggggggccgccgccyyyyyyyyyyyyyyyyggggggggggggggggffff",
+  "fffffbggggccgccgccgccgccgccggggggggggggggggggggggggggggddgggggggggggggggggggccgccgccyyyyyyyyyyyyyyyygggggggggggggggbffff",
+  "fffffgggggggggggggggggggggggggggggggggggggggggcggggggggddggggggggggggggggggggggggggggyyyyyyyyyyyyyycggggggggggggggggffff",
+  "fffffggggggccgccgccgccgccgcgggggggggggggggggggggggggggdddggggggggggggggggggggccgccgccgyyyyyyyyyyyyccgcggggggggggggbfffff",
+  "fffffbgggggccgccgccgccgccgcgggggggggggggggggggggggggggddgggggggggggggggggggggggggggggggggyyyyyyggggggggggggggggggggfffff",
+  "fffffgggggggggggggggggggggggggggggggggggggggggggggggggddgggggggggggggggggggggggggggggggccgccgccgccgccgccgggggggggggfffff",
+  "fffffggggggggcgccgccgccgggggggggggggggggggggggggggggggddggcgggggggggggcggggggggggggggggccgccgccgccgccgccggggggcgggbfffff",
+  "fffffbgggggggggccggggggggggggggggggggggggggggggggggggdddgcccgggggggggggggggggggggggggggggggggggggggggggggggggggggggfffff",
+  "fffffbgggggggggggggggggggggggggggggggggggggggggggggggddggggggggggggggggggggggggggggggggggggccgccgccgccgcgggggggggbgfffff",
+  "fffffgggggccgccgccgccggggggggggggggggggggggggggggggggddggggggggggggggggggggcgggggggggggggggccgccgccgccggggggggggggffffff",
+  "fffffgggggccgccgccgccgggggggggggggggggggggggggggggggdddggggggggggggggggggggccgggggggggggggggggggggggggggggggggggggffffff",
+  "ffffbbgggggggggggggggggggggggggggggggggggggggTTgggggddggggggggggggggggggggggggggggggggggggcgccgccgccgggggggggggggbffffff",
+  "ffffbgcgccgccgccgccgccggggggggggggggggggggggTTTTggggddggggggggggggggggggggggggggcggggggggggggggccgccggggggggggggggbgkfff",
+  "ffffggcgccgccgccgccgccgggggggggggggggggggggTTTTTTgggddggggggggggggggggggggggggggggggggggcccgggggggggggccccggggggggggkkbg",
+  "ffffggggggggggggggggyyyyyyyygggggggggggggggTTTTTTggdddgggggggdddddddddddddddddddgggggggggggggggggggggggggggggggccgggkkgg",
+  "ffffbgccgccgccgccgyyyyyyyyyyyyggggggggggggggTTTTgggddddddddddddddddddddddddddddddddddddddddddddddddddgggggggggggggggkkgg",
+  "ffffbgccgccgccgccyyyyyyyyyyyyyygggggggggcggggTTggggddddddddddgggggggggggggggggggddddddddddddddddddddddddddddddddddddkkdo",
+  "ffffggggggggggggyyyyyyyyyyyyyyyygggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggdddddddddddddddkkdo",
+  "ffffgggccgccgccyyyyyyyyyyyyyyyyyygggggggggggggggggggggggggggggggggggggggggggcccgggggggggggggggggggggggggggggggggggggkkgo",
+  "ffffbggccgccgccyyyyyyyyyyyyyyyyyyggggggggggggggggggggggggggggggggggggggggggggcggggggggggggggggggggggggggggggggggggggkkgg",
+  "ffffgggggggggggyyyyyyyyyyyyyyyyyyggggggggggggggggggggggggggggggggggggggggggggggggggggggcccggggggggggggggggggggggggggkkgg",
+  "fffgggcgccgccggyyyyyyyyyyyyyyyyyyggggggggggggggggggddgggggggggggggggggggggggggggggggggggcggggggggggggggghhhhhhhhhhhhkkhh",
+  "fffgggcgccgccgggyyyyyyyyyyyyyyyygggggggggggggggggggddgggggggggcgggggggggggggcggggggggggggggggggggghhhhhhwwwwwwwwwwwwwwww",
+  "fffbgggggggggggggyyyyyyyyyyyyyygggggggggggggggggggdddggggggggggggggggggggggggggggggggggggggghhhhhhwwwwwwwwwwwwwwwwwwwwww",
+  "fffbggccgccggggccgyyyyyyyyyyyyggggggggggggggggggggddgggggggggggggggggggggggggggggggggghhhhhhwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+  "fffgggccgccggggccgccyyyyyyyygggggggggggggggggggggdddgggggggggggggggggggggggggggggghhhhwwwwwwwwwwwwwwwwwwhhhhhhhhhhhhhhhh",
+  "fffgggggggggggggggggggggggggggggggggcggggggggggggddggggggggggggggggggggggggggghhhhwwwwwwwwwwwwwwwwhhhhhhgggggggggggggggb",
+  "fffbgggccgccgccgccgggggggggggggggggggggggggggggggddggggggggggggggggggggggghhhhwwwwwwwwwwwwwwhhhhhhgggggggggggggggggggbgb",
+  "fffbbggccgccgccgccggggggggggggggggggggggggggggggdddggggggggggggggggggghhhhwwwwwwwwwwwwhhhhhhggggggggggggggggggggggggggff",
+  "ffffbgggggggggggggggggggggggggggggggggggggggggggddgggggggggggggggghhhhwwwwwwwwwwwwhhhhggggggggggggggggggggggggggggbfffff",
+  "ffffggggccgccgccgccgcggggggggggggggggggggggggggdddgggggggggggggghhwwwwwwwwwwwwhhhhgggggggggggggggggggggggggggggggbffffff",
+  "ffffbgggccgccgccgccgcggggggggggggggggggggggggggddggggggggggggggghwwwwwwwwwhhhhggggggggggggggggggggggggggggggggggggffffff",
+  "ffffbggggggggggggggggggggggggggggggggggcgggggggddddddggggggggggghwwwwwhhhhgggggggggggggggggggggggggggggccgggggggggffffff",
+  "ffffgggggccggggccgccggggggggggggggggccgccgggggdddgddddddgggggggghwwwhhggggggggggggggggggggggggggggcgccgccgcggggggbffffff",
+  "ffffgggggccggggccgccgcggggggggggggggggggggggggddggggggddddddgggghwwwwhggggggggggggggcggggggggggggggggggggggggggggbbfffff",
+  "ffffbggggggggggggggggggggggggggccgccgccgccggggddgggggggggddddddggBBBBBggggggggggggggggggggggggggcgccgccgccggggggggbfffff",
+  "fffffbgggggggccgccgggggggggggggccgccgccgccggggddgggggggggggggddddBBBBBgggggggggggggggggggggggggccgccgccgccgcgggggggfffff",
+  "fffffbgggggggggggggggggggggggggggggggggggggggdddggggggggggggggggddBBBBBggggggggggggggggggggggggggggggggggggggggggggfffff",
+  "fffffgggggggggggggggggggggggggcggggccgccgccgcddgggggggggggggggggggBBBBBdddgggggggccccggggggggggggggccgccgccgcgggggbfffff",
+  "fffffgggggggggggggggggggggggggcggggccgccgccgcddggggggggggggggggggghwwwwhdddddggggggggggggggggggggggccgccgccgcgggggbfffff",
+  "fffffbggggggggggggggggggggggggggggggggggggggdddgggggggggggggggggggghwwwhgggdddgggggggggggggggggggggggggggggggggggggfffff",
+  "fffffggggggggyyyyyygggggggggggccgccgccgccgccddggggggggggccgcggggggghwwwwhhgggdddggggggggggggggccgccgccgccgccgcggggbfffff",
+  "fffffgggggggyyyyyyyyggggcgggggccgccgccgccgccddgggggggggggggggggggggghwwwwhhggggdddggggcccggggggcgccgccgccgccggggggbbffff",
+  "ffffffgggggyyyyyyyyyygggggggggggggggggggggggddggggggggccgccgccgggggghwwwwwwhggggdddggggggggggggggggggggggggggggggggbffff",
+  "ffffffbgggyyyyyyyyyyyygggggggggccgccgccgccgdddggggggggccgccgccggggggghhwwwwwhhggggdddgggggggggggggccgccgccggggggggggffff",
+  "ffffffbgggyyyyyyyyyyyygggggggggccgccgccgccgddggggggggggggggggggggggggghhwwwwwhhgggggdddggggggggggggcgccgcgggggggggggffff",
+  "ffffffggggyyyyyyyyyyyygggggggggggggggggggggddggggggggcggggccgcgggggggggghwwwwwwhgggggdddgggggggggggggggggggggggggggbffff",
+  "ffffffggggyyyyyyyyyyyyggggggggggggggggccggdddggggggggcggggccgcggggggggggghhwwwwwhhggggdddgggggggggggggcggggggggggggbffff",
+  "ffffffbggggyyyyyyyyyygggggggggggggggggggggddgggggggggggggggggggggggggggggghhwwwwwhhgggggddggggggggggggggggggggggggbfffff",
+  "fffffbggggggyyyyyyyyggggggggggggggggggggggddgggggggggggggggggggggggggggggggghwwwwwwhgggggddggggggggggggggggggggggggfffff",
+  "fffffbgggggggyyyyyygggccggggggggggggggggggddggggggggggggggggggggggggggggcgggghhwwwwwhhggggddgggggggggggggggggggggggfffff",
+  "fffffgggggggggggccgccgccgggggggggggggggggdddgggggggggggggggggggggggggggggggggghhwwwwwhhggggddgggggggggggggggggggggbfffff",
+  "fffffbggggggggggggggggggggggggJJJJJJJJJggddgggnnnnnnnnnnnnnngggggggggggggggggggghwwwwwwhggggdddgggggggggggggggggggffffff",
+  "fffffbggggggggccgccgccgccgggggJJJJJJJJJggddgggnnnnnnnnnnnnnnggggggggggggggggggggghhwwwwwhggggdddyyyygggggggggggggbffffff",
+  "fffffgggggggggccgccgccgccgggggJJJJJJJJJgdddgggnnnnnnnnnnnnnngggggggggggggggggggggghhwwwwhhgggyddyyyyygggggggggggggffffff",
+  "fffffgggggggggggggggggggggggggJJJJJJJJJgddggggnnnnnnnnnnnnnngggggggggggggggggggggggghwwwwhggyyyyyyyyyyggggggggggbgffffff",
+  "ffffbbgggggggggccgccgccgccggggJJJJJJJJJgddggggnnnnnnnnnnnnnnggggggggggggggggggggggggghwwwwhgyyyyyyyyyygggggggggggfffffff",
+  "ffffbggggggggggccgccgccgccggggJJJJJJJJJgddggggnnnnnnnnnnnnnngggggggggggggggggggggggggghwwwwhyyyyyyyyyygggggggggggfffffff",
+  "ffffbgggggggggggggggggggggggggJJJJxJJJJdddggggnnnnnnnnnnnnnngggggggggggggggggggggggggghhwwwhhyyyyyyyyyggggggggggbfffffff",
+  "ffffggggggccgccgccgccgccgccgggggggoddddddgggggnnnnnnnnnnnnnnggggggggggggggggggggggggggghwwwwhyyyyyyyyggggggggggbbfffffff",
+  "ffffbggggggcgccgccgccgccgccgggggggdddddddgggggnnnnnnnnnnnnnngggggggggggggggggggggggggggghwwwwhyyyyyyggggggggggggffffffff",
+  "ffffbggggggggggggggggggggggggggggggggggddgggggggggggggggggggggggggggggggggggggggggggggggghwwwwhgggggggggggggggggffffffff",
+  "ffffgggggggggggcgccgccgggggggggggggggggddgggggggggggggggggggggggcgggggggggggggggggggggggghhwwwwhgggggggggggggggbffffffff",
+  "fffggggggggggggggccggggggggggggggggggggddggggggggggggggggggggggggggggggggggggggggggggggggghwwwwhhggggggggggggbgfffffffff",
+  "fffggggggggggggggggggggggggggggggggggggddgggggggggggggggggggggggggggggggggggggcgggggggggggghwwwwhgggggggggggbbffffffffff",
+  "fffbggggggggggggggggbgbgbgbggggggggggggddgggggggggggggggbgbggggggggggggggggggggggggggggggbgbhwwwwhgggggggggbbfffffffffff",
+  "fffbgggggggggbgbgbgbfffffffbgbgbgbgggggddgggggggggggbgbgfffffffgbgbgbgggggggggggggggbgbgbbffbhwwwwhggggggggbffffffffffff",
+  "ffbgggggbgbgbfffffffffffffffffffffgbgbgddggbgbgbfffffffffffffffffffffbgbggggggggggbgbffffffffhhwwwhhggggggbbffffffffffff",
+  "ffgggggggfffffffffffffffffffffffffffffbddgggfffffffffffffffffffffffffffffffbgbgbffffffffffffffhwwwwhgggggggfffffffffffff",
+  "fbgbgbffffffffffffffffffffffffffffffffgddgggfffffffffffffffffffffffffffffffffffffffffffffffffffhwwwwhgbfgbffffffffffffff",
+  "fbbbffffffffffffffffffffffffffffffffffgddggbffffffffffffffffffffffffffffffffffffffffffffffffffffhwwwwhbfbfffffffffffffff",
+  "bfffffffffffffffffffffffffffffffffffffbooogffffffffffffffffffffffffffffffffffffffffffffffffffffffhwwwhbfffffffffffffffff"
+ ],
+ "codes": {
+  "T": {
+   "name": "装饰树",
+   "color": "2f5a36",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "x": {
+   "name": "门",
+   "color": "2b1d12",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "B": {
+   "name": "桥",
+   "color": "a8763e",
+   "ground": "river",
+   "walk": true,
+   "place": false,
+   "fish": true,
+   "area": "waterside",
+   "till": false
+  },
+  "n": {
+   "name": "别人家的菜园、花圃、稻田",
+   "color": "cfe6a0",
+   "ground": "soil",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "w": {
+   "name": "深水（河、池塘）",
+   "color": "5d9fd6",
+   "ground": "river",
+   "walk": false,
+   "place": false,
+   "fish": true,
+   "area": "waterside",
+   "till": false
+  },
+  "g": {
+   "name": "草地",
+   "color": "b9dc8c",
+   "ground": "grass",
+   "walk": true,
+   "place": true,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "c": {
+   "name": "能砍的树",
+   "color": "6f9e4f",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "y": {
+   "name": "捕虫草地（高草）",
+   "color": "86bd5c",
+   "ground": "lush",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "meadow",
+   "till": false
+  },
+  "h": {
+   "name": "浅水",
+   "color": "a9d3ef",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": true,
+   "area": "waterside",
+   "till": false
+  },
+  "d": {
+   "name": "土路",
+   "color": "dcbb7a",
+   "ground": "dirt",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "k": {
+   "name": "坎、石垣、山崖",
+   "color": "8a6a4a",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "f": {
+   "name": "林子（装饰，砍不动）",
+   "color": "4f7a46",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "J": {
+   "name": "住家",
+   "color": "6a8ab0",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "b": {
+   "name": "灌木、石头",
+   "color": "7f9a52",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  }
+ },
+ "doors": [
+  {
+   "at": [
+    34,
+    82
+   ],
+   "to": "room_护林员小屋",
+   "point": "进门",
+   "text": "护林员小屋"
+  }
+ ],
+ "exits": [
+  {
+   "at": [
+    39,
+    95
+   ],
+   "size": [
+    3,
+    1
+   ],
+   "to": "farm_formal",
+   "text": "农场",
+   "arrive": [
+    40,
+    93
+   ]
+  },
+  {
+   "at": [
+    60,
+    0
+   ],
+   "size": [
+    3,
+    1
+   ],
+   "to": "misake",
+   "text": "御岳",
+   "arrive": [
+    61,
+    2
+   ]
+  },
+  {
+   "at": [
+    119,
+    40
+   ],
+   "size": [
+    1,
+    3
+   ],
+   "to": "cedar_forest",
+   "text": "千年杉林",
+   "arrive": [
+    118.6,
+    41.6
+   ]
+  }
+ ],
+ "spots": {
+  "古树下": [
+   52,
+   44
+  ],
+  "萤火虫溪湾": [
+   63,
+   58
+  ],
+  "护林员小屋门口": [
+   34,
+   85
+  ]
+ },
+ "labels": [
+  [
+   "护林员小屋",
+   34.5,
+   79.8,
+   6
+  ],
+  [
+   "早濑一家",
+   34.5,
+   81.5,
+   4.5
+  ],
+  [
+   "古树",
+   46,
+   34.8,
+   5
+  ],
+  [
+   "捕虫草地",
+   24,
+   44.4,
+   5
+  ],
+  [
+   "捕虫草地",
+   92,
+   24.4,
+   5
+  ],
+  [
+   "捕虫草地",
+   97,
+   81.4,
+   5
+  ],
+  [
+   "捕虫草地",
+   16,
+   70.4,
+   5
+  ],
+  [
+   "能砍的树林",
+   16,
+   22,
+   5
+  ],
+  [
+   "能砍的树林",
+   101,
+   65,
+   5
+  ],
+  [
+   "倒木（铜斧砍开）",
+   109,
+   35.4,
+   5
+  ],
+  [
+   "苗圃",
+   53,
+   80.6,
+   5
+  ],
+  [
+   "木桥",
+   68.5,
+   58,
+   5
+  ],
+  [
+   "★ 萤火虫溪湾",
+   58,
+   64,
+   5
+  ],
+  [
+   "新河",
+   88,
+   49,
+   5
+  ],
+  [
+   "↑ 御岳",
+   61,
+   2.2,
+   5
+  ],
+  [
+   "↓ 农场",
+   40,
+   94.4,
+   5
+  ],
+  [
+   "千年杉林 →",
+   113,
+   44.6,
+   5
+  ]
+ ],
+ "dashed": [],
+ "wood": {
+  "65,7": "oak",
+  "21,12": "oak",
+  "81,12": "zelkova",
+  "84,12": "zelkova",
+  "13,13": "oak",
+  "15,13": "oak",
+  "18,13": "oak",
+  "24,13": "oak",
+  "75,13": "zelkova",
+  "78,13": "zelkova",
+  "10,15": "oak",
+  "13,15": "oak",
+  "16,15": "oak",
+  "19,15": "oak",
+  "22,15": "oak",
+  "73,15": "zelkova",
+  "76,15": "zelkova",
+  "79,15": "zelkova",
+  "82,15": "zelkova",
+  "85,15": "zelkova",
+  "88,15": "zelkova",
+  "11,18": "oak",
+  "14,18": "oak",
+  "17,18": "oak",
+  "20,18": "oak",
+  "23,18": "oak",
+  "26,18": "oak",
+  "40,18": "chestnut",
+  "77,18": "zelkova",
+  "80,18": "zelkova",
+  "83,18": "zelkova",
+  "86,18": "zelkova",
+  "89,18": "zelkova",
+  "29,19": "oak",
+  "66,20": "oak",
+  "9,21": "oak",
+  "12,21": "oak",
+  "15,21": "oak",
+  "18,21": "oak",
+  "21,21": "oak",
+  "24,21": "oak",
+  "27,21": "oak",
+  "75,21": "zelkova",
+  "78,21": "zelkova",
+  "81,21": "zelkova",
+  "84,21": "zelkova",
+  "62,22": "zelkova",
+  "104,22": "oak",
+  "51,23": "chestnut",
+  "8,24": "oak",
+  "10,24": "oak",
+  "13,24": "oak",
+  "16,24": "oak",
+  "19,24": "oak",
+  "22,24": "oak",
+  "25,24": "oak",
+  "34,24": "oak",
+  "76,24": "zelkova",
+  "79,24": "zelkova",
+  "82,24": "zelkova",
+  "46,26": "oak",
+  "98,26": "oak",
+  "11,27": "oak",
+  "14,27": "oak",
+  "17,27": "oak",
+  "20,27": "oak",
+  "23,27": "oak",
+  "26,27": "oak",
+  "77,27": "zelkova",
+  "80,27": "zelkova",
+  "83,27": "zelkova",
+  "101,27": "oak",
+  "87,29": "oak",
+  "90,29": "oak",
+  "93,29": "oak",
+  "96,29": "oak",
+  "99,29": "oak",
+  "102,29": "oak",
+  "13,30": "oak",
+  "15,30": "oak",
+  "18,30": "oak",
+  "21,30": "oak",
+  "57,30": "oak",
+  "70,30": "oak",
+  "110,30": "oak",
+  "91,32": "oak",
+  "94,32": "oak",
+  "97,32": "oak",
+  "100,32": "oak",
+  "103,32": "oak",
+  "10,33": "oak",
+  "13,33": "oak",
+  "16,33": "oak",
+  "19,33": "oak",
+  "75,33": "oak",
+  "90,35": "oak",
+  "92,35": "oak",
+  "95,35": "oak",
+  "98,35": "oak",
+  "6,36": "oak",
+  "8,36": "oak",
+  "11,36": "oak",
+  "14,36": "oak",
+  "17,36": "oak",
+  "20,36": "oak",
+  "80,36": "chestnut",
+  "88,37": "oak",
+  "102,37": "oak",
+  "111,38": "oak",
+  "6,39": "oak",
+  "9,39": "oak",
+  "12,39": "oak",
+  "15,39": "oak",
+  "40,40": "zelkova",
+  "7,42": "oak",
+  "10,42": "oak",
+  "13,42": "oak",
+  "76,42": "chestnut",
+  "87,44": "oak",
+  "6,45": "oak",
+  "8,45": "oak",
+  "11,45": "oak",
+  "62,46": "oak",
+  "76,46": "chestnut",
+  "6,48": "oak",
+  "9,48": "oak",
+  "15,48": "oak",
+  "18,49": "oak",
+  "36,50": "oak",
+  "7,51": "oak",
+  "10,51": "oak",
+  "13,51": "oak",
+  "16,51": "oak",
+  "8,54": "oak",
+  "11,54": "oak",
+  "14,54": "oak",
+  "17,54": "oak",
+  "20,54": "oak",
+  "39,56": "oak",
+  "103,56": "zelkova",
+  "9,57": "oak",
+  "15,57": "oak",
+  "18,57": "oak",
+  "36,57": "oak",
+  "98,57": "zelkova",
+  "100,57": "zelkova",
+  "106,57": "zelkova",
+  "21,58": "oak",
+  "84,58": "chestnut",
+  "31,59": "oak",
+  "34,59": "oak",
+  "37,59": "oak",
+  "40,59": "oak",
+  "95,59": "zelkova",
+  "98,59": "zelkova",
+  "101,59": "zelkova",
+  "104,59": "zelkova",
+  "13,60": "oak",
+  "16,60": "oak",
+  "107,60": "zelkova",
+  "30,62": "oak",
+  "35,62": "oak",
+  "38,62": "oak",
+  "41,62": "oak",
+  "44,62": "oak",
+  "81,62": "chestnut",
+  "99,62": "zelkova",
+  "102,62": "zelkova",
+  "105,62": "zelkova",
+  "108,62": "zelkova",
+  "30,65": "oak",
+  "33,65": "oak",
+  "36,65": "oak",
+  "39,65": "oak",
+  "42,65": "oak",
+  "56,65": "oak",
+  "59,65": "oak",
+  "94,65": "zelkova",
+  "97,65": "zelkova",
+  "100,65": "zelkova",
+  "103,65": "zelkova",
+  "106,65": "zelkova",
+  "109,65": "zelkova",
+  "24,66": "oak",
+  "86,66": "oak",
+  "54,67": "oak",
+  "57,67": "oak",
+  "60,67": "oak",
+  "31,68": "oak",
+  "34,68": "oak",
+  "37,68": "oak",
+  "40,68": "oak",
+  "98,68": "zelkova",
+  "101,68": "zelkova",
+  "104,68": "zelkova",
+  "53,70": "oak",
+  "58,70": "oak",
+  "61,70": "oak",
+  "38,71": "oak",
+  "102,71": "zelkova",
+  "22,74": "zelkova",
+  "72,74": "alder",
+  "16,75": "zelkova",
+  "19,75": "zelkova",
+  "14,77": "zelkova",
+  "17,77": "zelkova",
+  "20,77": "zelkova",
+  "23,77": "zelkova",
+  "15,80": "zelkova",
+  "18,80": "zelkova",
+  "21,80": "zelkova",
+  "24,80": "zelkova",
+  "10,83": "zelkova",
+  "13,83": "zelkova",
+  "16,83": "zelkova",
+  "19,83": "zelkova",
+  "22,83": "zelkova",
+  "25,83": "zelkova",
+  "15,86": "zelkova",
+  "17,86": "zelkova",
+  "20,86": "zelkova",
+  "64,86": "zelkova",
+  "78,88": "chestnut"
+ },
+ "debris_zones": [
+  {
+   "kind": "land",
+   "rect": [
+    72,
+    80,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    32,
+    37,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    48,
+    16,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    97,
+    72,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    58,
+    25,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    44,
+    29,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    63,
+    42,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    42,
+    7,
+    8,
+    5
+   ]
+  }
+ ],
+ "big_obstacles_note": "固定大障碍（用户 2026-11-16 定工具五级每级一样新东西，位置开发定·暂定）：kind 是 config/world_objects.json 的一行，cell 是左下角脚下那格，runtime/clear_world.gd 的 big_obstacles 读",
+ "big_obstacles": [
+  {"n": 1, "kind": "boulder", "cell": [70, 58], "walls": [[76, 56, "wall_rock", 3, 3], [76, 57, "hedge", -3, -1], [72, 58, "hedge", 4, -3], [73, 58, "log", 8, 0], [74, 58, "", 0, 0], [75, 58, "hedge", 0, -1], [76, 58, "wall_rock", -4, -3]], "chest": {"cell": [74, 56], "stand": [74, 57], "items": [["copper_ore", 5, 8], ["quartz", 1, 2]]}}
+ ]
+}

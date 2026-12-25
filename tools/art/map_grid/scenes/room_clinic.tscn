@@ -1,0 +1,1065 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://tools/art/map_format/map_root.gd" id="1_cdiw2"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_ground.gd" id="2_v5je5"]
+[ext_resource type="Texture2D" path="res://assets/map_village_c/spring/ground_lawn.png" id="3_7vxux"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/ground_data.tres" id="4_l8qi5"]
+[ext_resource type="Script" path="res://tools/art/farm_formal/graybox_view.gd" id="5_6uvld"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_room.gd" id="5_osrr1"]
+[ext_resource type="Script" path="res://tools/art/map_grid/art_room_shade.gd" id="6_sm7k3"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/floor_data.tres" id="6_x1i5y"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/tilled_data.tres" id="7_gqx8r"]
+[ext_resource type="Texture2D" path="res://assets/map_format/interior/wall_boards.png" id="7_h8dda"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_cliff.gd" id="8_55m8f"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/cliff_data.tres" id="9_fgdx2"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/overrides.tres" id="10_1lufv"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/areas.tres" id="11_rrvww"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/rooms.tres" id="12_lmfd0"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/markers.tres" id="13_snadk"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/upgrade/home_stairs_up.png" id="13_y4wkb"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_object.gd" id="14_iiw70"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_point.gd" id="14_rjrjb"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_trigger.gd" id="15_h34gt"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/eye_chart.png" id="15_i326c"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/window_tall.png" id="16_axg6x"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/anatomy_chart.png" id="17_jd2ma"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/wall_shelf_jars.png" id="18_tjlhs"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/window_narrow.png" id="19_yr7vb"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/calendar_grid.png" id="20_yfw4b"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/scroll_flower.png" id="21_78yc4"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/window_glass.png" id="22_qodsi"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/kitchen_wallcab_bamboo.png" id="23_bvopt"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/wall_shelf_small.png" id="24_cnfin"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/coat_hooks.png" id="25_54fct"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/clock_round.png" id="26_7nxdi"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/window_big.png" id="27_xxytx"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/lamp_pendant_milkglass.png" id="28_xxhap"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/poster.png" id="29_d4sgk"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/wall_deco/calendar_scroll.png" id="30_ipat3"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/doormat.png" id="31_v63a7"]
+[ext_resource type="Script" path="res://tools/art/map_grid/art_room_light.gd" id="32_eqg18"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/medicine_cabinet_glass.png" id="33_svdor"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/step_shelf.png" id="34_gdu6y"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/lamp_magnifier.png" id="35_k137j"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_rubberplant.png" id="36_8oplp"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/clinic_exam.png" id="37_6orfr"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/notebook_open.png" id="38_yn7n8"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/pen_holder.png" id="39_6nadf"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/chair_cushion_left.png" id="40_e2ocm"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/narrow_lowcab_drawers.png" id="41_gqufx"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/teapot_cups_green.png" id="42_upa62"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/npc/ni_f06_clinic_1_1.png" id="43_ao1ie"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/npc/ni_x_shop_1_6.png" id="44_7foof"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/medical_cart.png" id="45_yvynq"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/height_weight_scale.png" id="46_rb440"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/npc/ni_x_shop_1_7.png" id="47_xp6gn"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/handwash_station.png" id="48_5pskr"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/narrow_lowcab_open.png" id="49_03mhl"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/npc/ni_g_elder_1_5.png" id="50_iq2of"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_plant_monstera.png" id="51_q86k0"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/exam_bed_curtain.png" id="52_ao5v1"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_fridge.png" id="53_i213c"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/gas_stove_two.png" id="54_t1nlp"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_sink.png" id="55_kk6mc"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/rice_chest.png" id="56_h3fb7"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/style_variety/f09_05_right_map.png" id="57_yf6c0"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/low_table_drawer.png" id="58_c2lns"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/teapot_cups_iron.png" id="59_nqmn5"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/bowl_chopsticks.png" id="60_46byw"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/style_variety/f09_05_left_map.png" id="61_ya1wt"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_plant_bamboo.png" id="62_1q8hd"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/veg_basket.png" id="63_r8wcl"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_plant_moneytree.png" id="64_8se7y"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/bath_toilet.png" id="65_c33m6"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/bath_washbasin.png" id="66_30ql8"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/towel_basket.png" id="67_y1uaj"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/towel_rack.png" id="68_h5351"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/toy_corner_blocks.png" id="69_28ldj"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/npc/ni_f06_clinic_2_2.png" id="70_hdelc"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/magazine_rack_slant.png" id="71_25usq"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_plant_corner_three.png" id="72_2nxh3"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/waiting_bench_leather_down.png" id="73_1ugli"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/clinic_counter.png" id="74_haxlm"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/special/clinic_clipboard_rack.png" id="75_h0o7p"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/onsen_lobby_bench.png" id="76_yptuf"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/low_bookshelf.png" id="77_15761"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/newspaper.png" id="78_0w47i"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/armchair_new_left.png" id="79_cgyrd"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/low_table_square.png" id="80_y7vs8"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/furniture/wide_lowcab_sliding.png" id="81_7duoc"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/extra/desk/vase_flowers.png" id="82_npmt8"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/shoe_shelf.png" id="83_1eukv"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/iv/broom_dustpan.png" id="84_twe4e"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/npc/ni_g_bedroom_1_7.png" id="85_88tdp"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_basket.png" id="86_107nq"]
+[ext_resource type="Texture2D" path="res://assets/map_interior/f_plant_corner_two.png" id="87_e1mk4"]
+
+[node name="诊所（灰盒）" type="Node2D" unique_id=534928859]
+texture_filter = 1
+script = ExtResource("1_cdiw2")
+map_id = "room_clinic"
+map_name = "诊所（灰盒）"
+indoor = true
+weather = false
+size = Vector2i(32, 21)
+camera_rect = Rect2i(0, 0, 32, 21)
+allow_place = true
+decor_rules = false
+room_styles = {
+"floor_1": "floor_lino",
+"floor_2": "floor_tile_white",
+"floor_3": "floor_redbrick",
+"floor_4": "floor_slate",
+"floor_5": "floor_pine",
+"wall_1": "wall_plaster_wainscot",
+"wall_2": "wall_mosaic_tile",
+"wall_3": "wall_tsuchi_light_ws",
+"wall_4": "wall_stripe_green_ws",
+"wall_5": "wall_sugi_wainscot"
+}
+metadata/door_front = Vector2(17.6, 35.2)
+metadata/door_side = Vector2(4.48, 35.2)
+
+[node name="地面" type="Node2D" parent="." unique_id=657790683]
+script = ExtResource("2_v5je5")
+size = Vector2i(32, 21)
+sea_rocks = PackedVector4Array()
+grass_tex = ExtResource("3_7vxux")
+
+[node name="地面数据" type="TileMapLayer" parent="地面" unique_id=448145558]
+scale = Vector2(0.25, 0.25)
+tile_map_data = PackedByteArray("AAAAAAAAAAAEAAAAAAABAAAAAAAEAAAAAAACAAAAAAAEAAAAAAADAAAAAAAEAAAAAAAEAAAAAAAEAAAAAAAFAAAAAAAEAAAAAAAGAAAAAAAEAAAAAAAHAAAAAAAEAAAAAAAIAAAAAAAEAAAAAAAJAAAAAAAEAAAAAAAKAAAAAAAEAAAAAAALAAAAAAAEAAAAAAAMAAAAAAAEAAAAAAANAAAAAAAEAAAAAAAOAAAAAAAEAAAAAAAPAAAAAAAEAAAAAAAQAAAAAAAEAAAAAAARAAAAAAAEAAAAAAASAAAAAAAEAAAAAAATAAAAAAAEAAAAAAAUAAAAAAAEAAAAAAAVAAAAAAAEAAAAAAAWAAAAAAAEAAAAAAAXAAAAAAAEAAAAAAAYAAAAAAAEAAAAAAAZAAAAAAAEAAAAAAAaAAAAAAAEAAAAAAAbAAAAAAAEAAAAAAAcAAAAAAAEAAAAAAAdAAAAAAAEAAAAAAAeAAAAAAAEAAAAAAAfAAAAAAAEAAAAAAAAAAEAAAAEAAAAAAABAAEAAAAEAAAAAAACAAEAAAAEAAAAAAADAAEAAAAEAAAAAAAEAAEAAAAEAAAAAAAFAAEAAAAEAAAAAAAGAAEAAAAEAAAAAAAHAAEAAAAEAAAAAAAIAAEAAAAEAAAAAAAJAAEAAAAEAAAAAAAKAAEAAAAEAAAAAAALAAEAAAAEAAAAAAAMAAEAAAAEAAAAAAANAAEAAAAEAAAAAAAOAAEAAAAEAAAAAAAPAAEAAAAEAAAAAAAQAAEAAAAEAAAAAAARAAEAAAAEAAAAAAASAAEAAAAEAAAAAAATAAEAAAAEAAAAAAAUAAEAAAAEAAAAAAAVAAEAAAAEAAAAAAAWAAEAAAAEAAAAAAAXAAEAAAAEAAAAAAAYAAEAAAAEAAAAAAAZAAEAAAAEAAAAAAAaAAEAAAAEAAAAAAAbAAEAAAAEAAAAAAAcAAEAAAAEAAAAAAAdAAEAAAAEAAAAAAAeAAEAAAAEAAAAAAAfAAEAAAAEAAAAAAAAAAIAAAAEAAAAAAABAAIAAAAEAAAAAAACAAIAAAAEAAAAAAADAAIAAAAEAAAAAAAEAAIAAAAEAAAAAAAFAAIAAAAEAAAAAAAGAAIAAAAEAAAAAAAHAAIAAAAEAAAAAAAIAAIAAAAEAAAAAAAJAAIAAAAEAAAAAAAKAAIAAAAEAAAAAAALAAIAAAAEAAAAAAAMAAIAAAAEAAAAAAANAAIAAAAEAAAAAAAOAAIAAAAEAAAAAAAPAAIAAAAEAAAAAAAQAAIAAAAEAAAAAAARAAIAAAAEAAAAAAASAAIAAAAEAAAAAAATAAIAAAAEAAAAAAAUAAIAAAAEAAAAAAAVAAIAAAAEAAAAAAAWAAIAAAAEAAAAAAAXAAIAAAAEAAAAAAAYAAIAAAAEAAAAAAAZAAIAAAAEAAAAAAAaAAIAAAAEAAAAAAAbAAIAAAAEAAAAAAAcAAIAAAAEAAAAAAAdAAIAAAAEAAAAAAAeAAIAAAAEAAAAAAAfAAIAAAAEAAAAAAAAAAMAAAAEAAAAAAABAAMAAAAEAAAAAAACAAMAAAAEAAAAAAADAAMAAAAEAAAAAAAEAAMAAAAEAAAAAAAFAAMAAAAEAAAAAAAGAAMAAAAEAAAAAAAHAAMAAAAEAAAAAAAIAAMAAAAEAAAAAAAJAAMAAAAEAAAAAAAKAAMAAAAEAAAAAAALAAMAAAAEAAAAAAAMAAMAAAAEAAAAAAANAAMAAAAEAAAAAAAOAAMAAAAEAAAAAAAPAAMAAAAEAAAAAAAQAAMAAAAEAAAAAAARAAMAAAAEAAAAAAASAAMAAAAEAAAAAAATAAMAAAAEAAAAAAAUAAMAAAAEAAAAAAAVAAMAAAAEAAAAAAAWAAMAAAAEAAAAAAAXAAMAAAAEAAAAAAAYAAMAAAAEAAAAAAAZAAMAAAAEAAAAAAAaAAMAAAAEAAAAAAAbAAMAAAAEAAAAAAAcAAMAAAAEAAAAAAAdAAMAAAAEAAAAAAAeAAMAAAAEAAAAAAAfAAMAAAAEAAAAAAAAAAQAAAAEAAAAAAABAAQAAAAEAAAAAAACAAQAAAAEAAAAAAADAAQAAAAEAAAAAAAEAAQAAAAEAAAAAAAFAAQAAAAEAAAAAAAGAAQAAAAEAAAAAAAHAAQAAAAEAAAAAAAIAAQAAAAEAAAAAAAJAAQAAAAEAAAAAAAKAAQAAAAEAAAAAAALAAQAAAAEAAAAAAAMAAQAAAAEAAAAAAANAAQAAAAEAAAAAAAOAAQAAAAEAAAAAAAPAAQAAAAEAAAAAAAQAAQAAAAEAAAAAAARAAQAAAAEAAAAAAASAAQAAAAEAAAAAAATAAQAAAAEAAAAAAAUAAQAAAAEAAAAAAAVAAQAAAAEAAAAAAAWAAQAAAAEAAAAAAAXAAQAAAAEAAAAAAAYAAQAAAAEAAAAAAAZAAQAAAAEAAAAAAAaAAQAAAAEAAAAAAAbAAQAAAAEAAAAAAAcAAQAAAAEAAAAAAAdAAQAAAAEAAAAAAAeAAQAAAAEAAAAAAAfAAQAAAAEAAAAAAAAAAUAAAAEAAAAAAABAAUAAAAEAAAAAAACAAUAAAAEAAAAAAADAAUAAAAEAAAAAAAEAAUAAAAEAAAAAAAFAAUAAAAEAAAAAAAGAAUAAAAEAAAAAAAHAAUAAAAEAAAAAAAIAAUAAAAEAAAAAAAJAAUAAAAEAAAAAAAKAAUAAAAEAAAAAAALAAUAAAAEAAAAAAAMAAUAAAAEAAAAAAANAAUAAAAEAAAAAAAOAAUAAAAEAAAAAAAPAAUAAAAEAAAAAAAQAAUAAAAEAAAAAAARAAUAAAAEAAAAAAASAAUAAAAEAAAAAAATAAUAAAAEAAAAAAAUAAUAAAAEAAAAAAAVAAUAAAAEAAAAAAAWAAUAAAAEAAAAAAAXAAUAAAAEAAAAAAAYAAUAAAAEAAAAAAAZAAUAAAAEAAAAAAAaAAUAAAAEAAAAAAAbAAUAAAAEAAAAAAAcAAUAAAAEAAAAAAAdAAUAAAAEAAAAAAAeAAUAAAAEAAAAAAAfAAUAAAAEAAAAAAAAAAYAAAAEAAAAAAABAAYAAAAEAAAAAAACAAYAAAAEAAAAAAADAAYAAAAEAAAAAAAEAAYAAAAEAAAAAAAFAAYAAAAEAAAAAAAGAAYAAAAEAAAAAAAHAAYAAAAEAAAAAAAIAAYAAAAEAAAAAAAJAAYAAAAEAAAAAAAKAAYAAAAEAAAAAAALAAYAAAAEAAAAAAAMAAYAAAAEAAAAAAANAAYAAAAEAAAAAAAOAAYAAAAEAAAAAAAPAAYAAAAEAAAAAAAQAAYAAAAEAAAAAAARAAYAAAAEAAAAAAASAAYAAAAEAAAAAAATAAYAAAAEAAAAAAAUAAYAAAAEAAAAAAAVAAYAAAAEAAAAAAAWAAYAAAAEAAAAAAAXAAYAAAAEAAAAAAAYAAYAAAAEAAAAAAAZAAYAAAAEAAAAAAAaAAYAAAAEAAAAAAAbAAYAAAAEAAAAAAAcAAYAAAAEAAAAAAAdAAYAAAAEAAAAAAAeAAYAAAAEAAAAAAAfAAYAAAAEAAAAAAAAAAcAAAAEAAAAAAABAAcAAAAEAAAAAAACAAcAAAAEAAAAAAADAAcAAAAEAAAAAAAEAAcAAAAEAAAAAAAFAAcAAAAEAAAAAAAGAAcAAAAEAAAAAAAHAAcAAAAEAAAAAAAIAAcAAAAEAAAAAAAJAAcAAAAEAAAAAAAKAAcAAAAEAAAAAAALAAcAAAAEAAAAAAAMAAcAAAAEAAAAAAANAAcAAAAEAAAAAAAOAAcAAAAEAAAAAAAPAAcAAAAEAAAAAAAQAAcAAAAEAAAAAAARAAcAAAAEAAAAAAASAAcAAAAEAAAAAAATAAcAAAAEAAAAAAAUAAcAAAAEAAAAAAAVAAcAAAAEAAAAAAAWAAcAAAAEAAAAAAAXAAcAAAAEAAAAAAAYAAcAAAAEAAAAAAAZAAcAAAAEAAAAAAAaAAcAAAAEAAAAAAAbAAcAAAAEAAAAAAAcAAcAAAAEAAAAAAAdAAcAAAAEAAAAAAAeAAcAAAAEAAAAAAAfAAcAAAAEAAAAAAAAAAgAAAAEAAAAAAABAAgAAAAEAAAAAAACAAgAAAAEAAAAAAADAAgAAAAEAAAAAAAEAAgAAAAEAAAAAAAFAAgAAAAEAAAAAAAGAAgAAAAEAAAAAAAHAAgAAAAEAAAAAAAIAAgAAAAEAAAAAAAJAAgAAAAEAAAAAAAKAAgAAAAEAAAAAAALAAgAAAAEAAAAAAAMAAgAAAAEAAAAAAANAAgAAAAEAAAAAAAOAAgAAAAEAAAAAAAPAAgAAAAEAAAAAAAQAAgAAAAEAAAAAAARAAgAAAAEAAAAAAASAAgAAAAEAAAAAAATAAgAAAAEAAAAAAAUAAgAAAAEAAAAAAAVAAgAAAAEAAAAAAAWAAgAAAAEAAAAAAAXAAgAAAAEAAAAAAAYAAgAAAAEAAAAAAAZAAgAAAAEAAAAAAAaAAgAAAAEAAAAAAAbAAgAAAAEAAAAAAAcAAgAAAAEAAAAAAAdAAgAAAAEAAAAAAAeAAgAAAAEAAAAAAAfAAgAAAAEAAAAAAAAAAkAAAAEAAAAAAABAAkAAAAEAAAAAAACAAkAAAAEAAAAAAADAAkAAAAEAAAAAAAEAAkAAAAEAAAAAAAFAAkAAAAEAAAAAAAGAAkAAAAEAAAAAAAHAAkAAAAEAAAAAAAIAAkAAAAEAAAAAAAJAAkAAAAEAAAAAAAKAAkAAAAEAAAAAAALAAkAAAAEAAAAAAAMAAkAAAAEAAAAAAANAAkAAAAEAAAAAAAOAAkAAAAEAAAAAAAPAAkAAAAEAAAAAAAQAAkAAAAEAAAAAAARAAkAAAAEAAAAAAASAAkAAAAEAAAAAAATAAkAAAAEAAAAAAAUAAkAAAAEAAAAAAAVAAkAAAAEAAAAAAAWAAkAAAAEAAAAAAAXAAkAAAAEAAAAAAAYAAkAAAAEAAAAAAAZAAkAAAAEAAAAAAAaAAkAAAAEAAAAAAAbAAkAAAAEAAAAAAAcAAkAAAAEAAAAAAAdAAkAAAAEAAAAAAAeAAkAAAAEAAAAAAAfAAkAAAAEAAAAAAAAAAoAAAAEAAAAAAABAAoAAAAEAAAAAAACAAoAAAAEAAAAAAADAAoAAAAEAAAAAAAEAAoAAAAEAAAAAAAFAAoAAAAEAAAAAAAGAAoAAAAEAAAAAAAHAAoAAAAEAAAAAAAIAAoAAAAEAAAAAAAJAAoAAAAEAAAAAAAKAAoAAAAEAAAAAAALAAoAAAAEAAAAAAAMAAoAAAAEAAAAAAANAAoAAAAEAAAAAAAOAAoAAAAEAAAAAAAPAAoAAAAEAAAAAAAQAAoAAAAEAAAAAAARAAoAAAAEAAAAAAASAAoAAAAEAAAAAAATAAoAAAAEAAAAAAAUAAoAAAAEAAAAAAAVAAoAAAAEAAAAAAAWAAoAAAAEAAAAAAAXAAoAAAAEAAAAAAAYAAoAAAAEAAAAAAAZAAoAAAAEAAAAAAAaAAoAAAAEAAAAAAAbAAoAAAAEAAAAAAAcAAoAAAAEAAAAAAAdAAoAAAAEAAAAAAAeAAoAAAAEAAAAAAAfAAoAAAAEAAAAAAAAAAsAAAAEAAAAAAABAAsAAAAEAAAAAAACAAsAAAAEAAAAAAADAAsAAAAEAAAAAAAEAAsAAAAEAAAAAAAFAAsAAAAEAAAAAAAGAAsAAAAEAAAAAAAHAAsAAAAEAAAAAAAIAAsAAAAEAAAAAAAJAAsAAAAEAAAAAAAKAAsAAAAEAAAAAAALAAsAAAAEAAAAAAAMAAsAAAAEAAAAAAANAAsAAAAEAAAAAAAOAAsAAAAEAAAAAAAPAAsAAAAEAAAAAAAQAAsAAAAEAAAAAAARAAsAAAAEAAAAAAASAAsAAAAEAAAAAAATAAsAAAAEAAAAAAAUAAsAAAAEAAAAAAAVAAsAAAAEAAAAAAAWAAsAAAAEAAAAAAAXAAsAAAAEAAAAAAAYAAsAAAAEAAAAAAAZAAsAAAAEAAAAAAAaAAsAAAAEAAAAAAAbAAsAAAAEAAAAAAAcAAsAAAAEAAAAAAAdAAsAAAAEAAAAAAAeAAsAAAAEAAAAAAAfAAsAAAAEAAAAAAAAAAwAAAAEAAAAAAABAAwAAAAEAAAAAAACAAwAAAAEAAAAAAADAAwAAAAEAAAAAAAEAAwAAAAEAAAAAAAFAAwAAAAEAAAAAAAGAAwAAAAEAAAAAAAHAAwAAAAEAAAAAAAIAAwAAAAEAAAAAAAJAAwAAAAEAAAAAAAKAAwAAAAEAAAAAAALAAwAAAAEAAAAAAAMAAwAAAAEAAAAAAANAAwAAAAEAAAAAAAOAAwAAAAEAAAAAAAPAAwAAAAEAAAAAAAQAAwAAAAEAAAAAAARAAwAAAAEAAAAAAASAAwAAAAEAAAAAAATAAwAAAAEAAAAAAAUAAwAAAAEAAAAAAAVAAwAAAAEAAAAAAAWAAwAAAAEAAAAAAAXAAwAAAAEAAAAAAAYAAwAAAAEAAAAAAAZAAwAAAAEAAAAAAAaAAwAAAAEAAAAAAAbAAwAAAAAAAAAAAAcAAwAAAAAAAAAAAAdAAwAAAAEAAAAAAAeAAwAAAAEAAAAAAAfAAwAAAAEAAAAAAAAAA0AAAAEAAAAAAABAA0AAAAEAAAAAAACAA0AAAAEAAAAAAADAA0AAAAEAAAAAAAEAA0AAAAEAAAAAAAFAA0AAAAEAAAAAAAGAA0AAAAEAAAAAAAHAA0AAAAEAAAAAAAIAA0AAAAEAAAAAAAJAA0AAAAEAAAAAAAKAA0AAAAEAAAAAAALAA0AAAAEAAAAAAAMAA0AAAAEAAAAAAANAA0AAAAEAAAAAAAOAA0AAAAEAAAAAAAPAA0AAAAEAAAAAAAQAA0AAAAEAAAAAAARAA0AAAAEAAAAAAASAA0AAAAEAAAAAAATAA0AAAAEAAAAAAAUAA0AAAAEAAAAAAAVAA0AAAAEAAAAAAAWAA0AAAAEAAAAAAAXAA0AAAAEAAAAAAAYAA0AAAAEAAAAAAAZAA0AAAAEAAAAAAAaAA0AAAAEAAAAAAAbAA0AAAAEAAAAAAAcAA0AAAAEAAAAAAAdAA0AAAAEAAAAAAAeAA0AAAAEAAAAAAAfAA0AAAAEAAAAAAAAAA4AAAAEAAAAAAABAA4AAAAEAAAAAAACAA4AAAAEAAAAAAADAA4AAAAEAAAAAAAEAA4AAAAEAAAAAAAFAA4AAAAEAAAAAAAGAA4AAAAEAAAAAAAHAA4AAAAEAAAAAAAIAA4AAAAEAAAAAAAJAA4AAAAEAAAAAAAKAA4AAAAEAAAAAAALAA4AAAAEAAAAAAAMAA4AAAAEAAAAAAANAA4AAAAEAAAAAAAOAA4AAAAEAAAAAAAPAA4AAAAEAAAAAAAQAA4AAAAEAAAAAAARAA4AAAAEAAAAAAASAA4AAAAEAAAAAAATAA4AAAAEAAAAAAAUAA4AAAAEAAAAAAAVAA4AAAAEAAAAAAAWAA4AAAAEAAAAAAAXAA4AAAAEAAAAAAAYAA4AAAAEAAAAAAAZAA4AAAAEAAAAAAAaAA4AAAAEAAAAAAAbAA4AAAAEAAAAAAAcAA4AAAAEAAAAAAAdAA4AAAAEAAAAAAAeAA4AAAAEAAAAAAAfAA4AAAAEAAAAAAAAAA8AAAAEAAAAAAABAA8AAAAEAAAAAAACAA8AAAAEAAAAAAADAA8AAAAEAAAAAAAEAA8AAAAEAAAAAAAFAA8AAAAEAAAAAAAGAA8AAAAEAAAAAAAHAA8AAAAEAAAAAAAIAA8AAAAEAAAAAAAJAA8AAAAEAAAAAAAKAA8AAAAEAAAAAAALAA8AAAAEAAAAAAAMAA8AAAAEAAAAAAANAA8AAAAEAAAAAAAOAA8AAAAEAAAAAAAPAA8AAAAEAAAAAAAQAA8AAAAEAAAAAAARAA8AAAAEAAAAAAASAA8AAAAEAAAAAAATAA8AAAAEAAAAAAAUAA8AAAAEAAAAAAAVAA8AAAAEAAAAAAAWAA8AAAAEAAAAAAAXAA8AAAAEAAAAAAAYAA8AAAAEAAAAAAAZAA8AAAAEAAAAAAAaAA8AAAAEAAAAAAAbAA8AAAAEAAAAAAAcAA8AAAAEAAAAAAAdAA8AAAAEAAAAAAAeAA8AAAAEAAAAAAAfAA8AAAAEAAAAAAAAABAAAAAEAAAAAAABABAAAAAEAAAAAAACABAAAAAEAAAAAAADABAAAAAEAAAAAAAEABAAAAAEAAAAAAAFABAAAAAEAAAAAAAGABAAAAAEAAAAAAAHABAAAAAEAAAAAAAIABAAAAAEAAAAAAAJABAAAAAEAAAAAAAKABAAAAAEAAAAAAALABAAAAAEAAAAAAAMABAAAAAEAAAAAAANABAAAAAEAAAAAAAOABAAAAAEAAAAAAAPABAAAAAEAAAAAAAQABAAAAAEAAAAAAARABAAAAAEAAAAAAASABAAAAAEAAAAAAATABAAAAAEAAAAAAAUABAAAAAEAAAAAAAVABAAAAAEAAAAAAAWABAAAAAEAAAAAAAXABAAAAAEAAAAAAAYABAAAAAEAAAAAAAZABAAAAAEAAAAAAAaABAAAAAEAAAAAAAbABAAAAAEAAAAAAAcABAAAAAEAAAAAAAdABAAAAAEAAAAAAAeABAAAAAEAAAAAAAfABAAAAAEAAAAAAAAABEAAAAEAAAAAAABABEAAAAEAAAAAAACABEAAAAEAAAAAAADABEAAAAEAAAAAAAEABEAAAAEAAAAAAAFABEAAAAEAAAAAAAGABEAAAAEAAAAAAAHABEAAAAEAAAAAAAIABEAAAAEAAAAAAAJABEAAAAEAAAAAAAKABEAAAAEAAAAAAALABEAAAAEAAAAAAAMABEAAAAEAAAAAAANABEAAAAEAAAAAAAOABEAAAAEAAAAAAAPABEAAAAEAAAAAAAQABEAAAAEAAAAAAARABEAAAAEAAAAAAASABEAAAAEAAAAAAATABEAAAAEAAAAAAAUABEAAAAEAAAAAAAVABEAAAAEAAAAAAAWABEAAAAEAAAAAAAXABEAAAAEAAAAAAAYABEAAAAEAAAAAAAZABEAAAAEAAAAAAAaABEAAAAEAAAAAAAbABEAAAAEAAAAAAAcABEAAAAEAAAAAAAdABEAAAAEAAAAAAAeABEAAAAEAAAAAAAfABEAAAAEAAAAAAAAABIAAAAEAAAAAAABABIAAAAEAAAAAAACABIAAAAEAAAAAAADABIAAAAEAAAAAAAEABIAAAAEAAAAAAAFABIAAAAEAAAAAAAGABIAAAAEAAAAAAAHABIAAAAEAAAAAAAIABIAAAAEAAAAAAAJABIAAAAEAAAAAAAKABIAAAAEAAAAAAALABIAAAAEAAAAAAAMABIAAAAEAAAAAAANABIAAAAEAAAAAAAOABIAAAAEAAAAAAAPABIAAAAEAAAAAAAQABIAAAAEAAAAAAARABIAAAAEAAAAAAASABIAAAAEAAAAAAATABIAAAAEAAAAAAAUABIAAAAEAAAAAAAVABIAAAAEAAAAAAAWABIAAAAEAAAAAAAXABIAAAAEAAAAAAAYABIAAAAEAAAAAAAZABIAAAAEAAAAAAAaABIAAAAEAAAAAAAbABIAAAAEAAAAAAAcABIAAAAEAAAAAAAdABIAAAAEAAAAAAAeABIAAAAEAAAAAAAfABIAAAAEAAAAAAAAABMAAAAEAAAAAAABABMAAAAEAAAAAAACABMAAAAEAAAAAAADABMAAAAEAAAAAAAEABMAAAAEAAAAAAAFABMAAAAEAAAAAAAGABMAAAAEAAAAAAAHABMAAAAEAAAAAAAIABMAAAAEAAAAAAAJABMAAAAEAAAAAAAKABMAAAAEAAAAAAALABMAAAAEAAAAAAAMABMAAAAEAAAAAAANABMAAAAEAAAAAAAOABMAAAAEAAAAAAAPABMAAAAEAAAAAAAQABMAAAAEAAAAAAARABMAAAAEAAAAAAASABMAAAAEAAAAAAATABMAAAAEAAAAAAAUABMAAAAEAAAAAAAVABMAAAAEAAAAAAAWABMAAAAEAAAAAAAXABMAAAAEAAAAAAAYABMAAAAEAAAAAAAZABMAAAAEAAAAAAAaABMAAAAEAAAAAAAbABMAAAAEAAAAAAAcABMAAAAEAAAAAAAdABMAAAAEAAAAAAAeABMAAAAEAAAAAAAfABMAAAAEAAAAAAAAABQAAAAEAAAAAAABABQAAAAEAAAAAAACABQAAAAEAAAAAAADABQAAAAEAAAAAAAEABQAAAAEAAAAAAAFABQAAAAEAAAAAAAGABQAAAAEAAAAAAAHABQAAAAEAAAAAAAIABQAAAAEAAAAAAAJABQAAAAEAAAAAAAKABQAAAAEAAAAAAALABQAAAAAAAAAAAAMABQAAAAEAAAAAAANABQAAAAEAAAAAAAOABQAAAAEAAAAAAAPABQAAAAEAAAAAAAQABQAAAAEAAAAAAARABQAAAAEAAAAAAASABQAAAAEAAAAAAATABQAAAAEAAAAAAAUABQAAAAEAAAAAAAVABQAAAAEAAAAAAAWABQAAAAEAAAAAAAXABQAAAAEAAAAAAAYABQAAAAEAAAAAAAZABQAAAAEAAAAAAAaABQAAAAEAAAAAAAbABQAAAAEAAAAAAAcABQAAAAEAAAAAAAdABQAAAAEAAAAAAAeABQAAAAEAAAAAAAfABQAAAAEAAAAAAA=")
+tile_set = ExtResource("4_l8qi5")
+
+[node name="室内" type="Node2D" parent="." unique_id=1766395798]
+script = ExtResource("5_osrr1")
+
+[node name="美术_暗边" type="Node2D" parent="." unique_id=481271391]
+script = ExtResource("6_sm7k3")
+size = Vector2i(32, 21)
+door = Vector2i(11, 20)
+shade_rows = PackedInt32Array()
+partition_gaps = PackedInt32Array()
+trim = ExtResource("7_h8dda")
+open = Array[Rect2i]([Rect2i(2, -1, 6, 3), Rect2i(2, 2, 6, 1), Rect2i(1, 0, 1, 3), Rect2i(1, 3, 1, 5), Rect2i(2, 3, 6, 0), Rect2i(2, 3, 6, 5), Rect2i(9, -1, 6, 3), Rect2i(9, 2, 6, 6), Rect2i(16, -1, 8, 3), Rect2i(16, 2, 8, 6), Rect2i(25, -1, 5, 3), Rect2i(25, 2, 5, 1), Rect2i(25, 3, 5, 0), Rect2i(25, 3, 5, 5), Rect2i(30, 0, 1, 3), Rect2i(30, 3, 1, 5), Rect2i(1, 8, 23, 3), Rect2i(1, 11, 23, 6), Rect2i(3, 17, 21, 0), Rect2i(3, 17, 21, 1), Rect2i(5, 18, 16, 0), Rect2i(5, 18, 16, 2), Rect2i(25, 8, 6, 3), Rect2i(25, 11, 6, 6), Rect2i(25, 17, 4, 0), Rect2i(25, 17, 4, 1), Rect2i(5, 8, 1, 1), Rect2i(5, 9, 1, 1), Rect2i(5, 10, 1, 1), Rect2i(13, 8, 1, 1), Rect2i(13, 9, 1, 1), Rect2i(13, 10, 1, 1), Rect2i(20, 8, 1, 1), Rect2i(20, 9, 1, 1), Rect2i(20, 10, 1, 1), Rect2i(28, 8, 1, 1), Rect2i(28, 9, 1, 1), Rect2i(28, 10, 1, 1), Rect2i(24, 16, 1, 1), Rect2i(11, 20, 1, 1)])
+rooms = Array[Rect2i]([Rect2i(2, 2, 6, 1), Rect2i(1, 3, 1, 5), Rect2i(2, 3, 6, 5), Rect2i(9, 2, 6, 6), Rect2i(16, 2, 8, 6), Rect2i(25, 2, 5, 1), Rect2i(25, 3, 5, 5), Rect2i(30, 3, 1, 5), Rect2i(1, 11, 23, 6), Rect2i(3, 17, 21, 1), Rect2i(5, 18, 16, 2), Rect2i(25, 11, 6, 6), Rect2i(25, 17, 4, 1)])
+trim_width = 7.5
+trim_kit = "res://assets/map_interior/extra/trim/"
+baked = PackedFloat32Array(0, -4000, -4000, 8512, 3984, 0, -4000, -16, 4000, 8000, 0, 512, -16, 4000, 8000, 0, 0, 336, 512, 4000, 0, 0, -16, 32, 16, 0, 128, -16, 16, 16, 0, 240, -16, 16, 16, 0, 384, -16, 16, 16, 0, 480, -16, 32, 16, 0, 0, 0, 16, 16, 0, 128, 0, 16, 16, 0, 240, 0, 16, 16, 0, 384, 0, 16, 16, 0, 496, 0, 16, 16, 0, 0, 16, 16, 16, 0, 128, 16, 16, 16, 0, 240, 16, 16, 16, 0, 384, 16, 16, 16, 0, 496, 16, 16, 16, 0, 0, 32, 16, 16, 0, 128, 32, 16, 16, 0, 240, 32, 16, 16, 0, 384, 32, 16, 16, 0, 496, 32, 16, 16, 0, 0, 48, 16, 16, 0, 128, 48, 16, 16, 0, 240, 48, 16, 16, 0, 384, 48, 16, 16, 0, 496, 48, 16, 16, 0, 0, 64, 16, 16, 0, 128, 64, 16, 16, 0, 240, 64, 16, 16, 0, 384, 64, 16, 16, 0, 496, 64, 16, 16, 0, 0, 80, 16, 16, 0, 128, 80, 16, 16, 0, 240, 80, 16, 16, 0, 384, 80, 16, 16, 0, 496, 80, 16, 16, 0, 0, 96, 16, 16, 0, 128, 96, 16, 16, 0, 240, 96, 16, 16, 0, 384, 96, 16, 16, 0, 496, 96, 16, 16, 0, 0, 112, 16, 16, 0, 128, 112, 16, 16, 0, 240, 112, 16, 16, 0, 384, 112, 16, 16, 0, 496, 112, 16, 16, 0, 0, 128, 16, 16, 0, 384, 128, 16, 16, 0, 496, 128, 16, 16, 0, 0, 144, 16, 16, 0, 384, 144, 16, 16, 0, 496, 144, 16, 16, 0, 0, 160, 16, 16, 0, 384, 160, 16, 16, 0, 496, 160, 16, 16, 0, 0, 176, 16, 16, 0, 384, 176, 16, 16, 0, 496, 176, 16, 16, 0, 0, 192, 16, 16, 0, 384, 192, 16, 16, 0, 496, 192, 16, 16, 0, 0, 208, 16, 16, 0, 384, 208, 16, 16, 0, 496, 208, 16, 16, 0, 0, 224, 16, 16, 0, 384, 224, 16, 16, 0, 496, 224, 16, 16, 0, 0, 240, 16, 16, 0, 384, 240, 16, 16, 0, 496, 240, 16, 16, 0, 0, 256, 16, 16, 0, 496, 256, 16, 16, 0, 0, 272, 48, 16, 0, 384, 272, 16, 16, 0, 464, 272, 48, 16, 0, 0, 288, 80, 16, 0, 336, 288, 176, 16, 0, 0, 304, 80, 16, 0, 336, 304, 176, 16, 0, 0, 320, 176, 16, 0, 192, 320, 320, 16, 1, 32, 32, 16, 4, 0, 1, 0.22, 1, 48, 32, 16, 4, 0, 1, 0.22, 1, 64, 32, 16, 4, 0, 1, 0.22, 1, 80, 32, 16, 4, 0, 1, 0.22, 1, 96, 32, 16, 4, 0, 1, 0.22, 1, 112, 32, 16, 4, 0, 1, 0.22, 1, 16, 48, 16, 4, 0, 1, 0.22, 1, 144, 32, 16, 4, 0, 1, 0.22, 1, 160, 32, 16, 4, 0, 1, 0.22, 1, 176, 32, 16, 4, 0, 1, 0.22, 1, 192, 32, 16, 4, 0, 1, 0.22, 1, 208, 32, 16, 4, 0, 1, 0.22, 1, 224, 32, 16, 4, 0, 1, 0.22, 1, 256, 32, 16, 4, 0, 1, 0.22, 1, 272, 32, 16, 4, 0, 1, 0.22, 1, 288, 32, 16, 4, 0, 1, 0.22, 1, 304, 32, 16, 4, 0, 1, 0.22, 1, 320, 32, 16, 4, 0, 1, 0.22, 1, 336, 32, 16, 4, 0, 1, 0.22, 1, 352, 32, 16, 4, 0, 1, 0.22, 1, 368, 32, 16, 4, 0, 1, 0.22, 1, 400, 32, 16, 4, 0, 1, 0.22, 1, 416, 32, 16, 4, 0, 1, 0.22, 1, 432, 32, 16, 4, 0, 1, 0.22, 1, 448, 32, 16, 4, 0, 1, 0.22, 1, 464, 32, 16, 4, 0, 1, 0.22, 1, 480, 48, 16, 4, 0, 1, 0.22, 1, 16, 176, 16, 4, 0, 1, 0.22, 1, 32, 176, 16, 4, 0, 1, 0.22, 1, 48, 176, 16, 4, 0, 1, 0.22, 1, 64, 176, 16, 4, 0, 1, 0.22, 1, 80, 176, 16, 4, 0, 1, 0.22, 1, 96, 176, 16, 4, 0, 1, 0.22, 1, 112, 176, 16, 4, 0, 1, 0.22, 1, 128, 176, 16, 4, 0, 1, 0.22, 1, 144, 176, 16, 4, 0, 1, 0.22, 1, 160, 176, 16, 4, 0, 1, 0.22, 1, 176, 176, 16, 4, 0, 1, 0.22, 1, 192, 176, 16, 4, 0, 1, 0.22, 1, 208, 176, 16, 4, 0, 1, 0.22, 1, 224, 176, 16, 4, 0, 1, 0.22, 1, 240, 176, 16, 4, 0, 1, 0.22, 1, 256, 176, 16, 4, 0, 1, 0.22, 1, 272, 176, 16, 4, 0, 1, 0.22, 1, 288, 176, 16, 4, 0, 1, 0.22, 1, 304, 176, 16, 4, 0, 1, 0.22, 1, 320, 176, 16, 4, 0, 1, 0.22, 1, 336, 176, 16, 4, 0, 1, 0.22, 1, 352, 176, 16, 4, 0, 1, 0.22, 1, 368, 176, 16, 4, 0, 1, 0.22, 1, 400, 176, 16, 4, 0, 1, 0.22, 1, 416, 176, 16, 4, 0, 1, 0.22, 1, 432, 176, 16, 4, 0, 1, 0.22, 1, 448, 176, 16, 4, 0, 1, 0.22, 1, 464, 176, 16, 4, 0, 1, 0.22, 1, 480, 176, 16, 4, 0, 1, 0.22, 2, 0, 32, -24, 16, 8, 0, 0, 32, 16, 2, 1, 24, -16, 8, 16, 0, 32, 16, 32, 2, 0, 48, -24, 16, 8, 32, 0, 32, 16, 2, 0, 64, -24, 16, 8, 0, 0, 32, 16, 2, 0, 80, -24, 16, 8, 32, 0, 32, 16, 2, 0, 96, -24, 16, 8, 0, 0, 32, 16, 2, 0, 112, -24, 16, 8, 32, 0, 32, 16, 2, 1, 128, -16, 8, 16, 0, 32, 16, 32, 2, 1, 128, 0, 8, 16, 0, 0, 16, 32, 2, 1, 128, 16, 8, 16, 0, 32, 16, 32, 2, 1, 128, 32, 8, 16, 0, 0, 16, 32, 2, 0, 16, -8, 16, 8, 32, 0, 32, 16, 2, 1, 8, 0, 8, 16, 0, 0, 16, 32, 2, 1, 8, 16, 8, 16, 0, 32, 16, 32, 2, 1, 8, 32, 8, 16, 0, 0, 16, 32, 2, 1, 8, 48, 8, 16, 0, 32, 16, 32, 2, 1, 8, 64, 8, 16, 0, 0, 16, 32, 2, 1, 8, 80, 8, 16, 0, 32, 16, 32, 2, 1, 8, 96, 8, 16, 0, 0, 16, 32, 2, 1, 8, 112, 8, 16, 0, 32, 16, 32, 2, 1, 128, 48, 8, 16, 0, 32, 16, 32, 2, 1, 128, 64, 8, 16, 0, 0, 16, 32, 2, 1, 128, 80, 8, 16, 0, 32, 16, 32, 2, 1, 128, 96, 8, 16, 0, 0, 16, 32, 2, 1, 128, 112, 8, 16, 0, 32, 16, 32, 2, 0, 144, -24, 16, 8, 32, 0, 32, 16, 2, 1, 136, -16, 8, 16, 0, 32, 16, 32, 2, 0, 160, -24, 16, 8, 0, 0, 32, 16, 2, 0, 176, -24, 16, 8, 32, 0, 32, 16, 2, 0, 192, -24, 16, 8, 0, 0, 32, 16, 2, 0, 208, -24, 16, 8, 32, 0, 32, 16, 2, 0, 224, -24, 16, 8, 0, 0, 32, 16, 2, 1, 240, -16, 8, 16, 0, 32, 16, 32, 2, 1, 136, 0, 8, 16, 0, 0, 16, 32, 2, 1, 240, 0, 8, 16, 0, 0, 16, 32, 2, 1, 136, 16, 8, 16, 0, 32, 16, 32, 2, 1, 240, 16, 8, 16, 0, 32, 16, 32, 2, 1, 136, 32, 8, 16, 0, 0, 16, 32, 2, 1, 240, 32, 8, 16, 0, 0, 16, 32, 2, 1, 136, 48, 8, 16, 0, 32, 16, 32, 2, 1, 240, 48, 8, 16, 0, 32, 16, 32, 2, 1, 136, 64, 8, 16, 0, 0, 16, 32, 2, 1, 240, 64, 8, 16, 0, 0, 16, 32, 2, 1, 136, 80, 8, 16, 0, 32, 16, 32, 2, 1, 240, 80, 8, 16, 0, 32, 16, 32, 2, 1, 136, 96, 8, 16, 0, 0, 16, 32, 2, 1, 240, 96, 8, 16, 0, 0, 16, 32, 2, 1, 136, 112, 8, 16, 0, 32, 16, 32, 2, 1, 240, 112, 8, 16, 0, 32, 16, 32, 2, 0, 256, -24, 16, 8, 0, 0, 32, 16, 2, 1, 248, -16, 8, 16, 0, 32, 16, 32, 2, 0, 272, -24, 16, 8, 32, 0, 32, 16, 2, 0, 288, -24, 16, 8, 0, 0, 32, 16, 2, 0, 304, -24, 16, 8, 32, 0, 32, 16, 2, 0, 320, -24, 16, 8, 0, 0, 32, 16, 2, 0, 336, -24, 16, 8, 32, 0, 32, 16, 2, 0, 352, -24, 16, 8, 0, 0, 32, 16, 2, 0, 368, -24, 16, 8, 32, 0, 32, 16, 2, 1, 384, -16, 8, 16, 0, 32, 16, 32, 2, 1, 248, 0, 8, 16, 0, 0, 16, 32, 2, 1, 384, 0, 8, 16, 0, 0, 16, 32, 2, 1, 248, 16, 8, 16, 0, 32, 16, 32, 2, 1, 384, 16, 8, 16, 0, 32, 16, 32, 2, 1, 248, 32, 8, 16, 0, 0, 16, 32, 2, 1, 384, 32, 8, 16, 0, 0, 16, 32, 2, 1, 248, 48, 8, 16, 0, 32, 16, 32, 2, 1, 384, 48, 8, 16, 0, 32, 16, 32, 2, 1, 248, 64, 8, 16, 0, 0, 16, 32, 2, 1, 384, 64, 8, 16, 0, 0, 16, 32, 2, 1, 248, 80, 8, 16, 0, 32, 16, 32, 2, 1, 384, 80, 8, 16, 0, 32, 16, 32, 2, 1, 248, 96, 8, 16, 0, 0, 16, 32, 2, 1, 384, 96, 8, 16, 0, 0, 16, 32, 2, 1, 248, 112, 8, 16, 0, 32, 16, 32, 2, 1, 384, 112, 8, 16, 0, 32, 16, 32, 2, 0, 400, -24, 16, 8, 32, 0, 32, 16, 2, 1, 392, -16, 8, 16, 0, 32, 16, 32, 2, 0, 416, -24, 16, 8, 0, 0, 32, 16, 2, 0, 432, -24, 16, 8, 32, 0, 32, 16, 2, 0, 448, -24, 16, 8, 0, 0, 32, 16, 2, 0, 464, -24, 16, 8, 32, 0, 32, 16, 2, 1, 480, -16, 8, 16, 0, 32, 16, 32, 2, 1, 392, 0, 8, 16, 0, 0, 16, 32, 2, 1, 392, 16, 8, 16, 0, 32, 16, 32, 2, 1, 392, 32, 8, 16, 0, 0, 16, 32, 2, 1, 392, 48, 8, 16, 0, 32, 16, 32, 2, 1, 392, 64, 8, 16, 0, 0, 16, 32, 2, 1, 392, 80, 8, 16, 0, 32, 16, 32, 2, 1, 392, 96, 8, 16, 0, 0, 16, 32, 2, 1, 392, 112, 8, 16, 0, 32, 16, 32, 2, 0, 480, -8, 16, 8, 0, 0, 32, 16, 2, 1, 496, 0, 8, 16, 0, 0, 16, 32, 2, 1, 496, 16, 8, 16, 0, 32, 16, 32, 2, 1, 496, 32, 8, 16, 0, 0, 16, 32, 2, 1, 496, 48, 8, 16, 0, 32, 16, 32, 2, 1, 496, 64, 8, 16, 0, 0, 16, 32, 2, 1, 496, 80, 8, 16, 0, 32, 16, 32, 2, 1, 496, 96, 8, 16, 0, 0, 16, 32, 2, 1, 496, 112, 8, 16, 0, 32, 16, 32, 2, 1, 8, 128, 8, 16, 0, 0, 16, 32, 2, 0, 128, 120, 16, 8, 0, 0, 32, 16, 2, 0, 240, 120, 16, 8, 32, 0, 32, 16, 2, 1, 384, 128, 8, 16, 0, 0, 16, 32, 2, 1, 8, 144, 8, 16, 0, 32, 16, 32, 2, 1, 384, 144, 8, 16, 0, 32, 16, 32, 2, 1, 8, 160, 8, 16, 0, 0, 16, 32, 2, 1, 384, 160, 8, 16, 0, 0, 16, 32, 2, 1, 8, 176, 8, 16, 0, 32, 16, 32, 2, 1, 384, 176, 8, 16, 0, 32, 16, 32, 2, 1, 8, 192, 8, 16, 0, 0, 16, 32, 2, 1, 384, 192, 8, 16, 0, 0, 16, 32, 2, 1, 8, 208, 8, 16, 0, 32, 16, 32, 2, 1, 384, 208, 8, 16, 0, 32, 16, 32, 2, 1, 8, 224, 8, 16, 0, 0, 16, 32, 2, 1, 384, 224, 8, 16, 0, 0, 16, 32, 2, 1, 8, 240, 8, 16, 0, 32, 16, 32, 2, 1, 384, 240, 8, 16, 0, 32, 16, 32, 2, 0, 16, 272, 16, 8, 32, 0, 32, 16, 2, 1, 8, 256, 8, 16, 0, 0, 16, 32, 2, 0, 32, 272, 16, 8, 0, 0, 32, 16, 2, 0, 48, 288, 16, 8, 32, 0, 32, 16, 2, 1, 40, 272, 8, 16, 0, 32, 16, 32, 2, 0, 64, 288, 16, 8, 0, 0, 32, 16, 2, 0, 336, 288, 16, 8, 32, 0, 32, 16, 2, 0, 352, 288, 16, 8, 0, 0, 32, 16, 2, 0, 368, 288, 16, 8, 32, 0, 32, 16, 2, 1, 384, 272, 8, 16, 0, 32, 16, 32, 2, 1, 72, 288, 8, 16, 0, 0, 16, 32, 2, 1, 336, 288, 8, 16, 0, 0, 16, 32, 2, 0, 80, 320, 16, 8, 32, 0, 32, 16, 2, 1, 72, 304, 8, 16, 0, 32, 16, 32, 2, 0, 96, 320, 16, 8, 0, 0, 32, 16, 2, 0, 112, 320, 16, 8, 32, 0, 32, 16, 2, 0, 128, 320, 16, 8, 0, 0, 32, 16, 2, 0, 144, 320, 16, 8, 32, 0, 32, 16, 2, 0, 160, 320, 16, 8, 0, 0, 32, 16, 2, 0, 192, 320, 16, 8, 0, 0, 32, 16, 2, 0, 208, 320, 16, 8, 32, 0, 32, 16, 2, 0, 224, 320, 16, 8, 0, 0, 32, 16, 2, 0, 240, 320, 16, 8, 32, 0, 32, 16, 2, 0, 256, 320, 16, 8, 0, 0, 32, 16, 2, 0, 272, 320, 16, 8, 32, 0, 32, 16, 2, 0, 288, 320, 16, 8, 0, 0, 32, 16, 2, 0, 304, 320, 16, 8, 32, 0, 32, 16, 2, 0, 320, 320, 16, 8, 0, 0, 32, 16, 2, 1, 336, 304, 8, 16, 0, 32, 16, 32, 2, 1, 392, 128, 8, 16, 0, 0, 16, 32, 2, 1, 496, 128, 8, 16, 0, 0, 16, 32, 2, 1, 392, 144, 8, 16, 0, 32, 16, 32, 2, 1, 496, 144, 8, 16, 0, 32, 16, 32, 2, 1, 392, 160, 8, 16, 0, 0, 16, 32, 2, 1, 496, 160, 8, 16, 0, 0, 16, 32, 2, 1, 392, 176, 8, 16, 0, 32, 16, 32, 2, 1, 496, 176, 8, 16, 0, 32, 16, 32, 2, 1, 392, 192, 8, 16, 0, 0, 16, 32, 2, 1, 496, 192, 8, 16, 0, 0, 16, 32, 2, 1, 392, 208, 8, 16, 0, 32, 16, 32, 2, 1, 496, 208, 8, 16, 0, 32, 16, 32, 2, 1, 392, 224, 8, 16, 0, 0, 16, 32, 2, 1, 496, 224, 8, 16, 0, 0, 16, 32, 2, 1, 392, 240, 8, 16, 0, 32, 16, 32, 2, 1, 496, 240, 8, 16, 0, 32, 16, 32, 2, 0, 464, 272, 16, 8, 32, 0, 32, 16, 2, 0, 480, 272, 16, 8, 0, 0, 32, 16, 2, 1, 496, 256, 8, 16, 0, 0, 16, 32, 2, 0, 400, 288, 16, 8, 32, 0, 32, 16, 2, 1, 392, 272, 8, 16, 0, 32, 16, 32, 2, 0, 416, 288, 16, 8, 0, 0, 32, 16, 2, 0, 432, 288, 16, 8, 32, 0, 32, 16, 2, 0, 448, 288, 16, 8, 0, 0, 32, 16, 2, 1, 464, 272, 8, 16, 0, 32, 16, 32, 2, 0, 16, 128, 16, 8, 32, 0, 32, 16, 2, 0, 32, 128, 16, 8, 0, 0, 32, 16, 2, 0, 48, 128, 16, 8, 32, 0, 32, 16, 2, 0, 64, 128, 16, 8, 0, 0, 32, 16, 2, 0, 80, 128, 16, 8, 32, 0, 32, 16, 2, 0, 96, 128, 16, 8, 0, 0, 32, 16, 2, 0, 112, 128, 16, 8, 32, 0, 32, 16, 2, 0, 144, 128, 16, 8, 32, 0, 32, 16, 2, 0, 160, 128, 16, 8, 0, 0, 32, 16, 2, 0, 176, 128, 16, 8, 32, 0, 32, 16, 2, 0, 192, 128, 16, 8, 0, 0, 32, 16, 2, 0, 208, 128, 16, 8, 32, 0, 32, 16, 2, 0, 224, 128, 16, 8, 0, 0, 32, 16, 2, 0, 256, 128, 16, 8, 0, 0, 32, 16, 2, 0, 272, 128, 16, 8, 32, 0, 32, 16, 2, 0, 288, 128, 16, 8, 0, 0, 32, 16, 2, 0, 304, 128, 16, 8, 32, 0, 32, 16, 2, 0, 320, 128, 16, 8, 0, 0, 32, 16, 2, 0, 336, 128, 16, 8, 32, 0, 32, 16, 2, 0, 352, 128, 16, 8, 0, 0, 32, 16, 2, 0, 368, 128, 16, 8, 32, 0, 32, 16, 2, 0, 400, 128, 16, 8, 32, 0, 32, 16, 2, 0, 416, 128, 16, 8, 0, 0, 32, 16, 2, 0, 432, 128, 16, 8, 32, 0, 32, 16, 2, 0, 448, 128, 16, 8, 0, 0, 32, 16, 2, 0, 464, 128, 16, 8, 32, 0, 32, 16, 2, 0, 480, 128, 16, 8, 0, 0, 32, 16, 2, 2, 24, -24, 8, 8, 0, 0, 16, 16, 2, 6, 24, -8, 8, 8, 0, 0, 16, 16, 2, 3, 128, -24, 8, 8, 0, 0, 16, 16, 2, 2, 8, -8, 8, 8, 0, 0, 16, 16, 2, 7, 128, 120, 8, 8, 0, 0, 16, 16, 2, 2, 136, -24, 8, 8, 0, 0, 16, 16, 2, 3, 240, -24, 8, 8, 0, 0, 16, 16, 2, 6, 136, 120, 8, 8, 0, 0, 16, 16, 2, 7, 240, 120, 8, 8, 0, 0, 16, 16, 2, 2, 248, -24, 8, 8, 0, 0, 16, 16, 2, 3, 384, -24, 8, 8, 0, 0, 16, 16, 2, 6, 248, 120, 8, 8, 0, 0, 16, 16, 2, 2, 392, -24, 8, 8, 0, 0, 16, 16, 2, 3, 480, -24, 8, 8, 0, 0, 16, 16, 2, 7, 480, -8, 8, 8, 0, 0, 16, 16, 2, 3, 496, -8, 8, 8, 0, 0, 16, 16, 2, 4, 8, 272, 8, 8, 0, 0, 16, 16, 2, 8, 40, 272, 8, 8, 0, 0, 16, 16, 2, 4, 40, 288, 8, 8, 0, 0, 16, 16, 2, 8, 72, 288, 8, 8, 0, 0, 16, 16, 2, 9, 336, 288, 8, 8, 0, 0, 16, 16, 2, 5, 384, 288, 8, 8, 0, 0, 16, 16, 2, 4, 72, 320, 8, 8, 0, 0, 16, 16, 2, 5, 336, 320, 8, 8, 0, 0, 16, 16, 2, 9, 464, 272, 8, 8, 0, 0, 16, 16, 2, 5, 496, 272, 8, 8, 0, 0, 16, 16, 2, 4, 392, 288, 8, 8, 0, 0, 16, 16, 2, 5, 464, 288, 8, 8, 0, 0, 16, 16)
+
+[node name="灰盒" type="Node2D" parent="." unique_id=1994135559]
+script = ExtResource("5_6uvld")
+cols = 32
+cells = PackedByteArray("IyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjTExfX0xMI0xMX19MTCNMX0xMX19MTCNfX19fTCMjI0xfTExfX18jX19fX19fI19fX19fX19fI0xfX0xfXyMjX19fX0xfXyNfX0xMTEwjX19fX19fX18jX19fX19MIyNfX19fX19MI0xfTExMXyNMTExMTF9fXyNfX19fTF8jI0xMX19fX18jX19fX19fI19fX19fX19fI19fX19fXyMjX19fX19fXyNMTExMX18jTF9fTF9fX0wjX19fX19fIyMjIyMjXyMjIyMjIyNfIyMjIyMjXyMjIyMjIyNfIyMjIyMjIyNfIyMjIyMjI18jIyMjIyNfIyMjIyMjI18jIyMjIyMjI18jIyMjIyMjXyMjIyMjI18jIyMjIyMjXyMjIyNMX19fX19MTF9fTExfX19fTExfX0xMTCNMTF9fX18jI19MTExMX19fX0xfX19MX19fX19fX19fI19fb29fXyMjX19fX19fX19fTF9fX0xfX19fX19fX18jTF9fX19fIyNfX19fX19fX19fX19fX19fX19fX19fXyNfX19fX0wjI19fX19fX19fX19fX19fX19MTF9fTF9fI19fX19fTCMjX19fX19fX19MTF9MX19fX19fX19fX19fX19fX19fIyMjI19fX0xMX19fX19fX19fX19fX19fXyNMX19MIyMjIyMjIyNfX19fX19fX19fX19fX19fIyMjIyMjIyMjIyMjIyMjI19fX19fX19fX19fX19fX18jIyMjIyMjIyMjIyMjIyMjIyMjIyMjbyMjIyMjIyMjIyMjIyMjIyMjIyMj")
+palette = {
+35: Color(0, 0, 0, 0),
+76: Color(0, 0, 0, 0),
+95: Color(0, 0, 0, 0),
+111: Color(0, 0, 0, 0)
+}
+grid = false
+
+[node name="玩家地砖" type="Node2D" parent="." unique_id=414034170]
+script = ExtResource("2_v5je5")
+size = Vector2i(32, 21)
+table = "floor"
+sea_rocks = PackedVector4Array()
+grass_tex = ExtResource("3_7vxux")
+
+[node name="地砖数据" type="TileMapLayer" parent="玩家地砖" unique_id=1957407014]
+scale = Vector2(0.25, 0.25)
+tile_set = ExtResource("6_x1i5y")
+
+[node name="耕地" type="Node2D" parent="." unique_id=1343731540]
+script = ExtResource("2_v5je5")
+size = Vector2i(32, 21)
+table = "tilled"
+sea_rocks = PackedVector4Array()
+grass_tex = ExtResource("3_7vxux")
+
+[node name="耕地数据" type="TileMapLayer" parent="耕地" unique_id=1190004130]
+scale = Vector2(0.25, 0.25)
+tile_set = ExtResource("7_gqx8r")
+
+[node name="高台" type="Node2D" parent="." unique_id=422600114]
+script = ExtResource("8_55m8f")
+
+[node name="高台数据" type="TileMapLayer" parent="高台" unique_id=942702852]
+scale = Vector2(0.25, 0.25)
+tile_set = ExtResource("9_fgdx2")
+
+[node name="桥码头" type="Node2D" parent="." unique_id=731469419]
+
+[node name="阴影" type="Node2D" parent="." unique_id=1064889714]
+
+[node name="贴地" type="Node2D" parent="." unique_id=291286882]
+
+[node name="美术_upgrade_home_stairs_up_0" type="Sprite2D" parent="贴地" unique_id=1685720416]
+position = Vector2(448, 208)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("13_y4wkb")
+centered = false
+offset = Vector2(-60, -123)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_eye_chart_1" type="Sprite2D" parent="贴地" unique_id=1849671416]
+position = Vector2(51, 20)
+scale = Vector2(0.33333334, 0.1632653)
+texture = ExtResource("15_i326c")
+centered = false
+offset = Vector2(-24, -98)
+
+[node name="美术_window_tall_2" type="Sprite2D" parent="贴地" unique_id=929747457]
+position = Vector2(82, 20)
+scale = Vector2(0.25, 0.2504348)
+texture = ExtResource("16_axg6x")
+centered = false
+offset = Vector2(-32, -115)
+
+[node name="美术_iv_anatomy_chart_3" type="Sprite2D" parent="贴地" unique_id=1713760918]
+position = Vector2(104, 16)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("17_jd2ma")
+centered = false
+offset = Vector2(-32, -102)
+
+[node name="美术_extra_wall_deco_wall_shelf_jars_4" type="Sprite2D" parent="贴地" unique_id=1693825861]
+position = Vector2(168, 20)
+scale = Vector2(0.2601626, 0.2509804)
+texture = ExtResource("18_tjlhs")
+centered = false
+offset = Vector2(-64, -102)
+
+[node name="美术_window_narrow_5" type="Sprite2D" parent="贴地" unique_id=1943383407]
+position = Vector2(198, 20)
+scale = Vector2(0.25, 0.24888888)
+texture = ExtResource("19_yr7vb")
+centered = false
+offset = Vector2(-32, -90)
+
+[node name="美术_extra_wall_deco_calendar_grid_6" type="Sprite2D" parent="贴地" unique_id=2043677277]
+position = Vector2(227, 20)
+scale = Vector2(0.35555556, 0.25)
+texture = ExtResource("20_yfw4b")
+centered = false
+offset = Vector2(-32, -64)
+
+[node name="美术_extra_wall_deco_wall_shelf_jars_7" type="Sprite2D" parent="贴地" unique_id=1139729665]
+position = Vector2(270, 20)
+scale = Vector2(0.2601626, 0.2509804)
+texture = ExtResource("18_tjlhs")
+centered = false
+offset = Vector2(-64, -102)
+
+[node name="美术_extra_wall_deco_scroll_flower_8" type="Sprite2D" parent="贴地" unique_id=1558747031]
+position = Vector2(304, 18)
+scale = Vector2(0.27118644, 0.25)
+texture = ExtResource("21_78yc4")
+centered = false
+offset = Vector2(-32, -128)
+
+[node name="美术_window_glass_9" type="Sprite2D" parent="贴地" unique_id=105008099]
+position = Vector2(328, 20)
+scale = Vector2(0.25, 0.28108108)
+texture = ExtResource("22_qodsi")
+centered = false
+offset = Vector2(-48, -74)
+
+[node name="美术_iv_kitchen_wallcab_bamboo_10" type="Sprite2D" parent="贴地" unique_id=112319430]
+position = Vector2(360, 13)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("23_bvopt")
+centered = false
+offset = Vector2(-64, -77)
+
+[node name="美术_extra_wall_deco_wall_shelf_small_11" type="Sprite2D" parent="贴地" unique_id=1866083257]
+position = Vector2(424, 20)
+scale = Vector2(0.25, 0.26229507)
+texture = ExtResource("24_cnfin")
+centered = false
+offset = Vector2(-32, -64)
+
+[node name="美术_window_narrow_12" type="Sprite2D" parent="贴地" unique_id=2104820857]
+position = Vector2(450, 20)
+scale = Vector2(0.25, 0.24888888)
+texture = ExtResource("19_yr7vb")
+centered = false
+offset = Vector2(-32, -90)
+
+[node name="美术_extra_wall_deco_coat_hooks_13" type="Sprite2D" parent="贴地" unique_id=1673700848]
+position = Vector2(470, 20)
+scale = Vector2(0.125, 0.15686275)
+texture = ExtResource("25_54fct")
+centered = false
+offset = Vector2(-64, -102)
+
+[node name="美术_extra_wall_deco_clock_round_14" type="Sprite2D" parent="贴地" unique_id=230372099]
+position = Vector2(58, 164)
+scale = Vector2(0.3018868, 0.25)
+texture = ExtResource("26_7nxdi")
+centered = false
+offset = Vector2(-32, -64)
+
+[node name="美术_eye_chart_15" type="Sprite2D" parent="贴地" unique_id=632435970]
+position = Vector2(123, 164)
+scale = Vector2(0.33333334, 0.1632653)
+texture = ExtResource("15_i326c")
+centered = false
+offset = Vector2(-24, -98)
+
+[node name="美术_window_big_16" type="Sprite2D" parent="贴地" unique_id=36400365]
+position = Vector2(216, 164)
+scale = Vector2(0.25, 0.2496454)
+texture = ExtResource("27_xxytx")
+centered = false
+offset = Vector2(-96, -141)
+
+[node name="美术_iv_lamp_pendant_milkglass_17" type="Sprite2D" parent="贴地" unique_id=546896353]
+position = Vector2(248, 150)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("28_xxhap")
+centered = false
+offset = Vector2(-25, -77)
+
+[node name="美术_extra_wall_deco_poster_18" type="Sprite2D" parent="贴地" unique_id=657329486]
+position = Vector2(333, 164)
+scale = Vector2(0.25, 0.16666667)
+texture = ExtResource("29_d4sgk")
+centered = false
+offset = Vector2(-32, -128)
+
+[node name="美术_extra_wall_deco_coat_hooks_19" type="Sprite2D" parent="贴地" unique_id=1377755325]
+position = Vector2(413, 164)
+scale = Vector2(0.125, 0.15686275)
+texture = ExtResource("25_54fct")
+centered = false
+offset = Vector2(-64, -102)
+
+[node name="美术_window_tall_20" type="Sprite2D" parent="贴地" unique_id=124031730]
+position = Vector2(454, 164)
+scale = Vector2(0.25, 0.2504348)
+texture = ExtResource("16_axg6x")
+centered = false
+offset = Vector2(-32, -115)
+
+[node name="美术_extra_wall_deco_calendar_scroll_21" type="Sprite2D" parent="贴地" unique_id=1472913174]
+position = Vector2(483, 164)
+scale = Vector2(0.26666668, 0.125)
+texture = ExtResource("30_ipat3")
+centered = false
+offset = Vector2(-32, -128)
+
+[node name="美术_门口地垫_22" type="Sprite2D" parent="贴地" unique_id=477627788]
+position = Vector2(184, 328)
+scale = Vector2(0.325, 0.325)
+texture = ExtResource("31_v63a7")
+centered = false
+offset = Vector2(-28, -14)
+
+[node name="美术_光影" type="Node2D" parent="." unique_id=718827915]
+script = ExtResource("32_eqg18")
+rooms = Array[Rect2i]([Rect2i(2, 2, 6, 1), Rect2i(1, 3, 1, 5), Rect2i(2, 3, 6, 5), Rect2i(9, 2, 6, 6), Rect2i(16, 2, 8, 6), Rect2i(25, 2, 5, 1), Rect2i(25, 3, 5, 5), Rect2i(30, 3, 1, 5), Rect2i(1, 11, 23, 6), Rect2i(3, 17, 21, 1), Rect2i(5, 18, 16, 2), Rect2i(25, 11, 6, 6), Rect2i(25, 17, 4, 1)])
+feet = Array[Rect2i]([Rect2i(2, 2, 2, 1), Rect2i(6, 2, 2, 1), Rect2i(1, 3, 1, 1), Rect2i(3, 3, 2, 1), Rect2i(5, 4, 1, 1), Rect2i(7, 5, 1, 1), Rect2i(1, 6, 2, 1), Rect2i(9, 2, 2, 1), Rect2i(13, 2, 1, 1), Rect2i(14, 2, 1, 1), Rect2i(11, 4, 3, 2), Rect2i(14, 4, 1, 1), Rect2i(9, 5, 1, 1), Rect2i(9, 7, 1, 1), Rect2i(10, 7, 3, 1), Rect2i(16, 2, 1, 1), Rect2i(18, 2, 2, 1), Rect2i(22, 2, 2, 1), Rect2i(16, 5, 1, 1), Rect2i(17, 5, 1, 1), Rect2i(18, 5, 2, 1), Rect2i(20, 5, 1, 1), Rect2i(16, 7, 1, 1), Rect2i(19, 7, 1, 1), Rect2i(23, 7, 1, 1), Rect2i(29, 2, 1, 1), Rect2i(25, 3, 1, 1), Rect2i(28, 3, 1, 1), Rect2i(30, 4, 1, 1), Rect2i(29, 5, 1, 1), Rect2i(1, 11, 1, 1), Rect2i(7, 11, 2, 1), Rect2i(11, 11, 2, 1), Rect2i(17, 11, 2, 1), Rect2i(21, 11, 3, 1), Rect2i(2, 12, 4, 1), Rect2i(10, 12, 1, 2), Rect2i(14, 12, 1, 2), Rect2i(17, 15, 2, 1), Rect2i(21, 15, 1, 1), Rect2i(9, 16, 2, 1), Rect2i(12, 16, 1, 1), Rect2i(6, 17, 2, 1), Rect2i(25, 11, 2, 1), Rect2i(25, 13, 1, 1), Rect2i(30, 14, 1, 1), Rect2i(30, 15, 1, 1), Rect2i(25, 17, 1, 1), Rect2i(28, 17, 1, 1)])
+windows = PackedVector3Array(81.6, 32, 14.4, 198.4, 32, 14.4, 328, 32, 21.6, 449.6, 32, 14.4, 216, 176, 43.2, 454.4, 176, 14.4)
+panes = Array[Rect2]([Rect2(74, -8.800001, 16, 28.800001), Rect2(190, -2.3999996, 16, 22.4), Rect2(316, -0.79999924, 24, 20.8), Rect2(442, -2.3999996, 16, 22.4), Rect2(192, 128.8, 48, 35.2), Rect2(446, 135.2, 16, 28.800001)])
+
+[node name="墙身" type="TileMapLayer" parent="." unique_id=732112592]
+scale = Vector2(0.25, 0.25)
+
+[node name="摆设" type="Node2D" parent="." unique_id=410623882]
+y_sort_enabled = true
+
+[node name="玩家放置" type="Node2D" parent="摆设" unique_id=143459963]
+y_sort_enabled = true
+
+[node name="美术_iv_medicine_cabinet_glass_1" type="Sprite2D" parent="摆设" unique_id=1180915083]
+position = Vector2(48, 47.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("33_svdor")
+centered = false
+offset = Vector2(-64, -192)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(2, 2, 2, 1)
+
+[node name="美术_extra_furniture_step_shelf_2" type="Sprite2D" parent="摆设" unique_id=742570354]
+position = Vector2(112, 47.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("34_gdu6y")
+centered = false
+offset = Vector2(-64, -128)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(6, 2, 2, 1)
+
+[node name="美术_iv_lamp_magnifier_3" type="Sprite2D" parent="摆设" unique_id=1677216906]
+position = Vector2(112, 47.75)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("35_k137j")
+centered = false
+offset = Vector2(-26, -187.36)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_f_rubberplant_4" type="Sprite2D" parent="摆设" unique_id=2045511645]
+position = Vector2(24, 63.5)
+scale = Vector2(0.30769232, 0.35555556)
+texture = ExtResource("36_8oplp")
+centered = false
+offset = Vector2(-26, -90)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(1, 3, 1, 1)
+
+[node name="美术_clinic_exam_5" type="Sprite2D" parent="摆设" unique_id=1257350354]
+position = Vector2(64, 63.5)
+scale = Vector2(0.16666667, 0.18343948)
+texture = ExtResource("37_6orfr")
+centered = false
+offset = Vector2(-96, -157)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(3, 3, 2, 1)
+
+[node name="美术_extra_desk_notebook_open_6" type="Sprite2D" parent="摆设" unique_id=1032892110]
+position = Vector2(58.672, 63.75)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("38_yn7n8")
+centered = false
+offset = Vector2(-26, -105.71428)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_extra_desk_pen_holder_7" type="Sprite2D" parent="摆设" unique_id=730554066]
+position = Vector2(69.328, 63.75)
+scale = Vector2(0.24842, 0.24842)
+texture = ExtResource("39_6nadf")
+centered = false
+offset = Vector2(-19, -141.85637)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_extra_furniture_chair_cushion_left_8" type="Sprite2D" parent="摆设" unique_id=1668502851]
+position = Vector2(88, 79.5)
+scale = Vector2(0.2857143, 0.2509804)
+texture = ExtResource("40_e2ocm")
+centered = false
+offset = Vector2(-32, -102)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(5, 4, 1, 1)
+
+[node name="美术_extra_furniture_narrow_lowcab_drawers_9" type="Sprite2D" parent="摆设" unique_id=105905804]
+position = Vector2(120, 95.5)
+scale = Vector2(0.24935065, 0.2504348)
+texture = ExtResource("41_gqufx")
+centered = false
+offset = Vector2(-39, -115)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(7, 5, 1, 1)
+
+[node name="美术_extra_desk_teapot_cups_green_10" type="Sprite2D" parent="摆设" unique_id=1912465325]
+position = Vector2(120, 95.75)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("42_upa62")
+centered = false
+offset = Vector2(-19, -111.71429)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_npc_ni_f06_clinic_1_1_11" type="Sprite2D" parent="摆设" unique_id=1935660750]
+position = Vector2(32, 111.5)
+scale = Vector2(0.2601626, 0.34285715)
+texture = ExtResource("43_ao1ie")
+centered = false
+offset = Vector2(-62, -140)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(1, 6, 2, 1)
+
+[node name="美术_npc_ni_x_shop_1_6_12" type="Sprite2D" parent="摆设" unique_id=1097719196]
+position = Vector2(160, 47.5)
+scale = Vector2(0.2601626, 0.33333334)
+texture = ExtResource("44_7foof")
+centered = false
+offset = Vector2(-62, -144)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(9, 2, 2, 1)
+
+[node name="美术_iv_medical_cart_13" type="Sprite2D" parent="摆设" unique_id=1139269324]
+position = Vector2(216, 47.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("45_yvynq")
+centered = false
+offset = Vector2(-32, -90)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(13, 2, 1, 1)
+
+[node name="美术_iv_height_weight_scale_14" type="Sprite2D" parent="摆设" unique_id=982856105]
+position = Vector2(232, 47.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("46_rb440")
+centered = false
+offset = Vector2(-30, -128)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(14, 2, 1, 1)
+
+[node name="美术_npc_ni_x_shop_1_7_15" type="Sprite2D" parent="摆设" unique_id=616918976]
+position = Vector2(200, 95.5)
+scale = Vector2(0.44227645, 0.5)
+texture = ExtResource("47_xp6gn")
+centered = false
+offset = Vector2(-62, -64)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(11, 4, 3, 2)
+
+[node name="美术_iv_handwash_station_16" type="Sprite2D" parent="摆设" unique_id=1451590701]
+position = Vector2(232, 79.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("48_5pskr")
+centered = false
+offset = Vector2(-32, -113)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(14, 4, 1, 1)
+
+[node name="美术_extra_furniture_narrow_lowcab_open_17" type="Sprite2D" parent="摆设" unique_id=1693312732]
+position = Vector2(152, 95.5)
+scale = Vector2(0.24935065, 0.2504348)
+texture = ExtResource("49_03mhl")
+centered = false
+offset = Vector2(-39, -115)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(9, 5, 1, 1)
+
+[node name="美术_npc_ni_g_elder_1_5_18" type="Sprite2D" parent="摆设" unique_id=92473043]
+position = Vector2(152, 95.75)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("50_iq2of")
+centered = false
+offset = Vector2(-18, -94.71429)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_f_plant_monstera_19" type="Sprite2D" parent="摆设" unique_id=1903949456]
+position = Vector2(152, 127.5)
+scale = Vector2(0.3137255, 0.37209302)
+texture = ExtResource("51_q86k0")
+centered = false
+offset = Vector2(-26, -86)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(9, 7, 1, 1)
+
+[node name="美术_iv_exam_bed_curtain_20" type="Sprite2D" parent="摆设" unique_id=193157596]
+position = Vector2(184, 127.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("52_ao5v1")
+centered = false
+offset = Vector2(-96, -128)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(10, 7, 3, 1)
+
+[node name="美术_f_fridge_21" type="Sprite2D" parent="摆设" unique_id=1745079334]
+position = Vector2(264, 47.5)
+scale = Vector2(0.26666668, 0.3106796)
+texture = ExtResource("53_i213c")
+centered = false
+offset = Vector2(-30, -103)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(16, 2, 1, 1)
+
+[node name="美术_iv_gas_stove_two_22" type="Sprite2D" parent="摆设" unique_id=2028399357]
+position = Vector2(304, 47.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("54_t1nlp")
+centered = false
+offset = Vector2(-64, -115)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(18, 2, 2, 1)
+
+[node name="美术_f_sink_23" type="Sprite2D" parent="摆设" unique_id=2103953997]
+position = Vector2(368, 47.5)
+scale = Vector2(0.5, 0.4173913)
+texture = ExtResource("55_kk6mc")
+centered = false
+offset = Vector2(-32, -69)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(22, 2, 2, 1)
+
+[node name="美术_iv_rice_chest_24" type="Sprite2D" parent="摆设" unique_id=75170471]
+position = Vector2(264, 95.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("56_h3fb7")
+centered = false
+offset = Vector2(-32, -89)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(16, 5, 1, 1)
+
+[node name="美术_sv_f09_05_right_25" type="Sprite2D" parent="摆设" unique_id=764314823]
+position = Vector2(280, 95.5)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("57_yf6c0")
+centered = false
+offset = Vector2(-28.5, -73)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(17, 5, 1, 1)
+
+[node name="美术_extra_furniture_low_table_drawer_26" type="Sprite2D" parent="摆设" unique_id=13093924]
+position = Vector2(304, 95.5)
+scale = Vector2(0.25, 0.28717947)
+texture = ExtResource("58_c2lns")
+centered = false
+offset = Vector2(-64, -78)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(18, 5, 2, 1)
+
+[node name="美术_extra_desk_teapot_cups_iron_27" type="Sprite2D" parent="摆设" unique_id=1866735673]
+position = Vector2(298.672, 95.75)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("59_nqmn5")
+centered = false
+offset = Vector2(-19, -93.428566)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_extra_desk_bowl_chopsticks_28" type="Sprite2D" parent="摆设" unique_id=169252756]
+position = Vector2(309.328, 95.75)
+scale = Vector2(0.1475, 0.1475)
+texture = ExtResource("60_46byw")
+centered = false
+offset = Vector2(-32, -195.52542)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_sv_f09_05_left_29" type="Sprite2D" parent="摆设" unique_id=129436343]
+position = Vector2(328, 95.5)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("61_ya1wt")
+centered = false
+offset = Vector2(-28.5, -73)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(20, 5, 1, 1)
+
+[node name="美术_f_plant_bamboo_30" type="Sprite2D" parent="摆设" unique_id=1399394579]
+position = Vector2(264, 127.5)
+scale = Vector2(0.3137255, 0.3902439)
+texture = ExtResource("62_1q8hd")
+centered = false
+offset = Vector2(-26, -82)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(16, 7, 1, 1)
+
+[node name="美术_iv_veg_basket_31" type="Sprite2D" parent="摆设" unique_id=404237099]
+position = Vector2(312, 127.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("63_r8wcl")
+centered = false
+offset = Vector2(-32, -64)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(19, 7, 1, 1)
+
+[node name="美术_f_plant_moneytree_32" type="Sprite2D" parent="摆设" unique_id=802769566]
+position = Vector2(376, 127.5)
+scale = Vector2(0.3137255, 0.3902439)
+texture = ExtResource("64_8se7y")
+centered = false
+offset = Vector2(-26, -82)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(23, 7, 1, 1)
+
+[node name="美术_f_plant_monstera_33" type="Sprite2D" parent="摆设" unique_id=631456180]
+position = Vector2(472, 47.5)
+scale = Vector2(0.3137255, 0.37209302)
+texture = ExtResource("51_q86k0")
+centered = false
+offset = Vector2(-26, -86)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(29, 2, 1, 1)
+
+[node name="美术_bath_toilet_34" type="Sprite2D" parent="摆设" unique_id=1513295219]
+position = Vector2(408, 63.5)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("65_c33m6")
+centered = false
+offset = Vector2(-27, -71)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(25, 3, 1, 1)
+
+[node name="美术_bath_washbasin_35" type="Sprite2D" parent="摆设" unique_id=1155548726]
+position = Vector2(456, 63.5)
+scale = Vector2(0.33684212, 0.3272727)
+texture = ExtResource("66_30ql8")
+centered = false
+offset = Vector2(-29, -88)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(28, 3, 1, 1)
+
+[node name="美术_iv_towel_basket_36" type="Sprite2D" parent="摆设" unique_id=1260519771]
+position = Vector2(488, 79.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("67_y1uaj")
+centered = false
+offset = Vector2(-32, -62)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(30, 4, 1, 1)
+
+[node name="美术_towel_rack_37" type="Sprite2D" parent="摆设" unique_id=973327443]
+position = Vector2(472, 95.5)
+scale = Vector2(0.325, 0.325)
+texture = ExtResource("68_h5351")
+centered = false
+offset = Vector2(-21, -50)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(29, 5, 1, 1)
+
+[node name="美术_iv_toy_corner_blocks_38" type="Sprite2D" parent="摆设" unique_id=1795404007]
+position = Vector2(24, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("69_28ldj")
+centered = false
+offset = Vector2(-32, -64)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(1, 11, 1, 1)
+
+[node name="美术_npc_ni_f06_clinic_2_2_39" type="Sprite2D" parent="摆设" unique_id=2140496298]
+position = Vector2(128, 191.5)
+scale = Vector2(0.52459013, 0.45714286)
+texture = ExtResource("70_hdelc")
+centered = false
+offset = Vector2(-31, -105)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(7, 11, 2, 1)
+
+[node name="美术_extra_furniture_magazine_rack_slant_40" type="Sprite2D" parent="摆设" unique_id=80481205]
+position = Vector2(192, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("71_25usq")
+centered = false
+offset = Vector2(-64, -128)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(11, 11, 2, 1)
+
+[node name="美术_f_plant_corner_three_41" type="Sprite2D" parent="摆设" unique_id=1938003971]
+position = Vector2(288, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("72_2nxh3")
+centered = false
+offset = Vector2(-64, -102)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(17, 11, 2, 1)
+
+[node name="美术_iv_waiting_bench_leather_down_42" type="Sprite2D" parent="摆设" unique_id=1518809927]
+position = Vector2(360, 191.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("73_1ugli")
+centered = false
+offset = Vector2(-92, -90)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(21, 11, 3, 1)
+
+[node name="美术_clinic_counter_43" type="Sprite2D" parent="摆设" unique_id=1066842823]
+position = Vector2(64, 207.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("74_haxlm")
+centered = false
+offset = Vector2(-128, -128)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(2, 12, 4, 1)
+
+[node name="美术_extra_special_clinic_clipboard_rack_44" type="Sprite2D" parent="摆设" unique_id=1531889683]
+position = Vector2(53.328, 207.75)
+scale = Vector2(0.2526325, 0.2526325)
+texture = ExtResource("75_h0o7p")
+centered = false
+offset = Vector2(-19, -152.79124)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_extra_desk_pen_holder_45" type="Sprite2D" parent="摆设" unique_id=1284798721]
+position = Vector2(74.672, 207.75)
+scale = Vector2(0.24842, 0.24842)
+texture = ExtResource("39_6nadf")
+centered = false
+offset = Vector2(-19, -154.73778)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_onsen_lobby_bench_46" type="Sprite2D" parent="摆设" unique_id=1700379667]
+position = Vector2(168, 223.5)
+scale = Vector2(0.325, 0.41666666)
+texture = ExtResource("76_yptuf")
+centered = false
+offset = Vector2(-32, -96)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(10, 12, 1, 2)
+
+[node name="美术_onsen_lobby_bench_47" type="Sprite2D" parent="摆设" unique_id=1599090948]
+position = Vector2(232, 223.5)
+scale = Vector2(0.325, 0.41666666)
+texture = ExtResource("76_yptuf")
+centered = false
+offset = Vector2(-32, -96)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(14, 12, 1, 2)
+
+[node name="美术_extra_furniture_low_bookshelf_48" type="Sprite2D" parent="摆设" unique_id=942102042]
+position = Vector2(288, 255.5)
+scale = Vector2(0.28318584, 0.25)
+texture = ExtResource("77_15761")
+centered = false
+offset = Vector2(-64, -128)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(17, 15, 2, 1)
+
+[node name="美术_extra_desk_newspaper_49" type="Sprite2D" parent="摆设" unique_id=1985694484]
+position = Vector2(288, 255.75)
+scale = Vector2(0.24842, 0.24842)
+texture = ExtResource("78_0w47i")
+centered = false
+offset = Vector2(-19, -154.73778)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_extra_furniture_armchair_new_left_50" type="Sprite2D" parent="摆设" unique_id=1467198620]
+position = Vector2(344, 255.5)
+scale = Vector2(0.2694737, 0.2504348)
+texture = ExtResource("79_cgyrd")
+centered = false
+offset = Vector2(-51, -115)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(21, 15, 1, 1)
+
+[node name="美术_extra_furniture_low_table_square_51" type="Sprite2D" parent="摆设" unique_id=2098692817]
+position = Vector2(160, 271.5)
+scale = Vector2(0.25, 0.24888888)
+texture = ExtResource("80_y7vs8")
+centered = false
+offset = Vector2(-64, -90)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(9, 16, 2, 1)
+
+[node name="美术_extra_desk_newspaper_52" type="Sprite2D" parent="摆设" unique_id=1129662833]
+position = Vector2(160, 271.75)
+scale = Vector2(0.24842, 0.24842)
+texture = ExtResource("78_0w47i")
+centered = false
+offset = Vector2(-19, -116.09355)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_extra_furniture_chair_cushion_left_53" type="Sprite2D" parent="摆设" unique_id=518371315]
+position = Vector2(200, 271.5)
+scale = Vector2(0.2857143, 0.2509804)
+texture = ExtResource("40_e2ocm")
+centered = false
+offset = Vector2(-32, -102)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(12, 16, 1, 1)
+
+[node name="美术_extra_furniture_wide_lowcab_sliding_54" type="Sprite2D" parent="摆设" unique_id=932999524]
+position = Vector2(112, 287.5)
+scale = Vector2(0.25, 0.2504348)
+texture = ExtResource("81_7duoc")
+centered = false
+offset = Vector2(-64, -115)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(6, 17, 2, 1)
+
+[node name="美术_extra_desk_vase_flowers_55" type="Sprite2D" parent="摆设" unique_id=556467222]
+position = Vector2(112, 287.75)
+scale = Vector2(0.1475, 0.1475)
+texture = ExtResource("82_npmt8")
+centered = false
+offset = Vector2(-32, -238.91527)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+
+[node name="美术_shoe_shelf_56" type="Sprite2D" parent="摆设" unique_id=1707938799]
+position = Vector2(416, 191.5)
+scale = Vector2(0.53333336, 0.5538461)
+texture = ExtResource("83_1eukv")
+centered = false
+offset = Vector2(-30, -52)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(25, 11, 2, 1)
+
+[node name="美术_iv_broom_dustpan_57" type="Sprite2D" parent="摆设" unique_id=1049709519]
+position = Vector2(408, 223.5)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("84_twe4e")
+centered = false
+offset = Vector2(-32, -90)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(25, 13, 1, 1)
+
+[node name="美术_npc_ni_g_bedroom_1_7_58" type="Sprite2D" parent="摆设" unique_id=1716777569]
+position = Vector2(488, 239.5)
+scale = Vector2(0.26229507, 0.336)
+texture = ExtResource("85_88tdp")
+centered = false
+offset = Vector2(-31, -100)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(30, 14, 1, 1)
+
+[node name="美术_f_basket_59" type="Sprite2D" parent="摆设" unique_id=1757614639]
+position = Vector2(488, 255.5)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("86_107nq")
+centered = false
+offset = Vector2(-26, -44)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(30, 15, 1, 1)
+
+[node name="美术_f_plant_corner_two_60" type="Sprite2D" parent="摆设" unique_id=1987918689]
+position = Vector2(408, 287.5)
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("87_e1mk4")
+centered = false
+offset = Vector2(-32, -90)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(25, 17, 1, 1)
+
+[node name="美术_f_plant_bamboo_61" type="Sprite2D" parent="摆设" unique_id=210604223]
+position = Vector2(456, 287.5)
+scale = Vector2(0.3137255, 0.3902439)
+texture = ExtResource("62_1q8hd")
+centered = false
+offset = Vector2(-26, -82)
+script = ExtResource("14_iiw70")
+leaves = PackedStringArray()
+metadata/seat_cells = Rect2i(28, 17, 1, 1)
+
+[node name="屋顶" type="TileMapLayer" parent="." unique_id=1094533076]
+scale = Vector2(0.25, 0.25)
+
+[node name="最前" type="Node2D" parent="." unique_id=1198689131]
+z_index = 5
+
+[node name="属性" type="Node2D" parent="." unique_id=630231422]
+
+[node name="改写·走路" type="TileMapLayer" parent="属性" unique_id=1438645744]
+scale = Vector2(0.25, 0.25)
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAALAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAANAAAAAAAAAAAAAAAOAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAARAAAAAAAAAAAAAAASAAAAAAAAAAAAAAATAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAVAAAAAAAAAAAAAAAWAAAAAAAAAAAAAAAXAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAZAAAAAAAAAAAAAAAaAAAAAAAAAAAAAAAbAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAAdAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAABAAEAAAAAAAAAAAACAAEAAAAAAAAAAAADAAEAAAAAAAAAAAAEAAEAAAAAAAAAAAAFAAEAAAAAAAAAAAAGAAEAAAAAAAAAAAAHAAEAAAAAAAAAAAAIAAEAAAAAAAAAAAAJAAEAAAAAAAAAAAAKAAEAAAAAAAAAAAALAAEAAAAAAAAAAAAMAAEAAAAAAAAAAAANAAEAAAAAAAAAAAAOAAEAAAAAAAAAAAAPAAEAAAAAAAAAAAAQAAEAAAAAAAAAAAARAAEAAAAAAAAAAAASAAEAAAAAAAAAAAATAAEAAAAAAAAAAAAUAAEAAAAAAAAAAAAVAAEAAAAAAAAAAAAWAAEAAAAAAAAAAAAXAAEAAAAAAAAAAAAYAAEAAAAAAAAAAAAZAAEAAAAAAAAAAAAaAAEAAAAAAAAAAAAbAAEAAAAAAAAAAAAcAAEAAAAAAAAAAAAdAAEAAAAAAAAAAAAeAAEAAAAAAAAAAAAfAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAABAAIAAAAAAAAAAAACAAIAAAAAAAAAAAADAAIAAAAAAAAAAAAGAAIAAAAAAAAAAAAHAAIAAAAAAAAAAAAIAAIAAAAAAAAAAAAJAAIAAAAAAAAAAAAKAAIAAAAAAAAAAAANAAIAAAAAAAAAAAAOAAIAAAAAAAAAAAAPAAIAAAAAAAAAAAAQAAIAAAAAAAAAAAASAAIAAAAAAAAAAAATAAIAAAAAAAAAAAAWAAIAAAAAAAAAAAAXAAIAAAAAAAAAAAAYAAIAAAAAAAAAAAAdAAIAAAAAAAAAAAAeAAIAAAAAAAAAAAAfAAIAAAAAAAAAAAAAAAMAAAAAAAAAAAABAAMAAAAAAAAAAAADAAMAAAAAAAAAAAAEAAMAAAAAAAAAAAAIAAMAAAAAAAAAAAAPAAMAAAAAAAAAAAAYAAMAAAAAAAAAAAAZAAMAAAAAAAAAAAAcAAMAAAAAAAAAAAAfAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAFAAQAAAAAAAAAAAAIAAQAAAAAAAAAAAALAAQAAAAAAAAAAAAMAAQAAAAAAAAAAAANAAQAAAAAAAAAAAAOAAQAAAAAAAAAAAAPAAQAAAAAAAAAAAAYAAQAAAAAAAAAAAAeAAQAAAAAAAAAAAAfAAQAAAAAAAAAAAAAAAUAAAAAAAAAAAAHAAUAAAAAAAAAAAAIAAUAAAAAAAAAAAAJAAUAAAAAAAAAAAALAAUAAAAAAAAAAAAMAAUAAAAAAAAAAAANAAUAAAAAAAAAAAAPAAUAAAAAAAAAAAAQAAUAAAAAAAAAAAARAAUAAAAAAAAAAAASAAUAAAAAAAAAAAATAAUAAAAAAAAAAAAUAAUAAAAAAAAAAAAYAAUAAAAAAAAAAAAdAAUAAAAAAAAAAAAfAAUAAAAAAAAAAAAAAAYAAAAAAAAAAAABAAYAAAAAAAAAAAACAAYAAAAAAAAAAAAIAAYAAAAAAAAAAAAPAAYAAAAAAAAAAAAYAAYAAAAAAAAAAAAfAAYAAAAAAAAAAAAAAAcAAAAAAAAAAAAIAAcAAAAAAAAAAAAJAAcAAAAAAAAAAAAKAAcAAAAAAAAAAAALAAcAAAAAAAAAAAAMAAcAAAAAAAAAAAAPAAcAAAAAAAAAAAAQAAcAAAAAAAAAAAATAAcAAAAAAAAAAAAXAAcAAAAAAAAAAAAYAAcAAAAAAAAAAAAfAAcAAAAAAAAAAAAAAAgAAAAAAAAAAAABAAgAAAAAAAAAAAACAAgAAAAAAAAAAAADAAgAAAAAAAAAAAAEAAgAAAAAAAAAAAAGAAgAAAAAAAAAAAAHAAgAAAAAAAAAAAAIAAgAAAAAAAAAAAAJAAgAAAAAAAAAAAAKAAgAAAAAAAAAAAALAAgAAAAAAAAAAAAMAAgAAAAAAAAAAAAOAAgAAAAAAAAAAAAPAAgAAAAAAAAAAAAQAAgAAAAAAAAAAAARAAgAAAAAAAAAAAASAAgAAAAAAAAAAAATAAgAAAAAAAAAAAAVAAgAAAAAAAAAAAAWAAgAAAAAAAAAAAAXAAgAAAAAAAAAAAAYAAgAAAAAAAAAAAAZAAgAAAAAAAAAAAAaAAgAAAAAAAAAAAAbAAgAAAAAAAAAAAAdAAgAAAAAAAAAAAAeAAgAAAAAAAAAAAAfAAgAAAAAAAAAAAAAAAkAAAAAAAAAAAABAAkAAAAAAAAAAAACAAkAAAAAAAAAAAADAAkAAAAAAAAAAAAEAAkAAAAAAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAIAAkAAAAAAAAAAAAJAAkAAAAAAAAAAAAKAAkAAAAAAAAAAAALAAkAAAAAAAAAAAAMAAkAAAAAAAAAAAAOAAkAAAAAAAAAAAAPAAkAAAAAAAAAAAAQAAkAAAAAAAAAAAARAAkAAAAAAAAAAAASAAkAAAAAAAAAAAATAAkAAAAAAAAAAAAVAAkAAAAAAAAAAAAWAAkAAAAAAAAAAAAXAAkAAAAAAAAAAAAYAAkAAAAAAAAAAAAZAAkAAAAAAAAAAAAaAAkAAAAAAAAAAAAbAAkAAAAAAAAAAAAdAAkAAAAAAAAAAAAeAAkAAAAAAAAAAAAfAAkAAAAAAAAAAAAAAAoAAAAAAAAAAAABAAoAAAAAAAAAAAACAAoAAAAAAAAAAAADAAoAAAAAAAAAAAAEAAoAAAAAAAAAAAAGAAoAAAAAAAAAAAAHAAoAAAAAAAAAAAAIAAoAAAAAAAAAAAAJAAoAAAAAAAAAAAAKAAoAAAAAAAAAAAALAAoAAAAAAAAAAAAMAAoAAAAAAAAAAAAOAAoAAAAAAAAAAAAPAAoAAAAAAAAAAAAQAAoAAAAAAAAAAAARAAoAAAAAAAAAAAASAAoAAAAAAAAAAAATAAoAAAAAAAAAAAAVAAoAAAAAAAAAAAAWAAoAAAAAAAAAAAAXAAoAAAAAAAAAAAAYAAoAAAAAAAAAAAAZAAoAAAAAAAAAAAAaAAoAAAAAAAAAAAAbAAoAAAAAAAAAAAAdAAoAAAAAAAAAAAAeAAoAAAAAAAAAAAAfAAoAAAAAAAAAAAAAAAsAAAAAAAAAAAABAAsAAAAAAAAAAAAHAAsAAAAAAAAAAAAIAAsAAAAAAAAAAAALAAsAAAAAAAAAAAAMAAsAAAAAAAAAAAARAAsAAAAAAAAAAAASAAsAAAAAAAAAAAAVAAsAAAAAAAAAAAAWAAsAAAAAAAAAAAAXAAsAAAAAAAAAAAAYAAsAAAAAAAAAAAAZAAsAAAAAAAAAAAAaAAsAAAAAAAAAAAAfAAsAAAAAAAAAAAAAAAwAAAAAAAAAAAACAAwAAAAAAAAAAAADAAwAAAAAAAAAAAAEAAwAAAAAAAAAAAAFAAwAAAAAAAAAAAAKAAwAAAAAAAAAAAAOAAwAAAAAAAAAAAAYAAwAAAAAAAAAAAAfAAwAAAAAAAAAAAAAAA0AAAAAAAAAAAAKAA0AAAAAAAAAAAAOAA0AAAAAAAAAAAAYAA0AAAAAAAAAAAAZAA0AAAAAAAAAAAAfAA0AAAAAAAAAAAAAAA4AAAAAAAAAAAAYAA4AAAAAAAAAAAAeAA4AAAAAAAAAAAAfAA4AAAAAAAAAAAAAAA8AAAAAAAAAAAARAA8AAAAAAAAAAAASAA8AAAAAAAAAAAAVAA8AAAAAAAAAAAAYAA8AAAAAAAAAAAAeAA8AAAAAAAAAAAAfAA8AAAAAAAAAAAAAABAAAAAAAAAAAAAJABAAAAAAAAAAAAAKABAAAAAAAAAAAAAMABAAAAAAAAAAAAAfABAAAAAAAAAAAAAAABEAAAAAAAAAAAABABEAAAAAAAAAAAACABEAAAAAAAAAAAAGABEAAAAAAAAAAAAHABEAAAAAAAAAAAAYABEAAAAAAAAAAAAZABEAAAAAAAAAAAAcABEAAAAAAAAAAAAdABEAAAAAAAAAAAAeABEAAAAAAAAAAAAfABEAAAAAAAAAAAAAABIAAAAAAAAAAAABABIAAAAAAAAAAAACABIAAAAAAAAAAAADABIAAAAAAAAAAAAEABIAAAAAAAAAAAAVABIAAAAAAAAAAAAWABIAAAAAAAAAAAAXABIAAAAAAAAAAAAYABIAAAAAAAAAAAAZABIAAAAAAAAAAAAaABIAAAAAAAAAAAAbABIAAAAAAAAAAAAcABIAAAAAAAAAAAAdABIAAAAAAAAAAAAeABIAAAAAAAAAAAAfABIAAAAAAAAAAAAAABMAAAAAAAAAAAABABMAAAAAAAAAAAACABMAAAAAAAAAAAADABMAAAAAAAAAAAAEABMAAAAAAAAAAAAVABMAAAAAAAAAAAAWABMAAAAAAAAAAAAXABMAAAAAAAAAAAAYABMAAAAAAAAAAAAZABMAAAAAAAAAAAAaABMAAAAAAAAAAAAbABMAAAAAAAAAAAAcABMAAAAAAAAAAAAdABMAAAAAAAAAAAAeABMAAAAAAAAAAAAfABMAAAAAAAAAAAAAABQAAAAAAAAAAAABABQAAAAAAAAAAAACABQAAAAAAAAAAAADABQAAAAAAAAAAAAEABQAAAAAAAAAAAAFABQAAAAAAAAAAAAGABQAAAAAAAAAAAAHABQAAAAAAAAAAAAIABQAAAAAAAAAAAAJABQAAAAAAAAAAAAKABQAAAAAAAAAAAAMABQAAAAAAAAAAAANABQAAAAAAAAAAAAOABQAAAAAAAAAAAAPABQAAAAAAAAAAAAQABQAAAAAAAAAAAARABQAAAAAAAAAAAASABQAAAAAAAAAAAATABQAAAAAAAAAAAAUABQAAAAAAAAAAAAVABQAAAAAAAAAAAAWABQAAAAAAAAAAAAXABQAAAAAAAAAAAAYABQAAAAAAAAAAAAZABQAAAAAAAAAAAAaABQAAAAAAAAAAAAbABQAAAAAAAAAAAAcABQAAAAAAAAAAAAdABQAAAAAAAAAAAAeABQAAAAAAAAAAAAfABQAAAAAAAAAAAA=")
+tile_set = ExtResource("10_1lufv")
+
+[node name="改写·用途" type="TileMapLayer" parent="属性" unique_id=1399593908]
+scale = Vector2(0.25, 0.25)
+tile_map_data = PackedByteArray("AAAAAAAAAAAGAAEAAAABAAAAAAAGAAEAAAACAAAAAAAGAAEAAAADAAAAAAAGAAEAAAAEAAAAAAAGAAEAAAAFAAAAAAAGAAEAAAAGAAAAAAAGAAEAAAAHAAAAAAAGAAEAAAAIAAAAAAAGAAEAAAAJAAAAAAAGAAEAAAAKAAAAAAAGAAEAAAALAAAAAAAGAAEAAAAMAAAAAAAGAAEAAAANAAAAAAAGAAEAAAAOAAAAAAAGAAEAAAAPAAAAAAAGAAEAAAAQAAAAAAAGAAEAAAARAAAAAAAGAAEAAAASAAAAAAAGAAEAAAATAAAAAAAGAAEAAAAUAAAAAAAGAAEAAAAVAAAAAAAGAAEAAAAWAAAAAAAGAAEAAAAXAAAAAAAGAAEAAAAYAAAAAAAGAAEAAAAZAAAAAAAGAAEAAAAaAAAAAAAGAAEAAAAbAAAAAAAGAAEAAAAcAAAAAAAGAAEAAAAdAAAAAAAGAAEAAAAeAAAAAAAGAAEAAAAfAAAAAAAGAAEAAAAAAAEAAAAGAAEAAAABAAEAAAAGAAEAAAACAAEAAAAGAAEAAAADAAEAAAAGAAEAAAAEAAEAAAAGAAEAAAAFAAEAAAAGAAEAAAAGAAEAAAAGAAEAAAAHAAEAAAAGAAEAAAAIAAEAAAAGAAEAAAAJAAEAAAAGAAEAAAAKAAEAAAAGAAEAAAALAAEAAAAGAAEAAAAMAAEAAAAGAAEAAAANAAEAAAAGAAEAAAAOAAEAAAAGAAEAAAAPAAEAAAAGAAEAAAAQAAEAAAAGAAEAAAARAAEAAAAGAAEAAAASAAEAAAAGAAEAAAATAAEAAAAGAAEAAAAUAAEAAAAGAAEAAAAVAAEAAAAGAAEAAAAWAAEAAAAGAAEAAAAXAAEAAAAGAAEAAAAYAAEAAAAGAAEAAAAZAAEAAAAGAAEAAAAaAAEAAAAGAAEAAAAbAAEAAAAGAAEAAAAcAAEAAAAGAAEAAAAdAAEAAAAGAAEAAAAeAAEAAAAGAAEAAAAfAAEAAAAGAAEAAAAAAAIAAAAGAAEAAAABAAIAAAAGAAEAAAACAAIAAAAGAAEAAAADAAIAAAAGAAEAAAAEAAIAAAAGAAEAAAAFAAIAAAAGAAEAAAAGAAIAAAAGAAEAAAAHAAIAAAAGAAEAAAAIAAIAAAAGAAEAAAAJAAIAAAAGAAEAAAAKAAIAAAAGAAEAAAALAAIAAAAGAAEAAAAMAAIAAAAGAAEAAAANAAIAAAAGAAEAAAAOAAIAAAAGAAEAAAAPAAIAAAAGAAEAAAAQAAIAAAAGAAEAAAARAAIAAAAGAAEAAAASAAIAAAAGAAEAAAATAAIAAAAGAAEAAAAUAAIAAAAGAAEAAAAVAAIAAAAGAAEAAAAWAAIAAAAGAAEAAAAXAAIAAAAGAAEAAAAYAAIAAAAGAAEAAAAZAAIAAAAGAAEAAAAaAAIAAAAGAAEAAAAbAAIAAAAGAAEAAAAcAAIAAAAGAAEAAAAdAAIAAAAGAAEAAAAeAAIAAAAGAAEAAAAfAAIAAAAGAAEAAAAAAAMAAAAGAAEAAAABAAMAAAAGAAEAAAACAAMAAAAGAAEAAAADAAMAAAAGAAEAAAAEAAMAAAAGAAEAAAAFAAMAAAAGAAEAAAAGAAMAAAAGAAEAAAAHAAMAAAAGAAEAAAAIAAMAAAAGAAEAAAAJAAMAAAAGAAEAAAAKAAMAAAAGAAEAAAALAAMAAAAGAAEAAAAMAAMAAAAGAAEAAAANAAMAAAAGAAEAAAAOAAMAAAAGAAEAAAAPAAMAAAAGAAEAAAAQAAMAAAAGAAEAAAARAAMAAAAGAAEAAAASAAMAAAAGAAEAAAATAAMAAAAGAAEAAAAUAAMAAAAGAAEAAAAVAAMAAAAGAAEAAAAWAAMAAAAGAAEAAAAXAAMAAAAGAAEAAAAYAAMAAAAGAAEAAAAZAAMAAAAGAAEAAAAaAAMAAAAGAAEAAAAbAAMAAAAGAAEAAAAcAAMAAAAGAAEAAAAdAAMAAAAGAAEAAAAeAAMAAAAGAAEAAAAfAAMAAAAGAAEAAAAAAAQAAAAGAAEAAAABAAQAAAAGAAEAAAACAAQAAAAGAAEAAAADAAQAAAAGAAEAAAAEAAQAAAAGAAEAAAAFAAQAAAAGAAEAAAAGAAQAAAAGAAEAAAAHAAQAAAAGAAEAAAAIAAQAAAAGAAEAAAAJAAQAAAAGAAEAAAAKAAQAAAAGAAEAAAALAAQAAAAGAAEAAAAMAAQAAAAGAAEAAAANAAQAAAAGAAEAAAAOAAQAAAAGAAEAAAAPAAQAAAAGAAEAAAAQAAQAAAAGAAEAAAARAAQAAAAGAAEAAAASAAQAAAAGAAEAAAATAAQAAAAGAAEAAAAUAAQAAAAGAAEAAAAVAAQAAAAGAAEAAAAWAAQAAAAGAAEAAAAXAAQAAAAGAAEAAAAYAAQAAAAGAAEAAAAZAAQAAAAGAAEAAAAaAAQAAAAGAAEAAAAbAAQAAAAGAAEAAAAcAAQAAAAGAAEAAAAdAAQAAAAGAAEAAAAeAAQAAAAGAAEAAAAfAAQAAAAGAAEAAAAAAAUAAAAGAAEAAAABAAUAAAAGAAEAAAACAAUAAAAGAAEAAAADAAUAAAAGAAEAAAAEAAUAAAAGAAEAAAAFAAUAAAAGAAEAAAAGAAUAAAAGAAEAAAAHAAUAAAAGAAEAAAAIAAUAAAAGAAEAAAAJAAUAAAAGAAEAAAAKAAUAAAAGAAEAAAALAAUAAAAGAAEAAAAMAAUAAAAGAAEAAAANAAUAAAAGAAEAAAAOAAUAAAAGAAEAAAAPAAUAAAAGAAEAAAAQAAUAAAAGAAEAAAARAAUAAAAGAAEAAAASAAUAAAAGAAEAAAATAAUAAAAGAAEAAAAUAAUAAAAGAAEAAAAVAAUAAAAGAAEAAAAWAAUAAAAGAAEAAAAXAAUAAAAGAAEAAAAYAAUAAAAGAAEAAAAZAAUAAAAGAAEAAAAaAAUAAAAGAAEAAAAbAAUAAAAGAAEAAAAcAAUAAAAGAAEAAAAdAAUAAAAGAAEAAAAeAAUAAAAGAAEAAAAfAAUAAAAGAAEAAAAAAAYAAAAGAAEAAAABAAYAAAAGAAEAAAACAAYAAAAGAAEAAAADAAYAAAAGAAEAAAAEAAYAAAAGAAEAAAAFAAYAAAAGAAEAAAAGAAYAAAAGAAEAAAAHAAYAAAAGAAEAAAAIAAYAAAAGAAEAAAAJAAYAAAAGAAEAAAAKAAYAAAAGAAEAAAALAAYAAAAGAAEAAAAMAAYAAAAGAAEAAAANAAYAAAAGAAEAAAAOAAYAAAAGAAEAAAAPAAYAAAAGAAEAAAAQAAYAAAAGAAEAAAARAAYAAAAGAAEAAAASAAYAAAAGAAEAAAATAAYAAAAGAAEAAAAUAAYAAAAGAAEAAAAVAAYAAAAGAAEAAAAWAAYAAAAGAAEAAAAXAAYAAAAGAAEAAAAYAAYAAAAGAAEAAAAZAAYAAAAGAAEAAAAaAAYAAAAGAAEAAAAbAAYAAAAGAAEAAAAcAAYAAAAGAAEAAAAdAAYAAAAGAAEAAAAeAAYAAAAGAAEAAAAfAAYAAAAGAAEAAAAAAAcAAAAGAAEAAAABAAcAAAAGAAEAAAACAAcAAAAGAAEAAAADAAcAAAAGAAEAAAAEAAcAAAAGAAEAAAAFAAcAAAAGAAEAAAAGAAcAAAAGAAEAAAAHAAcAAAAGAAEAAAAIAAcAAAAGAAEAAAAJAAcAAAAGAAEAAAAKAAcAAAAGAAEAAAALAAcAAAAGAAEAAAAMAAcAAAAGAAEAAAANAAcAAAAGAAEAAAAOAAcAAAAGAAEAAAAPAAcAAAAGAAEAAAAQAAcAAAAGAAEAAAARAAcAAAAGAAEAAAASAAcAAAAGAAEAAAATAAcAAAAGAAEAAAAUAAcAAAAGAAEAAAAVAAcAAAAGAAEAAAAWAAcAAAAGAAEAAAAXAAcAAAAGAAEAAAAYAAcAAAAGAAEAAAAZAAcAAAAGAAEAAAAaAAcAAAAGAAEAAAAbAAcAAAAGAAEAAAAcAAcAAAAGAAEAAAAdAAcAAAAGAAEAAAAeAAcAAAAGAAEAAAAfAAcAAAAGAAEAAAAAAAgAAAAGAAEAAAABAAgAAAAGAAEAAAACAAgAAAAGAAEAAAADAAgAAAAGAAEAAAAEAAgAAAAGAAEAAAAFAAgAAAAGAAEAAAAGAAgAAAAGAAEAAAAHAAgAAAAGAAEAAAAIAAgAAAAGAAEAAAAJAAgAAAAGAAEAAAAKAAgAAAAGAAEAAAALAAgAAAAGAAEAAAAMAAgAAAAGAAEAAAANAAgAAAAGAAEAAAAOAAgAAAAGAAEAAAAPAAgAAAAGAAEAAAAQAAgAAAAGAAEAAAARAAgAAAAGAAEAAAASAAgAAAAGAAEAAAATAAgAAAAGAAEAAAAUAAgAAAAGAAEAAAAVAAgAAAAGAAEAAAAWAAgAAAAGAAEAAAAXAAgAAAAGAAEAAAAYAAgAAAAGAAEAAAAZAAgAAAAGAAEAAAAaAAgAAAAGAAEAAAAbAAgAAAAGAAEAAAAcAAgAAAAGAAEAAAAdAAgAAAAGAAEAAAAeAAgAAAAGAAEAAAAfAAgAAAAGAAEAAAAAAAkAAAAGAAEAAAABAAkAAAAGAAEAAAACAAkAAAAGAAEAAAADAAkAAAAGAAEAAAAEAAkAAAAGAAEAAAAFAAkAAAAGAAEAAAAGAAkAAAAGAAEAAAAHAAkAAAAGAAEAAAAIAAkAAAAGAAEAAAAJAAkAAAAGAAEAAAAKAAkAAAAGAAEAAAALAAkAAAAGAAEAAAAMAAkAAAAGAAEAAAANAAkAAAAGAAEAAAAOAAkAAAAGAAEAAAAPAAkAAAAGAAEAAAAQAAkAAAAGAAEAAAARAAkAAAAGAAEAAAASAAkAAAAGAAEAAAATAAkAAAAGAAEAAAAUAAkAAAAGAAEAAAAVAAkAAAAGAAEAAAAWAAkAAAAGAAEAAAAXAAkAAAAGAAEAAAAYAAkAAAAGAAEAAAAZAAkAAAAGAAEAAAAaAAkAAAAGAAEAAAAbAAkAAAAGAAEAAAAcAAkAAAAGAAEAAAAdAAkAAAAGAAEAAAAeAAkAAAAGAAEAAAAfAAkAAAAGAAEAAAAAAAoAAAAGAAEAAAABAAoAAAAGAAEAAAACAAoAAAAGAAEAAAADAAoAAAAGAAEAAAAEAAoAAAAGAAEAAAAFAAoAAAAGAAEAAAAGAAoAAAAGAAEAAAAHAAoAAAAGAAEAAAAIAAoAAAAGAAEAAAAJAAoAAAAGAAEAAAAKAAoAAAAGAAEAAAALAAoAAAAGAAEAAAAMAAoAAAAGAAEAAAANAAoAAAAGAAEAAAAOAAoAAAAGAAEAAAAPAAoAAAAGAAEAAAAQAAoAAAAGAAEAAAARAAoAAAAGAAEAAAASAAoAAAAGAAEAAAATAAoAAAAGAAEAAAAUAAoAAAAGAAEAAAAVAAoAAAAGAAEAAAAWAAoAAAAGAAEAAAAXAAoAAAAGAAEAAAAYAAoAAAAGAAEAAAAZAAoAAAAGAAEAAAAaAAoAAAAGAAEAAAAbAAoAAAAGAAEAAAAcAAoAAAAGAAEAAAAdAAoAAAAGAAEAAAAeAAoAAAAGAAEAAAAfAAoAAAAGAAEAAAAAAAsAAAAGAAEAAAABAAsAAAAGAAEAAAACAAsAAAAGAAEAAAADAAsAAAAGAAEAAAAEAAsAAAAGAAEAAAAFAAsAAAAGAAEAAAAGAAsAAAAGAAEAAAAHAAsAAAAGAAEAAAAIAAsAAAAGAAEAAAAJAAsAAAAGAAEAAAAKAAsAAAAGAAEAAAALAAsAAAAGAAEAAAAMAAsAAAAGAAEAAAANAAsAAAAGAAEAAAAOAAsAAAAGAAEAAAAPAAsAAAAGAAEAAAAQAAsAAAAGAAEAAAARAAsAAAAGAAEAAAASAAsAAAAGAAEAAAATAAsAAAAGAAEAAAAUAAsAAAAGAAEAAAAVAAsAAAAGAAEAAAAWAAsAAAAGAAEAAAAXAAsAAAAGAAEAAAAYAAsAAAAGAAEAAAAZAAsAAAAGAAEAAAAaAAsAAAAGAAEAAAAbAAsAAAAGAAEAAAAcAAsAAAAGAAEAAAAdAAsAAAAGAAEAAAAeAAsAAAAGAAEAAAAfAAsAAAAGAAEAAAAAAAwAAAAGAAEAAAABAAwAAAAGAAEAAAACAAwAAAAGAAEAAAADAAwAAAAGAAEAAAAEAAwAAAAGAAEAAAAFAAwAAAAGAAEAAAAGAAwAAAAGAAEAAAAHAAwAAAAGAAEAAAAIAAwAAAAGAAEAAAAJAAwAAAAGAAEAAAAKAAwAAAAGAAEAAAALAAwAAAAGAAEAAAAMAAwAAAAGAAEAAAANAAwAAAAGAAEAAAAOAAwAAAAGAAEAAAAPAAwAAAAGAAEAAAAQAAwAAAAGAAEAAAARAAwAAAAGAAEAAAASAAwAAAAGAAEAAAATAAwAAAAGAAEAAAAUAAwAAAAGAAEAAAAVAAwAAAAGAAEAAAAWAAwAAAAGAAEAAAAXAAwAAAAGAAEAAAAYAAwAAAAGAAEAAAAZAAwAAAAGAAEAAAAaAAwAAAAGAAEAAAAbAAwAAAAGAAEAAAAcAAwAAAAGAAEAAAAdAAwAAAAGAAEAAAAeAAwAAAAGAAEAAAAfAAwAAAAGAAEAAAAAAA0AAAAGAAEAAAABAA0AAAAGAAEAAAACAA0AAAAGAAEAAAADAA0AAAAGAAEAAAAEAA0AAAAGAAEAAAAFAA0AAAAGAAEAAAAGAA0AAAAGAAEAAAAHAA0AAAAGAAEAAAAIAA0AAAAGAAEAAAAJAA0AAAAGAAEAAAAKAA0AAAAGAAEAAAALAA0AAAAGAAEAAAAMAA0AAAAGAAEAAAANAA0AAAAGAAEAAAAOAA0AAAAGAAEAAAAPAA0AAAAGAAEAAAAQAA0AAAAGAAEAAAARAA0AAAAGAAEAAAASAA0AAAAGAAEAAAATAA0AAAAGAAEAAAAUAA0AAAAGAAEAAAAVAA0AAAAGAAEAAAAWAA0AAAAGAAEAAAAXAA0AAAAGAAEAAAAYAA0AAAAGAAEAAAAZAA0AAAAGAAEAAAAaAA0AAAAGAAEAAAAbAA0AAAAGAAEAAAAcAA0AAAAGAAEAAAAdAA0AAAAGAAEAAAAeAA0AAAAGAAEAAAAfAA0AAAAGAAEAAAAAAA4AAAAGAAEAAAABAA4AAAAGAAEAAAACAA4AAAAGAAEAAAADAA4AAAAGAAEAAAAEAA4AAAAGAAEAAAAFAA4AAAAGAAEAAAAGAA4AAAAGAAEAAAAHAA4AAAAGAAEAAAAIAA4AAAAGAAEAAAAJAA4AAAAGAAEAAAAKAA4AAAAGAAEAAAALAA4AAAAGAAEAAAAMAA4AAAAGAAEAAAANAA4AAAAGAAEAAAAOAA4AAAAGAAEAAAAPAA4AAAAGAAEAAAAQAA4AAAAGAAEAAAARAA4AAAAGAAEAAAASAA4AAAAGAAEAAAATAA4AAAAGAAEAAAAUAA4AAAAGAAEAAAAVAA4AAAAGAAEAAAAWAA4AAAAGAAEAAAAXAA4AAAAGAAEAAAAYAA4AAAAGAAEAAAAZAA4AAAAGAAEAAAAaAA4AAAAGAAEAAAAbAA4AAAAGAAEAAAAcAA4AAAAGAAEAAAAdAA4AAAAGAAEAAAAeAA4AAAAGAAEAAAAfAA4AAAAGAAEAAAAAAA8AAAAGAAEAAAABAA8AAAAGAAEAAAACAA8AAAAGAAEAAAADAA8AAAAGAAEAAAAEAA8AAAAGAAEAAAAFAA8AAAAGAAEAAAAGAA8AAAAGAAEAAAAHAA8AAAAGAAEAAAAIAA8AAAAGAAEAAAAJAA8AAAAGAAEAAAAKAA8AAAAGAAEAAAALAA8AAAAGAAEAAAAMAA8AAAAGAAEAAAANAA8AAAAGAAEAAAAOAA8AAAAGAAEAAAAPAA8AAAAGAAEAAAAQAA8AAAAGAAEAAAARAA8AAAAGAAEAAAASAA8AAAAGAAEAAAATAA8AAAAGAAEAAAAUAA8AAAAGAAEAAAAVAA8AAAAGAAEAAAAWAA8AAAAGAAEAAAAXAA8AAAAGAAEAAAAYAA8AAAAGAAEAAAAZAA8AAAAGAAEAAAAaAA8AAAAGAAEAAAAbAA8AAAAGAAEAAAAcAA8AAAAGAAEAAAAdAA8AAAAGAAEAAAAeAA8AAAAGAAEAAAAfAA8AAAAGAAEAAAAAABAAAAAGAAEAAAABABAAAAAGAAEAAAACABAAAAAGAAEAAAADABAAAAAGAAEAAAAEABAAAAAGAAEAAAAFABAAAAAGAAEAAAAGABAAAAAGAAEAAAAHABAAAAAGAAEAAAAIABAAAAAGAAEAAAAJABAAAAAGAAEAAAAKABAAAAAGAAEAAAALABAAAAAGAAEAAAAMABAAAAAGAAEAAAANABAAAAAGAAEAAAAOABAAAAAGAAEAAAAPABAAAAAGAAEAAAAQABAAAAAGAAEAAAARABAAAAAGAAEAAAASABAAAAAGAAEAAAATABAAAAAGAAEAAAAUABAAAAAGAAEAAAAVABAAAAAGAAEAAAAWABAAAAAGAAEAAAAXABAAAAAGAAEAAAAYABAAAAAGAAEAAAAZABAAAAAGAAEAAAAaABAAAAAGAAEAAAAbABAAAAAGAAEAAAAcABAAAAAGAAEAAAAdABAAAAAGAAEAAAAeABAAAAAGAAEAAAAfABAAAAAGAAEAAAAAABEAAAAGAAEAAAABABEAAAAGAAEAAAACABEAAAAGAAEAAAADABEAAAAGAAEAAAAEABEAAAAGAAEAAAAFABEAAAAGAAEAAAAGABEAAAAGAAEAAAAHABEAAAAGAAEAAAAIABEAAAAGAAEAAAAJABEAAAAGAAEAAAAKABEAAAAGAAEAAAALABEAAAAGAAEAAAAMABEAAAAGAAEAAAANABEAAAAGAAEAAAAOABEAAAAGAAEAAAAPABEAAAAGAAEAAAAQABEAAAAGAAEAAAARABEAAAAGAAEAAAASABEAAAAGAAEAAAATABEAAAAGAAEAAAAUABEAAAAGAAEAAAAVABEAAAAGAAEAAAAWABEAAAAGAAEAAAAXABEAAAAGAAEAAAAYABEAAAAGAAEAAAAZABEAAAAGAAEAAAAaABEAAAAGAAEAAAAbABEAAAAGAAEAAAAcABEAAAAGAAEAAAAdABEAAAAGAAEAAAAeABEAAAAGAAEAAAAfABEAAAAGAAEAAAAAABIAAAAGAAEAAAABABIAAAAGAAEAAAACABIAAAAGAAEAAAADABIAAAAGAAEAAAAEABIAAAAGAAEAAAAFABIAAAAGAAEAAAAGABIAAAAGAAEAAAAHABIAAAAGAAEAAAAIABIAAAAGAAEAAAAJABIAAAAGAAEAAAAKABIAAAAGAAEAAAALABIAAAAGAAEAAAAMABIAAAAGAAEAAAANABIAAAAGAAEAAAAOABIAAAAGAAEAAAAPABIAAAAGAAEAAAAQABIAAAAGAAEAAAARABIAAAAGAAEAAAASABIAAAAGAAEAAAATABIAAAAGAAEAAAAUABIAAAAGAAEAAAAVABIAAAAGAAEAAAAWABIAAAAGAAEAAAAXABIAAAAGAAEAAAAYABIAAAAGAAEAAAAZABIAAAAGAAEAAAAaABIAAAAGAAEAAAAbABIAAAAGAAEAAAAcABIAAAAGAAEAAAAdABIAAAAGAAEAAAAeABIAAAAGAAEAAAAfABIAAAAGAAEAAAAAABMAAAAGAAEAAAABABMAAAAGAAEAAAACABMAAAAGAAEAAAADABMAAAAGAAEAAAAEABMAAAAGAAEAAAAFABMAAAAGAAEAAAAGABMAAAAGAAEAAAAHABMAAAAGAAEAAAAIABMAAAAGAAEAAAAJABMAAAAGAAEAAAAKABMAAAAGAAEAAAALABMAAAAGAAEAAAAMABMAAAAGAAEAAAANABMAAAAGAAEAAAAOABMAAAAGAAEAAAAPABMAAAAGAAEAAAAQABMAAAAGAAEAAAARABMAAAAGAAEAAAASABMAAAAGAAEAAAATABMAAAAGAAEAAAAUABMAAAAGAAEAAAAVABMAAAAGAAEAAAAWABMAAAAGAAEAAAAXABMAAAAGAAEAAAAYABMAAAAGAAEAAAAZABMAAAAGAAEAAAAaABMAAAAGAAEAAAAbABMAAAAGAAEAAAAcABMAAAAGAAEAAAAdABMAAAAGAAEAAAAeABMAAAAGAAEAAAAfABMAAAAGAAEAAAAAABQAAAAGAAEAAAABABQAAAAGAAEAAAACABQAAAAGAAEAAAADABQAAAAGAAEAAAAEABQAAAAGAAEAAAAFABQAAAAGAAEAAAAGABQAAAAGAAEAAAAHABQAAAAGAAEAAAAIABQAAAAGAAEAAAAJABQAAAAGAAEAAAAKABQAAAAGAAEAAAALABQAAAAGAAEAAAAMABQAAAAGAAEAAAANABQAAAAGAAEAAAAOABQAAAAGAAEAAAAPABQAAAAGAAEAAAAQABQAAAAGAAEAAAARABQAAAAGAAEAAAASABQAAAAGAAEAAAATABQAAAAGAAEAAAAUABQAAAAGAAEAAAAVABQAAAAGAAEAAAAWABQAAAAGAAEAAAAXABQAAAAGAAEAAAAYABQAAAAGAAEAAAAZABQAAAAGAAEAAAAaABQAAAAGAAEAAAAbABQAAAAGAAEAAAAcABQAAAAGAAEAAAAdABQAAAAGAAEAAAAeABQAAAAGAAEAAAAfABQAAAAGAAEAAAA=")
+tile_set = ExtResource("10_1lufv")
+
+[node name="改写·声音" type="TileMapLayer" parent="属性" unique_id=812972934]
+scale = Vector2(0.25, 0.25)
+tile_set = ExtResource("10_1lufv")
+
+[node name="改写·刷新" type="TileMapLayer" parent="属性" unique_id=1122070529]
+scale = Vector2(0.25, 0.25)
+tile_set = ExtResource("10_1lufv")
+
+[node name="区域" type="TileMapLayer" parent="." unique_id=1651717640]
+scale = Vector2(0.25, 0.25)
+tile_map_data = PackedByteArray("AAAAAAAAAAADAAAAAAABAAAAAAADAAAAAAACAAAAAAADAAAAAAADAAAAAAADAAAAAAAEAAAAAAADAAAAAAAFAAAAAAADAAAAAAAGAAAAAAADAAAAAAAHAAAAAAADAAAAAAAIAAAAAAADAAAAAAAJAAAAAAADAAAAAAAKAAAAAAADAAAAAAALAAAAAAADAAAAAAAMAAAAAAADAAAAAAANAAAAAAADAAAAAAAOAAAAAAADAAAAAAAPAAAAAAADAAAAAAAQAAAAAAADAAAAAAARAAAAAAADAAAAAAASAAAAAAADAAAAAAATAAAAAAADAAAAAAAUAAAAAAADAAAAAAAVAAAAAAADAAAAAAAWAAAAAAADAAAAAAAXAAAAAAADAAAAAAAYAAAAAAADAAAAAAAZAAAAAAADAAAAAAAaAAAAAAADAAAAAAAbAAAAAAADAAAAAAAcAAAAAAADAAAAAAAdAAAAAAADAAAAAAAeAAAAAAADAAAAAAAfAAAAAAADAAAAAAAAAAEAAAADAAAAAAABAAEAAAADAAAAAAACAAEAAAADAAAAAAADAAEAAAADAAAAAAAEAAEAAAADAAAAAAAFAAEAAAADAAAAAAAGAAEAAAADAAAAAAAHAAEAAAADAAAAAAAIAAEAAAADAAAAAAAJAAEAAAADAAAAAAAKAAEAAAADAAAAAAALAAEAAAADAAAAAAAMAAEAAAADAAAAAAANAAEAAAADAAAAAAAOAAEAAAADAAAAAAAPAAEAAAADAAAAAAAQAAEAAAADAAAAAAARAAEAAAADAAAAAAASAAEAAAADAAAAAAATAAEAAAADAAAAAAAUAAEAAAADAAAAAAAVAAEAAAADAAAAAAAWAAEAAAADAAAAAAAXAAEAAAADAAAAAAAYAAEAAAADAAAAAAAZAAEAAAADAAAAAAAaAAEAAAADAAAAAAAbAAEAAAADAAAAAAAcAAEAAAADAAAAAAAdAAEAAAADAAAAAAAeAAEAAAADAAAAAAAfAAEAAAADAAAAAAAAAAIAAAADAAAAAAABAAIAAAADAAAAAAACAAIAAAADAAAAAAADAAIAAAADAAAAAAAEAAIAAAADAAAAAAAFAAIAAAADAAAAAAAGAAIAAAADAAAAAAAHAAIAAAADAAAAAAAIAAIAAAADAAAAAAAJAAIAAAADAAAAAAAKAAIAAAADAAAAAAALAAIAAAADAAAAAAAMAAIAAAADAAAAAAANAAIAAAADAAAAAAAOAAIAAAADAAAAAAAPAAIAAAADAAAAAAAQAAIAAAADAAAAAAARAAIAAAADAAAAAAASAAIAAAADAAAAAAATAAIAAAADAAAAAAAUAAIAAAADAAAAAAAVAAIAAAADAAAAAAAWAAIAAAADAAAAAAAXAAIAAAADAAAAAAAYAAIAAAADAAAAAAAZAAIAAAADAAAAAAAaAAIAAAADAAAAAAAbAAIAAAADAAAAAAAcAAIAAAADAAAAAAAdAAIAAAADAAAAAAAeAAIAAAADAAAAAAAfAAIAAAADAAAAAAAAAAMAAAADAAAAAAABAAMAAAADAAAAAAACAAMAAAADAAAAAAADAAMAAAADAAAAAAAEAAMAAAADAAAAAAAFAAMAAAADAAAAAAAGAAMAAAADAAAAAAAHAAMAAAADAAAAAAAIAAMAAAADAAAAAAAJAAMAAAADAAAAAAAKAAMAAAADAAAAAAALAAMAAAADAAAAAAAMAAMAAAADAAAAAAANAAMAAAADAAAAAAAOAAMAAAADAAAAAAAPAAMAAAADAAAAAAAQAAMAAAADAAAAAAARAAMAAAADAAAAAAASAAMAAAADAAAAAAATAAMAAAADAAAAAAAUAAMAAAADAAAAAAAVAAMAAAADAAAAAAAWAAMAAAADAAAAAAAXAAMAAAADAAAAAAAYAAMAAAADAAAAAAAZAAMAAAADAAAAAAAaAAMAAAADAAAAAAAbAAMAAAADAAAAAAAcAAMAAAADAAAAAAAdAAMAAAADAAAAAAAeAAMAAAADAAAAAAAfAAMAAAADAAAAAAAAAAQAAAADAAAAAAABAAQAAAADAAAAAAACAAQAAAADAAAAAAADAAQAAAADAAAAAAAEAAQAAAADAAAAAAAFAAQAAAADAAAAAAAGAAQAAAADAAAAAAAHAAQAAAADAAAAAAAIAAQAAAADAAAAAAAJAAQAAAADAAAAAAAKAAQAAAADAAAAAAALAAQAAAADAAAAAAAMAAQAAAADAAAAAAANAAQAAAADAAAAAAAOAAQAAAADAAAAAAAPAAQAAAADAAAAAAAQAAQAAAADAAAAAAARAAQAAAADAAAAAAASAAQAAAADAAAAAAATAAQAAAADAAAAAAAUAAQAAAADAAAAAAAVAAQAAAADAAAAAAAWAAQAAAADAAAAAAAXAAQAAAADAAAAAAAYAAQAAAADAAAAAAAZAAQAAAADAAAAAAAaAAQAAAADAAAAAAAbAAQAAAADAAAAAAAcAAQAAAADAAAAAAAdAAQAAAADAAAAAAAeAAQAAAADAAAAAAAfAAQAAAADAAAAAAAAAAUAAAADAAAAAAABAAUAAAADAAAAAAACAAUAAAADAAAAAAADAAUAAAADAAAAAAAEAAUAAAADAAAAAAAFAAUAAAADAAAAAAAGAAUAAAADAAAAAAAHAAUAAAADAAAAAAAIAAUAAAADAAAAAAAJAAUAAAADAAAAAAAKAAUAAAADAAAAAAALAAUAAAADAAAAAAAMAAUAAAADAAAAAAANAAUAAAADAAAAAAAOAAUAAAADAAAAAAAPAAUAAAADAAAAAAAQAAUAAAADAAAAAAARAAUAAAADAAAAAAASAAUAAAADAAAAAAATAAUAAAADAAAAAAAUAAUAAAADAAAAAAAVAAUAAAADAAAAAAAWAAUAAAADAAAAAAAXAAUAAAADAAAAAAAYAAUAAAADAAAAAAAZAAUAAAADAAAAAAAaAAUAAAADAAAAAAAbAAUAAAADAAAAAAAcAAUAAAADAAAAAAAdAAUAAAADAAAAAAAeAAUAAAADAAAAAAAfAAUAAAADAAAAAAAAAAYAAAADAAAAAAABAAYAAAADAAAAAAACAAYAAAADAAAAAAADAAYAAAADAAAAAAAEAAYAAAADAAAAAAAFAAYAAAADAAAAAAAGAAYAAAADAAAAAAAHAAYAAAADAAAAAAAIAAYAAAADAAAAAAAJAAYAAAADAAAAAAAKAAYAAAADAAAAAAALAAYAAAADAAAAAAAMAAYAAAADAAAAAAANAAYAAAADAAAAAAAOAAYAAAADAAAAAAAPAAYAAAADAAAAAAAQAAYAAAADAAAAAAARAAYAAAADAAAAAAASAAYAAAADAAAAAAATAAYAAAADAAAAAAAUAAYAAAADAAAAAAAVAAYAAAADAAAAAAAWAAYAAAADAAAAAAAXAAYAAAADAAAAAAAYAAYAAAADAAAAAAAZAAYAAAADAAAAAAAaAAYAAAADAAAAAAAbAAYAAAADAAAAAAAcAAYAAAADAAAAAAAdAAYAAAADAAAAAAAeAAYAAAADAAAAAAAfAAYAAAADAAAAAAAAAAcAAAADAAAAAAABAAcAAAADAAAAAAACAAcAAAADAAAAAAADAAcAAAADAAAAAAAEAAcAAAADAAAAAAAFAAcAAAADAAAAAAAGAAcAAAADAAAAAAAHAAcAAAADAAAAAAAIAAcAAAADAAAAAAAJAAcAAAADAAAAAAAKAAcAAAADAAAAAAALAAcAAAADAAAAAAAMAAcAAAADAAAAAAANAAcAAAADAAAAAAAOAAcAAAADAAAAAAAPAAcAAAADAAAAAAAQAAcAAAADAAAAAAARAAcAAAADAAAAAAASAAcAAAADAAAAAAATAAcAAAADAAAAAAAUAAcAAAADAAAAAAAVAAcAAAADAAAAAAAWAAcAAAADAAAAAAAXAAcAAAADAAAAAAAYAAcAAAADAAAAAAAZAAcAAAADAAAAAAAaAAcAAAADAAAAAAAbAAcAAAADAAAAAAAcAAcAAAADAAAAAAAdAAcAAAADAAAAAAAeAAcAAAADAAAAAAAfAAcAAAADAAAAAAAAAAgAAAADAAAAAAABAAgAAAADAAAAAAACAAgAAAADAAAAAAADAAgAAAADAAAAAAAEAAgAAAADAAAAAAAFAAgAAAADAAAAAAAGAAgAAAADAAAAAAAHAAgAAAADAAAAAAAIAAgAAAADAAAAAAAJAAgAAAADAAAAAAAKAAgAAAADAAAAAAALAAgAAAADAAAAAAAMAAgAAAADAAAAAAANAAgAAAADAAAAAAAOAAgAAAADAAAAAAAPAAgAAAADAAAAAAAQAAgAAAADAAAAAAARAAgAAAADAAAAAAASAAgAAAADAAAAAAATAAgAAAADAAAAAAAUAAgAAAADAAAAAAAVAAgAAAADAAAAAAAWAAgAAAADAAAAAAAXAAgAAAADAAAAAAAYAAgAAAADAAAAAAAZAAgAAAADAAAAAAAaAAgAAAADAAAAAAAbAAgAAAADAAAAAAAcAAgAAAADAAAAAAAdAAgAAAADAAAAAAAeAAgAAAADAAAAAAAfAAgAAAADAAAAAAAAAAkAAAADAAAAAAABAAkAAAADAAAAAAACAAkAAAADAAAAAAADAAkAAAADAAAAAAAEAAkAAAADAAAAAAAFAAkAAAADAAAAAAAGAAkAAAADAAAAAAAHAAkAAAADAAAAAAAIAAkAAAADAAAAAAAJAAkAAAADAAAAAAAKAAkAAAADAAAAAAALAAkAAAADAAAAAAAMAAkAAAADAAAAAAANAAkAAAADAAAAAAAOAAkAAAADAAAAAAAPAAkAAAADAAAAAAAQAAkAAAADAAAAAAARAAkAAAADAAAAAAASAAkAAAADAAAAAAATAAkAAAADAAAAAAAUAAkAAAADAAAAAAAVAAkAAAADAAAAAAAWAAkAAAADAAAAAAAXAAkAAAADAAAAAAAYAAkAAAADAAAAAAAZAAkAAAADAAAAAAAaAAkAAAADAAAAAAAbAAkAAAADAAAAAAAcAAkAAAADAAAAAAAdAAkAAAADAAAAAAAeAAkAAAADAAAAAAAfAAkAAAADAAAAAAAAAAoAAAADAAAAAAABAAoAAAADAAAAAAACAAoAAAADAAAAAAADAAoAAAADAAAAAAAEAAoAAAADAAAAAAAFAAoAAAADAAAAAAAGAAoAAAADAAAAAAAHAAoAAAADAAAAAAAIAAoAAAADAAAAAAAJAAoAAAADAAAAAAAKAAoAAAADAAAAAAALAAoAAAADAAAAAAAMAAoAAAADAAAAAAANAAoAAAADAAAAAAAOAAoAAAADAAAAAAAPAAoAAAADAAAAAAAQAAoAAAADAAAAAAARAAoAAAADAAAAAAASAAoAAAADAAAAAAATAAoAAAADAAAAAAAUAAoAAAADAAAAAAAVAAoAAAADAAAAAAAWAAoAAAADAAAAAAAXAAoAAAADAAAAAAAYAAoAAAADAAAAAAAZAAoAAAADAAAAAAAaAAoAAAADAAAAAAAbAAoAAAADAAAAAAAcAAoAAAADAAAAAAAdAAoAAAADAAAAAAAeAAoAAAADAAAAAAAfAAoAAAADAAAAAAAAAAsAAAADAAAAAAABAAsAAAADAAAAAAACAAsAAAADAAAAAAADAAsAAAADAAAAAAAEAAsAAAADAAAAAAAFAAsAAAADAAAAAAAGAAsAAAADAAAAAAAHAAsAAAADAAAAAAAIAAsAAAADAAAAAAAJAAsAAAADAAAAAAAKAAsAAAADAAAAAAALAAsAAAADAAAAAAAMAAsAAAADAAAAAAANAAsAAAADAAAAAAAOAAsAAAADAAAAAAAPAAsAAAADAAAAAAAQAAsAAAADAAAAAAARAAsAAAADAAAAAAASAAsAAAADAAAAAAATAAsAAAADAAAAAAAUAAsAAAADAAAAAAAVAAsAAAADAAAAAAAWAAsAAAADAAAAAAAXAAsAAAADAAAAAAAYAAsAAAADAAAAAAAZAAsAAAADAAAAAAAaAAsAAAADAAAAAAAbAAsAAAADAAAAAAAcAAsAAAADAAAAAAAdAAsAAAADAAAAAAAeAAsAAAADAAAAAAAfAAsAAAADAAAAAAAAAAwAAAADAAAAAAABAAwAAAADAAAAAAACAAwAAAADAAAAAAADAAwAAAADAAAAAAAEAAwAAAADAAAAAAAFAAwAAAADAAAAAAAGAAwAAAADAAAAAAAHAAwAAAADAAAAAAAIAAwAAAADAAAAAAAJAAwAAAADAAAAAAAKAAwAAAADAAAAAAALAAwAAAADAAAAAAAMAAwAAAADAAAAAAANAAwAAAADAAAAAAAOAAwAAAADAAAAAAAPAAwAAAADAAAAAAAQAAwAAAADAAAAAAARAAwAAAADAAAAAAASAAwAAAADAAAAAAATAAwAAAADAAAAAAAUAAwAAAADAAAAAAAVAAwAAAADAAAAAAAWAAwAAAADAAAAAAAXAAwAAAADAAAAAAAYAAwAAAADAAAAAAAZAAwAAAADAAAAAAAaAAwAAAADAAAAAAAbAAwAAAADAAAAAAAcAAwAAAADAAAAAAAdAAwAAAADAAAAAAAeAAwAAAADAAAAAAAfAAwAAAADAAAAAAAAAA0AAAADAAAAAAABAA0AAAADAAAAAAACAA0AAAADAAAAAAADAA0AAAADAAAAAAAEAA0AAAADAAAAAAAFAA0AAAADAAAAAAAGAA0AAAADAAAAAAAHAA0AAAADAAAAAAAIAA0AAAADAAAAAAAJAA0AAAADAAAAAAAKAA0AAAADAAAAAAALAA0AAAADAAAAAAAMAA0AAAADAAAAAAANAA0AAAADAAAAAAAOAA0AAAADAAAAAAAPAA0AAAADAAAAAAAQAA0AAAADAAAAAAARAA0AAAADAAAAAAASAA0AAAADAAAAAAATAA0AAAADAAAAAAAUAA0AAAADAAAAAAAVAA0AAAADAAAAAAAWAA0AAAADAAAAAAAXAA0AAAADAAAAAAAYAA0AAAADAAAAAAAZAA0AAAADAAAAAAAaAA0AAAADAAAAAAAbAA0AAAADAAAAAAAcAA0AAAADAAAAAAAdAA0AAAADAAAAAAAeAA0AAAADAAAAAAAfAA0AAAADAAAAAAAAAA4AAAADAAAAAAABAA4AAAADAAAAAAACAA4AAAADAAAAAAADAA4AAAADAAAAAAAEAA4AAAADAAAAAAAFAA4AAAADAAAAAAAGAA4AAAADAAAAAAAHAA4AAAADAAAAAAAIAA4AAAADAAAAAAAJAA4AAAADAAAAAAAKAA4AAAADAAAAAAALAA4AAAADAAAAAAAMAA4AAAADAAAAAAANAA4AAAADAAAAAAAOAA4AAAADAAAAAAAPAA4AAAADAAAAAAAQAA4AAAADAAAAAAARAA4AAAADAAAAAAASAA4AAAADAAAAAAATAA4AAAADAAAAAAAUAA4AAAADAAAAAAAVAA4AAAADAAAAAAAWAA4AAAADAAAAAAAXAA4AAAADAAAAAAAYAA4AAAADAAAAAAAZAA4AAAADAAAAAAAaAA4AAAADAAAAAAAbAA4AAAADAAAAAAAcAA4AAAADAAAAAAAdAA4AAAADAAAAAAAeAA4AAAADAAAAAAAfAA4AAAADAAAAAAAAAA8AAAADAAAAAAABAA8AAAADAAAAAAACAA8AAAADAAAAAAADAA8AAAADAAAAAAAEAA8AAAADAAAAAAAFAA8AAAADAAAAAAAGAA8AAAADAAAAAAAHAA8AAAADAAAAAAAIAA8AAAADAAAAAAAJAA8AAAADAAAAAAAKAA8AAAADAAAAAAALAA8AAAADAAAAAAAMAA8AAAADAAAAAAANAA8AAAADAAAAAAAOAA8AAAADAAAAAAAPAA8AAAADAAAAAAAQAA8AAAADAAAAAAARAA8AAAADAAAAAAASAA8AAAADAAAAAAATAA8AAAADAAAAAAAUAA8AAAADAAAAAAAVAA8AAAADAAAAAAAWAA8AAAADAAAAAAAXAA8AAAADAAAAAAAYAA8AAAADAAAAAAAZAA8AAAADAAAAAAAaAA8AAAADAAAAAAAbAA8AAAADAAAAAAAcAA8AAAADAAAAAAAdAA8AAAADAAAAAAAeAA8AAAADAAAAAAAfAA8AAAADAAAAAAAAABAAAAADAAAAAAABABAAAAADAAAAAAACABAAAAADAAAAAAADABAAAAADAAAAAAAEABAAAAADAAAAAAAFABAAAAADAAAAAAAGABAAAAADAAAAAAAHABAAAAADAAAAAAAIABAAAAADAAAAAAAJABAAAAADAAAAAAAKABAAAAADAAAAAAALABAAAAADAAAAAAAMABAAAAADAAAAAAANABAAAAADAAAAAAAOABAAAAADAAAAAAAPABAAAAADAAAAAAAQABAAAAADAAAAAAARABAAAAADAAAAAAASABAAAAADAAAAAAATABAAAAADAAAAAAAUABAAAAADAAAAAAAVABAAAAADAAAAAAAWABAAAAADAAAAAAAXABAAAAADAAAAAAAYABAAAAADAAAAAAAZABAAAAADAAAAAAAaABAAAAADAAAAAAAbABAAAAADAAAAAAAcABAAAAADAAAAAAAdABAAAAADAAAAAAAeABAAAAADAAAAAAAfABAAAAADAAAAAAAAABEAAAADAAAAAAABABEAAAADAAAAAAACABEAAAADAAAAAAADABEAAAADAAAAAAAEABEAAAADAAAAAAAFABEAAAADAAAAAAAGABEAAAADAAAAAAAHABEAAAADAAAAAAAIABEAAAADAAAAAAAJABEAAAADAAAAAAAKABEAAAADAAAAAAALABEAAAADAAAAAAAMABEAAAADAAAAAAANABEAAAADAAAAAAAOABEAAAADAAAAAAAPABEAAAADAAAAAAAQABEAAAADAAAAAAARABEAAAADAAAAAAASABEAAAADAAAAAAATABEAAAADAAAAAAAUABEAAAADAAAAAAAVABEAAAADAAAAAAAWABEAAAADAAAAAAAXABEAAAADAAAAAAAYABEAAAADAAAAAAAZABEAAAADAAAAAAAaABEAAAADAAAAAAAbABEAAAADAAAAAAAcABEAAAADAAAAAAAdABEAAAADAAAAAAAeABEAAAADAAAAAAAfABEAAAADAAAAAAAAABIAAAADAAAAAAABABIAAAADAAAAAAACABIAAAADAAAAAAADABIAAAADAAAAAAAEABIAAAADAAAAAAAFABIAAAADAAAAAAAGABIAAAADAAAAAAAHABIAAAADAAAAAAAIABIAAAADAAAAAAAJABIAAAADAAAAAAAKABIAAAADAAAAAAALABIAAAADAAAAAAAMABIAAAADAAAAAAANABIAAAADAAAAAAAOABIAAAADAAAAAAAPABIAAAADAAAAAAAQABIAAAADAAAAAAARABIAAAADAAAAAAASABIAAAADAAAAAAATABIAAAADAAAAAAAUABIAAAADAAAAAAAVABIAAAADAAAAAAAWABIAAAADAAAAAAAXABIAAAADAAAAAAAYABIAAAADAAAAAAAZABIAAAADAAAAAAAaABIAAAADAAAAAAAbABIAAAADAAAAAAAcABIAAAADAAAAAAAdABIAAAADAAAAAAAeABIAAAADAAAAAAAfABIAAAADAAAAAAAAABMAAAADAAAAAAABABMAAAADAAAAAAACABMAAAADAAAAAAADABMAAAADAAAAAAAEABMAAAADAAAAAAAFABMAAAADAAAAAAAGABMAAAADAAAAAAAHABMAAAADAAAAAAAIABMAAAADAAAAAAAJABMAAAADAAAAAAAKABMAAAADAAAAAAALABMAAAADAAAAAAAMABMAAAADAAAAAAANABMAAAADAAAAAAAOABMAAAADAAAAAAAPABMAAAADAAAAAAAQABMAAAADAAAAAAARABMAAAADAAAAAAASABMAAAADAAAAAAATABMAAAADAAAAAAAUABMAAAADAAAAAAAVABMAAAADAAAAAAAWABMAAAADAAAAAAAXABMAAAADAAAAAAAYABMAAAADAAAAAAAZABMAAAADAAAAAAAaABMAAAADAAAAAAAbABMAAAADAAAAAAAcABMAAAADAAAAAAAdABMAAAADAAAAAAAeABMAAAADAAAAAAAfABMAAAADAAAAAAAAABQAAAADAAAAAAABABQAAAADAAAAAAACABQAAAADAAAAAAADABQAAAADAAAAAAAEABQAAAADAAAAAAAFABQAAAADAAAAAAAGABQAAAADAAAAAAAHABQAAAADAAAAAAAIABQAAAADAAAAAAAJABQAAAADAAAAAAAKABQAAAADAAAAAAALABQAAAADAAAAAAAMABQAAAADAAAAAAANABQAAAADAAAAAAAOABQAAAADAAAAAAAPABQAAAADAAAAAAAQABQAAAADAAAAAAARABQAAAADAAAAAAASABQAAAADAAAAAAATABQAAAADAAAAAAAUABQAAAADAAAAAAAVABQAAAADAAAAAAAWABQAAAADAAAAAAAXABQAAAADAAAAAAAYABQAAAADAAAAAAAZABQAAAADAAAAAAAaABQAAAADAAAAAAAbABQAAAADAAAAAAAcABQAAAADAAAAAAAdABQAAAADAAAAAAAeABQAAAADAAAAAAAfABQAAAADAAAAAAA=")
+tile_set = ExtResource("11_rrvww")
+
+[node name="房间" type="TileMapLayer" parent="." unique_id=1969265273]
+scale = Vector2(0.25, 0.25)
+tile_map_data = PackedByteArray("AAACAP//AAAAAAAAAAADAP//AAAAAAAAAAAEAP//AAAAAAAAAAAFAP//AAAAAAAAAAAGAP//AAAAAAAAAAAHAP//AAAAAAAAAAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAACAAEAAAAAAAAAAAADAAEAAAAAAAAAAAAEAAEAAAAAAAAAAAAFAAEAAAAAAAAAAAAGAAEAAAAAAAAAAAAHAAEAAAAAAAAAAAACAAIAAAAEAAAAAAADAAIAAAAEAAAAAAAEAAIAAAAEAAAAAAAFAAIAAAAEAAAAAAAGAAIAAAAEAAAAAAAHAAIAAAAEAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAAAAAAAAAABAAMAAAAEAAAAAAABAAQAAAAEAAAAAAABAAUAAAAEAAAAAAABAAYAAAAEAAAAAAABAAcAAAAEAAAAAAACAAMAAAAEAAAAAAADAAMAAAAEAAAAAAAEAAMAAAAEAAAAAAAFAAMAAAAEAAAAAAAGAAMAAAAEAAAAAAAHAAMAAAAEAAAAAAACAAQAAAAEAAAAAAADAAQAAAAEAAAAAAAEAAQAAAAEAAAAAAAFAAQAAAAEAAAAAAAGAAQAAAAEAAAAAAAHAAQAAAAEAAAAAAACAAUAAAAEAAAAAAADAAUAAAAEAAAAAAAEAAUAAAAEAAAAAAAFAAUAAAAEAAAAAAAGAAUAAAAEAAAAAAAHAAUAAAAEAAAAAAACAAYAAAAEAAAAAAADAAYAAAAEAAAAAAAEAAYAAAAEAAAAAAAFAAYAAAAEAAAAAAAGAAYAAAAEAAAAAAAHAAYAAAAEAAAAAAACAAcAAAAEAAAAAAADAAcAAAAEAAAAAAAEAAcAAAAEAAAAAAAFAAcAAAAEAAAAAAAGAAcAAAAEAAAAAAAHAAcAAAAEAAAAAAAJAP//AAABAAAAAAAKAP//AAABAAAAAAALAP//AAABAAAAAAAMAP//AAABAAAAAAANAP//AAABAAAAAAAOAP//AAABAAAAAAAJAAAAAAABAAAAAAAKAAAAAAABAAAAAAALAAAAAAABAAAAAAAMAAAAAAABAAAAAAANAAAAAAABAAAAAAAOAAAAAAABAAAAAAAJAAEAAAABAAAAAAAKAAEAAAABAAAAAAALAAEAAAABAAAAAAAMAAEAAAABAAAAAAANAAEAAAABAAAAAAAOAAEAAAABAAAAAAAJAAIAAAAFAAAAAAAKAAIAAAAFAAAAAAALAAIAAAAFAAAAAAAMAAIAAAAFAAAAAAANAAIAAAAFAAAAAAAOAAIAAAAFAAAAAAAJAAMAAAAFAAAAAAAKAAMAAAAFAAAAAAALAAMAAAAFAAAAAAAMAAMAAAAFAAAAAAANAAMAAAAFAAAAAAAOAAMAAAAFAAAAAAAJAAQAAAAFAAAAAAAKAAQAAAAFAAAAAAALAAQAAAAFAAAAAAAMAAQAAAAFAAAAAAANAAQAAAAFAAAAAAAOAAQAAAAFAAAAAAAJAAUAAAAFAAAAAAAKAAUAAAAFAAAAAAALAAUAAAAFAAAAAAAMAAUAAAAFAAAAAAANAAUAAAAFAAAAAAAOAAUAAAAFAAAAAAAJAAYAAAAFAAAAAAAKAAYAAAAFAAAAAAALAAYAAAAFAAAAAAAMAAYAAAAFAAAAAAANAAYAAAAFAAAAAAAOAAYAAAAFAAAAAAAJAAcAAAAFAAAAAAAKAAcAAAAFAAAAAAALAAcAAAAFAAAAAAAMAAcAAAAFAAAAAAANAAcAAAAFAAAAAAAOAAcAAAAFAAAAAAAQAP//AAACAAAAAAARAP//AAACAAAAAAASAP//AAACAAAAAAATAP//AAACAAAAAAAUAP//AAACAAAAAAAVAP//AAACAAAAAAAWAP//AAACAAAAAAAXAP//AAACAAAAAAAQAAAAAAACAAAAAAARAAAAAAACAAAAAAASAAAAAAACAAAAAAATAAAAAAACAAAAAAAUAAAAAAACAAAAAAAVAAAAAAACAAAAAAAWAAAAAAACAAAAAAAXAAAAAAACAAAAAAAQAAEAAAACAAAAAAARAAEAAAACAAAAAAASAAEAAAACAAAAAAATAAEAAAACAAAAAAAUAAEAAAACAAAAAAAVAAEAAAACAAAAAAAWAAEAAAACAAAAAAAXAAEAAAACAAAAAAAQAAIAAAAGAAAAAAARAAIAAAAGAAAAAAASAAIAAAAGAAAAAAATAAIAAAAGAAAAAAAUAAIAAAAGAAAAAAAVAAIAAAAGAAAAAAAWAAIAAAAGAAAAAAAXAAIAAAAGAAAAAAAQAAMAAAAGAAAAAAARAAMAAAAGAAAAAAASAAMAAAAGAAAAAAATAAMAAAAGAAAAAAAUAAMAAAAGAAAAAAAVAAMAAAAGAAAAAAAWAAMAAAAGAAAAAAAXAAMAAAAGAAAAAAAQAAQAAAAGAAAAAAARAAQAAAAGAAAAAAASAAQAAAAGAAAAAAATAAQAAAAGAAAAAAAUAAQAAAAGAAAAAAAVAAQAAAAGAAAAAAAWAAQAAAAGAAAAAAAXAAQAAAAGAAAAAAAQAAUAAAAGAAAAAAARAAUAAAAGAAAAAAASAAUAAAAGAAAAAAATAAUAAAAGAAAAAAAUAAUAAAAGAAAAAAAVAAUAAAAGAAAAAAAWAAUAAAAGAAAAAAAXAAUAAAAGAAAAAAAQAAYAAAAGAAAAAAARAAYAAAAGAAAAAAASAAYAAAAGAAAAAAATAAYAAAAGAAAAAAAUAAYAAAAGAAAAAAAVAAYAAAAGAAAAAAAWAAYAAAAGAAAAAAAXAAYAAAAGAAAAAAAQAAcAAAAGAAAAAAARAAcAAAAGAAAAAAASAAcAAAAGAAAAAAATAAcAAAAGAAAAAAAUAAcAAAAGAAAAAAAVAAcAAAAGAAAAAAAWAAcAAAAGAAAAAAAXAAcAAAAGAAAAAAAZAP//AAABAAAAAAAaAP//AAABAAAAAAAbAP//AAABAAAAAAAcAP//AAABAAAAAAAdAP//AAABAAAAAAAZAAAAAAABAAAAAAAaAAAAAAABAAAAAAAbAAAAAAABAAAAAAAcAAAAAAABAAAAAAAdAAAAAAABAAAAAAAZAAEAAAABAAAAAAAaAAEAAAABAAAAAAAbAAEAAAABAAAAAAAcAAEAAAABAAAAAAAdAAEAAAABAAAAAAAZAAIAAAAHAAAAAAAaAAIAAAAHAAAAAAAbAAIAAAAHAAAAAAAcAAIAAAAHAAAAAAAdAAIAAAAHAAAAAAAZAAMAAAAHAAAAAAAaAAMAAAAHAAAAAAAbAAMAAAAHAAAAAAAcAAMAAAAHAAAAAAAdAAMAAAAHAAAAAAAZAAQAAAAHAAAAAAAaAAQAAAAHAAAAAAAbAAQAAAAHAAAAAAAcAAQAAAAHAAAAAAAdAAQAAAAHAAAAAAAZAAUAAAAHAAAAAAAaAAUAAAAHAAAAAAAbAAUAAAAHAAAAAAAcAAUAAAAHAAAAAAAdAAUAAAAHAAAAAAAZAAYAAAAHAAAAAAAaAAYAAAAHAAAAAAAbAAYAAAAHAAAAAAAcAAYAAAAHAAAAAAAdAAYAAAAHAAAAAAAZAAcAAAAHAAAAAAAaAAcAAAAHAAAAAAAbAAcAAAAHAAAAAAAcAAcAAAAHAAAAAAAdAAcAAAAHAAAAAAAeAAAAAAABAAAAAAAeAAEAAAABAAAAAAAeAAIAAAABAAAAAAAeAAMAAAAHAAAAAAAeAAQAAAAHAAAAAAAeAAUAAAAHAAAAAAAeAAYAAAAHAAAAAAAeAAcAAAAHAAAAAAABAAgAAAADAAAAAAACAAgAAAADAAAAAAADAAgAAAADAAAAAAAEAAgAAAADAAAAAAAFAAgAAAAEAAAAAAAGAAgAAAADAAAAAAAHAAgAAAADAAAAAAAIAAgAAAADAAAAAAAJAAgAAAADAAAAAAAKAAgAAAADAAAAAAALAAgAAAADAAAAAAAMAAgAAAADAAAAAAANAAgAAAAEAAAAAAAOAAgAAAADAAAAAAAPAAgAAAADAAAAAAAQAAgAAAADAAAAAAARAAgAAAADAAAAAAASAAgAAAADAAAAAAATAAgAAAADAAAAAAAUAAgAAAAEAAAAAAAVAAgAAAADAAAAAAAWAAgAAAADAAAAAAAXAAgAAAADAAAAAAABAAkAAAADAAAAAAACAAkAAAADAAAAAAADAAkAAAADAAAAAAAEAAkAAAADAAAAAAAFAAkAAAAEAAAAAAAGAAkAAAADAAAAAAAHAAkAAAADAAAAAAAIAAkAAAADAAAAAAAJAAkAAAADAAAAAAAKAAkAAAADAAAAAAALAAkAAAADAAAAAAAMAAkAAAADAAAAAAANAAkAAAAEAAAAAAAOAAkAAAADAAAAAAAPAAkAAAADAAAAAAAQAAkAAAADAAAAAAARAAkAAAADAAAAAAASAAkAAAADAAAAAAATAAkAAAADAAAAAAAUAAkAAAAEAAAAAAAVAAkAAAADAAAAAAAWAAkAAAADAAAAAAAXAAkAAAADAAAAAAABAAoAAAADAAAAAAACAAoAAAADAAAAAAADAAoAAAADAAAAAAAEAAoAAAADAAAAAAAFAAoAAAAEAAAAAAAGAAoAAAADAAAAAAAHAAoAAAADAAAAAAAIAAoAAAADAAAAAAAJAAoAAAADAAAAAAAKAAoAAAADAAAAAAALAAoAAAADAAAAAAAMAAoAAAADAAAAAAANAAoAAAAEAAAAAAAOAAoAAAADAAAAAAAPAAoAAAADAAAAAAAQAAoAAAADAAAAAAARAAoAAAADAAAAAAASAAoAAAADAAAAAAATAAoAAAADAAAAAAAUAAoAAAAEAAAAAAAVAAoAAAADAAAAAAAWAAoAAAADAAAAAAAXAAoAAAADAAAAAAABAAsAAAAEAAAAAAACAAsAAAAEAAAAAAADAAsAAAAEAAAAAAAEAAsAAAAEAAAAAAAFAAsAAAAEAAAAAAAGAAsAAAAEAAAAAAAHAAsAAAAEAAAAAAAIAAsAAAAEAAAAAAAJAAsAAAAEAAAAAAAKAAsAAAAEAAAAAAALAAsAAAAEAAAAAAAMAAsAAAAEAAAAAAANAAsAAAAEAAAAAAAOAAsAAAAEAAAAAAAPAAsAAAAEAAAAAAAQAAsAAAAEAAAAAAARAAsAAAAEAAAAAAASAAsAAAAEAAAAAAATAAsAAAAEAAAAAAAUAAsAAAAEAAAAAAAVAAsAAAAEAAAAAAAWAAsAAAAEAAAAAAAXAAsAAAAEAAAAAAABAAwAAAAEAAAAAAACAAwAAAAEAAAAAAADAAwAAAAEAAAAAAAEAAwAAAAEAAAAAAAFAAwAAAAEAAAAAAAGAAwAAAAEAAAAAAAHAAwAAAAEAAAAAAAIAAwAAAAEAAAAAAAJAAwAAAAEAAAAAAAKAAwAAAAEAAAAAAALAAwAAAAEAAAAAAAMAAwAAAAEAAAAAAANAAwAAAAEAAAAAAAOAAwAAAAEAAAAAAAPAAwAAAAEAAAAAAAQAAwAAAAEAAAAAAARAAwAAAAEAAAAAAASAAwAAAAEAAAAAAATAAwAAAAEAAAAAAAUAAwAAAAEAAAAAAAVAAwAAAAEAAAAAAAWAAwAAAAEAAAAAAAXAAwAAAAEAAAAAAABAA0AAAAEAAAAAAACAA0AAAAEAAAAAAADAA0AAAAEAAAAAAAEAA0AAAAEAAAAAAAFAA0AAAAEAAAAAAAGAA0AAAAEAAAAAAAHAA0AAAAEAAAAAAAIAA0AAAAEAAAAAAAJAA0AAAAEAAAAAAAKAA0AAAAEAAAAAAALAA0AAAAEAAAAAAAMAA0AAAAEAAAAAAANAA0AAAAEAAAAAAAOAA0AAAAEAAAAAAAPAA0AAAAEAAAAAAAQAA0AAAAEAAAAAAARAA0AAAAEAAAAAAASAA0AAAAEAAAAAAATAA0AAAAEAAAAAAAUAA0AAAAEAAAAAAAVAA0AAAAEAAAAAAAWAA0AAAAEAAAAAAAXAA0AAAAEAAAAAAABAA4AAAAEAAAAAAACAA4AAAAEAAAAAAADAA4AAAAEAAAAAAAEAA4AAAAEAAAAAAAFAA4AAAAEAAAAAAAGAA4AAAAEAAAAAAAHAA4AAAAEAAAAAAAIAA4AAAAEAAAAAAAJAA4AAAAEAAAAAAAKAA4AAAAEAAAAAAALAA4AAAAEAAAAAAAMAA4AAAAEAAAAAAANAA4AAAAEAAAAAAAOAA4AAAAEAAAAAAAPAA4AAAAEAAAAAAAQAA4AAAAEAAAAAAARAA4AAAAEAAAAAAASAA4AAAAEAAAAAAATAA4AAAAEAAAAAAAUAA4AAAAEAAAAAAAVAA4AAAAEAAAAAAAWAA4AAAAEAAAAAAAXAA4AAAAEAAAAAAABAA8AAAAEAAAAAAACAA8AAAAEAAAAAAADAA8AAAAEAAAAAAAEAA8AAAAEAAAAAAAFAA8AAAAEAAAAAAAGAA8AAAAEAAAAAAAHAA8AAAAEAAAAAAAIAA8AAAAEAAAAAAAJAA8AAAAEAAAAAAAKAA8AAAAEAAAAAAALAA8AAAAEAAAAAAAMAA8AAAAEAAAAAAANAA8AAAAEAAAAAAAOAA8AAAAEAAAAAAAPAA8AAAAEAAAAAAAQAA8AAAAEAAAAAAARAA8AAAAEAAAAAAASAA8AAAAEAAAAAAATAA8AAAAEAAAAAAAUAA8AAAAEAAAAAAAVAA8AAAAEAAAAAAAWAA8AAAAEAAAAAAAXAA8AAAAEAAAAAAABABAAAAAEAAAAAAACABAAAAAEAAAAAAADABAAAAAEAAAAAAAEABAAAAAEAAAAAAAFABAAAAAEAAAAAAAGABAAAAAEAAAAAAAHABAAAAAEAAAAAAAIABAAAAAEAAAAAAAJABAAAAAEAAAAAAAKABAAAAAEAAAAAAALABAAAAAEAAAAAAAMABAAAAAEAAAAAAANABAAAAAEAAAAAAAOABAAAAAEAAAAAAAPABAAAAAEAAAAAAAQABAAAAAEAAAAAAARABAAAAAEAAAAAAASABAAAAAEAAAAAAATABAAAAAEAAAAAAAUABAAAAAEAAAAAAAVABAAAAAEAAAAAAAWABAAAAAEAAAAAAAXABAAAAAEAAAAAAADABEAAAAEAAAAAAAEABEAAAAEAAAAAAAFABEAAAAEAAAAAAAGABEAAAAEAAAAAAAHABEAAAAEAAAAAAAIABEAAAAEAAAAAAAJABEAAAAEAAAAAAAKABEAAAAEAAAAAAALABEAAAAEAAAAAAAMABEAAAAEAAAAAAANABEAAAAEAAAAAAAOABEAAAAEAAAAAAAPABEAAAAEAAAAAAAQABEAAAAEAAAAAAARABEAAAAEAAAAAAASABEAAAAEAAAAAAATABEAAAAEAAAAAAAUABEAAAAEAAAAAAAVABEAAAAEAAAAAAAWABEAAAAEAAAAAAAXABEAAAAEAAAAAAAFABIAAAAEAAAAAAAGABIAAAAEAAAAAAAHABIAAAAEAAAAAAAIABIAAAAEAAAAAAAJABIAAAAEAAAAAAAKABIAAAAEAAAAAAALABIAAAAEAAAAAAAMABIAAAAEAAAAAAANABIAAAAEAAAAAAAOABIAAAAEAAAAAAAPABIAAAAEAAAAAAAQABIAAAAEAAAAAAARABIAAAAEAAAAAAASABIAAAAEAAAAAAATABIAAAAEAAAAAAAUABIAAAAEAAAAAAAFABMAAAAEAAAAAAAGABMAAAAEAAAAAAAHABMAAAAEAAAAAAAIABMAAAAEAAAAAAAJABMAAAAEAAAAAAAKABMAAAAEAAAAAAALABMAAAAEAAAAAAAMABMAAAAEAAAAAAANABMAAAAEAAAAAAAOABMAAAAEAAAAAAAPABMAAAAEAAAAAAAQABMAAAAEAAAAAAARABMAAAAEAAAAAAASABMAAAAEAAAAAAATABMAAAAEAAAAAAAUABMAAAAEAAAAAAAZAAgAAAAAAAEAAAAaAAgAAAAAAAEAAAAbAAgAAAAAAAEAAAAcAAgAAAAEAAEAAAAdAAgAAAAAAAEAAAAeAAgAAAAAAAEAAAAZAAkAAAAAAAEAAAAaAAkAAAAAAAEAAAAbAAkAAAAAAAEAAAAcAAkAAAAEAAEAAAAdAAkAAAAAAAEAAAAeAAkAAAAAAAEAAAAZAAoAAAAAAAEAAAAaAAoAAAAAAAEAAAAbAAoAAAAAAAEAAAAcAAoAAAAEAAEAAAAdAAoAAAAAAAEAAAAeAAoAAAAAAAEAAAAZAAsAAAAEAAEAAAAaAAsAAAAEAAEAAAAbAAsAAAAEAAEAAAAcAAsAAAAEAAEAAAAdAAsAAAAEAAEAAAAeAAsAAAAEAAEAAAAZAAwAAAAEAAEAAAAaAAwAAAAEAAEAAAAbAAwAAAAEAAEAAAAcAAwAAAAEAAEAAAAdAAwAAAAEAAEAAAAeAAwAAAAEAAEAAAAZAA0AAAAEAAEAAAAaAA0AAAAEAAEAAAAbAA0AAAAEAAEAAAAcAA0AAAAEAAEAAAAdAA0AAAAEAAEAAAAeAA0AAAAEAAEAAAAZAA4AAAAEAAEAAAAaAA4AAAAEAAEAAAAbAA4AAAAEAAEAAAAcAA4AAAAEAAEAAAAdAA4AAAAEAAEAAAAeAA4AAAAEAAEAAAAZAA8AAAAEAAEAAAAaAA8AAAAEAAEAAAAbAA8AAAAEAAEAAAAcAA8AAAAEAAEAAAAdAA8AAAAEAAEAAAAeAA8AAAAEAAEAAAAZABAAAAAEAAEAAAAaABAAAAAEAAEAAAAbABAAAAAEAAEAAAAcABAAAAAEAAEAAAAdABAAAAAEAAEAAAAeABAAAAAEAAEAAAAZABEAAAAEAAEAAAAaABEAAAAEAAEAAAAbABEAAAAEAAEAAAAcABEAAAAEAAEAAAAYABAAAAAEAAAAAAALABQAAAAEAAAAAAA=")
+tile_set = ExtResource("12_lmfd0")
+
+[node name="标记" type="TileMapLayer" parent="." unique_id=818614235]
+scale = Vector2(0.25, 0.25)
+tile_set = ExtResource("13_snadk")
+
+[node name="点位" type="Node2D" parent="." unique_id=1679772753]
+
+[node name="到达点_进门" type="Node2D" parent="点位" unique_id=1089793901]
+position = Vector2(184, 312)
+script = ExtResource("14_rjrjb")
+kind = "到达点"
+point_name = "进门"
+
+[node name="到达点_楼梯下" type="Node2D" parent="点位" unique_id=1009588526]
+position = Vector2(448, 216)
+script = ExtResource("14_rjrjb")
+kind = "到达点"
+point_name = "楼梯下"
+
+[node name="地点_诊室" type="Node2D" parent="点位" unique_id=721416681]
+position = Vector2(56, 88)
+script = ExtResource("14_rjrjb")
+point_name = "诊室"
+
+[node name="地点_灶台前" type="Node2D" parent="点位" unique_id=1626464387]
+position = Vector2(296, 56)
+script = ExtResource("14_rjrjb")
+point_name = "灶台前"
+
+[node name="地点_柜台后" type="Node2D" parent="点位" unique_id=1997003961]
+position = Vector2(56, 184)
+script = ExtResource("14_rjrjb")
+point_name = "柜台后"
+
+[node name="地点_柜台前" type="Node2D" parent="点位" unique_id=1127131749]
+position = Vector2(56, 216)
+script = ExtResource("14_rjrjb")
+point_name = "柜台前"
+
+[node name="触发点" type="Node2D" parent="." unique_id=140085036]
+
+[node name="出口_11_20" type="Node2D" parent="触发点" unique_id=572476728]
+position = Vector2(176, 320)
+script = ExtResource("15_h34gt")
+kind = "出口"
+target_map = "sakurazaka"
+target_point = "诊所门口"
+text = "出门"
+
+[node name="出口_27_12" type="Node2D" parent="触发点" unique_id=1554257252]
+position = Vector2(432, 192)
+script = ExtResource("15_h34gt")
+kind = "出口"
+size = Vector2i(2, 1)
+target_map = "room_clinic_2f"
+target_point = "楼梯上"
+text = "上楼"

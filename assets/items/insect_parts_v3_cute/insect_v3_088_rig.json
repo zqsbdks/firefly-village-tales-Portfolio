@@ -1,0 +1,364 @@
+{
+ "motion": "roller",
+ "whole_origin": [
+  132,
+  287
+ ],
+ "body": 376,
+ "front": 227,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_4",
+  "leg_5",
+  "leg_6",
+  "leg_7",
+  "leg_8",
+  "leg_9",
+  "leg_tail"
+ ],
+ "leg_base": [
+  -2,
+  -2,
+  -2,
+  -2,
+  2,
+  2,
+  5,
+  12,
+  18,
+  57
+ ],
+ "belly_joints": [
+  [
+   41,
+   -151
+  ],
+  [
+   41,
+   -118
+  ],
+  [
+   41,
+   -84
+  ],
+  [
+   41,
+   -51
+  ],
+  [
+   41,
+   -17
+  ],
+  [
+   41,
+   10
+  ],
+  [
+   41,
+   44
+  ],
+  [
+   39,
+   76
+  ],
+  [
+   35,
+   107
+  ],
+  [
+   22,
+   150
+  ]
+ ],
+ "note": "可爱版的斗虫骨架初稿（2026-11-12）：从写实版 088 的手工骨架迁移（from_real.py：接点按件里的相对位置换算，位置和缩放按两张整只图的比例换算），再看预览手调。可爱版去掉的件：mandible。单位是整只可爱版图的像素。 看预览后手调：head 缩放 ×0.6；head_belly 缩放 ×0.6；antenna 缩放 ×0.6。",
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_088_rig_thorax.png",
+   "pivot": [
+    92,
+    247
+   ],
+   "scale": 0.682,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_088_rig_head.png",
+   "pivot": [
+    138,
+    160
+   ],
+   "scale": 0.641,
+   "at": [
+    0,
+    -157
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_088_rig_abdomen.png",
+   "pivot": [
+    87,
+    2
+   ],
+   "scale": 0.795,
+   "at": [
+    0,
+    -7
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_088_rig_antenna.png",
+   "pivot": [
+    6,
+    60
+   ],
+   "tip": [
+    172,
+    2
+   ],
+   "scale": 0.485,
+   "rot": -20,
+   "at": [
+    20,
+    -54
+   ]
+  },
+  "leg_1": {
+   "file": "insect_v3_088_rig_leg_front.png",
+   "pivot": [
+    7,
+    40
+   ],
+   "knee": [
+    64,
+    6
+   ],
+   "tip": [
+    129,
+    74
+   ],
+   "scale": 0.545,
+   "at": [
+    41,
+    -151
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_088_rig_leg_front.png",
+   "pivot": [
+    7,
+    40
+   ],
+   "knee": [
+    64,
+    6
+   ],
+   "tip": [
+    129,
+    74
+   ],
+   "scale": 0.545,
+   "at": [
+    41,
+    -118
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_088_rig_leg_front.png",
+   "pivot": [
+    7,
+    40
+   ],
+   "knee": [
+    64,
+    6
+   ],
+   "tip": [
+    129,
+    74
+   ],
+   "scale": 0.545,
+   "at": [
+    41,
+    -84
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_088_rig_leg_mid.png",
+   "pivot": [
+    7,
+    37
+   ],
+   "knee": [
+    63,
+    8
+   ],
+   "tip": [
+    155,
+    85
+   ],
+   "scale": 0.557,
+   "at": [
+    41,
+    -51
+   ]
+  },
+  "leg_5": {
+   "file": "insect_v3_088_rig_leg_mid.png",
+   "pivot": [
+    7,
+    37
+   ],
+   "knee": [
+    63,
+    8
+   ],
+   "tip": [
+    155,
+    85
+   ],
+   "scale": 0.557,
+   "at": [
+    41,
+    -17
+   ]
+  },
+  "leg_6": {
+   "file": "insect_v3_088_rig_leg_mid.png",
+   "pivot": [
+    7,
+    37
+   ],
+   "knee": [
+    63,
+    8
+   ],
+   "tip": [
+    155,
+    85
+   ],
+   "scale": 0.557,
+   "at": [
+    41,
+    10
+   ]
+  },
+  "leg_7": {
+   "file": "insect_v3_088_rig_leg_hind.png",
+   "pivot": [
+    8,
+    45
+   ],
+   "knee": [
+    64,
+    7
+   ],
+   "tip": [
+    181,
+    97
+   ],
+   "scale": 0.512,
+   "at": [
+    41,
+    44
+   ]
+  },
+  "leg_8": {
+   "file": "insect_v3_088_rig_leg_hind.png",
+   "pivot": [
+    8,
+    45
+   ],
+   "knee": [
+    64,
+    7
+   ],
+   "tip": [
+    181,
+    97
+   ],
+   "scale": 0.49,
+   "at": [
+    39,
+    76
+   ]
+  },
+  "leg_9": {
+   "file": "insect_v3_088_rig_leg_hind.png",
+   "pivot": [
+    8,
+    45
+   ],
+   "knee": [
+    64,
+    7
+   ],
+   "tip": [
+    181,
+    97
+   ],
+   "scale": 0.467,
+   "at": [
+    35,
+    107
+   ]
+  },
+  "leg_tail": {
+   "file": "insect_v3_088_rig_abdomen_2.png",
+   "pivot": [
+    8,
+    44
+   ],
+   "knee": [
+    65,
+    16
+   ],
+   "tip": [
+    225,
+    120
+   ],
+   "scale": 0.417,
+   "at": [
+    22,
+    150
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_088_rig_head_belly.png",
+   "pivot": [
+    101,
+    124
+   ],
+   "scale": 0.293
+  },
+  "thorax_belly": {
+   "file": "insect_v3_088_rig_thorax_belly.png",
+   "pivot": [
+    94,
+    226
+   ],
+   "scale": 0.673,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_088_rig_abdomen_belly.png",
+   "pivot": [
+    82,
+    3
+   ],
+   "scale": 0.685,
+   "at": [
+    0,
+    -7
+   ]
+  }
+ },
+ "v3_name": "蜈蚣"
+}

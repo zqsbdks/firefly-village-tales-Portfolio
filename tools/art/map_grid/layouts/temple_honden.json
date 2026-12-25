@@ -1,0 +1,257 @@
+{
+ "id": "temple_honden",
+ "title": "惊蛰宫本殿",
+ "size": [
+  22,
+  16
+ ],
+ "farm": false,
+ "start": [
+  10,
+  15
+ ],
+ "rows": [
+  "######################",
+  "######################",
+  "#___L============L___#",
+  "#__LL============LL__#",
+  "#___L============L___#",
+  "#___L============L___#",
+  "#___L============L___#",
+  "#___LLLLLLLLLLLLLL___#",
+  "#__L______________L__#",
+  "#L______LLLLLL______L#",
+  "#L__________________L#",
+  "#____________________#",
+  "#__L______________L__#",
+  "#____________________#",
+  "#____________________#",
+  "##########oo##########"
+ ],
+ "codes": {
+  "=": {
+   "name": "柜台",
+   "color": "9a5f2e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    10,
+    15
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "misake",
+   "text": "出门",
+   "arrive": [
+    11.0,
+    14.5
+   ],
+   "point": "惊蛰宫本殿前",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "守一": [
+   6.5,
+   11.5
+  ],
+  "小澄": [
+   15.5,
+   11.5
+  ],
+  "看梁上木牌": [
+   10.5,
+   11.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "a1",
+   "name": "惊蛰宫本殿",
+   "rect": [
+    1,
+    2,
+    20,
+    13
+   ],
+   "wall": "wall_jingzhe",
+   "floor": "floor_wood_dark",
+   "beam": -1
+  }
+ ],
+ "gaps": [
+  [
+   10,
+   15
+  ],
+  [
+   11,
+   15
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "upgrade/honden_inner",
+   5,
+   2,
+   12,
+   5
+  ],
+  [
+   "f",
+   "upgrade/honden_blind",
+   5,
+   7,
+   12,
+   1
+  ],
+  [
+   "f",
+   "upgrade/honden_fence",
+   4,
+   2,
+   1,
+   6
+  ],
+  [
+   "f",
+   "upgrade/honden_fence",
+   17,
+   2,
+   1,
+   6
+  ],
+  [
+   "f",
+   "upgrade/honden_offering",
+   8,
+   9,
+   6,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   3,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   18,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   3,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   18,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   3,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   18,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/honden_lamp",
+   1,
+   9,
+   1,
+   2
+  ],
+  [
+   "f",
+   "upgrade/honden_lamp",
+   20,
+   9,
+   1,
+   2
+  ],
+  [
+   "w",
+   "upgrade/honden_plaque",
+   11.0,
+   -0.09999999999999998
+  ]
+ ]
+}

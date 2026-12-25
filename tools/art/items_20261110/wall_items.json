@@ -1,0 +1,423 @@
+{
+ "说明": "上一批（items_20261108）家具里该挂在墙上或吊着的东西（主管 2026-11-10 定：改成挂墙，交给新家具装饰会话做；本文件只是清单，物品缺图会话没有动摆放规则）。现在这些件在 game_config.gd 的 _decor_kind_of 里没有 layer，按名字都判成落地的（now.kind），摆出来是立在地板上的样子。rid 是摆设资料 Config.DECOR 和存档里用的运行编号，key 是 config/items_v2.json 的键；map 是摆出来用的图（每 4 源像素 1 世界单位，一格 16 单位），map_px 是它的宽高（像素），world_units 是除以 4 后的宽高；now 是现在的占地（格）、摆放层和室内外。suggest_layer 用新家具装饰已有的层名：墙面（挂在后墙上）、吊挂（从上面吊下来），都在 DECOR_WALL_LAYERS 里。新家具装饰的做法是物品表条目带 layer、size；这批旧家具没有 layer，可以在 tools/data 的生成器里按下面的名单补，或在 _decor_kind_of 里按编号判。挂墙后是否还占地板格、占几格由接手的会话定。",
+ "wall": [
+  {
+   "rid": "furn_06_5",
+   "key": "furn_06_5",
+   "name": "挂钟",
+   "map": "assets/items/furniture/furn_06_5_map.png",
+   "map_px": [
+    34,
+    58
+   ],
+   "world_units": [
+    8.5,
+    14.5
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "带钟摆的木壳挂钟"
+  },
+  {
+   "rid": "furn_10_1",
+   "key": "furn_10_1",
+   "name": "挂轴",
+   "map": "assets/items/furniture/furn_10_1_map.png",
+   "map_px": [
+    36,
+    76
+   ],
+   "world_units": [
+    9.0,
+    19.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "竖长的山水挂轴"
+  },
+  {
+   "rid": "furn_11_5",
+   "key": "furn_11_5",
+   "name": "昆虫标本框",
+   "map": "assets/items/furniture/furn_11_5_map.png",
+   "map_px": [
+    44,
+    46
+   ],
+   "world_units": [
+    11.0,
+    11.5
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "木框标本画；村民屋里就是挂在墙上的"
+  },
+  {
+   "rid": "furn_12_1",
+   "key": "furn_12_1",
+   "name": "鱼拓",
+   "map": "assets/items/furniture/furn_12_1_map.png",
+   "map_px": [
+    60,
+    60
+   ],
+   "world_units": [
+    15.0,
+    15.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "带挂绳的木框鱼拓"
+  },
+  {
+   "rid": "furn_12_3",
+   "key": "furn_12_3",
+   "name": "挂历",
+   "map": "assets/items/furniture/furn_12_3_map.png",
+   "map_px": [
+    34,
+    52
+   ],
+   "world_units": [
+    8.5,
+    13.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "挂历"
+  },
+  {
+   "rid": "furn_12_4",
+   "key": "furn_12_4",
+   "name": "风景挂画",
+   "map": "assets/items/furniture/furn_12_4_map.png",
+   "map_px": [
+    64,
+    68
+   ],
+   "world_units": [
+    16.0,
+    17.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "带挂绳的木框风景画"
+  },
+  {
+   "rid": "furn_13_4",
+   "key": "furn_13_4",
+   "name": "暖帘",
+   "map": "assets/items/furniture/furn_13_4_map.png",
+   "map_px": [
+    64,
+    72
+   ],
+   "world_units": [
+    16.0,
+    18.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "布门帘，挂在门口或墙上；也可以算门面"
+  },
+  {
+   "rid": "furn_14_2",
+   "key": "furn_14_2",
+   "name": "竹帘",
+   "map": "assets/items/furniture/furn_14_2_map.png",
+   "map_px": [
+    56,
+    76
+   ],
+   "world_units": [
+    14.0,
+    19.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "竹编卷帘，挂在窗前或墙上"
+  },
+  {
+   "rid": "furn_20_2",
+   "key": "furn_20_2",
+   "name": "墙上搁板",
+   "map": "assets/items/furniture/furn_20_2_map.png",
+   "map_px": [
+    60,
+    77
+   ],
+   "world_units": [
+    15.0,
+    19.25
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "墙面",
+   "note": "钉在墙上的搁板，上面有书和盆栽"
+  },
+  {
+   "rid": "furn_11_1",
+   "key": "furn_11_1",
+   "name": "风铃",
+   "map": "assets/items/furniture/furn_11_1_map.png",
+   "map_px": [
+    20,
+    40
+   ],
+   "world_units": [
+    5.0,
+    10.0
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "吊挂",
+   "note": "小挂钩上吊着的风铃"
+  }
+ ],
+ "hang": [
+  {
+   "rid": "furn_07_3",
+   "key": "furn_07_3",
+   "name": "吊灯",
+   "map": "assets/items/furniture/furn_07_3_map.png",
+   "map_px": [
+    44,
+    62
+   ],
+   "world_units": [
+    11.0,
+    15.5
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "吊挂",
+   "note": "从天花板吊下的灯，图里带一截吊杆"
+  },
+  {
+   "rid": "furn_20_1",
+   "key": "furn_20_1",
+   "name": "吊兰",
+   "map": "assets/items/furniture/furn_20_1_map.png",
+   "map_px": [
+    40,
+    65
+   ],
+   "world_units": [
+    10.0,
+    16.25
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "suggest_layer": "吊挂",
+   "note": "带挂钩的吊盆"
+  }
+ ],
+ "maybe": [
+  {
+   "rid": "furn_04_1",
+   "key": "furn_04_1",
+   "name": "神龛",
+   "map": "assets/items/furniture/furn_04_1_map.png",
+   "map_px": [
+    64,
+    70
+   ],
+   "world_units": [
+    16.0,
+    17.5
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "note": "神棚一般装在墙上高处，但这张图画的是带底座的小神龛，落地摆也说得过去"
+  },
+  {
+   "rid": "furn_14_3",
+   "key": "furn_14_3",
+   "name": "蚊帐",
+   "map": "assets/items/furniture/furn_14_3_map.png",
+   "map_px": [
+    80,
+    106
+   ],
+   "world_units": [
+    20.0,
+    26.5
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "note": "挂在床上方，但图画的是垂到地面的整顶帐子，现在按落地摆不别扭"
+  },
+  {
+   "rid": "furn_12_5",
+   "key": "furn_12_5",
+   "name": "穿衣镜",
+   "map": "assets/items/furniture/furn_12_5_map.png",
+   "map_px": [
+    44,
+    83
+   ],
+   "world_units": [
+    11.0,
+    20.75
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "note": "图是带支架的立镜，落地摆"
+  },
+  {
+   "rid": "furn_16_3",
+   "key": "furn_16_3",
+   "name": "小黑板",
+   "map": "assets/items/furniture/furn_16_3_map.png",
+   "map_px": [
+    48,
+    62
+   ],
+   "world_units": [
+    12.0,
+    15.5
+   ],
+   "now": {
+    "size_tiles": [
+     1,
+     1
+    ],
+    "kind": "block",
+    "place": "indoor"
+   },
+   "note": "图是带腿的立式黑板，落地摆"
+  }
+ ],
+ "related": [
+  {
+   "rid": "decor_bug_frame",
+   "name": "虫子标本框",
+   "now": {
+    "art": "res://assets/items/placed/ii_keep_01_1_map.png",
+    "kind": "block",
+    "layer": "",
+    "name": "虫子标本框",
+    "place": "indoor",
+    "size": [
+     1,
+     1
+    ]
+   },
+   "note": "保留旧物品；摆在家里用的是室内美术的 f_bugframe（挂在墙上的画框），按落地画；也该挂墙"
+  },
+  {
+   "rid": "decor_village_painting",
+   "name": "村庄纪念画",
+   "now": {
+    "art": "res://assets/items/placed/ii_keep_02_2_map.png",
+    "kind": "block",
+    "layer": "",
+    "name": "村庄纪念画",
+    "place": "indoor",
+    "size": [
+     2,
+     1
+    ]
+   },
+   "note": "保留旧物品；摆在家里用的是 f_painting_wide（带挂绳的画），按落地画；也该挂墙"
+  }
+ ]
+}

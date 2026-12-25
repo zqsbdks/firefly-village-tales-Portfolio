@@ -1,0 +1,3789 @@
+[
+  {
+    "parents": [
+      62,
+      91
+    ],
+    "seed": 930887360,
+    "grade": 3,
+    "owner": 1,
+    "mask": 5472,
+    "score": {
+      "items": [
+        25,
+        17,
+        20,
+        6,
+        10
+      ],
+      "total": 78,
+      "band": 2
+    },
+    "area": [
+      3886,
+      20666
+    ],
+    "retries": 0,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_062",
+          "grade": 3,
+          "element": "刃",
+          "length_mm": 85,
+          "skills": [
+            "静伏突抓",
+            "化枝",
+            "断肢逃生",
+            "无影斩"
+          ],
+          "passive": "拟态"
+        },
+        {
+          "id": "insect_v3_091",
+          "grade": 2,
+          "element": "甲",
+          "length_mm": 13,
+          "skills": [
+            "卷球滚撞",
+            "滚球撞",
+            "甲壳冲撞",
+            "千钧角"
+          ],
+          "passive": "卷甲"
+        }
+      ],
+      "seed": 930887360,
+      "body": 1,
+      "grade": 3,
+      "body_px": 200,
+      "length_mm": 60.87,
+      "scale_profile": 2,
+      "mask": 5472,
+      "parts": {
+        "body": {
+          "donor": 1,
+          "source": "body",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "factor": 0.5509642,
+          "socket_width": 81.45,
+          "plug_width": 81.45,
+          "collar": false
+        },
+        "head": {
+          "donor": 1,
+          "source": "head",
+          "at": [
+            0.0,
+            -110.1928
+          ],
+          "factor": 0.5509642,
+          "socket_width": 61.0,
+          "plug_width": 66.72,
+          "collar": true
+        },
+        "H": {
+          "donor": 1,
+          "source": null
+        },
+        "C": {
+          "donor": 1,
+          "source": null
+        },
+        "A": {
+          "donor": 1,
+          "source": "A",
+          "at": [
+            19.8347,
+            -136.0881
+          ],
+          "factor": 0.5509642,
+          "socket_width": 15.12,
+          "plug_width": 15.12,
+          "collar": false
+        },
+        "T": {
+          "donor": 0,
+          "source": null
+        },
+        "D": {
+          "donor": 0,
+          "source": null
+        },
+        "L1": {
+          "donor": 1,
+          "source": "L1",
+          "at": [
+            40.2204,
+            -96.9697
+          ],
+          "factor": 0.5509642,
+          "socket_width": 11.39,
+          "plug_width": 11.39,
+          "collar": false
+        },
+        "L2": {
+          "donor": 0,
+          "source": "L1",
+          "at": [
+            42.9752,
+            -72.7273
+          ],
+          "factor": 0.6111111,
+          "socket_width": 11.97,
+          "plug_width": 13.93,
+          "collar": false
+        },
+        "L3": {
+          "donor": 1,
+          "source": "L3",
+          "at": [
+            44.6281,
+            -48.4848
+          ],
+          "factor": 0.5509642,
+          "socket_width": 9.63,
+          "plug_width": 9.63,
+          "collar": false
+        },
+        "L4": {
+          "donor": 0,
+          "source": "L2",
+          "at": [
+            44.6281,
+            -24.2424
+          ],
+          "factor": 0.6111111,
+          "socket_width": 9.38,
+          "plug_width": 12.96,
+          "collar": false
+        },
+        "L5": {
+          "donor": 1,
+          "source": "L5",
+          "at": [
+            40.2204,
+            0.0
+          ],
+          "factor": 0.5509642,
+          "socket_width": 9.12,
+          "plug_width": 9.12,
+          "collar": false
+        },
+        "L6": {
+          "donor": 0,
+          "source": "L3",
+          "at": [
+            33.6088,
+            24.2424
+          ],
+          "factor": 0.6111111,
+          "socket_width": 8.2,
+          "plug_width": 12.31,
+          "collar": false
+        },
+        "L7": {
+          "donor": 1,
+          "source": "L7",
+          "at": [
+            24.7934,
+            48.4848
+          ],
+          "factor": 0.5509642,
+          "socket_width": 7.4,
+          "plug_width": 7.4,
+          "collar": false
+        },
+        "W1": {
+          "donor": 1,
+          "source": null
+        },
+        "W2": {
+          "donor": 1,
+          "source": null
+        }
+      }
+    }
+  },
+  {
+    "parents": [
+      3,
+      33
+    ],
+    "seed": 1905371701,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3168,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        11,
+        10
+      ],
+      "total": 41,
+      "band": 1
+    },
+    "area": [
+      22989,
+      7372
+    ],
+    "retries": 3,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_003",
+          "grade": 4,
+          "element": "甲",
+          "length_mm": 50,
+          "skills": [
+            "掀翻",
+            "锁颚",
+            "夹摔",
+            "千钧角"
+          ],
+          "passive": "大颚"
+        },
+        {
+          "id": "insect_v3_033",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 32.5,
+          "skills": [
+            "撒鳞粉",
+            "灯笼光",
+            "假眼纹",
+            "暴风翼"
+          ],
+          "passive": "炫光"
+        }
+      ],
+      "seed": 1905371701,
+      "body": 0,
+      "grade": 4,
+      "body_px": 200,
+      "length_mm": 46.25,
+      "scale_profile": 0,
+      "mask": 3168,
+      "parts": {
+        "body": {
+          "donor": 0,
+          "source": "body",
+          "at": [
+            0.0,
+            7.1942
+          ],
+          "factor": 0.7194245,
+          "socket_width": 43.42,
+          "plug_width": 43.42,
+          "collar": false
+        },
+        "head": {
+          "donor": 0,
+          "source": "head",
+          "at": [
+            0.0,
+            -32.3741
+          ],
+          "factor": 0.7194245,
+          "socket_width": 60.0,
+          "plug_width": 67.23,
+          "collar": true
+        },
+        "H": {
+          "donor": 0,
+          "source": null
+        },
+        "C": {
+          "donor": 0,
+          "source": null
+        },
+        "A": {
+          "donor": 0,
+          "source": "A",
+          "at": [
+            39.5683,
+            -61.8705
+          ],
+          "factor": 0.7194245,
+          "socket_width": 7.91,
+          "plug_width": 7.91,
+          "collar": false
+        },
+        "T": {
+          "donor": 1,
+          "source": null
+        },
+        "D": {
+          "donor": 1,
+          "source": null
+        },
+        "L1": {
+          "donor": 0,
+          "source": "L1",
+          "at": [
+            35.9712,
+            -22.3022
+          ],
+          "factor": 0.7194245,
+          "socket_width": 16.69,
+          "plug_width": 16.69,
+          "collar": false
+        },
+        "L2": {
+          "donor": 0,
+          "source": "L2",
+          "at": [
+            38.1295,
+            6.4748
+          ],
+          "factor": 0.7194245,
+          "socket_width": 13.45,
+          "plug_width": 13.45,
+          "collar": false
+        },
+        "L3": {
+          "donor": 0,
+          "source": "L3",
+          "at": [
+            35.9712,
+            33.8129
+          ],
+          "factor": 0.7194245,
+          "socket_width": 17.16,
+          "plug_width": 17.16,
+          "collar": false
+        },
+        "W1": {
+          "donor": 1,
+          "source": "W1",
+          "at": [
+            18.72,
+            4.0
+          ],
+          "factor": 0.4324324,
+          "socket_width": 41.55,
+          "plug_width": 11.21,
+          "collar": false
+        },
+        "W2": {
+          "donor": 1,
+          "source": "W2",
+          "at": [
+            7.02,
+            7.0
+          ],
+          "factor": 0.4324324,
+          "socket_width": 24.35,
+          "plug_width": 17.3,
+          "collar": false
+        }
+      }
+    }
+  },
+  {
+    "parents": [
+      47,
+      8
+    ],
+    "seed": 1180323667,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3232,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        15,
+        0
+      ],
+      "total": 55,
+      "band": 1
+    },
+    "area": [
+      6671,
+      7900
+    ],
+    "retries": 1,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_047",
+          "grade": 3,
+          "element": "刃",
+          "length_mm": 34,
+          "skills": [
+            "抱住刺吸",
+            "呼吸管刺",
+            "划水冲",
+            "无影斩"
+          ],
+          "passive": "伏击"
+        },
+        {
+          "id": "insect_v3_008",
+          "grade": 2,
+          "element": "甲",
+          "length_mm": 6.8,
+          "skills": [
+            "缩壳反撞",
+            "苦汁",
+            "甲壳冲撞",
+            "千钧角"
+          ],
+          "passive": "硬壳"
+        }
+      ],
+      "seed": 1180323667,
+      "body": 0,
+      "grade": 3,
+      "body_px": 200,
+      "length_mm": 26.609,
+      "scale_profile": 0,
+      "mask": 3232,
+      "parts": {
+        "body": {
+          "donor": 0,
+          "source": "body",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "factor": 0.6666667,
+          "socket_width": 4.67,
+          "plug_width": 4.67,
+          "collar": false
+        },
+        "head": {
+          "donor": 0,
+          "source": "head",
+          "at": [
+            0.0,
+            -108.0
+          ],
+          "factor": 0.6666667,
+          "socket_width": 33.0,
+          "plug_width": 33.6,
+          "collar": true
+        },
+        "H": {
+          "donor": 0,
+          "source": null
+        },
+        "C": {
+          "donor": 0,
+          "source": null
+        },
+        "A": {
+          "donor": 0,
+          "source": null
+        },
+        "T": {
+          "donor": 1,
+          "source": null
+        },
+        "D": {
+          "donor": 0,
+          "source": null
+        },
+        "L1": {
+          "donor": 1,
+          "source": "L1",
+          "at": [
+            27.3333,
+            -100.0
+          ],
+          "factor": 0.4513889,
+          "socket_width": 4.8,
+          "plug_width": 5.37,
+          "collar": false
+        },
+        "L2": {
+          "donor": 0,
+          "source": "L2",
+          "at": [
+            37.3333,
+            -48.0
+          ],
+          "factor": 0.6666667,
+          "socket_width": 7.75,
+          "plug_width": 7.75,
+          "collar": false
+        },
+        "L3": {
+          "donor": 0,
+          "source": "L3",
+          "at": [
+            37.3333,
+            -6.6667
+          ],
+          "factor": 0.6666667,
+          "socket_width": 11.11,
+          "plug_width": 11.11,
+          "collar": false
+        },
+        "W1": {
+          "donor": 1,
+          "source": "W1",
+          "at": [
+            5.2,
+            -81.3333
+          ],
+          "factor": 0.5,
+          "socket_width": 21.87,
+          "plug_width": 26.4,
+          "collar": false
+        },
+        "W2": {
+          "donor": 1,
+          "source": "W2",
+          "at": [
+            20.0,
+            -80.0
+          ],
+          "factor": 0.5,
+          "socket_width": 14.0,
+          "plug_width": 14.25,
+          "collar": false
+        }
+      }
+    }
+  },
+  {
+    "parents": [
+      78,
+      7
+    ],
+    "seed": 782838461,
+    "grade": 2,
+    "owner": 1,
+    "mask": 960,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        15,
+        10
+      ],
+      "total": 70,
+      "band": 2
+    },
+    "area": [
+      8302,
+      11916
+    ],
+    "retries": 0,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_078",
+          "grade": 2,
+          "element": "刃",
+          "length_mm": 22.5,
+          "skills": [
+            "疾驰连咬",
+            "尾铗夹",
+            "咬了就跑",
+            "无影斩"
+          ],
+          "passive": "尾铗"
+        },
+        {
+          "id": "insect_v3_007",
+          "grade": 3,
+          "element": "甲",
+          "length_mm": 33,
+          "skills": [
+            "缩壳反撞",
+            "虹光壳",
+            "甲壳冲撞",
+            "千钧角"
+          ],
+          "passive": "虹彩甲"
+        }
+      ],
+      "seed": 782838461,
+      "body": 1,
+      "grade": 2,
+      "body_px": 200,
+      "length_mm": 17.088,
+      "scale_profile": 2,
+      "mask": 960,
+      "parts": {
+        "body": {
+          "donor": 1,
+          "source": "body",
+          "at": [
+            0.0,
+            4.1344
+          ],
+          "factor": 0.5167959,
+          "socket_width": 47.96,
+          "plug_width": 47.96,
+          "collar": false
+        },
+        "head": {
+          "donor": 1,
+          "source": "head",
+          "at": [
+            0.0,
+            -31.0078
+          ],
+          "factor": 0.5167959,
+          "socket_width": 41.0,
+          "plug_width": 28.94,
+          "collar": true
+        },
+        "H": {
+          "donor": 1,
+          "source": null
+        },
+        "C": {
+          "donor": 1,
+          "source": null
+        },
+        "A": {
+          "donor": 1,
+          "source": "A",
+          "at": [
+            8.7855,
+            -55.2972
+          ],
+          "factor": 0.5167959,
+          "socket_width": 5.99,
+          "plug_width": 5.99,
+          "collar": false
+        },
+        "T": {
+          "donor": 1,
+          "source": null
+        },
+        "D": {
+          "donor": 0,
+          "source": null
+        },
+        "L1": {
+          "donor": 0,
+          "source": "L1",
+          "at": [
+            26.8734,
+            -4.1344
+          ],
+          "factor": 0.8655738,
+          "socket_width": 6.48,
+          "plug_width": 11.3,
+          "collar": false
+        },
+        "L2": {
+          "donor": 0,
+          "source": "L2",
+          "at": [
+            24.8062,
+            22.2222
+          ],
+          "factor": 0.8655738,
+          "socket_width": 10.44,
+          "plug_width": 17.16,
+          "collar": false
+        },
+        "L3": {
+          "donor": 0,
+          "source": "L3",
+          "at": [
+            24.8062,
+            62.0155
+          ],
+          "factor": 0.8655738,
+          "socket_width": 10.88,
+          "plug_width": 21.93,
+          "collar": false
+        },
+        "W1": {
+          "donor": 1,
+          "source": "W1",
+          "at": [
+            1.0336,
+            2.0672
+          ],
+          "factor": 0.5167959,
+          "socket_width": 37.67,
+          "plug_width": 37.67,
+          "collar": false
+        },
+        "W2": {
+          "donor": 1,
+          "source": "W2",
+          "at": [
+            3.1008,
+            5.168
+          ],
+          "factor": 0.5167959,
+          "socket_width": 14.11,
+          "plug_width": 14.11,
+          "collar": false
+        }
+      }
+    }
+  },
+  {
+    "parents": [
+      93,
+      37
+    ],
+    "seed": 117905369,
+    "grade": 4,
+    "owner": 1,
+    "mask": 448,
+    "score": {
+      "items": [
+        1,
+        20,
+        0,
+        8,
+        10
+      ],
+      "total": 39,
+      "band": 0
+    },
+    "area": [
+      2296,
+      9373
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      78,
+      63
+    ],
+    "seed": 1418906796,
+    "grade": 3,
+    "owner": 1,
+    "mask": 246,
+    "score": {
+      "items": [
+        0,
+        20,
+        14,
+        2,
+        18
+      ],
+      "total": 54,
+      "band": 1
+    },
+    "area": [
+      1953,
+      13869
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      39,
+      72
+    ],
+    "seed": 930487958,
+    "grade": 2,
+    "owner": 0,
+    "mask": 672,
+    "score": {
+      "items": [
+        0,
+        12,
+        20,
+        14,
+        10
+      ],
+      "total": 56,
+      "band": 1
+    },
+    "area": [
+      19267,
+      8958
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      8,
+      1
+    ],
+    "seed": 995159169,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3776,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        14,
+        20
+      ],
+      "total": 74,
+      "band": 2
+    },
+    "area": [
+      7430,
+      15621
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      29,
+      62
+    ],
+    "seed": 263299237,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3862,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        15,
+        0
+      ],
+      "total": 60,
+      "band": 2
+    },
+    "area": [
+      7025,
+      4903
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      22,
+      41
+    ],
+    "seed": 1664298247,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3254,
+    "score": {
+      "items": [
+        0,
+        7,
+        4,
+        11,
+        10
+      ],
+      "total": 32,
+      "band": 0
+    },
+    "area": [
+      4240,
+      13464
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      1,
+      89
+    ],
+    "seed": 241135025,
+    "grade": 4,
+    "owner": 0,
+    "mask": 630,
+    "score": {
+      "items": [
+        16,
+        20,
+        20,
+        6,
+        6
+      ],
+      "total": 68,
+      "band": 2
+    },
+    "area": [
+      24408,
+      4746
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      18,
+      69
+    ],
+    "seed": 1348574831,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3680,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        2,
+        10
+      ],
+      "total": 52,
+      "band": 1
+    },
+    "area": [
+      10683,
+      1374
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      28,
+      27
+    ],
+    "seed": 1133676346,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3094,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        14,
+        6
+      ],
+      "total": 40,
+      "band": 1
+    },
+    "area": [
+      12551,
+      6661
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      12,
+      55
+    ],
+    "seed": 1889663809,
+    "grade": 4,
+    "owner": 1,
+    "mask": 3542,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        12,
+        15
+      ],
+      "total": 72,
+      "band": 2
+    },
+    "area": [
+      14685,
+      5607
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      79,
+      29
+    ],
+    "seed": 1298535291,
+    "grade": 2,
+    "owner": 1,
+    "mask": 3456,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        2,
+        0
+      ],
+      "total": 42,
+      "band": 1
+    },
+    "area": [
+      2128,
+      16502
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      6,
+      94
+    ],
+    "seed": 953900389,
+    "grade": 3,
+    "owner": 1,
+    "mask": 510902,
+    "score": {
+      "items": [
+        0,
+        11,
+        0,
+        14,
+        10
+      ],
+      "total": 35,
+      "band": 0
+    },
+    "area": [
+      22734,
+      12801
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      46,
+      4
+    ],
+    "seed": 368185303,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3254,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        15,
+        10
+      ],
+      "total": 65,
+      "band": 2
+    },
+    "area": [
+      8848,
+      12480
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      13,
+      60
+    ],
+    "seed": 759309350,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3606,
+    "score": {
+      "items": [
+        24,
+        17,
+        0,
+        15,
+        0
+      ],
+      "total": 56,
+      "band": 1
+    },
+    "area": [
+      15026,
+      12425
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      53,
+      82
+    ],
+    "seed": 1729977741,
+    "grade": 2,
+    "owner": 0,
+    "mask": 3488,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        5,
+        7
+      ],
+      "total": 52,
+      "band": 1
+    },
+    "area": [
+      18077,
+      3107
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      7,
+      63
+    ],
+    "seed": 1167203394,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3904,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        15,
+        3
+      ],
+      "total": 63,
+      "band": 2
+    },
+    "area": [
+      8615,
+      7886
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      10,
+      76
+    ],
+    "seed": 1049041254,
+    "grade": 1,
+    "owner": 1,
+    "mask": 3136,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        14,
+        12
+      ],
+      "total": 91,
+      "band": 4
+    },
+    "area": [
+      6296,
+      11301
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      77,
+      24
+    ],
+    "seed": 2065262094,
+    "grade": 2,
+    "owner": 0,
+    "mask": 3072,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        15,
+        13
+      ],
+      "total": 93,
+      "band": 4
+    },
+    "area": [
+      9603,
+      8482
+    ],
+    "retries": 3
+  },
+  {
+    "parents": [
+      60,
+      53
+    ],
+    "seed": 962007313,
+    "grade": 3,
+    "owner": 1,
+    "mask": 598,
+    "score": {
+      "items": [
+        23,
+        20,
+        20,
+        14,
+        7
+      ],
+      "total": 84,
+      "band": 3
+    },
+    "area": [
+      7862,
+      14119
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      56,
+      64
+    ],
+    "seed": 687804905,
+    "grade": 2,
+    "owner": 1,
+    "mask": 3072,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        15,
+        5
+      ],
+      "total": 85,
+      "band": 3
+    },
+    "area": [
+      4784,
+      7639
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      62,
+      2
+    ],
+    "seed": 1460592580,
+    "grade": 4,
+    "owner": 1,
+    "mask": 630,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        12,
+        5
+      ],
+      "total": 37,
+      "band": 0
+    },
+    "area": [
+      7692,
+      20384
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      9,
+      94
+    ],
+    "seed": 2073757373,
+    "grade": 2,
+    "owner": 0,
+    "mask": 4022,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        14,
+        10
+      ],
+      "total": 64,
+      "band": 2
+    },
+    "area": [
+      9786,
+      4642
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      17,
+      89
+    ],
+    "seed": 1944545535,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3414,
+    "score": {
+      "items": [
+        0,
+        0,
+        0,
+        2,
+        4
+      ],
+      "total": 6,
+      "band": 0
+    },
+    "area": [
+      12261,
+      1605
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      20,
+      38
+    ],
+    "seed": 235022164,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3200,
+    "score": {
+      "items": [
+        0,
+        8,
+        4,
+        13,
+        4
+      ],
+      "total": 29,
+      "band": 0
+    },
+    "area": [
+      6872,
+      3001
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      67,
+      77
+    ],
+    "seed": 1823768763,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3392,
+    "score": {
+      "items": [
+        25,
+        0,
+        20,
+        14,
+        10
+      ],
+      "total": 69,
+      "band": 2
+    },
+    "area": [
+      24058,
+      12471
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      86,
+      65
+    ],
+    "seed": 2099661369,
+    "grade": 3,
+    "owner": 0,
+    "mask": 6272,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        9,
+        20
+      ],
+      "total": 49,
+      "band": 1
+    },
+    "area": [
+      29288,
+      7542
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      53,
+      34
+    ],
+    "seed": 1924522260,
+    "grade": 4,
+    "owner": 1,
+    "mask": 3616,
+    "score": {
+      "items": [
+        25,
+        13,
+        20,
+        15,
+        3
+      ],
+      "total": 76,
+      "band": 2
+    },
+    "area": [
+      9562,
+      12786
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      62,
+      99
+    ],
+    "seed": 2066849024,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3862,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        15,
+        18
+      ],
+      "total": 73,
+      "band": 2
+    },
+    "area": [
+      2942,
+      2422
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      40,
+      74
+    ],
+    "seed": 1380111704,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3744,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        14,
+        10
+      ],
+      "total": 89,
+      "band": 3
+    },
+    "area": [
+      18593,
+      8930
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      41,
+      53
+    ],
+    "seed": 974845956,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3798,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        10,
+        7
+      ],
+      "total": 82,
+      "band": 3
+    },
+    "area": [
+      3887,
+      13252
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      97,
+      30
+    ],
+    "seed": 1695429106,
+    "grade": 2,
+    "owner": 1,
+    "mask": 3862,
+    "score": {
+      "items": [
+        11,
+        7,
+        20,
+        15,
+        10
+      ],
+      "total": 63,
+      "band": 2
+    },
+    "area": [
+      9113,
+      6930
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      43,
+      74
+    ],
+    "seed": 1344657642,
+    "grade": 3,
+    "owner": 1,
+    "mask": 854,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        4,
+        20
+      ],
+      "total": 44,
+      "band": 1
+    },
+    "area": [
+      3109,
+      19103
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      8,
+      6
+    ],
+    "seed": 2147147483,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3520,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        9,
+        10
+      ],
+      "total": 84,
+      "band": 3
+    },
+    "area": [
+      5031,
+      20016
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      40,
+      37
+    ],
+    "seed": 1241320032,
+    "grade": 3,
+    "owner": 1,
+    "mask": 768,
+    "score": {
+      "items": [
+        23,
+        0,
+        0,
+        1,
+        10
+      ],
+      "total": 34,
+      "band": 0
+    },
+    "area": [
+      1099,
+      9244
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      80,
+      100
+    ],
+    "seed": 188734709,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3424,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        2,
+        0
+      ],
+      "total": 67,
+      "band": 2
+    },
+    "area": [
+      13346,
+      1724
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      88,
+      8
+    ],
+    "seed": 785700928,
+    "grade": 3,
+    "owner": 0,
+    "mask": 976981056,
+    "score": {
+      "items": [
+        0,
+        1,
+        0,
+        15,
+        14
+      ],
+      "total": 30,
+      "band": 0
+    },
+    "area": [
+      11815,
+      11034
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      72,
+      58
+    ],
+    "seed": 681519789,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3680,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        13,
+        20
+      ],
+      "total": 53,
+      "band": 1
+    },
+    "area": [
+      6318,
+      14419
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      12,
+      49
+    ],
+    "seed": 118659075,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3350,
+    "score": {
+      "items": [
+        4,
+        20,
+        20,
+        15,
+        13
+      ],
+      "total": 72,
+      "band": 2
+    },
+    "area": [
+      8067,
+      6133
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      18,
+      67
+    ],
+    "seed": 2040927329,
+    "grade": 4,
+    "owner": 1,
+    "mask": 704,
+    "score": {
+      "items": [
+        25,
+        3,
+        20,
+        7,
+        10
+      ],
+      "total": 65,
+      "band": 2
+    },
+    "area": [
+      4943,
+      23662
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      44,
+      49
+    ],
+    "seed": 12582712,
+    "grade": 2,
+    "owner": 1,
+    "mask": 704,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        8,
+        5
+      ],
+      "total": 78,
+      "band": 2
+    },
+    "area": [
+      3318,
+      13772
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      31,
+      13
+    ],
+    "seed": 306805580,
+    "grade": 3,
+    "owner": 1,
+    "mask": 4086,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        3,
+        null
+      ],
+      "total": 29,
+      "band": 0
+    },
+    "area": [
+      67095,
+      10124
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      59,
+      9
+    ],
+    "seed": 2107286442,
+    "grade": 2,
+    "owner": 1,
+    "mask": 512,
+    "score": {
+      "items": [
+        0,
+        14,
+        20,
+        9,
+        15
+      ],
+      "total": 58,
+      "band": 1
+    },
+    "area": [
+      6442,
+      26037
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      72,
+      87
+    ],
+    "seed": 746343567,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3190,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        12,
+        15
+      ],
+      "total": 47,
+      "band": 1
+    },
+    "area": [
+      19548,
+      7137
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      49,
+      51
+    ],
+    "seed": 1389312128,
+    "grade": 2,
+    "owner": 0,
+    "mask": 22,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        13,
+        10
+      ],
+      "total": 63,
+      "band": 2
+    },
+    "area": [
+      16644,
+      6810
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      16,
+      28
+    ],
+    "seed": 1924150137,
+    "grade": 3,
+    "owner": 0,
+    "mask": 406,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        15,
+        0
+      ],
+      "total": 60,
+      "band": 2
+    },
+    "area": [
+      6537,
+      8536
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      7,
+      14
+    ],
+    "seed": 758421051,
+    "grade": 3,
+    "owner": 0,
+    "mask": 150,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        10,
+        20
+      ],
+      "total": 50,
+      "band": 1
+    },
+    "area": [
+      11803,
+      3219
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      13,
+      93
+    ],
+    "seed": 1370776288,
+    "grade": 4,
+    "owner": 0,
+    "mask": 1014,
+    "score": {
+      "items": [
+        0,
+        0,
+        0,
+        13,
+        0
+      ],
+      "total": 13,
+      "band": 0
+    },
+    "area": [
+      17159,
+      6926
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      94,
+      84
+    ],
+    "seed": 2075761604,
+    "grade": 3,
+    "owner": 1,
+    "mask": 8118,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        12,
+        5
+      ],
+      "total": 57,
+      "band": 1
+    },
+    "area": [
+      4846,
+      12747
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      49,
+      81
+    ],
+    "seed": 62399620,
+    "grade": 2,
+    "owner": 0,
+    "mask": 736,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        3,
+        15
+      ],
+      "total": 58,
+      "band": 1
+    },
+    "area": [
+      13772,
+      2121
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      89,
+      88
+    ],
+    "seed": 112026480,
+    "grade": 4,
+    "owner": 1,
+    "mask": 996200918,
+    "score": {
+      "items": [
+        0,
+        16,
+        0,
+        4,
+        10
+      ],
+      "total": 30,
+      "band": 0
+    },
+    "area": [
+      2326,
+      13876
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      62,
+      79
+    ],
+    "seed": 1017721887,
+    "grade": 3,
+    "owner": 0,
+    "mask": 4000,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        15,
+        15
+      ],
+      "total": 70,
+      "band": 2
+    },
+    "area": [
+      2951,
+      2147
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      85,
+      89
+    ],
+    "seed": 45112332,
+    "grade": 4,
+    "owner": 1,
+    "mask": 200480,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        0,
+        10
+      ],
+      "total": 50,
+      "band": 1
+    },
+    "area": [
+      2111,
+      18277
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      56,
+      82
+    ],
+    "seed": 947707363,
+    "grade": 3,
+    "owner": 1,
+    "mask": 7702,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        15,
+        10
+      ],
+      "total": 45,
+      "band": 1
+    },
+    "area": [
+      15255,
+      13049
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      7,
+      63
+    ],
+    "seed": 256256326,
+    "grade": 4,
+    "owner": 1,
+    "mask": 3382,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        15,
+        18
+      ],
+      "total": 53,
+      "band": 1
+    },
+    "area": [
+      5899,
+      9918
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      39,
+      5
+    ],
+    "seed": 215509103,
+    "grade": 4,
+    "owner": 1,
+    "mask": 3264,
+    "score": {
+      "items": [
+        0,
+        5,
+        20,
+        13,
+        6
+      ],
+      "total": 44,
+      "band": 1
+    },
+    "area": [
+      6916,
+      15590
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      83,
+      62
+    ],
+    "seed": 1547358211,
+    "grade": 3,
+    "owner": 0,
+    "mask": 7926,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        14,
+        1
+      ],
+      "total": 60,
+      "band": 2
+    },
+    "area": [
+      13769,
+      8068
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      38,
+      98
+    ],
+    "seed": 172859308,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3616,
+    "score": {
+      "items": [
+        0,
+        11,
+        0,
+        4,
+        0
+      ],
+      "total": 15,
+      "band": 0
+    },
+    "area": [
+      4774,
+      757
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      85,
+      47
+    ],
+    "seed": 1464460832,
+    "grade": 4,
+    "owner": 0,
+    "mask": 1078,
+    "score": {
+      "items": [
+        25,
+        0,
+        20,
+        0,
+        15
+      ],
+      "total": 60,
+      "band": 2
+    },
+    "area": [
+      26705,
+      3094
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      50,
+      55
+    ],
+    "seed": 2140898887,
+    "grade": 3,
+    "owner": 0,
+    "mask": 86,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        10,
+        7
+      ],
+      "total": 82,
+      "band": 3
+    },
+    "area": [
+      15369,
+      4246
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      18,
+      32
+    ],
+    "seed": 1045720203,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3190,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        15,
+        9
+      ],
+      "total": 44,
+      "band": 1
+    },
+    "area": [
+      10021,
+      11431
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      65,
+      58
+    ],
+    "seed": 1648631524,
+    "grade": 2,
+    "owner": 1,
+    "mask": 86,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        7,
+        10
+      ],
+      "total": 82,
+      "band": 3
+    },
+    "area": [
+      3941,
+      18172
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      26,
+      60
+    ],
+    "seed": 249982124,
+    "grade": 2,
+    "owner": 1,
+    "mask": 726,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        8,
+        10
+      ],
+      "total": 38,
+      "band": 0
+    },
+    "area": [
+      1497,
+      6308
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      30,
+      33
+    ],
+    "seed": 687506454,
+    "grade": 3,
+    "owner": 0,
+    "mask": 4022,
+    "score": {
+      "items": [
+        25,
+        0,
+        20,
+        8,
+        0
+      ],
+      "total": 53,
+      "band": 1
+    },
+    "area": [
+      4709,
+      19703
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      72,
+      37
+    ],
+    "seed": 844031459,
+    "grade": 2,
+    "owner": 1,
+    "mask": 640,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        15,
+        20
+      ],
+      "total": 80,
+      "band": 3
+    },
+    "area": [
+      5686,
+      9195
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      93,
+      87
+    ],
+    "seed": 1057845783,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3360,
+    "score": {
+      "items": [
+        25,
+        20,
+        0,
+        15,
+        5
+      ],
+      "total": 65,
+      "band": 2
+    },
+    "area": [
+      5743,
+      8687
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      63,
+      94
+    ],
+    "seed": 878447941,
+    "grade": 4,
+    "owner": 1,
+    "mask": 109302,
+    "score": {
+      "items": [
+        0,
+        15,
+        20,
+        14,
+        10
+      ],
+      "total": 59,
+      "band": 1
+    },
+    "area": [
+      7816,
+      14745
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      64,
+      80
+    ],
+    "seed": 1044201844,
+    "grade": 2,
+    "owner": 0,
+    "mask": 3158,
+    "score": {
+      "items": [
+        0,
+        20,
+        3,
+        1,
+        0
+      ],
+      "total": 24,
+      "band": 0
+    },
+    "area": [
+      9468,
+      1148
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      41,
+      38
+    ],
+    "seed": 1619018171,
+    "grade": 3,
+    "owner": 0,
+    "mask": 3520,
+    "score": {
+      "items": [
+        25,
+        19,
+        0,
+        15,
+        10
+      ],
+      "total": 69,
+      "band": 2
+    },
+    "area": [
+      12111,
+      15219
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      20,
+      70
+    ],
+    "seed": 527459993,
+    "grade": 2,
+    "owner": 0,
+    "mask": 3542,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        15,
+        14
+      ],
+      "total": 69,
+      "band": 2
+    },
+    "area": [
+      10602,
+      17349
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      98,
+      63
+    ],
+    "seed": 162331083,
+    "grade": 5,
+    "owner": 1,
+    "mask": 736,
+    "score": {
+      "items": [
+        0,
+        17,
+        20,
+        0,
+        7
+      ],
+      "total": 44,
+      "band": 1
+    },
+    "area": [
+      1287,
+      11397
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      31,
+      57
+    ],
+    "seed": 1980826760,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3926,
+    "score": {
+      "items": [
+        25,
+        0,
+        20,
+        5,
+        null
+      ],
+      "total": 63,
+      "band": 2
+    },
+    "area": [
+      32051,
+      5875
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      17,
+      21
+    ],
+    "seed": 1414070527,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3702,
+    "score": {
+      "items": [
+        25,
+        14,
+        20,
+        15,
+        7
+      ],
+      "total": 81,
+      "band": 3
+    },
+    "area": [
+      9114,
+      7121
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      84,
+      26
+    ],
+    "seed": 1027559542,
+    "grade": 2,
+    "owner": 1,
+    "mask": 416,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        8,
+        15
+      ],
+      "total": 63,
+      "band": 2
+    },
+    "area": [
+      4424,
+      18927
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      86,
+      10
+    ],
+    "seed": 1260769806,
+    "grade": 3,
+    "owner": 1,
+    "mask": 278,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        15,
+        18
+      ],
+      "total": 73,
+      "band": 2
+    },
+    "area": [
+      27785,
+      18976
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      33,
+      3
+    ],
+    "seed": 1886948982,
+    "grade": 3,
+    "owner": 1,
+    "mask": 342,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        12,
+        0
+      ],
+      "total": 77,
+      "band": 2
+    },
+    "area": [
+      7296,
+      18795
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      67,
+      58
+    ],
+    "seed": 2061832897,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3456,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        14,
+        20
+      ],
+      "total": 74,
+      "band": 2
+    },
+    "area": [
+      8107,
+      3779
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      75,
+      91
+    ],
+    "seed": 675380122,
+    "grade": 2,
+    "owner": 1,
+    "mask": 50464,
+    "score": {
+      "items": [
+        11,
+        0,
+        0,
+        15,
+        20
+      ],
+      "total": 46,
+      "band": 1
+    },
+    "area": [
+      16568,
+      18760
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      100,
+      8
+    ],
+    "seed": 1254548510,
+    "grade": 4,
+    "owner": 0,
+    "mask": 438,
+    "score": {
+      "items": [
+        15,
+        20,
+        20,
+        15,
+        7
+      ],
+      "total": 77,
+      "band": 2
+    },
+    "area": [
+      9425,
+      13350
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      93,
+      49
+    ],
+    "seed": 997565103,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3606,
+    "score": {
+      "items": [
+        0,
+        0,
+        0,
+        11,
+        8
+      ],
+      "total": 19,
+      "band": 0
+    },
+    "area": [
+      1909,
+      5997
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      87,
+      79
+    ],
+    "seed": 1720098414,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3830,
+    "score": {
+      "items": [
+        0,
+        20,
+        0,
+        11,
+        8
+      ],
+      "total": 39,
+      "band": 0
+    },
+    "area": [
+      28997,
+      9655
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      63,
+      68
+    ],
+    "seed": 261583171,
+    "grade": 3,
+    "owner": 0,
+    "mask": 726,
+    "score": {
+      "items": [
+        14,
+        16,
+        0,
+        11,
+        12
+      ],
+      "total": 53,
+      "band": 1
+    },
+    "area": [
+      10861,
+      3507
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      70,
+      59
+    ],
+    "seed": 1302926097,
+    "grade": 2,
+    "owner": 1,
+    "mask": 3360,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        11,
+        10
+      ],
+      "total": 86,
+      "band": 3
+    },
+    "area": [
+      7920,
+      23296
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      46,
+      9
+    ],
+    "seed": 780002152,
+    "grade": 2,
+    "owner": 1,
+    "mask": 224,
+    "score": {
+      "items": [
+        0,
+        15,
+        20,
+        15,
+        20
+      ],
+      "total": 70,
+      "band": 2
+    },
+    "area": [
+      28495,
+      26411
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      99,
+      3
+    ],
+    "seed": 626561088,
+    "grade": 4,
+    "owner": 0,
+    "mask": 3168,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        15,
+        10
+      ],
+      "total": 90,
+      "band": 4
+    },
+    "area": [
+      16106,
+      17166
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      59,
+      42
+    ],
+    "seed": 1904124828,
+    "grade": 2,
+    "owner": 1,
+    "mask": 502,
+    "score": {
+      "items": [
+        0,
+        18,
+        20,
+        15,
+        10
+      ],
+      "total": 63,
+      "band": 2
+    },
+    "area": [
+      15469,
+      20590
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      49,
+      47
+    ],
+    "seed": 2138393453,
+    "grade": 2,
+    "owner": 1,
+    "mask": 54,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        3,
+        5
+      ],
+      "total": 73,
+      "band": 2
+    },
+    "area": [
+      2459,
+      17136
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      3,
+      82
+    ],
+    "seed": 801452030,
+    "grade": 3,
+    "owner": 1,
+    "mask": 6358,
+    "score": {
+      "items": [
+        23,
+        0,
+        20,
+        14,
+        10
+      ],
+      "total": 67,
+      "band": 2
+    },
+    "area": [
+      30498,
+      15228
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      96,
+      42
+    ],
+    "seed": 669308248,
+    "grade": 3,
+    "owner": 1,
+    "mask": 4064,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        13,
+        10
+      ],
+      "total": 88,
+      "band": 3
+    },
+    "area": [
+      24099,
+      10398
+    ],
+    "retries": 2
+  },
+  {
+    "parents": [
+      65,
+      64
+    ],
+    "seed": 1127934100,
+    "grade": 2,
+    "owner": 0,
+    "mask": 3680,
+    "score": {
+      "items": [
+        25,
+        1,
+        20,
+        14,
+        10
+      ],
+      "total": 70,
+      "band": 2
+    },
+    "area": [
+      10126,
+      21964
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      17,
+      58
+    ],
+    "seed": 2009184084,
+    "grade": 2,
+    "owner": 0,
+    "mask": 3382,
+    "score": {
+      "items": [
+        5,
+        0,
+        0,
+        15,
+        3
+      ],
+      "total": 23,
+      "band": 0
+    },
+    "area": [
+      8843,
+      7359
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      28,
+      24
+    ],
+    "seed": 678996064,
+    "grade": 3,
+    "owner": 1,
+    "mask": 86,
+    "score": {
+      "items": [
+        25,
+        14,
+        0,
+        8,
+        7
+      ],
+      "total": 54,
+      "band": 1
+    },
+    "area": [
+      3217,
+      14052
+    ],
+    "retries": 4
+  },
+  {
+    "parents": [
+      20,
+      23
+    ],
+    "seed": 1824565302,
+    "grade": 2,
+    "owner": 1,
+    "mask": 3392,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        8,
+        14
+      ],
+      "total": 62,
+      "band": 2
+    },
+    "area": [
+      19884,
+      4494
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      28,
+      29
+    ],
+    "seed": 1,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3072,
+    "score": {
+      "items": [
+        0,
+        0,
+        20,
+        6,
+        10
+      ],
+      "total": 36,
+      "band": 0
+    },
+    "area": [
+      52826,
+      9872
+    ],
+    "retries": 31,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_028",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 26,
+          "skills": [
+            "撒鳞粉",
+            "臭角",
+            "假眼纹",
+            "暴风翼"
+          ],
+          "passive": "鳞粉"
+        },
+        {
+          "id": "insect_v3_029",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 30,
+          "skills": [
+            "撒鳞粉",
+            "合翅隐身",
+            "扇翅起风",
+            "暴风翼"
+          ],
+          "passive": "鳞粉"
+        }
+      ],
+      "seed": 1,
+      "body": 1,
+      "grade": 3,
+      "body_px": 200,
+      "length_mm": 28.0,
+      "scale_profile": 0,
+      "mask": 3072,
+      "parts": {
+        "body": {
+          "donor": 1,
+          "source": "body",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "factor": 1.0638298,
+          "socket_width": 30.64,
+          "plug_width": 30.64,
+          "collar": false
+        },
+        "head": {
+          "donor": 1,
+          "source": "head",
+          "at": [
+            0.0,
+            -62.766
+          ],
+          "factor": 1.0638298,
+          "socket_width": 25.0,
+          "plug_width": 23.68,
+          "collar": true
+        },
+        "H": {
+          "donor": 1,
+          "source": null
+        },
+        "C": {
+          "donor": 1,
+          "source": null
+        },
+        "A": {
+          "donor": 1,
+          "source": "A",
+          "at": [
+            11.7021,
+            -92.5532
+          ],
+          "factor": 1.0638298,
+          "socket_width": 11.17,
+          "plug_width": 11.17,
+          "collar": false
+        },
+        "T": {
+          "donor": 1,
+          "source": null
+        },
+        "D": {
+          "donor": 1,
+          "source": null
+        },
+        "L1": {
+          "donor": 1,
+          "source": "L1",
+          "at": [
+            8.5106,
+            -53.1915
+          ],
+          "factor": 1.0638298,
+          "socket_width": 9.57,
+          "plug_width": 9.57,
+          "collar": false
+        },
+        "L2": {
+          "donor": 1,
+          "source": "L2",
+          "at": [
+            9.5745,
+            -37.234
+          ],
+          "factor": 1.0638298,
+          "socket_width": 8.94,
+          "plug_width": 8.94,
+          "collar": false
+        },
+        "L3": {
+          "donor": 1,
+          "source": "L3",
+          "at": [
+            8.5106,
+            -21.2766
+          ],
+          "factor": 1.0638298,
+          "socket_width": 21.44,
+          "plug_width": 21.44,
+          "collar": false
+        },
+        "W1": {
+          "donor": 0,
+          "source": "W1",
+          "at": [
+            16.38,
+            -45.0
+          ],
+          "factor": 0.7309645,
+          "socket_width": 47.57,
+          "plug_width": 30.79,
+          "collar": false
+        },
+        "W2": {
+          "donor": 0,
+          "source": "W2",
+          "at": [
+            14.82,
+            -15.0
+          ],
+          "factor": 0.7309645,
+          "socket_width": 81.23,
+          "plug_width": 48.14,
+          "collar": false
+        }
+      }
+    }
+  },
+  {
+    "parents": [
+      29,
+      30
+    ],
+    "seed": 8,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3200,
+    "score": {
+      "items": [
+        0,
+        0,
+        18,
+        1,
+        0
+      ],
+      "total": 19,
+      "band": 0
+    },
+    "area": [
+      68809,
+      8504
+    ],
+    "retries": 31,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_029",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 30,
+          "skills": [
+            "撒鳞粉",
+            "合翅隐身",
+            "扇翅起风",
+            "暴风翼"
+          ],
+          "passive": "鳞粉"
+        },
+        {
+          "id": "insect_v3_030",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 25,
+          "skills": [
+            "撒鳞粉",
+            "霜粉",
+            "扇翅起风",
+            "暴风翼"
+          ],
+          "passive": "晶甲"
+        }
+      ],
+      "seed": 8,
+      "body": 1,
+      "grade": 3,
+      "body_px": 200,
+      "length_mm": 27.5,
+      "scale_profile": 0,
+      "mask": 3200,
+      "parts": {
+        "body": {
+          "donor": 1,
+          "source": "body",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "factor": 1.0152284,
+          "socket_width": 37.05,
+          "plug_width": 37.05,
+          "collar": false
+        },
+        "head": {
+          "donor": 1,
+          "source": "head",
+          "at": [
+            0.0,
+            -70.0508
+          ],
+          "factor": 1.0152284,
+          "socket_width": 33.0,
+          "plug_width": 25.58,
+          "collar": true
+        },
+        "H": {
+          "donor": 1,
+          "source": null
+        },
+        "C": {
+          "donor": 1,
+          "source": null
+        },
+        "A": {
+          "donor": 1,
+          "source": "A",
+          "at": [
+            10.1523,
+            -104.5686
+          ],
+          "factor": 1.0152284,
+          "socket_width": 11.44,
+          "plug_width": 11.44,
+          "collar": false
+        },
+        "T": {
+          "donor": 1,
+          "source": null
+        },
+        "D": {
+          "donor": 1,
+          "source": null
+        },
+        "L1": {
+          "donor": 0,
+          "source": "L1",
+          "at": [
+            8.1218,
+            -58.8832
+          ],
+          "factor": 0.6914894,
+          "socket_width": 7.92,
+          "plug_width": 6.22,
+          "collar": false
+        },
+        "L2": {
+          "donor": 1,
+          "source": "L2",
+          "at": [
+            9.1371,
+            -42.6396
+          ],
+          "factor": 1.0152284,
+          "socket_width": 7.31,
+          "plug_width": 7.31,
+          "collar": false
+        },
+        "L3": {
+          "donor": 1,
+          "source": "L3",
+          "at": [
+            8.1218,
+            -25.3807
+          ],
+          "factor": 1.0152284,
+          "socket_width": 22.44,
+          "plug_width": 22.44,
+          "collar": false
+        },
+        "W1": {
+          "donor": 0,
+          "source": "W1",
+          "at": [
+            19.5,
+            -49.0
+          ],
+          "factor": 0.7659574,
+          "socket_width": 41.18,
+          "plug_width": 34.25,
+          "collar": false
+        },
+        "W2": {
+          "donor": 0,
+          "source": "W2",
+          "at": [
+            15.6,
+            -18.0
+          ],
+          "factor": 0.7659574,
+          "socket_width": 69.93,
+          "plug_width": 58.49,
+          "collar": false
+        }
+      }
+    }
+  },
+  {
+    "parents": [
+      83,
+      100
+    ],
+    "seed": 13,
+    "grade": 4,
+    "owner": 1,
+    "mask": 502,
+    "score": {
+      "items": [
+        25,
+        6,
+        6,
+        13,
+        10
+      ],
+      "total": 60,
+      "band": 2
+    },
+    "area": [
+      4831,
+      10812
+    ],
+    "retries": 1
+  },
+  {
+    "parents": [
+      89,
+      100
+    ],
+    "seed": 42,
+    "grade": 4,
+    "owner": 1,
+    "mask": 502,
+    "score": {
+      "items": [
+        25,
+        20,
+        20,
+        13,
+        3
+      ],
+      "total": 81,
+      "band": 3
+    },
+    "area": [
+      4747,
+      10812
+    ],
+    "retries": 9
+  },
+  {
+    "parents": [
+      84,
+      84
+    ],
+    "seed": 19,
+    "grade": 3,
+    "owner": 1,
+    "mask": 7158,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        8,
+        10
+      ],
+      "total": 58,
+      "band": 1
+    },
+    "area": [
+      11787,
+      49412
+    ],
+    "retries": 8
+  },
+  {
+    "parents": [
+      8,
+      13
+    ],
+    "seed": 27,
+    "grade": 3,
+    "owner": 0,
+    "mask": 928,
+    "score": {
+      "items": [
+        0,
+        20,
+        20,
+        3,
+        null
+      ],
+      "total": 54,
+      "band": 1
+    },
+    "area": [
+      17427,
+      2644
+    ],
+    "retries": 0
+  },
+  {
+    "parents": [
+      29,
+      29
+    ],
+    "seed": 1,
+    "grade": 3,
+    "owner": 1,
+    "mask": 3072,
+    "score": {
+      "items": [
+        6,
+        0,
+        0,
+        2,
+        0
+      ],
+      "total": 8,
+      "band": 0
+    },
+    "area": [
+      68268,
+      8841
+    ],
+    "retries": 31,
+    "plan": {
+      "version": 3,
+      "catalog_sha256": "cd5070c73a91c2ef2e560df2cc8fe98dadab15df1424c2b17ae4962de8bd9079",
+      "lookup_sha256": "ed0b65a328ef1d0da41aa4c1a96922cb196519e97780be99d15de93fd4a3c4cf",
+      "scoring_sha256": "8ca0fa19f43e29274ab916fad8011ebffcc2ee85640b519e1ed7c5d893b181b4",
+      "parents": [
+        {
+          "id": "insect_v3_029",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 30,
+          "skills": [
+            "撒鳞粉",
+            "合翅隐身",
+            "扇翅起风",
+            "暴风翼"
+          ],
+          "passive": "鳞粉"
+        },
+        {
+          "id": "insect_v3_029",
+          "grade": 3,
+          "element": "翅",
+          "length_mm": 30,
+          "skills": [
+            "撒鳞粉",
+            "合翅隐身",
+            "扇翅起风",
+            "暴风翼"
+          ],
+          "passive": "鳞粉"
+        }
+      ],
+      "seed": 1,
+      "body": 1,
+      "grade": 3,
+      "body_px": 200,
+      "length_mm": 30.0,
+      "scale_profile": 0,
+      "mask": 3072,
+      "parts": {
+        "body": {
+          "donor": 1,
+          "source": "body",
+          "at": [
+            0.0,
+            0.0
+          ],
+          "factor": 1.0638298,
+          "socket_width": 30.64,
+          "plug_width": 30.64,
+          "collar": false
+        },
+        "head": {
+          "donor": 1,
+          "source": "head",
+          "at": [
+            0.0,
+            -62.766
+          ],
+          "factor": 1.0638298,
+          "socket_width": 25.0,
+          "plug_width": 23.68,
+          "collar": true
+        },
+        "H": {
+          "donor": 1,
+          "source": null
+        },
+        "C": {
+          "donor": 1,
+          "source": null
+        },
+        "A": {
+          "donor": 1,
+          "source": "A",
+          "at": [
+            11.7021,
+            -92.5532
+          ],
+          "factor": 1.0638298,
+          "socket_width": 11.17,
+          "plug_width": 11.17,
+          "collar": false
+        },
+        "T": {
+          "donor": 1,
+          "source": null
+        },
+        "D": {
+          "donor": 1,
+          "source": null
+        },
+        "L1": {
+          "donor": 1,
+          "source": "L1",
+          "at": [
+            8.5106,
+            -53.1915
+          ],
+          "factor": 1.0638298,
+          "socket_width": 9.57,
+          "plug_width": 9.57,
+          "collar": false
+        },
+        "L2": {
+          "donor": 1,
+          "source": "L2",
+          "at": [
+            9.5745,
+            -37.234
+          ],
+          "factor": 1.0638298,
+          "socket_width": 8.94,
+          "plug_width": 8.94,
+          "collar": false
+        },
+        "L3": {
+          "donor": 1,
+          "source": "L3",
+          "at": [
+            8.5106,
+            -21.2766
+          ],
+          "factor": 1.0638298,
+          "socket_width": 21.44,
+          "plug_width": 21.44,
+          "collar": false
+        },
+        "W1": {
+          "donor": 0,
+          "source": "W1",
+          "at": [
+            16.38,
+            -45.0
+          ],
+          "factor": 0.7659574,
+          "socket_width": 47.57,
+          "plug_width": 34.25,
+          "collar": false
+        },
+        "W2": {
+          "donor": 0,
+          "source": "W2",
+          "at": [
+            14.82,
+            -15.0
+          ],
+          "factor": 0.7659574,
+          "socket_width": 81.23,
+          "plug_width": 58.49,
+          "collar": false
+        }
+      }
+    }
+  }
+]

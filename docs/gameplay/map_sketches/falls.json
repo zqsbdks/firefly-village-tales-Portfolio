@@ -1,0 +1,1962 @@
+{
+ "id": "falls",
+ "name": "白瀑潭",
+ "size": [
+  80,
+  64
+ ],
+ "subtitle": "第一版（2026-11-03，80×64 格）：神社台地的山崖、白瀑布与深潭、碎石滩、崖边石阶通神社、西边小路通竹林、往南流出的小溪；只写地形与风景，玩法待接；位置为候选，可调",
+ "ground": "#86a865",
+ "editable_ground": false,
+ "lawn_tint": [
+  0.86,
+  0.95,
+  0.82
+ ],
+ "sea_bank": 2.5,
+ "waves": 0.25,
+ "shore_pebble": 0.75,
+ "shore_decor": [
+  "rock_round",
+  "fern_big",
+  "reeds_short",
+  "moss_boulder",
+  "rock_ferns"
+ ],
+ "shore_density": [
+  0.2,
+  48.0
+ ],
+ "edge_shrubs": [
+  "shrub_fern",
+  "bush_dense",
+  "fern_big",
+  "shrub_round"
+ ],
+ "sea": [
+  {
+   "name": "白瀑潭",
+   "points": [
+    [
+     24.32,
+     35.25
+    ],
+    [
+     22.58,
+     34.88
+    ],
+    [
+     20.79,
+     34.41
+    ],
+    [
+     19.06,
+     33.85
+    ],
+    [
+     17.47,
+     33.22
+    ],
+    [
+     16.09,
+     32.53
+    ],
+    [
+     15.03,
+     31.78
+    ],
+    [
+     14.26,
+     30.96
+    ],
+    [
+     13.83,
+     30.07
+    ],
+    [
+     13.66,
+     29.11
+    ],
+    [
+     13.7,
+     28.08
+    ],
+    [
+     13.88,
+     27.0
+    ],
+    [
+     14.11,
+     25.86
+    ],
+    [
+     14.42,
+     24.71
+    ],
+    [
+     14.77,
+     23.56
+    ],
+    [
+     15.23,
+     22.46
+    ],
+    [
+     15.84,
+     21.43
+    ],
+    [
+     16.65,
+     20.51
+    ],
+    [
+     17.5,
+     21.0
+    ],
+    [
+     17.5,
+     15.6
+    ],
+    [
+     18.4,
+     14.6
+    ],
+    [
+     33.6,
+     14.6
+    ],
+    [
+     34.5,
+     15.6
+    ],
+    [
+     34.5,
+     21.0
+    ],
+    [
+     35.65,
+     22.22
+    ],
+    [
+     36.77,
+     23.04
+    ],
+    [
+     37.84,
+     23.93
+    ],
+    [
+     38.77,
+     24.89
+    ],
+    [
+     39.47,
+     25.92
+    ],
+    [
+     39.88,
+     27.0
+    ],
+    [
+     39.89,
+     28.14
+    ],
+    [
+     39.54,
+     29.29
+    ],
+    [
+     38.79,
+     30.44
+    ],
+    [
+     37.74,
+     31.54
+    ],
+    [
+     36.46,
+     32.57
+    ],
+    [
+     35.04,
+     33.49
+    ],
+    [
+     33.57,
+     34.26
+    ],
+    [
+     32.06,
+     34.87
+    ],
+    [
+     30.59,
+     35.29
+    ],
+    [
+     29.1,
+     35.54
+    ],
+    [
+     28.8,
+     40
+    ],
+    [
+     30.4,
+     46
+    ],
+    [
+     29.2,
+     52
+    ],
+    [
+     30.2,
+     58
+    ],
+    [
+     29.4,
+     64
+    ],
+    [
+     24.6,
+     64
+    ],
+    [
+     25.4,
+     58
+    ],
+    [
+     24.4,
+     52
+    ],
+    [
+     25.6,
+     46
+    ],
+    [
+     24,
+     40
+    ]
+   ]
+  }
+ ],
+ "water": [],
+ "bridges": [
+  {
+   "rect": [
+    23.2,
+    41.4,
+    7.4,
+    3.2
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "往竹林",
+   "width": 3,
+   "surface": "dirt",
+   "points": [
+    [
+     0,
+     44
+    ],
+    [
+     8,
+     44.6
+    ],
+    [
+     14,
+     43
+    ],
+    [
+     20,
+     42.4
+    ],
+    [
+     24,
+     43
+    ]
+   ],
+   "label_at": [
+    2,
+    41.6
+   ]
+  },
+  {
+   "name": "潭边小路",
+   "width": 3,
+   "surface": "dirt",
+   "points": [
+    [
+     24,
+     43
+    ],
+    [
+     31,
+     43
+    ],
+    [
+     36,
+     41
+    ],
+    [
+     42,
+     39
+    ],
+    [
+     48,
+     37
+    ]
+   ]
+  },
+  {
+   "name": "碎石滩小路",
+   "width": 2.4,
+   "surface": "gravel",
+   "points": [
+    [
+     42,
+     39
+    ],
+    [
+     41,
+     35
+    ],
+    [
+     40,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "崖边石阶（往泉水神社）",
+   "width": 3,
+   "surface": "stone",
+   "points": [
+    [
+     48,
+     37
+    ],
+    [
+     52,
+     32
+    ],
+    [
+     54,
+     24
+    ],
+    [
+     54,
+     16
+    ],
+    [
+     54,
+     8
+    ],
+    [
+     54,
+     0
+    ]
+   ],
+   "label_at": [
+    56,
+    20
+   ]
+  },
+  {
+   "name": "下游小路",
+   "width": 2.4,
+   "surface": "dirt",
+   "points": [
+    [
+     31,
+     43
+    ],
+    [
+     33,
+     50
+    ],
+    [
+     34,
+     56
+    ],
+    [
+     35.6,
+     64
+    ]
+   ]
+  }
+ ],
+ "buildings": [],
+ "areas": [
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    4,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    8,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    12,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    16,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    20,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    24,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    28,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    40,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    44,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    48,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    52,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    56,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    60,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    64,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    68,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    72,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    60,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    16,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    16,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    20,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    20,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    24,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    24,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    28,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    28,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    32,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    32,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    36,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    36,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    40,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    48,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    48,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    52,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    52,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    0,
+    56,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "边缘林带",
+   "kind": "trees",
+   "rect": [
+    76,
+    56,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "山崖",
+   "kind": "wall",
+   "art": "cliff_wall",
+   "rect": [
+    0,
+    5.25,
+    18.6,
+    6.75
+   ]
+  },
+  {
+   "name": "山崖",
+   "kind": "wall",
+   "art": "cliff_wall",
+   "rect": [
+    33.4,
+    5.25,
+    18.6,
+    6.75
+   ]
+  },
+  {
+   "name": "山崖",
+   "kind": "wall",
+   "art": "cliff_wall",
+   "rect": [
+    56,
+    5.25,
+    24,
+    6.75
+   ]
+  },
+  {
+   "name": "崖上树林",
+   "kind": "trees",
+   "rect": [
+    0,
+    0,
+    18,
+    3
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "崖上树林",
+   "kind": "trees",
+   "rect": [
+    34,
+    0,
+    18,
+    3
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "崖上树林",
+   "kind": "trees",
+   "rect": [
+    57,
+    0,
+    23,
+    3
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "giant_zelkova",
+    "tree_cedar",
+    "tree_blackpine"
+   ]
+  },
+  {
+   "name": "瀑布岩壁",
+   "kind": "trees",
+   "rect": [
+    18.6,
+    0,
+    14.8,
+    17
+   ],
+   "species": [],
+   "mix": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "碎石滩",
+   "kind": "yard",
+   "surface": "gravel",
+   "corner": 4,
+   "rect": [
+    34,
+    28,
+    14,
+    8
+   ]
+  },
+  {
+   "name": "小木桥",
+   "kind": "strip",
+   "art": "boardwalk",
+   "rect": [
+    23.2,
+    41.4,
+    7.4,
+    3.2
+   ]
+  }
+ ],
+ "exits": [
+  {
+   "to": "竹林",
+   "pos": [
+    0,
+    44
+   ],
+   "label_dx": 6,
+   "label_dy": -14,
+   "arrive": [
+    3.75,
+    44
+   ],
+   "area": "bamboo"
+  },
+  {
+   "to": "泉水神社",
+   "pos": [
+    54,
+    0
+   ],
+   "label_dx": 8,
+   "label_dy": 14,
+   "arrive": [
+    54,
+    3.75
+   ],
+   "area": "shrine"
+  }
+ ],
+ "points": [],
+ "festival": [
+  {
+   "n": 1,
+   "pos": [
+    40,
+    33
+   ],
+   "label": "春山巡游盖章点（白瀑潭）"
+  }
+ ],
+ "routes": [],
+ "cells": [],
+ "hidden_paths": [],
+ "hidden_areas": [],
+ "hidden_items": [],
+ "npc_routes": [],
+ "notes": [
+  "1. 出口 2 个：西边小路通竹林，东边崖边石阶爬上台地通泉水神社；世界总图里还接村中心参道，待那条路做好",
+  "2. 北边神社台地的山崖（岩壁横条，挡路），泉川从崖口落下成白瀑布（整张手绘），落进深潭（着色器画水），往南流成小溪",
+  "3. 潭东南碎石滩（春山巡游盖章点），溪上小木桥",
+  "4. 只写地形与风景；钓大鱼等玩法待接"
+ ],
+ "decor": [
+  {
+   "kind": "stamp_stand",
+   "pos": [
+    40.6,
+    33.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    44,
+    31.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "forest_shrine",
+   "pos": [
+    46.4,
+    29.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_cluster",
+   "pos": [
+    36.4,
+    29.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    47.6,
+    35.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "old_signpost",
+   "pos": [
+    49.6,
+    38.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "old_signpost",
+   "pos": [
+    21.4,
+    41
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_steps",
+   "pos": [
+    53.6,
+    12.4
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    16.8,
+    17.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "rock_ferns",
+   "pos": [
+    35.6,
+    17.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    15,
+    19.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    37.4,
+    20.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_sapling",
+   "pos": [
+    44.9,
+    9.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    47.1,
+    9.3
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "bush_rose",
+   "pos": [
+    46.4,
+    9.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    12.6,
+    8.2
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "mushrooms",
+   "pos": [
+    11.0,
+    8.1
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    11.8,
+    8.6
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_cluster",
+   "pos": [
+    63.8,
+    35.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_slab",
+   "pos": [
+    64.0,
+    36.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    61.6,
+    23.4
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    61.4,
+    21.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    60.3,
+    23.1
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    59.1,
+    23.0
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_cluster",
+   "pos": [
+    40.2,
+    51.9
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    72.5,
+    58.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    73.3,
+    58.2
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "thicket",
+   "pos": [
+    73.5,
+    43.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    71.7,
+    44.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    73.1,
+    44.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "thicket",
+   "pos": [
+    73.6,
+    44.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    67.0,
+    18.9
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    59.0,
+    54.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    57.5,
+    54.1
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_ferns",
+   "pos": [
+    60.1,
+    54.3
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_cluster",
+   "pos": [
+    56.1,
+    46.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_cluster",
+   "pos": [
+    54.7,
+    46.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_slab",
+   "pos": [
+    55.7,
+    47.5
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_slab",
+   "pos": [
+    6.4,
+    54.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    35.3,
+    11.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_round",
+   "pos": [
+    36.6,
+    12.9
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    47.0,
+    46.7
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    48.8,
+    47.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_slab",
+   "pos": [
+    46.7,
+    46.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_azalea",
+   "pos": [
+    5.3,
+    31.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    6.8,
+    31.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    11.3,
+    23.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_round",
+   "pos": [
+    10.9,
+    23.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "rock_slab",
+   "pos": [
+    59.1,
+    33.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    58.4,
+    34.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    56.3,
+    34.5
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    58.8,
+    34.5
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    16.9,
+    55.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    20.4,
+    56.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    20.1,
+    49.1
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    18.9,
+    47.5
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "mushrooms",
+   "pos": [
+    20.4,
+    48.6
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    48.1,
+    20.5
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    46.6,
+    21.4
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    49.1,
+    19.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    48.4,
+    21.2
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_ferns",
+   "pos": [
+    63.7,
+    6.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    63.3,
+    5.8
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    65.1,
+    6.3
+   ],
+   "block": [
+    2,
+    1
+   ]
+  }
+ ]
+}

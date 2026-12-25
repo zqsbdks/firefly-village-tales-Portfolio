@@ -1,0 +1,213 @@
+{
+ "note": "田鳖（第三版名单 046）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 168,270）。捕捉足三节：mandible 基节（藏在前胸背板下），mandible_2 腿节、mandible_3 胫节连爪都翻面（flip_y）让带刺的一侧朝里、胫节往回扣在腿节上。头图是喙朝下画的，翻面（flip_y）让头前端朝前，喙留着当头前端的小尖（原来用取图框裁掉喙，大图里头前缘是一道直边，11-11 复查改回整张）。腹部背面图自带一对短呼吸管，和整只图一样，单独的呼吸管件 abdomen_2 没用上。整只图有一对长触角，部件表里没有触角件。组件待机时按 open_sign 把捕捉足绕基节转 10～20 度：基节缩短、接点放在腿节根的前上方（颚尖在接点后方，张开就是往前抬），三节的静止角都预先往回补了约 14 度，待机时落到整只图的姿势。胸图（躯干）原来用取图框在 y190 一刀切，大图里是横的直边；11-11 复查改用 mask_thorax.py 沿小盾片下缘的深色 U 形描边手工抠出 thorax_top（U 形各点看图逐点读），前翅从盾片两侧露出、在中线合拢；腹部上移到 -95 藏进盾片底下、放大到 1.0，展翅时胸腹不再脱开。基节缩到 0.12，at 跟着外移，静止时只露一点。",
+ "motion": "waterbug",
+ "horn": "claw",
+ "whole_origin": [
+  168,
+  270
+ ],
+ "body": 342,
+ "front": 229,
+ "fx_scale": 8,
+ "legs": [
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  14,
+  42
+ ],
+ "belly_joints": [
+  [
+   49,
+   -101
+  ],
+  [
+   44,
+   -61
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_046_rig_thorax_top.png",
+   "pivot": [
+    98,
+    246
+   ],
+   "scale": 0.71,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_046_rig_head.png",
+   "pivot": [
+    73,
+    4
+   ],
+   "scale": 0.62,
+   "flip_y": true,
+   "at": [
+    0,
+    -170
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_046_rig_abdomen.png",
+   "pivot": [
+    85,
+    3
+   ],
+   "scale": 1.0,
+   "at": [
+    0,
+    -95
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_046_rig_elytron.png",
+   "pivot": [
+    40,
+    10
+   ],
+   "scale": 0.8,
+   "flip": true,
+   "at": [
+    45,
+    -122
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_046_rig_hindwing.png",
+   "pivot": [
+    19,
+    22
+   ],
+   "scale": 0.6,
+   "rot": 70,
+   "at": [
+    45,
+    -118
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_046_rig_mandible.png",
+   "pivot": [
+    110,
+    92
+   ],
+   "tip": [
+    10,
+    72
+   ],
+   "scale": 0.12,
+   "rot": -149.5,
+   "at": [
+    61,
+    -166
+   ]
+  },
+  "mandible_2": {
+   "file": "insect_v3_046_rig_mandible_2.png",
+   "pivot": [
+    8,
+    85
+   ],
+   "tip": [
+    175,
+    30
+   ],
+   "scale": 0.4,
+   "flip_y": true,
+   "rot": 20
+  },
+  "mandible_3": {
+   "file": "insect_v3_046_rig_mandible_3.png",
+   "pivot": [
+    12,
+    30
+   ],
+   "tip": [
+    160,
+    108
+   ],
+   "scale": 0.55,
+   "flip_y": true,
+   "rot": -111
+  },
+  "leg_mid": {
+   "file": "insect_v3_046_rig_leg_mid.png",
+   "pivot": [
+    15,
+    25
+   ],
+   "knee": [
+    148,
+    15
+   ],
+   "tip": [
+    292,
+    118
+   ],
+   "scale": 0.35,
+   "at": [
+    72,
+    -100
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_046_rig_leg_hind.png",
+   "pivot": [
+    10,
+    70
+   ],
+   "knee": [
+    205,
+    18
+   ],
+   "tip": [
+    360,
+    145
+   ],
+   "scale": 0.46,
+   "at": [
+    70,
+    -30
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_046_rig_head_belly.png",
+   "pivot": [
+    81,
+    85
+   ],
+   "scale": 0.59
+  },
+  "thorax_belly": {
+   "file": "insect_v3_046_rig_thorax_belly.png",
+   "pivot": [
+    114,
+    3
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    -170
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_046_rig_abdomen_belly.png",
+   "pivot": [
+    104,
+    5
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    -40
+   ]
+  }
+ },
+ "v3_name": "田鳖"
+}

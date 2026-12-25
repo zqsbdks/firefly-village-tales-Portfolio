@@ -1,0 +1,215 @@
+{
+ "note": "蚂蚁（第三版名单 076）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在腰结和后腹交界（整只图的 184.5,259）。胸图底下画了两节腰结（整只图只有一节），用取图框裁掉最下面那节；腹面胸图也裁掉腰结，且只画了前、中两对基节窝，后足的腹面足根按真虫放在并胸腹节两侧。前足图膝往前弯，用 flip_y 翻成膝朝外；部件图足膝弯得比整只图大（整只图足几乎伸直），静止时前足像举起、后足膝往外撑。触角柄节比整只图短。2026-11-11 大图复查：腰结底边原来被取图框横切成一条直边；改成取到腰结下面那段细颈（y=216），细颈插进后腹前缘，后腹往下挪 5。",
+ "motion": "ant",
+ "whole_origin": [
+  184.5,
+  259
+ ],
+ "body": 350,
+ "front": 222,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -40,
+  11,
+  37
+ ],
+ "belly_joints": [
+  [
+   34,
+   -92
+  ],
+  [
+   31,
+   -58
+  ],
+  [
+   26,
+   -30
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_076_rig_thorax.png",
+   "region": [
+    0,
+    0,
+    141,
+    216
+   ],
+   "pivot": [
+    70,
+    200
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_076_rig_head.png",
+   "pivot": [
+    82,
+    118
+   ],
+   "scale": 0.65,
+   "at": [
+    0,
+    -122
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_076_rig_abdomen.png",
+   "pivot": [
+    86,
+    3
+   ],
+   "scale": 0.64,
+   "at": [
+    0,
+    3
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_076_rig_mandible.png",
+   "pivot": [
+    20,
+    100
+   ],
+   "tip": [
+    100,
+    4
+   ],
+   "scale": 0.34,
+   "flip": true,
+   "rot": -12,
+   "open": 35,
+   "at": [
+    40,
+    -70
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_076_rig_antenna.png",
+   "pivot": [
+    12,
+    68
+   ],
+   "tip": [
+    222,
+    66
+   ],
+   "scale": 0.58,
+   "rot": -15,
+   "at": [
+    47.5,
+    -70
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_076_rig_leg_front.png",
+   "pivot": [
+    6,
+    57
+   ],
+   "knee": [
+    109,
+    8
+   ],
+   "tip": [
+    199,
+    107
+   ],
+   "scale": 0.6,
+   "flip_y": true,
+   "at": [
+    27.5,
+    -81
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_076_rig_leg_mid.png",
+   "pivot": [
+    6,
+    65
+   ],
+   "knee": [
+    103,
+    8
+   ],
+   "tip": [
+    248,
+    126
+   ],
+   "scale": 0.68,
+   "at": [
+    20.5,
+    -49
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_076_rig_leg_hind.png",
+   "pivot": [
+    6,
+    102
+   ],
+   "knee": [
+    136,
+    9
+   ],
+   "tip": [
+    298,
+    156
+   ],
+   "scale": 0.72,
+   "at": [
+    15.5,
+    -14
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_076_rig_head_belly.png",
+   "pivot": [
+    91,
+    158
+   ],
+   "scale": 0.59
+  },
+  "thorax_belly": {
+   "file": "insect_v3_076_rig_thorax_belly.png",
+   "region": [
+    0,
+    0,
+    165,
+    228
+   ],
+   "pivot": [
+    84,
+    3
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -118
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_076_rig_abdomen_belly.png",
+   "pivot": [
+    100,
+    5
+   ],
+   "scale": 0.565,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "蚂蚁"
+}

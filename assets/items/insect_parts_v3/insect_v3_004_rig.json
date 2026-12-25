@@ -1,0 +1,230 @@
+{
+ "note": "鹿角锹甲（第三版名单 004）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 176,245）。部件图的前胸背板比整只图高；原来用矩形取图框裁顶和裁底，11-11 大图复查时发现顶上、下沿各留一道直边，改成用完整背板，只按下沿弧线手工裁掉中胸（另存 insect_004_rig_pronotum.png），往后压 8 像素，头前移 7 像素，眼睛露出来。大颚一张图画的是左侧那只（向外鼓、三个叉朝里、一个叉朝外），右侧镜像。整只图的前足收在前胸两侧、很短，前足缩放比中后足小。部件图的鹿角比整只图弯得浅、外鼓小，放大到 0.84，静止角 32 度（大图复查时从 27 度张回一些），角尖对上，外侧的叉比整只图靠里约 20 像素。",
+ "motion": "stag",
+ "whole_origin": [
+  176,
+  245
+ ],
+ "body": 296,
+ "front": 240,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -10,
+  25,
+  52
+ ],
+ "belly_joints": [
+  [
+   41,
+   -34
+  ],
+  [
+   45,
+   11
+  ],
+  [
+   36,
+   49
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_004_rig_pronotum.png",
+   "pivot": [
+    85,
+    102
+   ],
+   "scale": 0.77,
+   "at": [
+    0,
+    8
+   ]
+  },
+  "head": {
+   "file": "insect_v3_004_rig_head.png",
+   "pivot": [
+    61,
+    95
+   ],
+   "scale": 1.05,
+   "at": [
+    0,
+    -22
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_004_rig_mandible.png",
+   "pivot": [
+    25,
+    170
+   ],
+   "tip": [
+    149,
+    4
+   ],
+   "scale": 0.84,
+   "flip": true,
+   "rot": 32,
+   "open": 30,
+   "at": [
+    44,
+    -62
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_004_rig_antenna.png",
+   "pivot": [
+    10,
+    27
+   ],
+   "tip": [
+    172,
+    15
+   ],
+   "scale": 0.44,
+   "rot": -38,
+   "at": [
+    51,
+    -55
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_004_rig_abdomen.png",
+   "pivot": [
+    71,
+    5
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_004_rig_elytron.png",
+   "pivot": [
+    5,
+    15
+   ],
+   "scale": 0.75,
+   "rot": 2,
+   "at": [
+    0,
+    6
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_004_rig_hindwing.png",
+   "pivot": [
+    18,
+    10
+   ],
+   "scale": 0.72,
+   "rot": 12,
+   "at": [
+    8,
+    12
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_004_rig_leg_front.png",
+   "pivot": [
+    13,
+    46
+   ],
+   "knee": [
+    115,
+    14
+   ],
+   "tip": [
+    219,
+    119
+   ],
+   "scale": 0.48,
+   "flip_y": true,
+   "at": [
+    38,
+    -15
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_004_rig_leg_mid.png",
+   "pivot": [
+    12,
+    46
+   ],
+   "knee": [
+    102,
+    12
+   ],
+   "tip": [
+    258,
+    116
+   ],
+   "scale": 0.63,
+   "at": [
+    50,
+    15
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_004_rig_leg_hind.png",
+   "pivot": [
+    13,
+    60
+   ],
+   "knee": [
+    115,
+    14
+   ],
+   "tip": [
+    322,
+    136
+   ],
+   "scale": 0.57,
+   "at": [
+    48,
+    55
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_004_rig_head_belly.png",
+   "pivot": [
+    75,
+    138
+   ],
+   "scale": 0.8
+  },
+  "thorax_belly": {
+   "file": "insect_v3_004_rig_thorax_belly.png",
+   "pivot": [
+    110,
+    5
+   ],
+   "scale": 0.56,
+   "at": [
+    0,
+    -60
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_004_rig_abdomen_belly.png",
+   "pivot": [
+    86,
+    5
+   ],
+   "scale": 0.46,
+   "at": [
+    0,
+    92
+   ]
+  }
+ },
+ "v3_name": "鹿角锹甲"
+}

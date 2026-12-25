@@ -1,0 +1,167 @@
+{
+ "id": "home_lv0",
+ "title": "主角家（0级）",
+ "size": [
+  20,
+  14
+ ],
+ "farm": false,
+ "start": [
+  9,
+  12
+ ],
+ "rows": [
+  "####################",
+  "####################",
+  "#________LL________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#__________________#",
+  "#########oo#########"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    9,
+    13
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "farm",
+   "text": "出门",
+   "arrive": [
+    10.0,
+    11.875
+   ],
+   "point": "自己家门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "living",
+   "name": "起居室",
+   "rect": [
+    1,
+    2,
+    18,
+    11
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_wood_light",
+   "beam": -1
+  },
+  {
+   "key": "genkan",
+   "name": "玄关",
+   "rect": [
+    8,
+    11,
+    4,
+    2
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_doma",
+   "beam": 11
+  }
+ ],
+ "gaps": [
+  [
+   9,
+   13
+  ],
+  [
+   10,
+   13
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "iv/butsudan_grandparents",
+   9,
+   2,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   4.5,
+   1.4
+  ],
+  [
+   "w",
+   "window_shoji",
+   12.25,
+   1.4
+  ],
+  [
+   "w",
+   "f_calendar",
+   8.5,
+   1.3
+  ],
+  [
+   "w",
+   "f_wallclock",
+   17.5,
+   1.3
+  ]
+ ]
+}

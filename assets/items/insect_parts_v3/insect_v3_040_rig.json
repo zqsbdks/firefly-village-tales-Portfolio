@@ -1,0 +1,192 @@
+{
+ "note": "蝉（第三版名单 040）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 157,240）。触角画在头图上。",
+ "motion": "cicada",
+ "whole_origin": [
+  157,
+  240
+ ],
+ "body": 347,
+ "front": 202,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  5,
+  20,
+  39
+ ],
+ "belly_joints": [
+  [
+   29,
+   -117
+  ],
+  [
+   45,
+   -89
+  ],
+  [
+   37,
+   -37
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_040_rig_thorax.png",
+   "pivot": [
+    86,
+    216
+   ],
+   "scale": 0.64,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_040_rig_head.png",
+   "pivot": [
+    82,
+    118
+   ],
+   "scale": 0.9,
+   "at": [
+    0,
+    -127
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_040_rig_abdomen.png",
+   "pivot": [
+    69,
+    5
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_040_rig_elytron.png",
+   "pivot": [
+    18,
+    18
+   ],
+   "scale": 0.8,
+   "rot": 47,
+   "at": [
+    61,
+    -114
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_040_rig_hindwing.png",
+   "pivot": [
+    18,
+    15
+   ],
+   "scale": 0.78,
+   "rot": 62,
+   "at": [
+    52,
+    -106
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_040_rig_leg_front.png",
+   "pivot": [
+    15,
+    105
+   ],
+   "knee": [
+    245,
+    30
+   ],
+   "tip": [
+    366,
+    166
+   ],
+   "scale": 0.39,
+   "at": [
+    18,
+    -125
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_040_rig_leg_mid.png",
+   "pivot": [
+    14,
+    58
+   ],
+   "knee": [
+    176,
+    7
+   ],
+   "tip": [
+    338,
+    144
+   ],
+   "scale": 0.45,
+   "at": [
+    28,
+    -75
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_040_rig_leg_hind.png",
+   "pivot": [
+    14,
+    80
+   ],
+   "knee": [
+    178,
+    8
+   ],
+   "tip": [
+    420,
+    175
+   ],
+   "scale": 0.42,
+   "at": [
+    23,
+    -25
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_040_rig_head_belly.png",
+   "pivot": [
+    92,
+    112
+   ],
+   "scale": 0.8
+  },
+  "thorax_belly": {
+   "file": "insect_v3_040_rig_thorax_belly.png",
+   "pivot": [
+    97,
+    3
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -140
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_040_rig_abdomen_belly.png",
+   "pivot": [
+    82,
+    5
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "蝉"
+}

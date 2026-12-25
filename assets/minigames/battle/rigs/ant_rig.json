@@ -1,0 +1,22 @@
+{
+  "note": "蚂蚁部件拼装布局（测试，特小体型示例）。原点为中胸，y 向下；坐标约等于整只图的像素；大颚、触角的 at 相对头部。",
+  "source": "ant_parts_v1.png",
+  "fx_scale": 8.0,
+  "front": 200,
+  "legs": ["leg_front", "leg_mid", "leg_hind"],
+  "leg_base": [-40, 7, 25],
+  "parts": {
+    "thorax": {"file": "ant_parts/thorax.png", "pivot": [37, 82], "scale": 0.76, "at": [0, 13]},
+    "head": {"file": "ant_parts/head.png", "pivot": [54, 42], "scale": 0.975, "at": [0, -89]},
+    "abdomen": {"file": "ant_parts/abdomen.png", "pivot": [61, 5], "scale": 0.95, "at": [0, 80]},
+    "mandible": {"file": "ant_parts/mandible.png", "pivot": [30, 58], "scale": 0.6, "at": [12, -38], "flip": true},
+    "antenna": {"file": "ant_parts/antenna.png", "pivot": [6, 12], "scale": 0.68, "at": [20, -36], "rot": -55},
+    "leg_front": {"file": "ant_parts/leg_front.png", "pivot": [15, 20], "scale": 0.85, "at": [17, -25]},
+    "leg_mid": {"file": "ant_parts/leg_mid.png", "pivot": [12, 25], "scale": 0.85, "at": [22, 0]},
+    "leg_hind": {"file": "ant_parts/leg_hind.png", "pivot": [12, 35], "scale": 0.85, "at": [20, 30]},
+    "head_belly": {"file": "ant_parts/head_belly.png", "pivot": [62, 51], "scale": 0.85},
+    "thorax_belly": {"file": "ant_parts/thorax_belly.png", "pivot": [42, 94], "scale": 0.68, "at": [0, 13]},
+    "abdomen_belly": {"file": "ant_parts/abdomen_belly.png", "pivot": [63, 5], "scale": 0.92, "at": [0, 80]}
+  },
+  "belly_joints": [[17, -25], [22, 0], [20, 30]]
+}

@@ -1,0 +1,212 @@
+{
+ "note": "龟甲虫（第三版名单 009，11-11 部件表重画后重拼）手工骨架：单位是整只图像素，原点放在前胸背板后缘中间的凹口（整只图 172,185，按圆盾外轮廓对齐）。新部件表的“前胸背板与中胸”画成了整个圆盾（前胸背板、两片鞘翅和一圈透明边都在里面），比例和整只图很接近；单独画的鞘翅件仍然细长，不用。手工从圆盾切出两件：前胸背板（按背板下沿的弧线裁，另存 insect_009_rig_pronotum.png）和左鞘翅连透明边（背板以下、合缝以左，另存 insect_009_rig_shell_elytron.png），右鞘翅镜像。头部件和整只图同一方向（上缘是头前缘），按两只眼睛对整只图，后缘压在背板下。头腹面图口器朝下画，上下翻转挂。部件表重画后旧的导入记录还指向旧图，预览前删了本文件夹的 .import（不进 git），新件要重新导入。腹部比圆盾短，藏在鞘翅下。",
+ "motion": "beetle",
+ "whole_origin": [
+  172,
+  185
+ ],
+ "body": 280,
+ "front": 122,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -43,
+  17,
+  44
+ ],
+ "belly_joints": [
+  [
+   65,
+   -16
+  ],
+  [
+   78,
+   46
+  ],
+  [
+   61,
+   103
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_009_rig_pronotum.png",
+   "pivot": [
+    128,
+    93
+   ],
+   "scale": 0.88,
+   "at": [
+    0,
+    3
+   ]
+  },
+  "head": {
+   "file": "insect_v3_009_rig_head.png",
+   "pivot": [
+    61,
+    28
+   ],
+   "scale": 0.85,
+   "at": [
+    0,
+    -93
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_009_rig_antenna.png",
+   "pivot": [
+    8,
+    25
+   ],
+   "tip": [
+    195,
+    15
+   ],
+   "scale": 0.54,
+   "rot": -37,
+   "at": [
+    21,
+    -12
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_009_rig_abdomen.png",
+   "pivot": [
+    71,
+    5
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    -15
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_009_rig_shell_elytron.png",
+   "pivot": [
+    128,
+    38
+   ],
+   "scale": 0.88,
+   "flip": true,
+   "at": [
+    0,
+    1
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_009_rig_hindwing.png",
+   "pivot": [
+    15,
+    10
+   ],
+   "scale": 0.7,
+   "rot": 12,
+   "at": [
+    8,
+    5
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_009_rig_leg_front.png",
+   "pivot": [
+    12,
+    48
+   ],
+   "knee": [
+    118,
+    8
+   ],
+   "tip": [
+    228,
+    88
+   ],
+   "scale": 0.45,
+   "flip_y": true,
+   "at": [
+    71,
+    -12
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_009_rig_leg_mid.png",
+   "pivot": [
+    12,
+    58
+   ],
+   "knee": [
+    120,
+    8
+   ],
+   "tip": [
+    262,
+    100
+   ],
+   "scale": 0.45,
+   "at": [
+    56,
+    34
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_009_rig_leg_hind.png",
+   "pivot": [
+    15,
+    88
+   ],
+   "knee": [
+    135,
+    8
+   ],
+   "tip": [
+    318,
+    128
+   ],
+   "scale": 0.42,
+   "at": [
+    46,
+    79
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_009_rig_head_belly.png",
+   "pivot": [
+    77,
+    26
+   ],
+   "scale": 0.8,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_009_rig_thorax_belly.png",
+   "pivot": [
+    126,
+    0
+   ],
+   "scale": 0.88,
+   "at": [
+    0,
+    -82
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_009_rig_abdomen_belly.png",
+   "pivot": [
+    87,
+    5
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    60
+   ]
+  }
+ },
+ "v3_name": "龟甲虫"
+}

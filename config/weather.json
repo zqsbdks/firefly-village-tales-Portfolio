@@ -1,0 +1,34 @@
+{
+ "schema": "weather",
+ "note": "天气和日历的规则表（2026-11-15 规则表统一，从 core/world_clock.gd 的 defaults、runtime/weather_calendar.gd 搬来，数值没变）。读表 runtime/weather_calendar.gd（经 runtime/rule_tables.gd）。每个存档的天气随存档种子不同：每天按这一季的权重抽，固定天气日除外。整份配置进存档指纹，改权重或固定天气日会换存档指纹（旧档要另写迁移，过去日子的天气按旧配置算）。节日日期在 config/villagers.json 的 festivals（以 docs/design_source/festival_mail_v1_4/ 为准，不在这里改）。",
+ "weathers": {
+  "sun": "ui.weather.sun",
+  "rain": "ui.weather.rain",
+  "storm": "ui.weather.storm",
+  "snow": "ui.weather.snow",
+  "hail": "ui.weather.hail",
+  "wind": "ui.weather.wind",
+  "fog": "ui.weather.fog"
+ },
+ "weights_note": "各季每种天气的权重（这一季每天抽到它的机会 = 它的权重 ÷ 这一季权重总和）。开发定（用户 2026-11-09 授权），原件没有天气表。",
+ "weights": {
+  "spring": {"sun": 55, "rain": 20, "storm": 5, "snow": 0, "hail": 5, "wind": 10, "fog": 5},
+  "summer": {"sun": 50, "rain": 20, "storm": 15, "snow": 0, "hail": 5, "wind": 5, "fog": 5},
+  "autumn": {"sun": 55, "rain": 15, "storm": 5, "snow": 0, "hail": 5, "wind": 10, "fog": 10},
+  "winter": {"sun": 40, "rain": 0, "storm": 0, "snow": 40, "hail": 5, "wind": 10, "fog": 5}
+ },
+ "fixed_days": [
+  {"season": "spring", "day": 1, "weather": "sun", "why": "开春第一天（2026-11-11 主管定）"}
+ ],
+ "festivals": {
+  "why": "日历上的节日固定晴，免得户外节日碰上雨和雷雨（2026-11-11 主管定）；两社联合祭典不在日历上，不固定。",
+  "default": "sun",
+  "except": {
+   "festival.year_end_prayer": {"weather": "snow", "why": "高桥由纪 8 心《过了时辰的愿签》写的是祈福祭当晚下大雪"}
+  }
+ },
+ "lightning": {"note": "雷雨（storm）每到整点，每棵树（农场的树、各张户外图的树、果树）被雷劈中的几率（档案 §6 雷击焦木；2026-11-15 规则表统一第二轮从 core/world_clock.gd 和会话搬来，两处原来各写一份 0.015）。", "per_tree_per_hour": 0.015},
+ "fixed_after_festivals": [
+  {"season": "spring", "day": 6, "weather": "storm", "why": "惊蛰日（每年春 6 日），惊蛰鲤只在这天的雷雨里能钓到"}
+ ]
+}

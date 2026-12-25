@@ -1,0 +1,223 @@
+{
+ "note": "蛇蛉（第三版名单 066）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 228,253）。胸部件含细长的前胸（蛇脖子），最上面还画了一整颗头（y 0～40）；11-11 大图复查：原来从 y 22 切开会把这颗头切成半截、露出直边，改成头直接用胸部件上画的这颗头（取图框 y 0～46，和胸同一比例、同一中线，静止时接处严丝合缝），胸从颈部 y 40 往下取；头的取图框多带一段颈（到 y 56），压在胸下面，威吓时头往前伸也不露缝，两件同一张图、接处对得上；单独的头图不用。整只图四翅平摊，按整只图写 wings_spread；前后翅切件时做成半透明烟灰（黑斑保留），整只图只去紫边。前足图膝往上弯、整只图里前足几乎伸直，前足写 flip_y 让膝朝外；中后足图膝弯得比整只图大，静止时膝往外撑一些。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  228,
+  253
+ ],
+ "body": 365,
+ "front": 197,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -22.7,
+  46.3,
+  60.3
+ ],
+ "belly_joints": [
+  [
+   23,
+   -110
+  ],
+  [
+   23,
+   -72
+  ],
+  [
+   19,
+   -40
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_066_rig_thorax.png",
+   "region": [
+    0,
+    40,
+    85,
+    280
+   ],
+   "pivot": [
+    42,
+    270
+   ],
+   "scale": 0.583,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_066_rig_thorax.png",
+   "region": [
+    0,
+    0,
+    85,
+    56
+   ],
+   "pivot": [
+    42,
+    42
+   ],
+   "scale": 0.583,
+   "at": [
+    0,
+    -156
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_066_rig_abdomen.png",
+   "pivot": [
+    38,
+    3
+   ],
+   "scale": 0.53,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_066_rig_antenna.png",
+   "pivot": [
+    5,
+    88
+   ],
+   "tip": [
+    382,
+    14
+   ],
+   "scale": 0.41,
+   "rot": -9.2,
+   "at": [
+    7,
+    -23
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_066_rig_elytron.png",
+   "pivot": [
+    5,
+    88
+   ],
+   "scale": 0.485,
+   "rot": 3,
+   "at": [
+    24,
+    -53
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_066_rig_hindwing.png",
+   "pivot": [
+    5,
+    46
+   ],
+   "scale": 0.54,
+   "rot": 19,
+   "at": [
+    25,
+    -28
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_066_rig_leg_front.png",
+   "pivot": [
+    4,
+    46
+   ],
+   "knee": [
+    96,
+    6
+   ],
+   "tip": [
+    192,
+    100
+   ],
+   "scale": 0.41,
+   "flip_y": true,
+   "at": [
+    21,
+    -70
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_066_rig_leg_mid.png",
+   "pivot": [
+    4,
+    57
+   ],
+   "knee": [
+    108,
+    9
+   ],
+   "tip": [
+    265,
+    106
+   ],
+   "scale": 0.56,
+   "at": [
+    20,
+    -13
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_066_rig_leg_hind.png",
+   "pivot": [
+    4,
+    74
+   ],
+   "knee": [
+    142,
+    6
+   ],
+   "tip": [
+    361,
+    137
+   ],
+   "scale": 0.48,
+   "at": [
+    20,
+    5
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_066_rig_head_belly.png",
+   "pivot": [
+    69,
+    60
+   ],
+   "scale": 0.45
+  },
+  "thorax_belly": {
+   "file": "insect_v3_066_rig_thorax_belly.png",
+   "pivot": [
+    56,
+    308
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_066_rig_abdomen_belly.png",
+   "pivot": [
+    42,
+    3
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -1
+   ]
+  }
+ },
+ "v3_name": "蛇蛉"
+}

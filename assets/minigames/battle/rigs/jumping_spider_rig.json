@@ -1,0 +1,22 @@
+{
+  "note": "跳蛛部件拼装布局（测试）。原点为头胸部中心，y 向下；腿 4 对，leg_base 为各腿静止角（度，0 朝外，负为向前）；头部没有单独的图（螯肢、触肢挂在头胸部前缘）；腹面足根 belly_joints 量自头胸部腹面图的足窝。",
+  "source": "jumping_spider_parts_v1.png",
+  "fx_scale": 8.0,
+  "front": 250,
+  "legs": ["leg_1", "leg_2", "leg_3", "leg_4"],
+  "leg_base": [-55, -25, 14, 46],
+  "parts": {
+    "thorax": {"file": "spider_parts/thorax.png", "pivot": [103, 106], "scale": 0.85, "at": [0, 0]},
+    "head": {"at": [0, -82]},
+    "abdomen": {"file": "spider_parts/abdomen.png", "pivot": [111, 18], "scale": 0.9, "at": [0, 72]},
+    "mandible": {"file": "spider_parts/mandible.png", "pivot": [8, 38], "scale": 0.8, "at": [16, 0], "rot": -95},
+    "antenna": {"file": "spider_parts/antenna.png", "pivot": [6, 29], "scale": 0.6, "at": [38, 8], "rot": -60},
+    "leg_1": {"file": "spider_parts/leg_1.png", "pivot": [8, 62], "scale": 0.62, "at": [68, -42]},
+    "leg_2": {"file": "spider_parts/leg_2.png", "pivot": [8, 42], "scale": 0.62, "at": [74, 0]},
+    "leg_3": {"file": "spider_parts/leg_3.png", "pivot": [8, 39], "scale": 0.62, "at": [68, 42]},
+    "leg_4": {"file": "spider_parts/leg_4.png", "pivot": [8, 36], "scale": 0.62, "at": [52, 74]},
+    "thorax_belly": {"file": "spider_parts/thorax_belly.png", "pivot": [115, 128], "scale": 0.8, "at": [0, 0]},
+    "abdomen_belly": {"file": "spider_parts/abdomen_belly.png", "pivot": [105, 10], "scale": 0.9, "at": [0, 72]}
+  },
+  "belly_joints": [[70, -46], [73, 1], [63, 47], [44, 81]]
+}

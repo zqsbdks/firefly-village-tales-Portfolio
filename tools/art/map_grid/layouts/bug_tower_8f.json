@@ -1,0 +1,210 @@
+{
+ "id": "bug_tower_8f",
+ "title": "斗虫塔·8 层石庭间",
+ "size": [
+  14,
+  13
+ ],
+ "farm": false,
+ "start": [
+  7,
+  11
+ ],
+ "rows": [
+  "##############",
+  "##############",
+  "#L____oo____L#",
+  "#____________#",
+  "#____________#",
+  "#____________#",
+  "#____LLL_____#",
+  "#LLL_LLL__LLL#",
+  "#____________#",
+  "#____________#",
+  "#____________#",
+  "#____________#",
+  "#######o######"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    7,
+    12
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "bug_tower_7f",
+   "text": "下楼",
+   "arrive": [
+    7.5,
+    11.5
+   ],
+   "point": "上楼口",
+   "arrive_name": "下楼口"
+  },
+  {
+   "at": [
+    6,
+    2
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "bug_tower_9f",
+   "text": "上楼",
+   "arrive": [
+    7.0,
+    3.5
+   ],
+   "point": "下楼口",
+   "arrive_name": "上楼口"
+  }
+ ],
+ "spots": {
+  "斗盆台": [
+   6.5,
+   8.5
+  ],
+  "守关人": [
+   6.5,
+   5.5
+  ],
+  "观众_1": [
+   2.5,
+   6.5
+  ],
+  "观众_2": [
+   2.5,
+   9.5
+  ],
+  "观众_3": [
+   11.5,
+   6.5
+  ],
+  "观众_4": [
+   11.5,
+   9.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "A",
+   "name": "石庭间",
+   "rect": [
+    1,
+    2,
+    12,
+    10
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_doma",
+   "beam": -1
+  }
+ ],
+ "gaps": [],
+ "furniture": [
+  [
+   "p",
+   "tower/stairs_down",
+   7.5,
+   13
+  ],
+  [
+   "stair",
+   "上楼",
+   6,
+   2,
+   2,
+   1,
+   "tower/stairs_up"
+  ],
+  [
+   "f",
+   "tower/bowl_stone",
+   5,
+   6,
+   3,
+   2
+  ],
+  [
+   "f",
+   "tower/bench",
+   1,
+   7,
+   3,
+   1
+  ],
+  [
+   "f",
+   "tower/bench",
+   10,
+   7,
+   3,
+   1
+  ],
+  [
+   "f",
+   "tower/bronze_lantern",
+   1,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "tower/bronze_lantern",
+   12,
+   2,
+   1,
+   1
+  ]
+ ]
+}

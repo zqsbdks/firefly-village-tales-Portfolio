@@ -1,0 +1,1206 @@
+{
+ "id": "museum_2f",
+ "title": "流萤村博物馆 二楼",
+ "size": [
+  42,
+  21
+ ],
+ "farm": false,
+ "start": [
+  21,
+  3
+ ],
+ "rows": [
+  "##########################################",
+  "##########################################",
+  "#LLLLL_L_LLLLL#L__L_oo_L__L#LLLLL_L_LLLLL#",
+  "#_____________#____________#_____________#",
+  "#_____________#____________#_____________#",
+  "#_____________#_LL______LL_#_____________#",
+  "#____LLL______#____________#____LLL______#",
+  "#_____________#____________#_____________#",
+  "#_LL______LL_________________LL______LL__#",
+  "#######_############_#############_#######",
+  "#######_############_#############_#######",
+  "#######_############_#############_#######",
+  "#L_LLL____LLL_L___L___L_LLL_________LLL_L#",
+  "#________________________________________#",
+  "#________________________________________#",
+  "#________________________________________#",
+  "#___________LLLLL__LLL___LLLLL___________#",
+  "#________________________________________#",
+  "#________________________________________#",
+  "#L__LL______________LL____________LL____L#",
+  "##########################################"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    20,
+    2
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "museum_1f",
+   "text": "下楼",
+   "arrive": [
+    21.0,
+    3.5
+   ],
+   "point": "楼梯下",
+   "arrive_name": "楼梯上"
+  }
+ ],
+ "spots": {
+  "mineral_01": [
+   2.5,
+   3.5
+  ],
+  "mineral_02": [
+   3.5,
+   3.5
+  ],
+  "mineral_03": [
+   4.5,
+   3.5
+  ],
+  "mineral_04": [
+   5.5,
+   3.5
+  ],
+  "mineral_05": [
+   9.5,
+   3.5
+  ],
+  "mineral_06": [
+   10.5,
+   3.5
+  ],
+  "mineral_07": [
+   11.5,
+   3.5
+  ],
+  "mineral_08": [
+   12.5,
+   3.5
+  ],
+  "mineral_09": [
+   6.5,
+   7.5
+  ],
+  "mineral_10": [
+   7.5,
+   7.5
+  ],
+  "relic_01": [
+   29.5,
+   3.5
+  ],
+  "relic_02": [
+   30.5,
+   3.5
+  ],
+  "relic_03": [
+   31.5,
+   3.5
+  ],
+  "relic_04": [
+   32.5,
+   3.5
+  ],
+  "relic_05": [
+   36.5,
+   3.5
+  ],
+  "relic_06": [
+   37.5,
+   3.5
+  ],
+  "relic_07": [
+   38.5,
+   3.5
+  ],
+  "relic_08": [
+   39.5,
+   3.5
+  ],
+  "relic_09": [
+   33.5,
+   7.5
+  ],
+  "relic_10": [
+   34.5,
+   7.5
+  ],
+  "food_01": [
+   3.5,
+   13.5
+  ],
+  "food_02": [
+   4.5,
+   13.5
+  ],
+  "food_03": [
+   5.5,
+   13.5
+  ],
+  "food_04": [
+   10.5,
+   13.5
+  ],
+  "food_05": [
+   11.5,
+   13.5
+  ],
+  "food_06": [
+   12.5,
+   13.5
+  ],
+  "food_07": [
+   24.5,
+   13.5
+  ],
+  "food_08": [
+   25.5,
+   13.5
+  ],
+  "food_09": [
+   26.5,
+   13.5
+  ],
+  "food_10": [
+   36.5,
+   13.5
+  ],
+  "food_11": [
+   37.5,
+   13.5
+  ],
+  "food_12": [
+   38.5,
+   13.5
+  ],
+  "food_13": [
+   13.5,
+   17.5
+  ],
+  "food_14": [
+   14.5,
+   17.5
+  ],
+  "food_15": [
+   15.5,
+   17.5
+  ],
+  "food_16": [
+   16.5,
+   17.5
+  ],
+  "food_17": [
+   25.5,
+   17.5
+  ],
+  "food_18": [
+   26.5,
+   17.5
+  ],
+  "food_19": [
+   27.5,
+   17.5
+  ],
+  "food_20": [
+   28.5,
+   17.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "M",
+   "name": "矿石宝石厅",
+   "rect": [
+    1,
+    2,
+    13,
+    7
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_herringbone",
+   "beam": -1
+  },
+  {
+   "key": "S",
+   "name": "楼梯厅",
+   "rect": [
+    15,
+    2,
+    12,
+    7
+   ],
+   "wall": "wall_boards",
+   "floor": "floor_checker",
+   "beam": -1
+  },
+  {
+   "key": "R",
+   "name": "化石古物厅",
+   "rect": [
+    28,
+    2,
+    13,
+    7
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_wood_light",
+   "beam": -1
+  },
+  {
+   "key": "D",
+   "name": "料理与加工品厅",
+   "rect": [
+    1,
+    12,
+    40,
+    8
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_tile_white",
+   "beam": 9
+  }
+ ],
+ "gaps": [
+  [
+   14,
+   8
+  ],
+  [
+   27,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   20,
+   9
+  ],
+  [
+   20,
+   10
+  ],
+  [
+   20,
+   11
+  ],
+  [
+   34,
+   9
+  ],
+  [
+   34,
+   10
+  ],
+  [
+   34,
+   11
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "下楼",
+   20,
+   2,
+   2,
+   1,
+   "museum/museum_stairs_down"
+  ],
+  [
+   "f",
+   "f_plantstand",
+   18,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plantstand",
+   23,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   15,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_floor_lamp",
+   26,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   16,
+   5,
+   2,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   24,
+   5,
+   2,
+   1
+  ],
+  [
+   "r",
+   "museum/museum_runner",
+   21.0,
+   6.0
+  ],
+  [
+   "w",
+   "window_glass",
+   17.5,
+   1.35
+  ],
+  [
+   "w",
+   "window_glass",
+   24.5,
+   1.35
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   19.2,
+   0.95
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   22.8,
+   0.95
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   21.0,
+   4.2
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   17.0,
+   6.2
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   25.0,
+   6.2
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   2,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   3,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   4,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   5,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   9,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   10,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   11,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   12,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   6,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_glass",
+   7,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "specimen_cabinet",
+   1,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "specimen_cabinet",
+   13,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plantstand",
+   7,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_signstand",
+   5,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   2,
+   8,
+   2,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   10,
+   8,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_glass",
+   4.0,
+   1.35
+  ],
+  [
+   "w",
+   "museum/museum_frame_rock",
+   7.5,
+   0.75
+  ],
+  [
+   "w",
+   "window_glass",
+   11.0,
+   1.35
+  ],
+  [
+   "w",
+   "museum/museum_plaque_mineral",
+   13.0,
+   0.6000000000000001
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   5.75,
+   0.95
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   9.25,
+   0.95
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   7.0,
+   6.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   3.5,
+   3.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   11.0,
+   3.4
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   29,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   30,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   31,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   32,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   36,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   37,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   38,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   39,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   33,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_plinth",
+   34,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_grandclock",
+   28,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   40,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plantstand",
+   34,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_signstand",
+   32,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   29,
+   8,
+   2,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   37,
+   8,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_glass",
+   31.0,
+   1.35
+  ],
+  [
+   "w",
+   "museum/museum_frame_fossil",
+   34.5,
+   0.75
+  ],
+  [
+   "w",
+   "window_glass",
+   38.0,
+   1.35
+  ],
+  [
+   "w",
+   "museum/museum_plaque_relic",
+   28.9,
+   0.6000000000000001
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   32.75,
+   0.95
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   36.25,
+   0.95
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   34.0,
+   6.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   30.5,
+   3.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   38.0,
+   3.4
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   3,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   4,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   5,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   10,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   11,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   12,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   24,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   25,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   26,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   36,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   37,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   38,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   13,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   14,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   15,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   16,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   25,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   26,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   27,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_case_table",
+   28,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   1,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plantstand",
+   14,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plantstand",
+   18,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plantstand",
+   22,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_floor_lamp",
+   40,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_signstand",
+   12,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_signstand",
+   29,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   4,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   20,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "museum/museum_bench",
+   34,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_bonsai",
+   1,
+   19,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_bonsai",
+   40,
+   19,
+   1,
+   1
+  ],
+  [
+   "r",
+   "museum/museum_runner",
+   14.5,
+   18.4
+  ],
+  [
+   "r",
+   "museum/museum_runner",
+   26.5,
+   18.4
+  ],
+  [
+   "f",
+   "museum/museum_food_display",
+   19,
+   16,
+   3,
+   1
+  ],
+  [
+   "w",
+   "window_glass",
+   4.5,
+   11.35
+  ],
+  [
+   "w",
+   "window_glass",
+   16.0,
+   11.35
+  ],
+  [
+   "w",
+   "window_glass",
+   28.5,
+   11.35
+  ],
+  [
+   "w",
+   "window_glass",
+   37.5,
+   11.35
+  ],
+  [
+   "w",
+   "museum/museum_frame_food",
+   11.0,
+   10.75
+  ],
+  [
+   "w",
+   "museum/museum_frame_food",
+   31.5,
+   10.75
+  ],
+  [
+   "w",
+   "museum/museum_plaque_food",
+   18.5,
+   10.6
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   13.5,
+   10.95
+  ],
+  [
+   "w",
+   "museum/museum_sconce",
+   24.0,
+   10.95
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   14.5,
+   16.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   26.5,
+   16.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   4.5,
+   13.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   11.0,
+   13.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   25.0,
+   13.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   37.5,
+   13.4
+  ],
+  [
+   "r",
+   "museum/museum_light_pool",
+   20.5,
+   16.0
+  ]
+ ]
+}

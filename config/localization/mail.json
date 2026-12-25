@@ -1,0 +1,92 @@
+{
+ "format": 1,
+ "domain": "mail",
+ "entries": {
+  "mail.ahu_net.subject": {
+   "zh": "网在店里，自己来拿",
+   "en": "Your net's at the shop. Come get it.",
+   "ja": "網は店にある、取りに来い",
+   "context": "信件标题：第 2 天早上榊怜司来信，请玩家去斗虫用品店领捕虫网（用户 2026-11-13 要求新增，非原件）",
+   "source": "runtime/game_letters.gd:_net_hint_letter",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "mail.ahu_net.body": {
+   "zh": "昨天说的捕虫网还在我柜台底下。店在商店街，门口挂甲虫招牌那家，早十点到晚六点开，周一休息。进门跟我说一声就给——一把网、一个随身虫包，再加一只瓢虫，养不养随你；没网的话，草丛里的虫只能看它飞走。",
+   "en": "The bug net I mentioned yesterday is still under my counter. The shop's on Shopping Street—look for the beetle sign out front. Open 10:00 to 18:00, closed Mondays. Just tell me when you drop in and it's yours: a net, a bug bag, plus a ladybug—raise it or don't, up to you. Without a net, all you can do is watch the bugs in the grass fly off.",
+   "ja": "昨日話した虫取り網、まだカウンターの下に置いてある。店は商店街で、入口にカブトムシの看板が出てる。午前10時から夕方6時まで開いてて、月曜が休みだ。入ったら声をかけてくれ――網と持ち歩き用の虫バッグ、おまけにテントウムシを一匹やるよ。飼うかどうかはお前次第だ。網がなきゃ、草むらの虫は飛んでくのを眺めるだけになるぞ。",
+   "context": "信件正文：同上。店的位置、营业时间要和斗虫用品店一致（runtime/economy_rules.gd 的 ahu_insect_shop：10:00～18:00，周一休）；领网就是见面礼 ahu_welcome，只给一次；2026-11-13 起见面礼一并送小虫包（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/game_letters.gd:_net_hint_letter",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "mail.hamano_rod.subject": {
+   "zh": "来港口坐坐",
+   "en": "Come down to the harbor",
+   "ja": "港へ遊びにおいで",
+   "source": "runtime/game_letters.gd",
+   "context": "开局渔具摊邀请信",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "mail.hamano_rod.body": {
+   "zh": "新来的！听宗平说你那块地挨着水，好地方。来港口的渔具摊找我领根竿吧。周一到周六，早上六点到傍晚六点，晴天、雾天和大风天我都在，过节歇摊。路过就来喝口茶，听我讲讲当年那条比船还长的鲤鱼——其实也没那么长。",
+   "en": "New in town! Sohei tells me your farm is by the water. Good spot. Come pick up a rod at my harbor stall. I’m there Monday through Saturday, six to six, in clear weather, fog or wind. I take festivals off. Stop for tea and I’ll tell you about the carp longer than my boat. Well, nearly.",
+   "ja": "宗平に聞いたぞ。あんたの畑は水辺だって？ いい所だ。港の釣具屋まで竿を取りにおいで。月曜から土曜の朝六時から夕方六時、晴れ、霧、強風の日に店を出すよ。祭りの日は休みだ。お茶でも飲みながら、舟より長かったコイの話をしよう。まあ、そこまで長くはなかったがな。",
+   "source": "runtime/game_letters.gd",
+   "context": "开局渔具摊邀请信",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "mail.birthday.subject": {
+   "zh": "明天是{name}的生日",
+   "en": "{name}’s birthday is tomorrow",
+   "ja": "",
+   "source": "runtime/game_letters.gd",
+   "context": "开局来信",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "missing"
+   }
+  },
+  "mail.ahu_intro.subject": {
+   "zh": "捉虫入门！",
+   "en": "Getting started with bug catching!",
+   "ja": "",
+   "source": "runtime/game_letters.gd",
+   "context": "开局来信",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "missing"
+   }
+  },
+  "mail.ahu_intro.body": {
+   "zh": "我是斗虫用品店的榊怜司。捉虫没什么难的：草丛边、石头底下、树干上都有，网从虫的背后扣下去，别对着它的脸挥。前提是你得有网——今天店休，明天再说。",
+   "en": "Reiji Sakaki here, from the bug shop. You’ll find bugs in the grass, under stones and on tree trunks. Bring the net down from behind, never swing at their faces. You’ll need a net first, of course. We’re closed today. Come by tomorrow.",
+   "ja": "",
+   "source": "runtime/game_letters.gd",
+   "context": "开局来信",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "missing"
+   }
+  }
+ }
+}

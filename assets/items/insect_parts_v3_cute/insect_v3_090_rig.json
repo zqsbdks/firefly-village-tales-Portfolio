@@ -1,0 +1,84 @@
+{
+ "note": "穴居马陆可爱版（2026-11-12，部件表 ic_090_parts.png）的斗虫骨架，照写实版 090 的结构手工看图定：单位是整只可爱版图的像素，原点在身体前半截和后半截交界的中线上（整只图的 160,450）。可爱版的身体两件上连着画了一排排小腿，单独的腿件不挂（挂上会多出一排）；头这一件连着触角，单独的触角件也不挂。",
+ "motion": "roller",
+ "whole_origin": [
+  160,
+  450
+ ],
+ "body": 730,
+ "front": 400,
+ "legs": [],
+ "leg_base": [],
+ "belly_joints": [],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_090_rig_thorax.png",
+   "pivot": [
+    130,
+    262
+   ],
+   "scale": 1.05,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_090_rig_head.png",
+   "pivot": [
+    188,
+    245
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    -262
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_090_rig_abdomen.png",
+   "pivot": [
+    118,
+    10
+   ],
+   "scale": 1.05,
+   "at": [
+    0,
+    -12
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_090_rig_head_belly.png",
+   "pivot": [
+    116,
+    180
+   ],
+   "scale": 0.8
+  },
+  "thorax_belly": {
+   "file": "insect_v3_090_rig_thorax_belly.png",
+   "pivot": [
+    121,
+    255
+   ],
+   "scale": 1.05,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_090_rig_abdomen_belly.png",
+   "pivot": [
+    117,
+    10
+   ],
+   "scale": 1.05,
+   "at": [
+    0,
+    -12
+   ]
+  }
+ },
+ "v3_name": "穴居马陆"
+}

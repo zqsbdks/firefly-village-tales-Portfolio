@@ -1,0 +1,211 @@
+{
+ "note": "原蜚蠊（第三版名单 096）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在前胸大盾后缘中点（整只图的 222,162）。cut_v3.py 分不出排，用 055/cut_cc.py 切（排界 480、690）。头压在前胸大盾下面，只露出眼和触角根。前翅图是左侧那片，右侧翻转。整只图触角极长、绕成大圈垂到身体两侧，部件触角是一道浅弧，只能朝外上方伸。腿的部件腿节比整只图长（整只图腿节大半压在盾和翅下），按足根到脚尖的方向和长度对，膝比参考往外。名单里没有蟑螂类动作，按甲虫（beetle）动。",
+ "motion": "beetle",
+ "whole_origin": [
+  222,
+  162
+ ],
+ "body": 362,
+ "front": 100,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -12,
+  32,
+  64
+ ],
+ "belly_joints": [
+  [
+   44,
+   -48
+  ],
+  [
+   47,
+   1
+  ],
+  [
+   33,
+   40
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_096_rig_thorax.png",
+   "pivot": [
+    108,
+    124
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_096_rig_head.png",
+   "pivot": [
+    58,
+    88
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    -40
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_096_rig_antenna.png",
+   "pivot": [
+    8,
+    48
+   ],
+   "tip": [
+    408,
+    50
+   ],
+   "scale": 0.5,
+   "rot": -50,
+   "at": [
+    22,
+    -56
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_096_rig_abdomen.png",
+   "pivot": [
+    78,
+    3
+   ],
+   "scale": 0.83,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_096_rig_elytron.png",
+   "pivot": [
+    100,
+    12
+   ],
+   "scale": 0.78,
+   "rot": 1,
+   "at": [
+    1,
+    -2
+   ],
+   "flip": true
+  },
+  "hindwing": {
+   "file": "insect_v3_096_rig_hindwing.png",
+   "pivot": [
+    15,
+    12
+   ],
+   "scale": 0.6,
+   "rot": 40,
+   "at": [
+    15,
+    10
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_096_rig_leg_front.png",
+   "pivot": [
+    12,
+    72
+   ],
+   "knee": [
+    115,
+    8
+   ],
+   "tip": [
+    250,
+    105
+   ],
+   "scale": 0.55,
+   "at": [
+    68,
+    -14
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_096_rig_leg_mid.png",
+   "pivot": [
+    12,
+    72
+   ],
+   "knee": [
+    122,
+    10
+   ],
+   "tip": [
+    266,
+    100
+   ],
+   "scale": 0.6,
+   "at": [
+    68,
+    48
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_096_rig_leg_hind.png",
+   "pivot": [
+    15,
+    105
+   ],
+   "knee": [
+    150,
+    10
+   ],
+   "tip": [
+    355,
+    155
+   ],
+   "scale": 0.6,
+   "at": [
+    62,
+    103
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_096_rig_head_belly.png",
+   "pivot": [
+    83,
+    10
+   ],
+   "scale": 0.6,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_096_rig_thorax_belly.png",
+   "pivot": [
+    105,
+    3
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -95
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_096_rig_abdomen_belly.png",
+   "pivot": [
+    90,
+    3
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    62
+   ]
+  }
+ },
+ "v3_name": "原蜚蠊"
+}

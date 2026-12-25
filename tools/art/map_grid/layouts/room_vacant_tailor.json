@@ -1,0 +1,569 @@
+{
+ "id": "room_vacant_tailor",
+ "title": "风铃巷空屋（裁缝）",
+ "size": [
+  23,
+  19
+ ],
+ "farm": false,
+ "start": [
+  11,
+  17
+ ],
+ "rows": [
+  "#######################",
+  "#######################",
+  "#######################",
+  "#LLLL_LLLL#LL_LL__LLLL#",
+  "#_________#___________#",
+  "#_________#___________#",
+  "#L_______L#LL___LL____#",
+  "#L________#__________L#",
+  "#####_########_########",
+  "#####_########_########",
+  "#####_########_########",
+  "#LL___LL____L__#L_LLLL#",
+  "#_____________L#______#",
+  "#_LL___________#______#",
+  "#_L___LLLL____________#",
+  "#______________#______#",
+  "#LLLL________LL#____LL#",
+  "#______________#______#",
+  "###########o###########"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    11,
+    18
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "furinkoji",
+   "text": "出门",
+   "arrive": [
+    11.5,
+    17.5
+   ],
+   "point": "裁缝空屋门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_A",
+   "name": "起居工作间",
+   "rect": [
+    1,
+    11,
+    14,
+    7
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 8
+  },
+  {
+   "key": "0_B",
+   "name": "旧厨房",
+   "rect": [
+    1,
+    3,
+    9,
+    5
+   ],
+   "wall": "wall_kitchen",
+   "floor": "floor_tile_grid",
+   "beam": 0
+  },
+  {
+   "key": "0_C",
+   "name": "空卧室",
+   "rect": [
+    11,
+    3,
+    11,
+    5
+   ],
+   "wall": "wall_tsuchi_light_ws",
+   "floor": "floor_tatami_old",
+   "beam": 0
+  },
+  {
+   "key": "0_D",
+   "name": "洗手间",
+   "rect": [
+    16,
+    11,
+    6,
+    7
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_tile_white",
+   "beam": 8
+  }
+ ],
+ "gaps": [
+  [
+   5,
+   8
+  ],
+  [
+   5,
+   9
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   14,
+   8
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   14,
+   10
+  ],
+  [
+   15,
+   14
+  ]
+ ],
+ "furniture": [
+  [
+   "r",
+   "extra/furniture/rug_runner_stripe",
+   8.0,
+   14.8
+  ],
+  [
+   "f",
+   "iv/fabric_roll_rack",
+   1,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   6,
+   11,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/sewing_box",
+   "extra/furniture/wide_lowcab_sliding",
+   7.0,
+   12,
+   25.06
+  ],
+  [
+   "f",
+   "extra/furniture/lamp_andon",
+   12,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_sewing",
+   2,
+   13,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/work_stool_tall",
+   2,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   1,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_cloth_sack",
+   3,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rattan_trunk",
+   4,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/square_table",
+   7,
+   14,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_right",
+   6,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_left",
+   9,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   13,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/broom_dustpan",
+   14,
+   12,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/color_swatch_wall",
+   1.8,
+   10.1
+  ],
+  [
+   "w",
+   "window_tall",
+   3.5,
+   10.6
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   9.5,
+   10.1
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   11.2,
+   10.4
+  ],
+  [
+   "f",
+   "f_kamado",
+   1,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/sink_stone",
+   3,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_cupboard",
+   6,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_ricejar",
+   8,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_wood_bucket",
+   9,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   1,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_cloth_sack",
+   1,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/folding_chairs_stack",
+   9,
+   6,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/knife_strip_ladles",
+   1.8,
+   2.0
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_jars",
+   3.8,
+   2.0
+  ],
+  [
+   "w",
+   "window_narrow",
+   5.5,
+   2.5
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_grid",
+   8.5,
+   2.1
+  ],
+  [
+   "r",
+   "f_rug_round",
+   16.5,
+   6.2
+  ],
+  [
+   "f",
+   "f_wardrobe",
+   11,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/kimono_rack",
+   14,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/chest_nagamochi",
+   18,
+   3,
+   3,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/paper_lantern_new",
+   21,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_table_square",
+   16,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_rattan_trunk",
+   21,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   11,
+   6,
+   2,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/scroll_ink",
+   13.5,
+   2.5
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   16.8,
+   2.0
+  ],
+  [
+   "w",
+   "window_shoji",
+   19.5,
+   2.3
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   21.2,
+   2.0
+  ],
+  [
+   "f",
+   "iv/washstand_wood_mirror",
+   16,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_bucket_wood",
+   18,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_tub_wood",
+   19,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/towel_basket",
+   21,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_stool_wood",
+   20,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_wood_bucket",
+   21,
+   16,
+   1,
+   1
+  ],
+  [
+   "w",
+   "window_narrow",
+   18.0,
+   10.4
+  ],
+  [
+   "w",
+   "towel_rack",
+   19.8,
+   10.1
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   21.2,
+   10.1
+  ]
+ ]
+}

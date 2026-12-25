@@ -1,0 +1,879 @@
+{
+ "format": 1,
+ "domain": "input",
+ "entries": {
+  "input.action.move_up": {
+   "zh": "上移",
+   "en": "Move up",
+   "ja": "上へ移動",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.move_down": {
+   "zh": "下移",
+   "en": "Move down",
+   "ja": "下へ移動",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.move_left": {
+   "zh": "左移",
+   "en": "Move left",
+   "ja": "左へ移動",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.move_right": {
+   "zh": "右移",
+   "en": "Move right",
+   "ja": "右へ移動",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.walk": {
+   "zh": "走路（默认跑）",
+   "en": "Walk (run by default)",
+   "ja": "歩く（通常は走る）",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.use_tool": {
+   "zh": "用工具",
+   "en": "Use tool",
+   "ja": "道具を使う",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.interact": {
+   "zh": "查看互动",
+   "en": "Check / interact",
+   "ja": "調べる・話す",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.menu": {
+   "zh": "手记 / 返回",
+   "en": "Notebook / back",
+   "ja": "手帳・戻る",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.pause": {
+   "zh": "小游戏暂停",
+   "en": "Pause minigame",
+   "ja": "ミニゲーム一時停止",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.journal": {
+   "zh": "委托",
+   "en": "Requests",
+   "ja": "依頼",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.map": {
+   "zh": "地图",
+   "en": "Map",
+   "ja": "地図",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.inventory": {
+   "zh": "背包",
+   "en": "Bag",
+   "ja": "持ち物",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.seeds": {
+   "zh": "选种",
+   "en": "Choose seeds",
+   "ja": "種を選ぶ",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.insects": {
+   "zh": "虫箱",
+   "en": "Insect box",
+   "ja": "虫かご",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.restore": {
+   "zh": "恢复空地",
+   "en": "Restore soil",
+   "ja": "土地を戻す",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.grid": {
+   "zh": "网格",
+   "en": "Grid",
+   "ja": "グリッド",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.hide_hud": {
+   "zh": "收起界面",
+   "en": "Hide HUD",
+   "ja": "表示を隠す",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.hotbar_row": {
+   "zh": "快捷栏换行",
+   "en": "Next toolbar row",
+   "ja": "ツールバー段切替",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_prev": {
+   "zh": "上一格",
+   "en": "Previous slot",
+   "ja": "前のスロット",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_next": {
+   "zh": "下一格",
+   "en": "Next slot",
+   "ja": "次のスロット",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_1": {
+   "zh": "第 1 格",
+   "en": "Slot 1",
+   "ja": "スロット1",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_2": {
+   "zh": "第 2 格",
+   "en": "Slot 2",
+   "ja": "スロット2",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_3": {
+   "zh": "第 3 格",
+   "en": "Slot 3",
+   "ja": "スロット3",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_4": {
+   "zh": "第 4 格",
+   "en": "Slot 4",
+   "ja": "スロット4",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_5": {
+   "zh": "第 5 格",
+   "en": "Slot 5",
+   "ja": "スロット5",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_6": {
+   "zh": "第 6 格",
+   "en": "Slot 6",
+   "ja": "スロット6",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_7": {
+   "zh": "第 7 格",
+   "en": "Slot 7",
+   "ja": "スロット7",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_8": {
+   "zh": "第 8 格",
+   "en": "Slot 8",
+   "ja": "スロット8",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_9": {
+   "zh": "第 9 格",
+   "en": "Slot 9",
+   "ja": "スロット9",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_10": {
+   "zh": "第 10 格",
+   "en": "Slot 10",
+   "ja": "スロット10",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_11": {
+   "zh": "第 11 格",
+   "en": "Slot 11",
+   "ja": "スロット11",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.slot_12": {
+   "zh": "第 12 格",
+   "en": "Slot 12",
+   "ja": "スロット12",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.zoom_in": {
+   "zh": "镜头拉近",
+   "en": "Zoom in",
+   "ja": "ズームイン",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.zoom_out": {
+   "zh": "镜头拉远",
+   "en": "Zoom out",
+   "ja": "ズームアウト",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.zoom_reset": {
+   "zh": "镜头复位",
+   "en": "Reset zoom",
+   "ja": "ズームリセット",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.page_prev": {
+   "zh": "手记上一页",
+   "en": "Previous page",
+   "ja": "前のページ",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.action.page_next": {
+   "zh": "手记下一页",
+   "en": "Next page",
+   "ja": "次のページ",
+   "context": "设置页改键列表里的动作名",
+   "source": "ui/clear_farm/input_bindings.gd:ACTIONS",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.space": {
+   "zh": "空格",
+   "en": "Space",
+   "ja": "スペース",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.enter": {
+   "zh": "回车",
+   "en": "Enter",
+   "ja": "Enter",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_enter": {
+   "zh": "小键盘回车",
+   "en": "Num Enter",
+   "ja": "テンキーEnter",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.backspace": {
+   "zh": "退格",
+   "en": "Backspace",
+   "ja": "BackSpace",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_add": {
+   "zh": "小键盘+",
+   "en": "Num +",
+   "ja": "テンキー+",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_subtract": {
+   "zh": "小键盘-",
+   "en": "Num -",
+   "ja": "テンキー-",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_multiply": {
+   "zh": "小键盘*",
+   "en": "Num *",
+   "ja": "テンキー*",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_divide": {
+   "zh": "小键盘/",
+   "en": "Num /",
+   "ja": "テンキー/",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_period": {
+   "zh": "小键盘.",
+   "en": "Num .",
+   "ja": "テンキー.",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.key.kp_digit": {
+   "zh": "小键盘{digit}",
+   "en": "Num {digit}",
+   "ja": "テンキー{digit}",
+   "context": "键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:key_name",
+   "placeholders": [
+    "digit"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.mouse.left": {
+   "zh": "左键",
+   "en": "Left click",
+   "ja": "左クリック",
+   "context": "鼠标左键（用工具）",
+   "source": "ui/clear_farm/input_bindings.gd:prompt",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.mouse.right": {
+   "zh": "右键",
+   "en": "Right click",
+   "ja": "右クリック",
+   "context": "鼠标右键（查看互动）",
+   "source": "ui/clear_farm/input_bindings.gd:prompt",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.unbound": {
+   "zh": "未设置",
+   "en": "Unbound",
+   "ja": "未設定",
+   "context": "动作没有绑键",
+   "source": "ui/clear_farm/input_bindings.gd:key_label",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.prefix": {
+   "zh": "手柄 {button}",
+   "en": "Pad {button}",
+   "ja": "パッド {button}",
+   "context": "提示里写手柄键；button 是键名",
+   "source": "ui/clear_farm/input_bindings.gd:pad_label",
+   "placeholders": [
+    "button"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.l3": {
+   "zh": "按左摇杆",
+   "en": "L-stick press",
+   "ja": "L3 押込",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.r3": {
+   "zh": "按右摇杆",
+   "en": "R-stick press",
+   "ja": "R3 押込",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.dpad_up": {
+   "zh": "十字键↑",
+   "en": "D-pad ↑",
+   "ja": "十字キー↑",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.dpad_down": {
+   "zh": "十字键↓",
+   "en": "D-pad ↓",
+   "ja": "十字キー↓",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.dpad_left": {
+   "zh": "十字键←",
+   "en": "D-pad ←",
+   "ja": "十字キー←",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.dpad_right": {
+   "zh": "十字键→",
+   "en": "D-pad →",
+   "ja": "十字キー→",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.ls_left": {
+   "zh": "左摇杆←",
+   "en": "L-stick ←",
+   "ja": "L ←",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.ls_right": {
+   "zh": "左摇杆→",
+   "en": "L-stick →",
+   "ja": "L →",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.ls_up": {
+   "zh": "左摇杆↑",
+   "en": "L-stick ↑",
+   "ja": "L ↑",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.ls_down": {
+   "zh": "左摇杆↓",
+   "en": "L-stick ↓",
+   "ja": "L ↓",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.rs_left": {
+   "zh": "右摇杆←",
+   "en": "R-stick ←",
+   "ja": "R ←",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.rs_right": {
+   "zh": "右摇杆→",
+   "en": "R-stick →",
+   "ja": "R →",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.rs_up": {
+   "zh": "右摇杆↑",
+   "en": "R-stick ↑",
+   "ja": "R ↑",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.rs_down": {
+   "zh": "右摇杆↓",
+   "en": "R-stick ↓",
+   "ja": "R ↓",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.button_n": {
+   "zh": "按钮{n}",
+   "en": "Button {n}",
+   "ja": "ボタン{n}",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [
+    "n"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.pad.axis_n": {
+   "zh": "摇杆{axis}{dir}",
+   "en": "Axis {axis}{dir}",
+   "ja": "スティック{axis}{dir}",
+   "context": "手柄键名（提示、设置页）",
+   "source": "ui/clear_farm/input_bindings.gd:pad_name",
+   "placeholders": [
+    "axis",
+    "dir"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "input.group.move": {
+   "zh": "移动",
+   "en": "Movement",
+   "ja": "移動",
+   "context": "设置页按键分组标题",
+   "source": "ui/clear_farm/input_bindings.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "input.group.act": {
+   "zh": "操作",
+   "en": "Actions",
+   "ja": "操作",
+   "context": "设置页按键分组标题",
+   "source": "ui/clear_farm/input_bindings.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "input.group.hotbar": {
+   "zh": "快捷栏",
+   "en": "Hotbar",
+   "ja": "ホットバー",
+   "context": "设置页按键分组标题",
+   "source": "ui/clear_farm/input_bindings.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "input.group.camera": {
+   "zh": "镜头",
+   "en": "Camera",
+   "ja": "カメラ",
+   "context": "设置页按键分组标题",
+   "source": "ui/clear_farm/input_bindings.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "input.group.book": {
+   "zh": "手记",
+   "en": "Notebook",
+   "ja": "手帳",
+   "context": "设置页按键分组标题",
+   "source": "ui/clear_farm/input_bindings.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  }
+ }
+}

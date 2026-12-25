@@ -1,0 +1,215 @@
+{
+ "note": "琥珀蚁（第三版名单 097）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在腰结和后腹交界（整只图的 177,262）。头上一根角、一对镰刀颚：组件的 mandible 只能放一种，按《虫子骨架约定》用 make_horn.py 把角（horn 那张）看图贴进头图存成 head_horn，大颚照常用 mandible。胸图画了前胸加三个腰结（整只图只有前胸、中胸和一个腰结），只取到第一个腰结；腹面胸图裁掉最下面的腰结。触角图柄节短、鞭节长，整只图柄节长，只对准了触角尖。前足图膝往前弯，用 flip_y 翻成膝朝外；部件图足膝弯得比整只图大，静止时前足像举起、后足膝往外撑。腹面头图大颚、角、口器都画在一起。",
+ "motion": "ant",
+ "whole_origin": [
+  177,
+  262
+ ],
+ "body": 335,
+ "front": 260,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -21,
+  3,
+  36
+ ],
+ "belly_joints": [
+  [
+   26,
+   -67
+  ],
+  [
+   26,
+   -37
+  ],
+  [
+   18.6,
+   -8.5
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_097_rig_thorax.png",
+   "region": [
+    0,
+    0,
+    136,
+    172
+   ],
+   "pivot": [
+    68,
+    170
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -2
+   ]
+  },
+  "head": {
+   "file": "insect_v3_097_rig_head_horn.png",
+   "pivot": [
+    78,
+    210
+   ],
+   "scale": 0.685,
+   "at": [
+    0,
+    -90
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_097_rig_abdomen.png",
+   "pivot": [
+    84,
+    5
+   ],
+   "scale": 0.64,
+   "at": [
+    0,
+    -2
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_097_rig_mandible.png",
+   "pivot": [
+    30,
+    130
+   ],
+   "tip": [
+    103,
+    3
+   ],
+   "scale": 0.72,
+   "flip": true,
+   "rot": 28.5,
+   "open": 35,
+   "at": [
+    40,
+    -72
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_097_rig_antenna.png",
+   "pivot": [
+    6,
+    57
+   ],
+   "tip": [
+    232,
+    42
+   ],
+   "scale": 0.46,
+   "rot": -31.4,
+   "at": [
+    45,
+    -55
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_097_rig_leg_front.png",
+   "pivot": [
+    4,
+    42
+   ],
+   "knee": [
+    97,
+    7
+   ],
+   "tip": [
+    199,
+    102
+   ],
+   "scale": 0.54,
+   "flip_y": true,
+   "at": [
+    18,
+    -62
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_097_rig_leg_mid.png",
+   "pivot": [
+    3,
+    47
+   ],
+   "knee": [
+    106,
+    7
+   ],
+   "tip": [
+    236,
+    117
+   ],
+   "scale": 0.7,
+   "at": [
+    15,
+    -30
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_097_rig_leg_hind.png",
+   "pivot": [
+    3,
+    65
+   ],
+   "knee": [
+    131,
+    7
+   ],
+   "tip": [
+    281,
+    134
+   ],
+   "scale": 0.735,
+   "at": [
+    13,
+    -7
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_097_rig_head_belly.png",
+   "pivot": [
+    93,
+    175
+   ],
+   "scale": 0.65
+  },
+  "thorax_belly": {
+   "file": "insect_v3_097_rig_thorax_belly.png",
+   "region": [
+    0,
+    0,
+    153,
+    205
+   ],
+   "pivot": [
+    76,
+    5
+   ],
+   "scale": 0.45,
+   "at": [
+    0,
+    -90
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_097_rig_abdomen_belly.png",
+   "pivot": [
+    84,
+    5
+   ],
+   "scale": 0.64,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "琥珀蚁"
+}

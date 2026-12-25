@@ -1,0 +1,1460 @@
+{
+ "format": 1,
+ "domain": "tv",
+ "entries": {
+  "tv.fish_hint.pond": {
+   "zh": "今日鱼情｜这阵子去农场池塘下竿，兴许能钓上{fish}。",
+   "en": "Today's fishing tip (draft) · {fish} can bite now in the farm pond.",
+   "ja": "今日の釣り情報（暫定）｜今なら農場の池で{fish}が釣れるかもしれない。",
+   "context": "11-19 钓鱼暂定样例",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [
+    "fish"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "tv.fish_note.habit.fish_13_1": {
+   "zh": "习性｜农场池塘整天都见得到鲤鱼游动。",
+   "en": "Habit (draft) · Carp bite in the farm pond from morning into the night.",
+   "ja": "習性（暫定）｜農場の池では朝から夜までコイに出会える。",
+   "context": "11-19 钓鱼暂定样例（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.fish_note.veteran.fish_13_1": {
+   "zh": "老手笔记｜鲤鱼有耐性，鱼线绷太紧就松一松，耗过那阵劲再往回拉。",
+   "en": "Veteran note (draft) · Carp have stamina. Ease off when the line tightens and wait out the pull.",
+   "ja": "釣り人の手記（暫定）｜コイは持久力がある。糸が張ったら緩めて、引きが収まるのを待とう。",
+   "context": "11-19 钓鱼暂定样例（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.fish_note.habit.fish_17_1": {
+   "zh": "习性｜白日里，池塘和河道都能蹲到鲫鱼来咬钩。",
+   "en": "Habit (draft) · Crucian carp bite in ponds and rivers during the day.",
+   "ja": "習性（暫定）｜フナは日中、池や川で食いつく。",
+   "context": "11-19 钓鱼暂定样例",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "tv.fish_note.veteran.fish_17_1": {
+   "zh": "老手笔记｜盯紧它往哪头窜，顺着那方向慢慢收线。",
+   "en": "Veteran note (draft) · Watch which way it swims and reel in that direction.",
+   "ja": "釣り人の手記（暫定）｜泳ぐ向きを見て、その方向に合わせて糸を巻こう。",
+   "context": "11-19 钓鱼暂定样例（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.fish_note.habit.fish_20_1": {
+   "zh": "习性｜金鱼常在白天露面，池塘和温泉边上都能碰见。",
+   "en": "Habit (draft) · Goldfish can bite in ponds and hot springs during the day.",
+   "ja": "習性（暫定）｜日中の池や温泉でキンギョが釣れることがある。",
+   "context": "11-19 钓鱼暂定样例",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "tv.fish_note.veteran.fish_20_1": {
+   "zh": "老手笔记｜浮漂只是轻晃先沉住气，等真正拖下水了再提竿。",
+   "en": "Veteran note (draft) · Wait through the first nibbles. Set the hook when the float sinks.",
+   "ja": "釣り人の手記（暫定）｜ウキが小さく揺れても待とう。沈んだら竿を上げる。",
+   "context": "11-19 钓鱼暂定样例（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.title": {
+   "zh": "电视 · 天气预报",
+   "en": "TV · Weather",
+   "ja": "テレビ · 天気予報",
+   "context": "家里电视（用户 2026-11-13 定）：电视天气预报窗口标题",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weather.today.sun": {
+   "zh": "今天大晴，日头挺足，忙着晒东西之余别漏了给地里浇水。",
+   "en": "Bright and sunny today! Soak up some sun, and don't forget to water your fields.",
+   "ja": "今日は快晴！外で日光浴もいいですが、畑の水やりもお忘れなく。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天晴（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.today.rain": {
+   "zh": "今儿整天有雨，浇地的活省了，外出记得揣把伞。",
+   "en": "Rain all day today! Nature's watering the crops for you—take an umbrella if you head out.",
+   "ja": "今日は一日中雨です。畑の水やりはお任せして、出かけるときは傘をどうぞ。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天雨（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.today.storm": {
+   "zh": "今天要打雷下雨，地里不用再浇，在外面可得绕开大树走。",
+   "en": "Thunderstorm today. Stay clear of tall trees when lightning strikes—at least the rain waters the fields.",
+   "ja": "今日は雷雨です。雷が鳴ったら大きな木から離れてくださいね。畑には恵みの雨です。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天雷雨（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.today.snow": {
+   "zh": "窗外飘雪了，出门脚下踩稳些，雪化下来正好润透田土。",
+   "en": "Snow today! Watch your step on slick paths. The snowmelt will keep the soil watered.",
+   "ja": "今日は雪。足元注意です。雪解け水が畑を潤します。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天雪（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.today.hail": {
+   "zh": "今天下冰雹，能不出门就不出，真要走动得护紧脑袋。",
+   "en": "Hail today! Best stay indoors—if you must go out, protect your head.",
+   "ja": "今日は雹！外出は控え、出るなら頭を守って。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天冰雹（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.today.wind": {
+   "zh": "今日风刮得猛，走路留神些，大树下没准能捡到刮落的树枝。",
+   "en": "Windy today! You might get blown sideways, and you may spot fallen twigs under the trees.",
+   "ja": "今日は強風。煽られやすいですが、木の下に枝があるかも。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天大风（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.today.fog": {
+   "zh": "早起雾气重，眼前景致看不太清，不过草丛里的虫倒是比寻常多。",
+   "en": "Foggy today. Hard to see far, though more bugs than usual are stirring in the grass.",
+   "ja": "今日は霧。視界は狭いですが、草むらの虫が多めです。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：今天雾（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.sun": {
+   "zh": "明日放晴，是个下地干活的好天气。",
+   "en": "Sunny tomorrow—great weather for getting work done.",
+   "ja": "明日は晴れ、作業日和です。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天晴（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.rain": {
+   "zh": "明天有雨，地里的水不用操心，正好喘口气。",
+   "en": "Rain tomorrow. You can take a break from watering the fields.",
+   "ja": "明日は雨。畑の水やりはお休みです。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天雨（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.storm": {
+   "zh": "明天有雷雨，晾晒的衣物和地头的农具今晚趁早收进屋。",
+   "en": "Thunderstorm tomorrow. Bring in laundry and tools left by the fields today.",
+   "ja": "明日は雷雨。干し物や道具は今日のうちに片付けを。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天雷雨（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.snow": {
+   "zh": "明日要落雪，多添件厚衣裳再出门。",
+   "en": "Snow tomorrow—bundle up warm.",
+   "ja": "明日は雪。暖かくしてね。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天雪（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.hail": {
+   "zh": "明天恐有冰雹，露天的庄稼难免受点损，紧要物件今晚先挪进屋。",
+   "en": "Hail tomorrow! Outdoor crops may get damaged—bring in anything important today.",
+   "ja": "明日は雹の予報。露地の作物が傷むので、大事な物は今日のうちに。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天冰雹（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.wind": {
+   "zh": "明日风大，院门口搁着的零碎东西记得压稳。",
+   "en": "Strong winds tomorrow. Weigh down anything left by the door.",
+   "ja": "明日は強風。玄関先の物を押さえて。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天大风（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weather.tomorrow.fog": {
+   "zh": "明早会有浓雾，想多逮几只虫的话不妨早些起。",
+   "en": "Morning fog tomorrow. Head out early if you're hunting bugs.",
+   "ja": "明日の朝は霧。虫探しは早起きがおすすめ。",
+   "context": "家里电视（用户 2026-11-13 定）：天气预报：明天雾（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.cook.title": {
+   "zh": "周一 · 灶台小课堂",
+   "en": "Mon · Kitchen Corner",
+   "ja": "月曜 · かまど教室",
+   "context": "家里电视（用户 2026-11-13 定）：周一料理节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.bug.title": {
+   "zh": "周二 · 草间小邻舍",
+   "en": "Tue · Neighbors in the Grass",
+   "ja": "火曜 · 草むらの隣人",
+   "context": "家里电视（用户 2026-11-13 定）：周二虫的节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.fish.title": {
+   "zh": "周三 · 水边钓手记",
+   "en": "Wed · Waterside Angler",
+   "ja": "水曜 · 水辺の釣り手帖",
+   "context": "家里电视（用户 2026-11-13 定）：周三鱼的节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.farm.title": {
+   "zh": "周四 · 田头时间",
+   "en": "Thu · Field Time",
+   "ja": "木曜 · 畑の時間",
+   "context": "家里电视（用户 2026-11-13 定）：周四农事节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.mount.title": {
+   "zh": "周五 · 山野与矿洞",
+   "en": "Fri · Hills & Mines",
+   "ja": "金曜 · 山野と鉱山",
+   "context": "家里电视（用户 2026-11-13 定）：周五山野与矿洞节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.week.title": {
+   "zh": "周六 · 村里这一周",
+   "en": "Sat · Village This Week",
+   "ja": "土曜 · 村の今週",
+   "context": "家里电视（用户 2026-11-13 定）：周六村里一周节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.battle.title": {
+   "zh": "周日 · 斗虫场边",
+   "en": "Sun · Ringside Bug Battles",
+   "ja": "日曜 · 虫相撲の場外から",
+   "context": "家里电视（用户 2026-11-13 定）：周日斗虫节目名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.rerun": {
+   "zh": "这期赶上重播，暂没新东西好聊。",
+   "en": "Today's a rerun—nothing new on air.",
+   "ja": "今日は再放送。とくに新しい話題はありません。",
+   "context": "家里电视（用户 2026-11-13 定）：节目这期挑不出东西时（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.sep": {
+   "zh": "、",
+   "en": ", ",
+   "ja": "、",
+   "context": "家里电视（用户 2026-11-13 定）：列举分隔号",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.cook.part": {
+   "zh": "{item}{n}份",
+   "en": "{n} {item}",
+   "ja": "{item}{n}個",
+   "context": "家里电视（用户 2026-11-13 定）：料理材料一项；{item} 材料名，{n} 份数",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "item",
+    "n"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.cook.dish": {
+   "zh": "今天做{dish}，用{parts}。",
+   "en": "Today's dish is {dish}, made with {parts}.",
+   "ja": "今日は{dish}を作ります。材料は{parts}です。",
+   "context": "家里电视（用户 2026-11-13 定）：料理节目：介绍菜和材料（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "dish",
+    "parts"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.cook.source": {
+   "zh": "{item}：{where}。",
+   "en": "{item}: {where}.",
+   "ja": "{item}：{where}。",
+   "context": "家里电视（用户 2026-11-13 定）：料理节目：材料去哪弄",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "item",
+    "where"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.cook.basic": {
+   "zh": "这道菜用不着另学，只要家里灶台能开火，直接就能上手做。",
+   "en": "No recipe needed—you can cook this as soon as your home stove is ready.",
+   "ja": "この料理は覚えなくても、家のかまどが使えるようになれば作れます。",
+   "context": "家里电视（用户 2026-11-13 定）：料理节目：一开始就会的菜（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.cook.recipe": {
+   "zh": "想做{dish}的话，先上松原杂货店挑份菜谱，学了就能在自家灶台开煮。",
+   "en": "To learn {dish}, buy the recipe at Matsubara General Store, then cook it at home.",
+   "ja": "{dish}を覚えたいなら松原雑貨店でレシピを買えます。覚えれば家のかまどで作れますよ。",
+   "context": "家里电视（用户 2026-11-13 定）：料理节目：要买菜谱的菜（不送菜谱）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "dish"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.src.shop": {
+   "zh": "{shop}有卖",
+   "en": "sold at {shop}",
+   "ja": "{shop}で販売",
+   "context": "家里电视（用户 2026-11-13 定）：材料来源：店",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.src.farm": {
+   "zh": "自家地里种出来的",
+   "en": "grown on your farm",
+   "ja": "自分の畑で栽培",
+   "context": "家里电视（用户 2026-11-13 定）：材料来源：种田",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.src.forage": {
+   "zh": "山野边上采来的",
+   "en": "foraged in the wild",
+   "ja": "山野で採集",
+   "context": "家里电视（用户 2026-11-13 定）：材料来源：采集",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.src.fish": {
+   "zh": "水边垂钓得来的",
+   "en": "caught by fishing",
+   "ja": "水辺で釣れる",
+   "context": "家里电视（用户 2026-11-13 定）：材料来源：钓鱼",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.src.ranch": {
+   "zh": "牧场牲畜出产的",
+   "en": "produced by ranch animals",
+   "ja": "牧場の動物から入手",
+   "context": "家里电视（用户 2026-11-13 定）：材料来源：牧场",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.bug.who": {
+   "zh": "今日讲讲{name}，多在{places}一带露面。",
+   "en": "Today's star is {name}, often spotted in {places}.",
+   "ja": "今日の主役は{name}。{places}によく現れます。",
+   "context": "家里电视（用户 2026-11-13 定）：虫的节目：哪种虫、在哪（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "name",
+    "places"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.bug.when": {
+   "zh": "它常在{hours}出来晃荡，至于天气嘛，{weather}。",
+   "en": "Active {hours}, {weather}.",
+   "ja": "{hours}に活動し、{weather}。",
+   "context": "家里电视（用户 2026-11-13 定）：虫的节目：时段、天气（{weather} 是“晴天、雾天”或“天气不太挑”）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "hours",
+    "weather"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.bug.how": {
+   "zh": "捉法：{methods}。",
+   "en": "How to catch: {methods}.",
+   "ja": "捕まえ方：{methods}。",
+   "context": "家里电视（用户 2026-11-13 定）：虫的节目：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "methods"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.net": {
+   "zh": "拿网捉",
+   "en": "bug net",
+   "ja": "網で捕る",
+   "context": "家里电视（用户 2026-11-13 定）：捉法：网",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.stone": {
+   "zh": "翻石块",
+   "en": "flip stones",
+   "ja": "石起こし",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.tree": {
+   "zh": "摇树",
+   "en": "shake trees",
+   "ja": "木を揺らす",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.hoe": {
+   "zh": "抡锄翻土时翻出来",
+   "en": "dig with a hoe",
+   "ja": "クワで掘り出す",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.grass": {
+   "zh": "割草",
+   "en": "cut grass",
+   "ja": "草刈り",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.honey": {
+   "zh": "抹诱虫蜜",
+   "en": "spread bug honey",
+   "ja": "誘虫蜜を塗る",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.lamp": {
+   "zh": "入夜点起诱虫灯招来",
+   "en": "bug lamp at night",
+   "ja": "夜に誘虫灯を点ける",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.puddle": {
+   "zh": "雨后去水洼里捞",
+   "en": "scoop puddles after rain",
+   "ja": "雨上がりの水たまりですくう",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.shallow": {
+   "zh": "蹲在浅水边摸找",
+   "en": "search shallow water",
+   "ja": "浅瀬で探す",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.hollow": {
+   "zh": "看看树洞",
+   "en": "check tree hollows",
+   "ja": "木の洞をのぞく",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.method.leaves": {
+   "zh": "翻落叶",
+   "en": "search fallen leaves",
+   "ja": "落ち葉を探す",
+   "context": "家里电视（用户 2026-11-13 定）：捉法",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.fish.who": {
+   "zh": "今儿说说{name}，去{places}抛竿就有指望。",
+   "en": "Today we're talking {name}, caught at {places}.",
+   "ja": "今日は{name}をご紹介。{places}で釣れます。",
+   "context": "家里电视（用户 2026-11-13 定）：鱼的节目：哪种鱼、在哪（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "name",
+    "places"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.fish.when": {
+   "zh": "{hours}这一段最肯咬钩，{weather}。",
+   "en": "Bites best {hours}, {weather}.",
+   "ja": "{hours}に最もかかりやすく、{weather}。",
+   "context": "家里电视（用户 2026-11-13 定）：鱼的节目：时段、天气",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "hours",
+    "weather"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.fish.style.endurance": {
+   "zh": "这条鱼耐劲十足，溜鱼时千万稳住。",
+   "en": "This one has stamina—stay patient through the tug-of-war.",
+   "ja": "持久力がある相手です。根比べは落ち着いて。",
+   "context": "家里电视（用户 2026-11-13 定）：鱼的性子：耐力型（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.fish.style.rush": {
+   "zh": "它爱猛地往外窜，收线可得松弛有度。",
+   "en": "It lunges forward hard—don't reel too fast.",
+   "ja": "勢いよく突進してきます。巻き急がないように。",
+   "context": "家里电视（用户 2026-11-13 定）：鱼的性子：猛冲型（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.fish.style.cunning": {
+   "zh": "游起来左右乱甩，看准力道再慢慢往回带。",
+   "en": "A tricky one that darts left and right—stay sharp.",
+   "ja": "ずる賢く左右に暴れます。動きをよく見て。",
+   "context": "家里电视（用户 2026-11-13 定）：鱼的性子：狡猾型（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.farm.crop": {
+   "zh": "当季适合种{crop}，下种后大约{days}天就能收成。",
+   "en": "Try planting {crop} this season—ready in about {days} days.",
+   "ja": "この季節は{crop}が育てられます。約{days}日で収穫です。",
+   "context": "家里电视（用户 2026-11-13 定）：农事节目：当季作物（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "crop",
+    "days"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.farm.regrow": {
+   "zh": "摘完头茬不必翻掉重种，隔{days}天还会再结一茬。",
+   "en": "No need to replant; it yields again every {days} days.",
+   "ja": "収穫後も植え直さず、{days}日ごとにまた実ります。",
+   "context": "家里电视（用户 2026-11-13 定）：农事节目：能连收（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "days"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.farm.once": {
+   "zh": "收完这茬就得重种，记得留出一块地。",
+   "en": "Single harvest only—leave space if you want to replant.",
+   "ja": "一度収穫すると終わりです。次の分も場所を空けておきましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：农事节目：收一次（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.farm.seed_shop": {
+   "zh": "{seed}在{shop}买得到。",
+   "en": "{seed} is sold at {shop}.",
+   "ja": "{seed}は{shop}で買えます。",
+   "context": "家里电视（用户 2026-11-13 定）：农事节目：种子在哪买",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "seed",
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.farm.seed_other": {
+   "zh": "{seed}在店铺柜台上买不着，得另寻法子弄到手。",
+   "en": "{seed} isn't sold in shops—you'll have to find another way.",
+   "ja": "{seed}は店に並びません。別の方法で手に入れましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：农事节目：种子店里不卖（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "seed"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.mount.ore": {
+   "zh": "往九曲旧矿里走，第{from}到{to}层能凿出{ore}。",
+   "en": "Dig {ore} on floors {from}–{to} of Kyokyoku Old Mine.",
+   "ja": "九曲旧鉱の{from}〜{to}階で{ore}が掘れます。",
+   "context": "家里电视（用户 2026-11-13 定）：山野与矿洞：旧矿哪一段出什么矿石",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "from",
+    "ore",
+    "to"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.mount.ore_tip": {
+   "zh": "矿石送到黑川铁匠铺能熔成锭来升农具，下井前兜里多揣点干粮。",
+   "en": "Take ore to Kurokawa Smithy to smelt ingots for tool upgrades. Pack plenty of food!",
+   "ja": "黒川鍛冶屋へ持っていけば道具強化用のインゴットにできます。食べ物を十分に持って潜りましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：山野与矿洞：矿石用途（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.mount.forage": {
+   "zh": "这阵子去{places}转转，常能顺手采到{item}。",
+   "en": "Right now you can forage {item} in {places}.",
+   "ja": "この時期は{places}で{item}が採れます。",
+   "context": "家里电视（用户 2026-11-13 定）：山野与矿洞：当季采集物在哪",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "item",
+    "places"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.mount.forage_tip": {
+   "zh": "野地里的采集点歇几天就会再冒新芽，隔阵子多逛一逛。",
+   "en": "Forage spots refresh every few days, so check back often.",
+   "ja": "採集場所は数日でまた生えてきます。こまめに回ってみましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：山野与矿洞：采集小窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.week.day": {
+   "zh": "{weekday}（{date}日）",
+   "en": "{weekday} (Day {date})",
+   "ja": "{weekday}（{date}日）",
+   "context": "家里电视（用户 2026-11-13 定）：村里一周：日子",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "date",
+    "weekday"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.week.festival": {
+   "zh": "{when}有{name}。",
+   "en": "{name} is on {when}—don't miss it!",
+   "ja": "{when}は{name}があります。お見逃しなく！",
+   "context": "家里电视（用户 2026-11-13 定）：村里一周：节日（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "name",
+    "when"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.week.birthday": {
+   "zh": "{when}是{name}的生日。",
+   "en": "{when} is {name}'s birthday.",
+   "ja": "{when}は{name}の誕生日です。",
+   "context": "家里电视（用户 2026-11-13 定）：村里一周：村民生日",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "name",
+    "when"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.week.closed_item": {
+   "zh": "{shop}{weekday}",
+   "en": "{shop} ({weekday})",
+   "ja": "{shop}は{weekday}",
+   "context": "家里电视（用户 2026-11-13 定）：村里一周：某店某天休息",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "shop",
+    "weekday"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.week.closed": {
+   "zh": "村里各铺子的固定公休日记好：{list}。",
+   "en": "Regular shop closures: {list}.",
+   "ja": "各店の定休日：{list}。",
+   "context": "家里电视（用户 2026-11-13 定）：村里一周：店铺歇业（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "list"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.week.market": {
+   "zh": "每周六一早，流萤商店街都会摆起早市。",
+   "en": "Morning market on Shopping Street every Saturday!",
+   "ja": "土曜の朝は商店街で朝市が開かれます。",
+   "context": "家里电视（用户 2026-11-13 定）：村里一周：早市（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.weekday.0": {
+   "zh": "周一",
+   "en": "Mon",
+   "ja": "月曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weekday.1": {
+   "zh": "周二",
+   "en": "Tue",
+   "ja": "火曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weekday.2": {
+   "zh": "周三",
+   "en": "Wed",
+   "ja": "水曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weekday.3": {
+   "zh": "周四",
+   "en": "Thu",
+   "ja": "木曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weekday.4": {
+   "zh": "周五",
+   "en": "Fri",
+   "ja": "金曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weekday.5": {
+   "zh": "周六",
+   "en": "Sat",
+   "ja": "土曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.weekday.6": {
+   "zh": "周日",
+   "en": "Sun",
+   "ja": "日曜",
+   "context": "家里电视（用户 2026-11-13 定）：星期",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.battle.element": {
+   "zh": "{me}系克着{good}系好打，碰上{bad}系却容易吃憋，上场前先摸清对面底细。",
+   "en": "{me} beats {good} but struggles against {bad}—check your foe's type before sending a bug out.",
+   "ja": "{me}属性は{good}属性に強く、{bad}属性には不利です。出す前に相手の属性を見ましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：属性相克（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "bad",
+    "good",
+    "me"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.0": {
+   "zh": "吃得饱、练得勤，虫儿才肯长个头，别光顾着对垒，记得按时喂食。",
+   "en": "Well-fed, well-trained bugs grow fastest—don't just battle, remember to feed them.",
+   "ja": "よく食べ、よく鍛えた虫ほど育ちが早いです。対戦ばかりでなく餌も忘れずに。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.1": {
+   "zh": "上台只能挑虫包里带着的虫，出门前先把主力装进去。",
+   "en": "Only bugs in your bug bag can fight. Pack your team before heading out.",
+   "ja": "虫相撲に出せるのは虫バッグの虫だけです。出かける前に入れておきましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.2": {
+   "zh": "受了伤的虫歇一宿就能回缓，硬顶着连场打最容易失手。",
+   "en": "An injured bug heals after a night's rest. Pushing it back-to-back puts you at a disadvantage.",
+   "ja": "ケガをした虫は一晩休ませれば治ります。連戦は不利になりがちです。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.3": {
+   "zh": "同一种虫也有大有小，选体格大的养，起跑线先高出一截。",
+   "en": "Size varies even within the same species—raise bigger ones for a head start.",
+   "ja": "同じ種でも体格に差があります。大きい個体を育てると有利に始められます。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.4": {
+   "zh": "虫包里最好各系都备一只，不管撞见什么路数的对手都接得住。",
+   "en": "Keep one bug of each type on your team so you're ready for any foe.",
+   "ja": "チームに各属性をそろえておけば、どんな相手にも対応できます。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.5": {
+   "zh": "练手赛不扣虫的伤势，凑出新搭配前先拿它试试水。",
+   "en": "Practice matches don't hurt your bugs—use them to test new lineups.",
+   "ja": "練習試合なら虫は傷つきません。新しい編成はまず練習試合で試しましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.6": {
+   "zh": "每周总有乡亲找你切磋一回，赢下来还能攒些零花钱。",
+   "en": "Villagers will challenge you once a week—win for a bit of pocket money.",
+   "ja": "村人とは週に一度手合わせできます。勝てばお小遣いももらえますよ。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.tip.7": {
+   "zh": "擂台赛排在每周六夜里，手头的虫练顺手了就去报个名。",
+   "en": "Arena matches run every Saturday night. Sign up once your team is ready!",
+   "ja": "毎週土曜の夜は勝ち抜き戦があります。育った虫でぜひ参加を。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：培养窍门（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.battle.pick": {
+   "zh": "这季若想凑几只{me}系的虫，不妨去{places}碰碰{name}。",
+   "en": "Looking for a {me}-type bug this season? Try {places} for {name}.",
+   "ja": "この季節に{me}属性の虫を探すなら、{places}で{name}を狙ってみましょう。",
+   "context": "家里电视（用户 2026-11-13 定）：斗虫节目：这一系哪儿捉（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "me",
+    "name",
+    "places"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.farm_place": {
+   "zh": "田野",
+   "en": "the fields",
+   "ja": "野原",
+   "context": "家里电视（用户 2026-11-13 定）：虫出没的地方：农场一带",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.hours": {
+   "zh": "{from}点到{to}点",
+   "en": "{from}:00–{to}:00",
+   "ja": "{from}時から{to}時",
+   "context": "家里电视（用户 2026-11-13 定）：时段",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "from",
+    "to"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.all_day": {
+   "zh": "一整天",
+   "en": "all day",
+   "ja": "終日",
+   "context": "家里电视（用户 2026-11-13 定）：时段：全天",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.any_weather": {
+   "zh": "对天气倒不怎么挑",
+   "en": "not picky about weather",
+   "ja": "天気は問いません",
+   "context": "家里电视（用户 2026-11-13 定）：天气：不挑",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.sun": {
+   "zh": "晴天",
+   "en": "sunny weather",
+   "ja": "晴れ",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.rain": {
+   "zh": "雨天",
+   "en": "rainy weather",
+   "ja": "雨",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.storm": {
+   "zh": "雷雨天",
+   "en": "thunderstorms",
+   "ja": "雷雨",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.snow": {
+   "zh": "雪天",
+   "en": "snowy weather",
+   "ja": "雪",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.hail": {
+   "zh": "冰雹天",
+   "en": "hail",
+   "ja": "雹",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.wind": {
+   "zh": "大风天",
+   "en": "windy weather",
+   "ja": "強風",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.w.fog": {
+   "zh": "雾天",
+   "en": "foggy weather",
+   "ja": "霧",
+   "context": "家里电视（用户 2026-11-13 定）：天气名",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.hours_late": {
+   "zh": "{from}点一直到凌晨{to}点",
+   "en": "{from}:00–{to}:00 AM",
+   "ja": "{from}時から翌{to}時",
+   "context": "家里电视（用户 2026-11-13 定）：时段过了半夜",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [
+    "from",
+    "to"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "draft"
+   }
+  },
+  "tv.legend.intro": {
+   "zh": "这回不聊捉虫诀窍，给大伙讲段乡下流传的老掌故。",
+   "en": "No bug-catching today—let's share an old village legend.",
+   "ja": "今日は虫取りではなく、村の古い言い伝えをお話しします。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：传说期开场（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.fox": {
+   "zh": "狐火原是山狐挑的灯。老人常讲，狐狸得先垫饱肚子才肯点灯，想见狐火，总得供上口吃的。",
+   "en": "Foxfire is a lamp lit by foxes. Old lore says a fox only lights its lamp on a full belly—treat it well first.",
+   "ja": "狐火は狐が灯す明かり。お腹を満たしてやらないと灯さないそうで、見たければまずごちそうを供えるのだとか。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：狐火甲：电视这一半（吃饱才点灯→要供吃的）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.kappa": {
+   "zh": "风铃巷那条老河道，早年间据说住过河童。那东西偏不往深山老林钻，专挑贴近烟火气的河岸待着。",
+   "en": "A kappa once lived in the old canal by Furin Lane. It didn't care for wild mountains—it preferred waters near homes.",
+   "ja": "風鈴小路の古い川筋には昔、河童が住んでいたそうです。深い山奥より人の暮らす川辺が好きだったとか。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：河童水虫：电视这一半（风铃巷的河）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.thunder": {
+   "zh": "落雷总爱挑孤零零的老高树劈。劈焦的木头别忙着伐，老辈说雷兽过阵子还会回来看一眼。",
+   "en": "Lightning strikes lone tall trees. Don't chop a scorched tree right away—elders say the thunder beast comes back to it.",
+   "ja": "落雷は一本だけ立つ高い木に落ちやすいもの。焦げた木はすぐ切らずにおくと、雷獣が見に戻ると言われます。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：雷兽蟋：电视这一半（留着雷劈焦的树）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.frost": {
+   "zh": "霜蝶那对翅子透亮得像冰洲石。听老一辈念叨，它挑剔得很，只肯落到冰洲石上打个盹。",
+   "en": "The frost butterfly's wings shine clear as Iceland spar. Old folks say it only rests on that stone.",
+   "ja": "シモチョウの翅は氷州石のように透き通っています。昔の人曰く、氷州石の上でしか羽を休めないとか。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：霜蝶：电视这一半（冰洲石）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.moon": {
+   "zh": "月影竹林深处藏着一片笋地，每逢月亮最圆的几宿，竹叶面上仿佛会筛下一层银粉。",
+   "en": "Deep in the Bamboo Grove lies a bamboo-shoot patch. On the fullest moons, silver dust settles on the leaves.",
+   "ja": "月影竹林の奥に筍畑があります。満月のころの夜には、竹の葉に銀色の粉が降りるそうです。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：月光天蚕蛾：电视这一半（月影竹林的笋地）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.lantern": {
+   "zh": "灯火稳稳悬着才招虫，拎在手里晃来晃去虫子追不着，得找个纸灯笼挂架稳妥挂上。",
+   "en": "A lantern only draws bugs when hung steady—swing it in your hand and they can't keep up. Find a lantern stand.",
+   "ja": "提灯はしっかり掛けてこそ虫が寄ります。手に提げて揺らしては追いつけません。紙提灯掛けを探しましょう。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：灯笼蛾：电视这一半（纸灯笼挂架）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.lava": {
+   "zh": "雷击木最耐烧，过去烧炭的师傅专寻它，山里挨雷劈焦的树砍下来便是。",
+   "en": "Lightning wood resists fire best; charcoal makers used to prize it. Chop a lightning-struck tree in the hills to get some.",
+   "ja": "雷撃木は火持ちがよく、昔の炭焼きが好んで使いました。山で落雷に焦げた木を切れば手に入ります。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：熔岩甲：电视这一半（雷击木从哪来；2026-11-14 “雷劈过的硬木”改叫原件的雷击木，和树桩掉的硬木分开）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.cave": {
+   "zh": "洞穴萤听不得半点响动。进了溶洞别拿灯乱扫，趁夜深四周静透了，找处石头坐着等等看。",
+   "en": "Cave fireflies shy away from noise. Don't wave a light in the cave—come late at night and sit quietly.",
+   "ja": "ドウクツボタルは人の声を嫌います。洞窟で明かりを振り回さず、深夜の静かな時に座って待ちましょう。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：洞穴萤：电视这一半（深夜、静静等）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.crystal": {
+   "zh": "矿坑里刨出的水晶先留下一颗别全卖光。老辈传下来的话，有些灵物就认这一口。",
+   "en": "If you dig up a crystal in the mine, don't sell it right away—keep one. Elders say certain things recognize it.",
+   "ja": "鉱山で水晶を掘ったら、すぐ売らずに一つ残しておきましょう。それに惹かれるものがあるそうです。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：晶石蝎：电视这一半（留一颗水晶）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "tv.legend.golden": {
+   "zh": "惊蛰宫里有座珍虫之坛。传言只要把坛上列的虫一一供齐，便会得着一份金光灿灿的回礼。",
+   "en": "Jingzhe Shrine holds a Rare Insect Altar. Legend says filling every offering brings a gleaming golden gift.",
+   "ja": "驚蟄宮には珍虫の壇があります。求められる虫をすべて供え終えると、金色に輝く返礼が届くという言い伝えです。",
+   "context": "家里电视·超自然虫传说期（2026-11-13，主管派；和村民传说、爷爷残页各讲一半）：金蝉：电视这一半（珍虫之坛供齐）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/tv_programs.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  }
+ }
+}

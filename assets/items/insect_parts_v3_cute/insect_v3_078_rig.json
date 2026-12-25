@@ -1,0 +1,227 @@
+{
+ "motion": "ant",
+ "whole_origin": [
+  150,
+  203
+ ],
+ "body": 299,
+ "front": 128,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -23,
+  8.5,
+  40
+ ],
+ "belly_joints": [
+  [
+   26,
+   -55
+  ],
+  [
+   27,
+   -32
+  ],
+  [
+   26,
+   -9
+  ]
+ ],
+ "note": "可爱版的斗虫骨架初稿（2026-11-12）：从写实版 078 的手工骨架迁移（from_real.py：接点按件里的相对位置换算，位置和缩放按两张整只图的比例换算），再看预览手调。可爱版去掉的件：无。单位是整只可爱版图的像素。 看预览后手调：头 ×1.6。",
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_078_rig_thorax.png",
+   "pivot": [
+    68,
+    102
+   ],
+   "scale": 0.461,
+   "at": [
+    0,
+    -28
+   ]
+  },
+  "head": {
+   "file": "insect_v3_078_rig_head.png",
+   "pivot": [
+    81,
+    136
+   ],
+   "scale": 0.624,
+   "at": [
+    0,
+    -81
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_078_rig_abdomen.png",
+   "pivot": [
+    78,
+    0
+   ],
+   "tip": [
+    78,
+    232
+   ],
+   "scale": 0.661,
+   "at": [
+    0,
+    12
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_078_rig_abdomen_2.png",
+   "pivot": [
+    8,
+    58
+   ],
+   "tip": [
+    198,
+    44
+   ],
+   "scale": 0.575,
+   "rot": 90
+  },
+  "antenna": {
+   "file": "insect_v3_078_rig_antenna.png",
+   "pivot": [
+    5,
+    65
+   ],
+   "tip": [
+    201,
+    4
+   ],
+   "scale": 0.637,
+   "rot": -18.6,
+   "at": [
+    20,
+    -44
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_078_rig_elytron.png",
+   "pivot": [
+    8,
+    7
+   ],
+   "scale": 0.486,
+   "at": [
+    1,
+    -30
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_078_rig_hindwing.png",
+   "pivot": [
+    12,
+    26
+   ],
+   "scale": 0.618,
+   "rot": 60,
+   "at": [
+    5,
+    -20
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_078_rig_leg_front.png",
+   "pivot": [
+    5,
+    66
+   ],
+   "knee": [
+    96,
+    8
+   ],
+   "tip": [
+    203,
+    98
+   ],
+   "scale": 0.385,
+   "flip_y": true,
+   "at": [
+    13,
+    -56
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_078_rig_leg_mid.png",
+   "pivot": [
+    3,
+    48
+   ],
+   "knee": [
+    96,
+    5
+   ],
+   "tip": [
+    194,
+    93
+   ],
+   "scale": 0.641,
+   "at": [
+    25,
+    -17
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_078_rig_leg_hind.png",
+   "pivot": [
+    4,
+    56
+   ],
+   "knee": [
+    97,
+    5
+   ],
+   "tip": [
+    210,
+    87
+   ],
+   "scale": 0.774,
+   "at": [
+    25,
+    17
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_078_rig_head_belly.png",
+   "pivot": [
+    81,
+    7
+   ],
+   "scale": 0.718,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_078_rig_thorax_belly.png",
+   "pivot": [
+    90,
+    5
+   ],
+   "scale": 0.374,
+   "at": [
+    0,
+    -79
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_078_rig_abdomen_belly.png",
+   "pivot": [
+    84,
+    5
+   ],
+   "scale": 0.629,
+   "at": [
+    0,
+    12
+   ]
+  }
+ },
+ "v3_name": "蠼螋"
+}

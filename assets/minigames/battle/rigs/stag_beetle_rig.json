@@ -1,0 +1,23 @@
+{
+  "note": "锹形虫部件拼装布局（测试）。坐标是骨架单位，原点为前胸与鞘翅的交点，y 向下；pivot 是部件图片里的接点像素；flip 表示图片画的是左侧，需要先镜像成“向外为 +x”的约定。",
+  "source": "stag_beetle_parts_v1.png",
+  "render_scale": 0.34,
+  "fx_scale": 8.0,
+  "motion": "stag",
+  "parts": {
+    "thorax": {"file": "parts/thorax.png", "pivot": [88, 108], "scale": 0.8, "at": [0, 4]},
+    "head": {"file": "parts/head.png", "pivot": [85, 80], "scale": 0.82, "at": [0, -56]},
+    "abdomen": {"file": "parts/abdomen.png", "pivot": [75, 6], "scale": 1.0, "at": [0, 6]},
+    "elytron": {"file": "parts/elytron.png", "pivot": [80, 6], "scale": 1.0, "at": [1, -2], "flip": true},
+    "hindwing": {"file": "parts/hindwing.png", "pivot": [15, 10], "scale": 1.0, "at": [4, 8]},
+    "mandible": {"file": "parts/mandible.png", "pivot": [40, 150], "tip": [68, 5], "scale": 0.9, "at": [40, -58], "flip": true},
+    "antenna": {"file": "parts/antenna.png", "pivot": [6, 22], "scale": 0.8, "at": [60, -42]},
+    "leg_front": {"file": "parts/leg_front.png", "pivot": [12, 30], "knee": [72, 14], "tip": [156, 70], "scale": 0.8, "at": [58, -30], "flip_y": true},
+    "leg_mid": {"file": "parts/leg_mid.png", "pivot": [12, 34], "knee": [66, 11], "tip": [172, 76], "scale": 0.8, "at": [62, 22]},
+    "leg_hind": {"file": "parts/leg_hind.png", "pivot": [14, 44], "knee": [94, 15], "tip": [198, 96], "scale": 0.8, "at": [58, 72]},
+    "head_belly": {"file": "parts/head_belly.png", "pivot": [91, 118], "scale": 0.77},
+    "thorax_belly": {"file": "parts/thorax_belly.png", "pivot": [95, 6], "scale": 0.63, "at": [0, -67]},
+    "abdomen_belly": {"file": "parts/abdomen_belly.png", "pivot": [82, 4], "scale": 0.63, "at": [0, 62]}
+  },
+  "belly_joints": [[40, -40], [41.5, -0.5], [29, 33.4]]
+}

@@ -1,0 +1,2713 @@
+{
+ "id": "pilgrim_road",
+ "name": "两社参拜道",
+ "size": [
+  96,
+  48
+ ],
+ "subtitle": "第一版（2026-11-03）：泉水神社东北角到虫神庙西侧的石板参道，两旁石灯笼，中途朱红鸟居、休息亭、小溪石拱桥、茶屋与两块祭典摆摊空地；四周杉林；只写地形与风景；位置为候选，可调",
+ "ground": "#86a865",
+ "editable_ground": false,
+ "lawn_tint": [
+  0.92,
+  0.97,
+  0.88
+ ],
+ "sea_bank": 2,
+ "waves": 0,
+ "shore_pebble": 0.6,
+ "shore_decor": [
+  "fern_big",
+  "reeds_short",
+  "rock_round",
+  "shrub_fern"
+ ],
+ "shore_density": [
+  0.18,
+  46.0
+ ],
+ "edge_shrubs": [
+  "shrub_fern",
+  "bush_dense",
+  "fern_big",
+  "shrub_round"
+ ],
+ "sea": [
+  {
+   "name": "小溪",
+   "points": [
+    [
+     28.6,
+     0
+    ],
+    [
+     29.4,
+     8
+    ],
+    [
+     28.2,
+     16
+    ],
+    [
+     29.2,
+     24
+    ],
+    [
+     28.6,
+     33
+    ],
+    [
+     29.6,
+     40
+    ],
+    [
+     28.4,
+     48
+    ],
+    [
+     31.4,
+     48
+    ],
+    [
+     32.4,
+     40
+    ],
+    [
+     31.4,
+     33
+    ],
+    [
+     32,
+     24
+    ],
+    [
+     31,
+     16
+    ],
+    [
+     32.2,
+     8
+    ],
+    [
+     31.4,
+     0
+    ]
+   ]
+  }
+ ],
+ "water": [],
+ "bridges": [
+  {
+   "rect": [
+    27.6,
+    30.8,
+    5.8,
+    4.4
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "两社参拜道",
+   "width": 4,
+   "surface": "stone",
+   "points": [
+    [
+     0,
+     36
+    ],
+    [
+     10,
+     36.4
+    ],
+    [
+     20,
+     35
+    ],
+    [
+     30,
+     33
+    ],
+    [
+     38,
+     32.4
+    ],
+    [
+     46,
+     32.2
+    ],
+    [
+     48,
+     30.6
+    ],
+    [
+     48.4,
+     24
+    ],
+    [
+     50,
+     22
+    ],
+    [
+     58,
+     21.4
+    ],
+    [
+     66,
+     20
+    ],
+    [
+     74,
+     18
+    ],
+    [
+     82,
+     16.6
+    ],
+    [
+     90,
+     16
+    ],
+    [
+     96,
+     16
+    ]
+   ],
+   "label_at": [
+    4,
+    31
+   ]
+  },
+  {
+   "name": "休息亭小径",
+   "width": 2,
+   "surface": "pebble",
+   "points": [
+    [
+     17,
+     31.4
+    ],
+    [
+     17.4,
+     33.6
+    ]
+   ]
+  },
+  {
+   "name": "茶屋前",
+   "width": 2.4,
+   "surface": "stone",
+   "points": [
+    [
+     56.5,
+     18
+    ],
+    [
+     57,
+     20.6
+    ]
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "pilgrim_azumaya",
+   "name": "休息亭",
+   "note": "四角亭（东屋），石桌长凳",
+   "rect": [
+    13,
+    27.4,
+    8,
+    4
+   ],
+   "door": [
+    17,
+    31.4
+   ],
+   "color": "#9a7a50"
+  },
+  {
+   "id": "pilgrim_teahouse",
+   "name": "茶屋",
+   "note": "参拜道旁的小茶屋（野点伞、红毡长凳）",
+   "rect": [
+    52,
+    13.6,
+    9,
+    4.4
+   ],
+   "door": [
+    56.5,
+    18
+   ],
+   "color": "#9a7a50"
+  }
+ ],
+ "areas": [
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    4,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    4,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    8,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    8,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    12,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    12,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    16,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    16,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    20,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    20,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    24,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    24,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    28,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    28,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    32,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    32,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    36,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    36,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    40,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    40,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    44,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    44,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    48,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    48,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    52,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    52,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    56,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    56,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    60,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    60,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    64,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    64,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    68,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    68,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    72,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    72,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    76,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    76,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    80,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    80,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    84,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    84,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    88,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    88,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    0,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    44,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    4,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    4,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    8,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    8,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    12,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    16,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "giant_cedar",
+    "tree_cedar",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    20,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    20,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    24,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    24,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    28,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    28,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    32,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    36,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    0,
+    40,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "杉林",
+   "kind": "trees",
+   "rect": [
+    92,
+    40,
+    4,
+    4
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_zelkova",
+    "tree_camphor",
+    "tree_cedar"
+   ],
+   "mix": [
+    0.28,
+    0.14
+   ]
+  },
+  {
+   "name": "摆摊空地",
+   "kind": "yard",
+   "surface": "dirt",
+   "corner": 2,
+   "rect": [
+    34,
+    34.6,
+    10,
+    4.6
+   ]
+  },
+  {
+   "name": "摆摊空地",
+   "kind": "yard",
+   "surface": "dirt",
+   "corner": 2,
+   "rect": [
+    68,
+    20.6,
+    10,
+    4.6
+   ]
+  }
+ ],
+ "exits": [
+  {
+   "to": "泉水神社",
+   "pos": [
+    0,
+    36
+   ],
+   "label_dx": 6,
+   "label_dy": -14,
+   "arrive": [
+    3.75,
+    36
+   ],
+   "area": "shrine"
+  },
+  {
+   "to": "虫神庙",
+   "pos": [
+    96,
+    16
+   ],
+   "label_dx": -40,
+   "label_dy": -14,
+   "arrive": [
+    92.25,
+    16
+   ],
+   "area": "temple"
+  }
+ ],
+ "points": [],
+ "festival": [
+  {
+   "n": 9,
+   "pos": [
+    39,
+    37
+   ],
+   "label": "祭典摊位（西）"
+  },
+  {
+   "n": 9,
+   "pos": [
+    73,
+    23
+   ],
+   "label": "祭典摊位（东）"
+  }
+ ],
+ "routes": [],
+ "cells": [],
+ "hidden_paths": [],
+ "hidden_areas": [],
+ "hidden_items": [],
+ "npc_routes": [],
+ "notes": [
+  "1. 出口 2 个：西头接泉水神社东北角，东头接虫神庙西侧",
+  "2. 石板参道两旁成排石灯笼（祭典时挂灯笼）；西段休息亭与小溪石拱桥，中段往北爬一段石阶（朱红鸟居为两社分界），东段茶屋",
+  "3. 路南两块空地留给泉水花火、岁末祈福、两社联合祭典的摊位（玩法待接）",
+  "4. 四周杉林，林间野树可砍；只写地形与风景"
+ ],
+ "decor": [
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    11.5,
+    32.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    12.4,
+    39.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    19.4,
+    38.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    25.1,
+    30.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    39.6,
+    29.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    44.4,
+    29.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    48.6,
+    34.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    44.9,
+    25.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    51.7,
+    25.7
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    53.2,
+    25.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    60.5,
+    24.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    65.9,
+    16.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    72.7,
+    14.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    79.9,
+    13.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    81.0,
+    20.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    87.2,
+    12.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    87.7,
+    19.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    8.2,
+    30.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    7.7,
+    42.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    14.8,
+    42.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    20.8,
+    41.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    24.6,
+    27.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    37.2,
+    26.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    43.5,
+    26.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    41.9,
+    29.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    54.3,
+    29.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    43.9,
+    19.7
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    53.6,
+    27.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    54.4,
+    27.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    61.0,
+    27.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    64.7,
+    13.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    70.1,
+    12.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    76.4,
+    11.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    83.0,
+    10.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    83.9,
+    22.7
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    88.9,
+    9.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    89.9,
+    22.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_choishi",
+   "pos": [
+    8.8,
+    41.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_choishi",
+   "pos": [
+    25.8,
+    38.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_choishi",
+   "pos": [
+    53.2,
+    26.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_choishi",
+   "pos": [
+    65.7,
+    25.1
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_choishi",
+   "pos": [
+    81.3,
+    21.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "torii_large",
+   "pos": [
+    48.2,
+    30.2
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "stone_steps",
+   "pos": [
+    48.3,
+    26.2
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "jizo_stone",
+   "pos": [
+    6.2,
+    32.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "jizo_stone",
+   "pos": [
+    7.6,
+    32.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_flags",
+   "pos": [
+    9.6,
+    40.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_temizu",
+   "pos": [
+    21.6,
+    39.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_bridge",
+   "pos": [
+    30.4,
+    34.8
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "pilgrim_stele",
+   "pos": [
+    11.2,
+    30.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_ema",
+   "pos": [
+    63.6,
+    17
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_flags",
+   "pos": [
+    44.6,
+    28.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_flags",
+   "pos": [
+    84.6,
+    21.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "pilgrim_stele",
+   "pos": [
+    86.4,
+    12.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "temple_beetle_fallen",
+   "pos": [
+    89.4,
+    13.2
+   ],
+   "block": [
+    1,
+    1
+   ],
+   "ruin": "ruin_02",
+   "show": "ruined"
+  },
+  {
+   "kind": "temple_beetle_fallen",
+   "pos": [
+    89.6,
+    19.4
+   ],
+   "block": [
+    1,
+    1
+   ],
+   "ruin": "ruin_02",
+   "show": "ruined"
+  },
+  {
+   "kind": "komainu_l",
+   "pos": [
+    89.4,
+    13.2
+   ],
+   "block": [
+    1,
+    1
+   ],
+   "ruin": "ruin_02",
+   "show": "restored"
+  },
+  {
+   "kind": "komainu_r",
+   "pos": [
+    89.6,
+    19.4
+   ],
+   "block": [
+    1,
+    1
+   ],
+   "ruin": "ruin_02",
+   "show": "restored"
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    39,
+    40.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    73,
+    26.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    67.5,
+    15.1
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    68.0,
+    15.0
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "bush_white",
+   "pos": [
+    65.3,
+    30.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_round",
+   "pos": [
+    66.9,
+    31.7
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    68.7,
+    31.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    6.4,
+    7.3
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    45.5,
+    18.1
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_sapling",
+   "pos": [
+    45.2,
+    18.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "bush_rose",
+   "pos": [
+    42.4,
+    20.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "bush_white",
+   "pos": [
+    40.9,
+    26.3
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    13.9,
+    17.1
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_round",
+   "pos": [
+    14.2,
+    17.0
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    17.8,
+    18.0
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    17.5,
+    18.8
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_sapling",
+   "pos": [
+    36.6,
+    14.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_sapling",
+   "pos": [
+    36.3,
+    12.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    36.2,
+    11.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    34.5,
+    13.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    46.3,
+    37.9
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "mushrooms",
+   "pos": [
+    48.7,
+    36.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_azalea",
+   "pos": [
+    58.7,
+    26.5
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    58.3,
+    27.6
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    57.5,
+    26.8
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    56.6,
+    26.0
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    76.8,
+    37.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "rock_ferns",
+   "pos": [
+    78.1,
+    37.7
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    50.2,
+    12.6
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    49.5,
+    12.0
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    77.3,
+    13.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    77.1,
+    13.6
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    61.2,
+    8.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "moss_boulder",
+   "pos": [
+    58.6,
+    8.1
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    62.6,
+    8.0
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "forest_flowers",
+   "pos": [
+    10.1,
+    32.0
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "thicket",
+   "pos": [
+    6.8,
+    23.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    7.6,
+    22.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    7.6,
+    23.1
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_slab",
+   "pos": [
+    60.2,
+    35.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mushrooms",
+   "pos": [
+    80.8,
+    6.7
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "bush_white",
+   "pos": [
+    13.8,
+    23.9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    56.9,
+    42.8
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "tall_grass",
+   "pos": [
+    53.7,
+    41.1
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    21.3,
+    8.0
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    19.4,
+    7.5
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    78.4,
+    27.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_sapling",
+   "pos": [
+    87.3,
+    29.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "fern_big",
+   "pos": [
+    88.0,
+    28.6
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_round",
+   "pos": [
+    66.3,
+    39.9
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    65.6,
+    40.3
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "rock_standing",
+   "pos": [
+    67.1,
+    39.1
+   ],
+   "block": [
+    2,
+    1
+   ]
+  }
+ ]
+}

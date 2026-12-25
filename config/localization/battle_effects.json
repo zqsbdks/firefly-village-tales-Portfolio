@@ -1,0 +1,737 @@
+{
+ "format": 1,
+ "domain": "battle_effects",
+ "entries": {
+  "battle.effect.power": {
+   "zh": "威力 {power}",
+   "en": "Power {power}",
+   "ja": "威力 {power}",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "power"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.power_ranged": {
+   "zh": "远程 · 威力 {power}",
+   "en": "Ranged · Power {power}",
+   "ja": "遠距離・威力 {power}",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "power"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.buff": {
+   "zh": "抬升己方{stats} +{percent}%，管 {seconds} 秒",
+   "en": "Own {stats} +{percent}% for {seconds}s",
+   "ja": "自身の{stats}が {seconds} 秒間 +{percent}%",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "percent",
+    "seconds",
+    "stats"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.debuff": {
+   "zh": "压低对手{stats} −{percent}%，管 {seconds} 秒",
+   "en": "Rival {stats} −{percent}% for {seconds}s",
+   "ja": "相手の{stats}が {seconds} 秒間 −{percent}%",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "percent",
+    "seconds",
+    "stats"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.buff_short": {
+   "zh": "暂且提自己{stats} {percent}%",
+   "en": "Temporarily raises own {stats} by {percent}%",
+   "ja": "自身の{stats}を一時的に {percent}% 上げる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "percent",
+    "stats"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.debuff_short": {
+   "zh": "暂且削对手{stats} {percent}%",
+   "en": "Temporarily lowers rival {stats} by {percent}%",
+   "ja": "相手の{stats}を一時的に {percent}% 下げる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "percent",
+    "stats"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.drain": {
+   "zh": "吸取对面{stats}，不断拉扯 {seconds} 秒",
+   "en": "Drains rival {stats} for {seconds}s",
+   "ja": "相手の{stats}を {seconds} 秒間奪う",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "seconds",
+    "stats"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.poison": {
+   "zh": "使对手染上毒素 {seconds} 秒",
+   "en": "Poisons the rival for {seconds}s",
+   "ja": "相手を {seconds} 秒間毒にする",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "seconds"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.heal": {
+   "zh": "回缓自己身上血量",
+   "en": "Restores own HP",
+   "ja": "自身のHPを回復",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.hold": {
+   "zh": "把对手死箍住 {seconds} 秒",
+   "en": "Holds the rival for {seconds}s",
+   "ja": "相手を {seconds} 秒間拘束",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "seconds"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.knock": {
+   "zh": "击退对手",
+   "en": "Knocks the rival back",
+   "ja": "相手を弾き飛ばす",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.flip": {
+   "zh": "更容易把对面掀个仰天翻",
+   "en": "Increases the chance to flip the rival",
+   "ja": "相手をひっくり返しやすい",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.flip_sure": {
+   "zh": "只消打中当场掀翻对手",
+   "en": "Flips the rival on hit",
+   "ja": "命中時に相手をひっくり返す",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.pierce": {
+   "zh": "破开防御，只按对方 {percent}% 防御折算",
+   "en": "Uses {percent}% of the rival’s defense",
+   "ja": "相手の防御の {percent}% で計算",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "percent"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.lifesteal": {
+   "zh": "把打出去伤害的 {percent}% 吸回自身",
+   "en": "Restores HP equal to {percent}% of damage dealt",
+   "ja": "与えたダメージの {percent}% を回復",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "percent"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.back": {
+   "zh": "打中便当成背后偷袭算",
+   "en": "Counts as a rear hit on contact",
+   "ja": "命中時は背後からの攻撃扱い",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.retreat": {
+   "zh": "打完顺势往后抽身退开",
+   "en": "Retreats after a hit",
+   "ja": "命中後に後退",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stun": {
+   "zh": "震得对手晃神失衡 {seconds} 秒",
+   "en": "Staggers the rival for {seconds}s",
+   "ja": "相手の体勢を {seconds} 秒間崩す",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "seconds"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.wall_stun": {
+   "zh": "砸撞盆壁便晕头失衡 {seconds} 秒",
+   "en": "A hit against the wall staggers for {seconds}s",
+   "ja": "壁に当たると {seconds} 秒間ひるむ",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "seconds"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.energy": {
+   "zh": "给自己回满 {amount} 点精力",
+   "en": "Restores {amount} energy",
+   "ja": "自身の気力を {amount} 回復",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "amount"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.last_stand": {
+   "zh": "每局头一回血要清空时，死撑留住 1 点血",
+   "en": "Survives the first knockout each bout with 1 HP",
+   "ja": "各試合で初めてHPが尽きたとき、HP 1で耐える",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.separator": {
+   "zh": "、",
+   "en": ", ",
+   "ja": "・",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.attack": {
+   "zh": "攻击",
+   "en": "attack",
+   "ja": "攻撃",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.defense": {
+   "zh": "防御",
+   "en": "defense",
+   "ja": "防御",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.speed": {
+   "zh": "速度",
+   "en": "speed",
+   "ja": "速度",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.agility": {
+   "zh": "敏捷",
+   "en": "agility",
+   "ja": "敏捷",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.hit": {
+   "zh": "命中",
+   "en": "accuracy",
+   "ja": "命中",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.endurance": {
+   "zh": "耐久",
+   "en": "endurance",
+   "ja": "耐久",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.energy": {
+   "zh": "精力",
+   "en": "energy",
+   "ja": "気力",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.stat.hp": {
+   "zh": "血量",
+   "en": "HP",
+   "ja": "HP",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.ball": {
+   "zh": "缩成圆球加厚防御，当会儿腾不出手攻",
+   "en": "Curls up to raise defense and pauses attacks",
+   "ja": "体を丸めて防御を上げ、一時的に攻撃を止める",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.bite_back": {
+   "zh": "近身挨打的当口，有机会反身啃回来",
+   "en": "Can bite back after taking a close-range hit",
+   "ja": "近接攻撃を受けるとかみ返すことがある",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.bloom": {
+   "zh": "按兵不动摆架子，对手靠前立马出招",
+   "en": "Lies in disguise and can strike as the rival approaches",
+   "ja": "擬態して待ち、相手が近づくとすぐに攻撃できる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.burrow": {
+   "zh": "钻进泥沙避风头，转眼从对手底盘顶出来",
+   "en": "Burrows to evade attacks and emerges beneath the rival",
+   "ja": "地中に潜って攻撃を避け、相手の足元から現れる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.click_up": {
+   "zh": "叫人掀翻时弹跳撑起翻回原位",
+   "en": "Springs upright when flipped",
+   "ja": "ひっくり返されると跳ね起きる",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.counter_flip": {
+   "zh": "对方迎面撞来时借力把人反掀翻",
+   "en": "Uses an incoming charge to flip the rival",
+   "ja": "突進されたときに相手の勢いでひっくり返す",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.counter_turn": {
+   "zh": "受背击时转身反击",
+   "en": "Turns and counters a rear hit",
+   "ja": "背後から攻撃されると振り向いて反撃",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.decoy": {
+   "zh": "自断一足丢去诱招，叫对方扑在断腿上",
+   "en": "Sheds a leg to divert the rival’s close-range attacks",
+   "ja": "脚を切り離して相手の近接攻撃を引きつける",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.escape": {
+   "zh": "被死死扣住时丢下一条腿脱身",
+   "en": "Sheds a leg to escape a hold",
+   "ja": "拘束されたときに脚を切り離して脱出",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.eyespot": {
+   "zh": "唬得对面下一记近身扑打落空",
+   "en": "Evades the next close-range attack",
+   "ja": "次の近接攻撃を回避",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.fakedeath": {
+   "zh": "倒地装死瞒过眼，爬起头一击必出暴击",
+   "en": "Plays dead, then lands a critical hit on its next strike",
+   "ja": "死んだふりをし、起き上がった後の一撃が必ず会心になる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.feel": {
+   "zh": "甩开命中削弱，下一击打上去稳不落空",
+   "en": "Clears reduced accuracy and makes the next attack sure to hit",
+   "ja": "命中低下を解除し、次の攻撃が必中になる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.foxfire": {
+   "zh": "撒出三点幽火慢悠悠飘向对面",
+   "en": "Sends three wisps of foxfire toward the rival",
+   "ja": "鬼火を三つ放ち、相手に向かって漂わせる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.gland": {
+   "zh": "谁敢贴身打它自己就得沾毒",
+   "en": "Poisons rivals that hit it at close range",
+   "ja": "近接攻撃を仕掛けた相手を毒にする",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.guard_limb": {
+   "zh": "暂且护紧周身免得断肢",
+   "en": "Temporarily prevents limb loss",
+   "ja": "一時的に部位破壊を防ぐ",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.hide": {
+   "zh": "隐没身形藏踪迹，现身首击算偷背",
+   "en": "Hides from the rival, then strikes from behind",
+   "ja": "姿を隠し、現れて放つ一撃が背後攻撃になる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.last_hit": {
+   "zh": "血见底时蓄起浑身狠劲砸出下一击",
+   "en": "Strengthens the next attack at low HP",
+   "ja": "HPが少ないときに次の一撃を強化",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.lure": {
+   "zh": "虚晃一枪骗开近身招，惹得对面扑空歪斜",
+   "en": "Lures the next close attack astray and staggers the rival",
+   "ja": "次の近接攻撃を誘い外させ、相手の体勢を崩す",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.ride_wind": {
+   "zh": "趁风借势，眼下绕去背面的几率拔高",
+   "en": "Temporarily increases the chance of landing a rear hit",
+   "ja": "一時的に背後攻撃になる確率を上げる",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.right_self": {
+   "zh": "翻倒在地时拿尾剑一撑站回地面",
+   "en": "Props itself upright after being flipped",
+   "ja": "ひっくり返されたときに尾で体を起こす",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.roll_ball": {
+   "zh": "推起粪球往对面砸，撞正了当场失衡",
+   "en": "Rolls a ball at the rival to stagger it on hit",
+   "ja": "球を転がし、当たった相手の体勢を崩す",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.shell": {
+   "zh": "龟缩硬壳里少挨痛，不过这阵没法还嘴",
+   "en": "Hunkers down to reduce damage taken and pauses attacks",
+   "ja": "体を縮めて被ダメージを減らし、一時的に攻撃を止める",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.slip": {
+   "zh": "滑开下一招近身打，顺便抄到侧边",
+   "en": "Evades the next close attack and slips to the rival’s flank",
+   "ja": "次の近接攻撃を避けて相手の側面に回り込む",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.spring": {
+   "zh": "贴脸吃招时借弹力往外跳开距离",
+   "en": "Springs away after a close-range hit",
+   "ja": "近接攻撃を受けると跳ねて距離を取る",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.still": {
+   "zh": "屏气凝神站稳脚，下一击加足力道",
+   "en": "Holds still to strengthen the next attack",
+   "ja": "静止して次の一撃を強化",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.stink_cloud": {
+   "zh": "在原地放出一团呛人的臭雾",
+   "en": "Leaves a cloud of foul gas underfoot",
+   "ja": "足元に悪臭の雲を残す",
+   "context": "虫详情招式效果（开发译文初稿）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.effect.special.submerge": {
+   "zh": "猛地潜下去躲掉贴身招，钻出再补狠的一下",
+   "en": "Submerges to avoid close attacks and boosts the next strike after surfacing",
+   "ja": "潜って近接攻撃を避け、浮上後の一撃を強化",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.effect.special.web": {
+   "zh": "就地拉起一张黏网，踩上去的对手腿脚发沉",
+   "en": "Spins a web that slows the rival on contact",
+   "ja": "その場に網を張り、踏んだ相手を減速させる",
+   "context": "虫详情招式效果（开发译文初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  }
+ }
+}

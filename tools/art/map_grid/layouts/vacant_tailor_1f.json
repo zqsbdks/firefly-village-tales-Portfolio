@@ -1,0 +1,119 @@
+{
+ "id": "vacant_tailor_1f",
+ "title": "风铃巷空屋（裁缝）一楼",
+ "size": [
+  12,
+  15
+ ],
+ "farm": false,
+ "start": [
+  5,
+  14
+ ],
+ "rows": [
+  "############",
+  "############",
+  "#LL_LL___oo#",
+  "#________oo#",
+  "#L____LL___#",
+  "#L____LL___#",
+  "#__________#",
+  "#__________#",
+  "#___###_####",
+  "#___LLL_LLL#",
+  "#_________L#",
+  "#____LLL___#",
+  "#________LL#",
+  "#________LL#",
+  "#####oo#####"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    5,
+    14
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "furinkoji",
+   "text": "出门",
+   "arrive": [
+    6.0,
+    13.5
+   ],
+   "point": "空屋门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    9,
+    2
+   ],
+   "size": [
+    2,
+    2
+   ],
+   "to": "vacant_tailor_2f",
+   "text": "上中二楼",
+   "arrive": [
+    9.5,
+    4.5
+   ],
+   "point": "从一楼上来",
+   "arrive_name": "从二楼下来"
+  }
+ ],
+ "spots": {
+  "裁缝干活": [
+   6.5,
+   10.5
+  ]
+ },
+ "labels": [],
+ "dashed": []
+}

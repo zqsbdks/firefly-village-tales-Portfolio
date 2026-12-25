@@ -1,0 +1,24 @@
+{
+  "note": "螳螂部件拼装布局（测试）。原点为前翅根部（中胸），y 向下；镰刀前足占“角钳”槽（horn = claw，挂在前胸），步行足两对；前翅收拢盖在腹部上，后翅飞起或张翅时才展开。",
+  "source": "mantis_parts_v1.png",
+  "fx_scale": 8.0,
+  "front": 230,
+  "horn": "claw",
+  "legs": ["leg_mid", "leg_hind"],
+  "leg_base": [-10, 18],
+  "parts": {
+    "thorax": {"file": "mantis_parts/thorax.png", "pivot": [62, 205], "scale": 0.6, "at": [0, 0]},
+    "head": {"file": "mantis_parts/head.png", "pivot": [71, 53], "scale": 0.78, "at": [0, -150]},
+    "abdomen": {"file": "mantis_parts/abdomen.png", "pivot": [57, 5], "scale": 0.65, "at": [0, 40]},
+    "elytron": {"file": "mantis_parts/elytron.png", "pivot": [45, 8], "scale": 0.76, "at": [6, 0], "flip": true},
+    "hindwing": {"file": "mantis_parts/hindwing.png", "pivot": [15, 10], "scale": 0.7, "at": [6, 4]},
+    "mandible": {"file": "mantis_parts/mandible.png", "pivot": [10, 63], "scale": 0.55, "at": [16, -95], "rot": -32},
+    "antenna": {"file": "mantis_parts/antenna.png", "pivot": [8, 68], "scale": 0.75, "at": [20, -30], "rot": -70},
+    "leg_mid": {"file": "mantis_parts/leg_mid.png", "pivot": [8, 36], "scale": 0.7, "at": [21, -10]},
+    "leg_hind": {"file": "mantis_parts/leg_hind.png", "pivot": [8, 78], "scale": 0.68, "at": [16, 45]},
+    "head_belly": {"file": "mantis_parts/head_belly.png", "pivot": [63, 48], "scale": 0.78},
+    "thorax_belly": {"file": "mantis_parts/thorax_belly.png", "pivot": [52, 172], "scale": 0.71, "at": [0, 0]},
+    "abdomen_belly": {"file": "mantis_parts/abdomen_belly.png", "pivot": [50, 5], "scale": 0.83, "at": [0, 40]}
+  },
+  "belly_joints": [[21, -10], [16, 45]]
+}

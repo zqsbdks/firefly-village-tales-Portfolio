@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0.0",
+  "npc_id": "npc.kurokawa_suzune",
+  "status": "editorial_draft_no_wish_mechanics",
+  "wish_count": 10,
+  "wishes": [
+    {
+      "id": "npc.kurokawa_suzune.wish_01",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 1,
+      "unlock_to_heart": 2,
+      "title": "帮我压住草图",
+      "goal": {
+        "type": "item",
+        "display_item_name": "普通石头",
+        "item_id": null,
+        "quantity": 1,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "最近画的草图总会被风吹乱。我想找一块平整些的小石头压着……如果你手上有普通石头，可以给我一块吗？"
+        ],
+        "progress": [
+          "不用专门跑很远去找。普通的石头就可以了。"
+        ],
+        "complete": [
+          "这块刚刚好。边缘再磨一磨，就可以用了。谢谢你。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_03",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 3,
+      "unlock_to_heart": 4,
+      "title": "草莓的形状",
+      "goal": {
+        "type": "item",
+        "display_item_name": "草莓",
+        "item_id": null,
+        "quantity": 1,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我想试着做一枚草莓形状的小吊坠。可是照着画，总觉得哪里不太对……如果你有草莓，可以给我一颗观察一下吗？"
+        ],
+        "progress": [
+          "没有的话也不用着急。我可以先做别的部分。"
+        ],
+        "complete": [
+          "原来叶子是这样贴着果实的。难怪我之前画得不像……谢谢你，我想再试一次。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "integration_warning": "季节性物品必须检查物品获得渠道；若获得不到需在接入前配置替代或调整目标。"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_05",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 5,
+      "unlock_to_heart": 6,
+      "title": "试试这枚扣子",
+      "goal": {
+        "type": "interaction",
+        "display_item_name": null,
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "这枚扣子我自己戴着很顺手，但不知道别人用起来怎么样。你愿意帮我试一下吗？"
+        ],
+        "progress": [
+          "我还没收起来。等你有空的时候再试也可以。"
+        ],
+        "complete": [
+          "原来换一个人使用，手指碰到的位置也会不同。我记下来了。谢谢你。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_07",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 7,
+      "unlock_to_heart": 8,
+      "title": "不太一样的亮面",
+      "goal": {
+        "type": "item",
+        "display_item_name": "石英",
+        "item_id": null,
+        "quantity": 1,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "最近想观察一下矿石的亮面。我在想，石英那种柔和的光泽能不能用在饰品设计里。你如果找到一块，可以给我看看吗？"
+        ],
+        "progress": [
+          "我只是想观察它，不需要特别珍贵的品质。"
+        ],
+        "complete": [
+          "比我想的还要好看。转一个角度，颜色就不太一样了……谢谢你，我想把这个感觉记下来。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_09",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 9,
+      "unlock_to_heart": 10,
+      "title": "给它起个名字",
+      "goal": {
+        "type": "dialogue_choice",
+        "display_item_name": null,
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我做了一种新的小饰品，可一直没想好名字。你愿意帮我想想吗？不用特别漂亮，顺口一点就好。"
+        ],
+        "progress": [
+          "名字还是没定下来。有时候越认真想，反而越想不到。"
+        ],
+        "complete": [
+          "嗯……这个名字不错。我想再念一遍。谢谢你，我决定就用它了。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_11",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 11,
+      "unlock_to_heart": 12,
+      "title": "读书时的小点心",
+      "goal": {
+        "type": "item",
+        "display_item_name": "苹果",
+        "item_id": null,
+        "quantity": 1,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "最近看到一本挺有趣的书，想边吃点东西边慢慢读。你要是有苹果，可以带一个来吗？我们可以分着吃。"
+        ],
+        "progress": [
+          "那本书我还留着呢。没有苹果也没关系，等下次再说。"
+        ],
+        "complete": [
+          "谢谢。那先切开吧……书可以等会儿再看，我想先和你聊聊。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "dating"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_13",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 13,
+      "unlock_to_heart": 14,
+      "title": "包装也很重要",
+      "goal": {
+        "type": "interaction",
+        "display_item_name": null,
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "最近在考虑作品的包装。漂亮固然好，但我也希望客人能方便打开。你愿意帮我看看两种做法吗？"
+        ],
+        "progress": [
+          "我还没有决定用哪一种。等你方便的时候再一起看看。"
+        ],
+        "complete": [
+          "原来你更在意这个地方。我之前一直没想到……谢谢你。我想再调整一点细节。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "dating"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_15",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 15,
+      "unlock_to_heart": 16,
+      "title": "给家里添一点颜色",
+      "goal": {
+        "type": "item",
+        "display_item_name": "向日葵",
+        "item_id": null,
+        "quantity": 1,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "最近觉得家里有个地方可以摆点花。要是有一朵向日葵就好了……你愿意帮我找一朵吗？"
+        ],
+        "progress": [
+          "花瓶我已经准备好了。没找到的话，先空着也没关系。"
+        ],
+        "complete": [
+          "放在这里真好看。家里好像一下子明亮了不少。谢谢你。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "married"
+        ],
+        "spouse_npc_id": "npc.kurokawa_suzune"
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "integration_warning": "季节性物品必须检查物品获得渠道；若获得不到需在接入前配置替代或调整目标。"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_17",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 17,
+      "unlock_to_heart": 18,
+      "title": "一个不用忙的下午",
+      "goal": {
+        "type": "interaction",
+        "display_item_name": null,
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我最近一直想找个下午，好好读完一章书。没有工作，也不用赶时间……你愿意陪我一会儿吗？"
+        ],
+        "progress": [
+          "书还放在那里。我想等我们都不忙的时候再读。"
+        ],
+        "complete": [
+          "原来这样慢慢读完，也挺好的。下次不一定要有特别的安排，我们这样待着就很好。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "married"
+        ],
+        "spouse_npc_id": "npc.kurokawa_suzune"
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    },
+    {
+      "id": "npc.kurokawa_suzune.wish_19",
+      "npc_id": "npc.kurokawa_suzune",
+      "required_heart": 19,
+      "unlock_to_heart": 20,
+      "title": "今晚的晚饭",
+      "goal": {
+        "type": "item",
+        "display_item_name": "香鱼",
+        "item_id": null,
+        "quantity": 1,
+        "implementation_state": "needs_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "今天想换一种晚饭的做法。如果你钓到香鱼，可以带一条回来吗？我想试试看。"
+        ],
+        "progress": [
+          "没有钓到也不用勉强。我们可以先做别的。"
+        ],
+        "complete": [
+          "谢谢你。那我们一起准备吧。今天就慢慢吃，不急着做别的事。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "married"
+        ],
+        "spouse_npc_id": "npc.kurokawa_suzune"
+      },
+      "status": "editorial_proposal_not_gameplay_implemented"
+    }
+  ],
+  "preservation_note": "保留V1.1铃音原10心愿草稿，不由批量生成器覆盖。"
+}

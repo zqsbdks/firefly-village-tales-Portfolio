@@ -1,0 +1,346 @@
+{
+  "attendance": {
+    "all_56_required": true,
+    "core_participants_are_subset": true,
+    "attendance_not_equal_to_competition": true,
+    "player_attendance_optional": true,
+    "required_npc_ids": [
+      "npc.asakura_chinatsu",
+      "npc.asakura_masaomi",
+      "npc.asakura_nao",
+      "npc.fujino_harue",
+      "npc.fujino_sohei",
+      "npc.hamano_konagi",
+      "npc.hamano_minato",
+      "npc.hamano_shokichi",
+      "npc.hanai_kano",
+      "npc.hanai_shogo",
+      "npc.hanai_yu",
+      "npc.hanai_yui",
+      "npc.hayase_azusa",
+      "npc.hayase_itsuki",
+      "npc.hayase_seiichi",
+      "npc.kashiwagi_miki",
+      "npc.kashiwagi_nobuhiko",
+      "npc.kashiwagi_saho",
+      "npc.kashiwagi_suzu",
+      "npc.katagiri_gaku",
+      "npc.katayama_fumi",
+      "npc.katayama_tatsuo",
+      "npc.kuno_saku",
+      "npc.kurokawa_genzo",
+      "npc.kurokawa_suzune",
+      "npc.kuze_kozumi",
+      "npc.kuze_moriichi",
+      "npc.matsubara_haruto",
+      "npc.matsubara_kosuke",
+      "npc.matsubara_noriko",
+      "npc.matsubara_rio",
+      "npc.matsubara_yota",
+      "npc.mizusawa_nao",
+      "npc.mizusawa_shugo",
+      "npc.mizusawa_toru",
+      "npc.morita_fumie",
+      "npc.morita_maho",
+      "npc.morita_tetsuo",
+      "npc.nanjo_ritsu",
+      "npc.nomura_keisuke",
+      "npc.nomura_miho",
+      "npc.nomura_momo",
+      "npc.oribe_anzu",
+      "npc.oribe_saya",
+      "npc.saegusa_toshi",
+      "npc.saegusa_wataru",
+      "npc.saeki_shiro",
+      "npc.sakaki_reiji",
+      "npc.tachibana_yuma",
+      "npc.tadokoro_hiyori",
+      "npc.tadokoro_jin",
+      "npc.tadokoro_sumie",
+      "npc.takahashi_osamu",
+      "npc.takahashi_yuki",
+      "npc.urata_iwao",
+      "npc.urata_minoru"
+    ],
+    "spawn_policy": "all characters exist in festival schedule; render only current zone; never replace attendance with a list or unseen offscreen claim",
+    "daily_schedule_override": "during festival opening through closure; ordinary work/home routes suspended; all 56 arrive before opening",
+    "households_preserved": true
+  },
+  "venue_state": {
+    "input_binding": null,
+    "concept": "shrine_repair_complete",
+    "values": [
+      "ruined",
+      "fully_restored"
+    ],
+    "partial_repair_maps_to": "ruined",
+    "snapshot_at": "instance_open",
+    "normal_ending_seen_is_not_venue_gate": true
+  },
+  "time": {
+    "candidate_only": true,
+    "calendar_days_per_season": null,
+    "day_key": "game_calendar_date",
+    "world_clock_policy": "free_roam advances normally; ACTIVE freezes world clock; settlement advances to max(current_time, configured_result_time), never next day",
+    "active_timer_pause": [
+      "loading",
+      "menus",
+      "cutscenes",
+      "focus_loss"
+    ],
+    "opening_cutoff_semantics": "registration permitted strictly before cutoff; existing ACTIVE session may finish after cutoff",
+    "year_end_no_auto_rollover": true,
+    "post_result_social_minutes_candidate": 60,
+    "close_time_rule": "result_time must be earlier than close; reserve social hour for finding all 56; if technical delay occurs freeze clock in social until player leaves, no forced year rollover"
+  },
+  "participation": {
+    "can_skip_whole": true,
+    "can_skip_cutscenes": true,
+    "can_decline_intimacy": true,
+    "skip_penalty": 0,
+    "repeat_annually": true,
+    "official_attempts_per_year": 1,
+    "technical_failure_retry": true,
+    "late_spectator_allowed": true
+  },
+  "relationships": {
+    "priority": [
+      "current_spouse",
+      "actual_dating_this_npc",
+      "friend_or_neutral"
+    ],
+    "unknown_condition": "reject_line_log_error",
+    "friend_branch_min_heart": 0,
+    "festival_does_not_start_romance": true,
+    "romantic_lines_only_adult_candidates": true,
+    "physical_contact_requires_explicit_choice": true,
+    "no_contact_on_skip": true,
+    "old_ambiguous_pairs": "read five source edges; if either party has confirmed player relationship, show ordinary friendship only; no jealousy system",
+    "married_return_destination": "shared_player_farm",
+    "change_during_event": "revalidate before each relationship line; downgraded/changed state falls back to neutral"
+  },
+  "dialogue": {
+    "kind": "festival",
+    "ordinary_slots_consumed": 0,
+    "ordinary_first_talk_reward": false,
+    "auto_generated_runtime_text": false,
+    "missing_line_fallback": "nonverbal emote plus system prompt, no fabricated personal speech",
+    "unknown_met_state": "neutral festival introduction; ordinary first-meeting remains available",
+    "annual_and_story_extension": "V1.2 explicit optional topics; use data/dialogue_selection_rules.json; keep ordinary three-chat slots unchanged"
+  },
+  "reward": {
+    "gold": 0,
+    "affection": 0,
+    "power_boost": 0,
+    "policy_status": "proposed conservative baseline; do not inherit obsolete repository festival payouts",
+    "unique_scope": "save_slot + festival_id + reward_key",
+    "annual_scope": "save_slot + festival_id + year",
+    "delivery": "journal collection flags first; physical item optional only after registry binding",
+    "pending_delivery": "durable entitlement; never clear until inventory acknowledgement",
+    "claim_atomicity": "inventory_return/reward_applied and ledger flags commit in same save transaction",
+    "journal_completion_policy": "optional_festival_appendix; do_not_change_existing_100_percent_denominator_without_explicit_registration; no_romance_only_completion_gate"
+  },
+  "save": {
+    "mode": "adapter_to_existing_save_policy",
+    "design_not_implemented": true,
+    "key": "save_slot/festival_id/year",
+    "fields": [
+      "schema_version",
+      "content_revision",
+      "config_hash",
+      "year",
+      "state",
+      "flow_step",
+      "venue_variant",
+      "seed",
+      "rng_state",
+      "all_56_assignments",
+      "entered_at",
+      "official_attempt_used",
+      "technical_retry_token",
+      "reserved_items",
+      "companion_id",
+      "companion_status",
+      "score_inputs",
+      "score",
+      "rank",
+      "elapsed_active_ms",
+      "checkpoint_ids",
+      "show_index",
+      "show_offset_ms",
+      "shown_dialogue_ids",
+      "accepted_contact_flags",
+      "reward_entitlements",
+      "claimed_reward_keys",
+      "pending_returns",
+      "annual_result",
+      "annual_variant",
+      "annual_addon_state",
+      "annual_addon_cursor",
+      "annual_decoration_choice",
+      "story_recall_shown_ids"
+    ],
+    "day_end_only_policy": "restore only last durable save; reset all same-day changes together, never only festival ledger; no claim of mid-event disk recovery unless engine has implemented it",
+    "content_change": "resume with matching frozen revision; incompatible revision returns escrow and closes with migration reason, no guessed coordinates",
+    "v1_2_migration": "new fields absent = unknown/unseen, not events completed; preserve current V1.1 instance revision; new annual instance uses calendar cycle; event flags read only from authoritative old story module"
+  },
+  "state_machine": {
+    "states": [
+      "SCHEDULED",
+      "OPEN",
+      "PREPARED",
+      "ACTIVE",
+      "RESULT",
+      "SOCIAL",
+      "CLOSED",
+      "SKIPPED",
+      "CANCELLED"
+    ],
+    "initial": "SCHEDULED",
+    "terminal": [
+      "CLOSED",
+      "SKIPPED",
+      "CANCELLED"
+    ],
+    "transitions": [
+      {
+        "from": "SCHEDULED",
+        "to": "OPEN",
+        "event": "open_window",
+        "guard": "calendar_matches && bindings_valid",
+        "effects": "spawn_all_56; snapshot_venue; seed_instance"
+      },
+      {
+        "from": "SCHEDULED",
+        "to": "SKIPPED",
+        "event": "day_ends_without_visit",
+        "guard": "true",
+        "effects": "record_skipped; no_penalty"
+      },
+      {
+        "from": "OPEN",
+        "to": "PREPARED",
+        "event": "register",
+        "guard": "before_cutoff && eligible && !official_attempt_used",
+        "effects": "reserve_inputs; show_rules"
+      },
+      {
+        "from": "PREPARED",
+        "to": "OPEN",
+        "event": "cancel_before_start",
+        "guard": "true",
+        "effects": "release_inputs; no_attempt_consumed"
+      },
+      {
+        "from": "PREPARED",
+        "to": "ACTIVE",
+        "event": "confirm_start",
+        "guard": "inputs_valid && before_cutoff",
+        "effects": "lock_snapshot; consume_annual_attempt; enter_first_core_step"
+      },
+      {
+        "from": "ACTIVE",
+        "to": "RESULT",
+        "event": "core_complete",
+        "guard": "objective_or_deadline_reached",
+        "effects": "freeze_result; enqueue_returns; enqueue_eligible_rewards"
+      },
+      {
+        "from": "ACTIVE",
+        "to": "RESULT",
+        "event": "abandon_confirmed",
+        "guard": "true",
+        "effects": "freeze_partial_or_DNF; enqueue_returns; participation_only"
+      },
+      {
+        "from": "RESULT",
+        "to": "SOCIAL",
+        "event": "acknowledge_result",
+        "guard": "result_committed",
+        "effects": "release_core_roles; restore_social_slots"
+      },
+      {
+        "from": "OPEN",
+        "to": "SOCIAL",
+        "event": "watch_or_social_only",
+        "guard": "true",
+        "effects": "no_competitive_result; allow_spectator_milestones"
+      },
+      {
+        "from": "SOCIAL",
+        "to": "PREPARED",
+        "event": "register",
+        "guard": "before_cutoff && eligible && !official_attempt_used",
+        "effects": "reserve_inputs"
+      },
+      {
+        "from": "OPEN",
+        "to": "CLOSED",
+        "event": "leave_or_close",
+        "guard": "true",
+        "effects": "release_attendance_on_close; preserve_valid_milestones"
+      },
+      {
+        "from": "SOCIAL",
+        "to": "CLOSED",
+        "event": "leave_or_close",
+        "guard": "true",
+        "effects": "settle_pending; release_schedule_on_close"
+      },
+      {
+        "from": "PREPARED",
+        "to": "CLOSED",
+        "event": "registration_closes",
+        "guard": "true",
+        "effects": "release_inputs; no_competitive_result"
+      },
+      {
+        "from": "OPEN",
+        "to": "CANCELLED",
+        "event": "technical_cancel",
+        "guard": "unrecoverable_instance_error",
+        "effects": "release_all; no_penalty; keep_pending_returns"
+      },
+      {
+        "from": "PREPARED",
+        "to": "CANCELLED",
+        "event": "technical_cancel",
+        "guard": "unrecoverable_instance_error",
+        "effects": "release_all; preserve_retry_if_not_started"
+      },
+      {
+        "from": "ACTIVE",
+        "to": "CANCELLED",
+        "event": "technical_cancel",
+        "guard": "unrecoverable_instance_error",
+        "effects": "release_all; technical_retry_token; no_rank"
+      },
+      {
+        "from": "RESULT",
+        "to": "CLOSED",
+        "event": "close_window",
+        "guard": "true",
+        "effects": "preserve_settled_ledger"
+      },
+      {
+        "from": "SCHEDULED",
+        "to": "CANCELLED",
+        "event": "binding_failure",
+        "guard": "!bindings_valid",
+        "effects": "diagnostic; never_spawn_invalid_map"
+      }
+    ]
+  },
+  "global_edges": [
+    "未到场、迟到、未报名不扣好感、不锁主线；过截止只能观赏，已开始正式局不被报名截止打断。",
+    "跳过演出只走逻辑完成节点，不默认答题成功或接受牵手；整场跳过不授予完赛/冠军。",
+    "重复命令按request_id幂等；结算前后崩溃都不能重复扣物、重抽对手或多领收藏。",
+    "背包满：原物退还和奖品分别挂待领账本；即使隔年也能领取，不能因节日结束清空。",
+    "节日天气备选须仍容纳56人；不因天气、低好感、未恋爱、怕出海或人物性格删除出席者。",
+    "本年结束保留成绩、收藏、真实互动；次年只重置实例与年签，不清空人物事件、关系、心愿或普通结局。",
+    "年度剧情、婚礼等占用冲突由主程序排队，不使某NPC在节日名单里出现却实际缺席；不得顺便推进其心级事件。",
+    "玩家离开活动区可返回未关闭的同年实例；状态与出席不重置。明确结束节日则不能重开正式成绩。",
+    "所有服装为候选装饰层；没有节庆服装时用原角色衣装，既有性别、人生阶段与稳定ID不变。",
+    "所有微型玩法是本包新设计提案，不声称已在Godot实现；有缺失适配的功能不得以空ID上线。"
+  ]
+}

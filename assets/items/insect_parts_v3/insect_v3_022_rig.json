@@ -1,0 +1,258 @@
+{
+ "note": "隐翅虫（第三版名单 022）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 151,211）。头那张画的是正脸（大颚朝下、触角根在上），按大颚朝前翻过来用（flip_y），触角根那头压在前胸背板下。腹部是这只的特征（会上翘），用取图框分两截：前截取到黑橙交界（abdomen，tip 在交界），后截橙色尾节（abdomen_2）；腹面图也在同一处分两截（abdomen_belly 的接点往上提，让分界和背面一致）。鞘翅短，只盖住腹部前端。",
+ "motion": "beetle",
+ "whole_origin": [
+  151,
+  211
+ ],
+ "body": 381,
+ "front": 142,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -9,
+  0,
+  40
+ ],
+ "belly_joints": [
+  [
+   55,
+   -53
+  ],
+  [
+   61,
+   0
+  ],
+  [
+   55,
+   58
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_022_rig_thorax_pn.png",
+   "region": [
+    0,
+    0,
+    126,
+    128
+   ],
+   "pivot": [
+    63,
+    126
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_022_rig_head.png",
+   "pivot": [
+    74,
+    10
+   ],
+   "scale": 0.56,
+   "flip_y": true,
+   "at": [
+    0,
+    -67
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_022_rig_antenna.png",
+   "pivot": [
+    6,
+    56
+   ],
+   "tip": [
+    292,
+    6
+   ],
+   "scale": 0.47,
+   "rot": -36,
+   "at": [
+    28,
+    -56
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_022_rig_abdomen.png",
+   "region": [
+    0,
+    0,
+    121,
+    247
+   ],
+   "pivot": [
+    60,
+    4
+   ],
+   "tip": [
+    60,
+    244
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    12
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_022_rig_abdomen.png",
+   "region": [
+    0,
+    240,
+    121,
+    120
+   ],
+   "pivot": [
+    60,
+    4
+   ],
+   "scale": 0.7
+  },
+  "elytron": {
+   "file": "insect_v3_022_rig_elytron.png",
+   "pivot": [
+    8,
+    10
+   ],
+   "scale": 0.53,
+   "at": [
+    0,
+    -6
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_022_rig_hindwing.png",
+   "pivot": [
+    15,
+    12
+   ],
+   "scale": 0.6,
+   "rot": 60,
+   "at": [
+    6,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_022_rig_leg_front.png",
+   "pivot": [
+    11,
+    67
+   ],
+   "knee": [
+    116,
+    6
+   ],
+   "tip": [
+    246,
+    128
+   ],
+   "scale": 0.39,
+   "flip_y": true,
+   "at": [
+    20,
+    -59
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_022_rig_leg_mid.png",
+   "pivot": [
+    11,
+    49
+   ],
+   "knee": [
+    131,
+    3
+   ],
+   "tip": [
+    300,
+    119
+   ],
+   "scale": 0.5,
+   "at": [
+    8,
+    26
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_022_rig_leg_hind.png",
+   "pivot": [
+    14,
+    60
+   ],
+   "knee": [
+    151,
+    3
+   ],
+   "tip": [
+    373,
+    135
+   ],
+   "scale": 0.5,
+   "at": [
+    8,
+    72
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_022_rig_head_belly.png",
+   "pivot": [
+    80,
+    10
+   ],
+   "scale": 0.56,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_022_rig_thorax_belly.png",
+   "pivot": [
+    102,
+    3
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -73
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_022_rig_abdomen_belly.png",
+   "region": [
+    0,
+    0,
+    140,
+    210
+   ],
+   "pivot": [
+    70,
+    -34
+   ],
+   "scale": 0.7
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_022_rig_abdomen_belly.png",
+   "region": [
+    0,
+    203,
+    140,
+    115
+   ],
+   "pivot": [
+    70,
+    3
+   ],
+   "scale": 0.7
+  }
+ },
+ "v3_name": "隐翅虫"
+}

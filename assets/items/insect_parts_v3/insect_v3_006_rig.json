@@ -1,0 +1,212 @@
+{
+ "note": "狐火甲（第三版名单 006）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 176,170）。前胸背板按下沿的波浪形轮廓手工裁掉下面的中胸（另存 insect_006_rig_pronotum.png；11-11 大图复查时发现原来矩形取图框留下直边），前胸和头往后压 6 像素盖住鞘翅根。鞘翅合缝那条边上段往外鼓，转 −3 度、往外挪 7 像素让合缝变直（原来转 −6 度上段叠压），鞘翅根中间留一个小 V 口露出腹部前端。鞘翅部件画的是左侧那片（合缝直边在右），右侧镜像；腹部部件自带尾端的狐尾光焰，露在鞘翅后面。前足部件中间的圆球是膝，根在左下尖端。体长不算尾端光焰。前足部件的膝弯得比整只图急得多（整只图前足斜着往前伸），按大腿斜向前外、胫节朝前折中摆，跗节末端朝里勾，和整只图朝外不同。部件图的后足比整只图长很多，缩放逐条按整只图定。",
+ "motion": "beetle",
+ "whole_origin": [
+  176,
+  170
+ ],
+ "body": 280,
+ "front": 80,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -80,
+  23,
+  40
+ ],
+ "belly_joints": [
+  [
+   21,
+   -35
+  ],
+  [
+   26,
+   -6
+  ],
+  [
+   21,
+   31
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_006_rig_pronotum.png",
+   "pivot": [
+    62,
+    97
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    6
+   ]
+  },
+  "head": {
+   "file": "insect_v3_006_rig_head.png",
+   "pivot": [
+    56,
+    85
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    -21
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_006_rig_antenna.png",
+   "pivot": [
+    9,
+    68
+   ],
+   "tip": [
+    272,
+    32
+   ],
+   "scale": 0.45,
+   "rot": -31,
+   "at": [
+    23,
+    -60
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_006_rig_abdomen.png",
+   "pivot": [
+    83,
+    5
+   ],
+   "scale": 0.88,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_006_rig_elytron.png",
+   "pivot": [
+    85,
+    12
+   ],
+   "scale": 0.68,
+   "flip": true,
+   "rot": -3,
+   "at": [
+    7,
+    3
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_006_rig_hindwing.png",
+   "pivot": [
+    14,
+    10
+   ],
+   "scale": 0.65,
+   "rot": 12,
+   "at": [
+    6,
+    10
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_006_rig_leg_front.png",
+   "pivot": [
+    12,
+    135
+   ],
+   "knee": [
+    80,
+    22
+   ],
+   "tip": [
+    252,
+    100
+   ],
+   "scale": 0.41,
+   "flip_y": true,
+   "at": [
+    36,
+    -16
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_006_rig_leg_mid.png",
+   "pivot": [
+    10,
+    55
+   ],
+   "knee": [
+    123,
+    10
+   ],
+   "tip": [
+    268,
+    96
+   ],
+   "scale": 0.51,
+   "at": [
+    35,
+    42
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_006_rig_leg_hind.png",
+   "pivot": [
+    13,
+    78
+   ],
+   "knee": [
+    175,
+    12
+   ],
+   "tip": [
+    386,
+    124
+   ],
+   "scale": 0.36,
+   "at": [
+    35,
+    148
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_006_rig_head_belly.png",
+   "pivot": [
+    67,
+    115
+   ],
+   "scale": 0.6
+  },
+  "thorax_belly": {
+   "file": "insect_v3_006_rig_thorax_belly.png",
+   "pivot": [
+    87,
+    5
+   ],
+   "scale": 0.4,
+   "at": [
+    0,
+    -51
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_006_rig_abdomen_belly.png",
+   "pivot": [
+    73,
+    5
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    65
+   ]
+  }
+ },
+ "v3_name": "狐火甲"
+}

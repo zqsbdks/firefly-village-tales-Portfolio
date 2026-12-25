@@ -1,0 +1,98 @@
+{
+ "id": "vacant_puppet",
+ "title": "汐见港空屋（木偶艺人）",
+ "size": [
+  14,
+  12
+ ],
+ "farm": false,
+ "start": [
+  6,
+  11
+ ],
+ "rows": [
+  "##############",
+  "##############",
+  "#LLL_____LLLL#",
+  "#____LL______#",
+  "#____________#",
+  "#____________#",
+  "######__######",
+  "#LLL_L___LLLL#",
+  "#LLL_____LLLL#",
+  "#____________#",
+  "#LLL_________#",
+  "######oo######"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    6,
+    11
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "shiomi_harbor",
+   "text": "出门",
+   "arrive": [
+    7.0,
+    10.5
+   ],
+   "point": "空屋门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "木偶艺人干活": [
+   4.5,
+   8.5
+  ]
+ },
+ "labels": [],
+ "dashed": []
+}

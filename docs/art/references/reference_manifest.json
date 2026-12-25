@@ -1,0 +1,81 @@
+﻿{
+    "standard_version":  "2.0",
+    "approved_date":  "2026-11-04",
+    "status":  "用户确认的画风基准（简洁画法）；不是已完成运行时验收的游戏素材",
+    "authority":  "第一张为首要基准，其余两张为分类扩展；以本目录副本为后续生成参考；画法要点见美术标准 §3.2",
+    "files":  [
+                  {
+                      "file":  "01_基础画风.png",
+                      "role":  "首要画风基准：轮廓、光照、配色与材质处理（简洁画法）",
+                      "source_relative_to_project":  "art_work/style_v2_20261104/raw/v2_01_基础画风.png",
+                      "sha256":  "D0BB9B08412ABF35DFA2BF53AA4FD78CE3CACDD571CAC72844036BB355364176"
+                  },
+                  {
+                      "file":  "02_自然与物产.png",
+                      "role":  "同画风分类参考：自然对象与物产",
+                      "source_relative_to_project":  "art_work/style_v2_20261104/raw/v2_02_自然与物产.png",
+                      "sha256":  "0C60F43A59BD7F67CA3EEF81AE8E3FA36875D7CF119488FA04F7182593FA2F95"
+                  },
+                  {
+                      "file":  "03_器具与用品.png",
+                      "role":  "同画风分类参考：器具与用品",
+                      "source_relative_to_project":  "art_work/style_v2_20261104/raw/v2_03_器具与用品.png",
+                      "sha256":  "B6EFFE79504537C1829D53DDCCE961BC7C541A0821A8D83B5DC0358FD62499F6"
+                  }
+              ],
+    "generation_record":  "art_work/style_v2_20261104/生成记录.md",
+    "insect_cute":  {
+                        "approved_date":  "2026-11-12",
+                        "status":  "用户认可的可爱版虫画法基准（美术标准 §2.4、§27）；只管虫的可爱版，别的素材仍以上面三张为准",
+                        "source":  "主管 11-12 出的样张，原图在 stardew-style-map-creation 工作目录的 art_work/cute_insects_20261112/raw/",
+                        "files":  [
+                                      {
+                                          "file":  "04_可爱版虫_俯视.png",
+                                          "role":  "可爱版首要基准：8 种虫的俯视站姿（比例、身体、腿、触角、眼睛的画法）",
+                                          "source_relative_to_project":  "art_work/cute_insects_20261112/raw/cute_top.png",
+                                          "sha256":  "E7A0F4E5754F530BE26884521969C9DBE05DA2431ABCA474BD454B5441337C9F"
+                                      },
+                                      {
+                                          "file":  "05_可爱版虫_姿态.png",
+                                          "role":  "可爱版动作参考：同 8 种虫的侧前方动作姿态",
+                                          "source_relative_to_project":  "art_work/cute_insects_20261112/raw/cute_pose.png",
+                                          "sha256":  "4FB103E1DE943CF58D004930C9A61D7F6181AC36990B0AF369CE90C200D19F6F"
+                                      },
+                                      {
+                                          "file":  "06_可爱版虫_斗虫.png",
+                                          "role":  "可爱版斗虫画面参考：两只甲虫在树桩擂台上对顶",
+                                          "source_relative_to_project":  "art_work/cute_insects_20261112/raw/cute_battle.png",
+                                          "sha256":  "494477F6C23965CC7E50F5C448ACEBF11DE2C6361A02B28D2BEFD4D9FAD890B6"
+                                      }
+                                  ]
+                    },
+    "history":  [
+                    {
+                        "standard_version":  "1.0",
+                        "approved_date":  "2026-10-29",
+                        "folder":  "v1_20261029/",
+                        "note":  "2026-11-04 用户改用简洁画法后停用，只作历史记录，不再作为生成参考",
+                        "files":  [
+                                      {
+                                          "file":  "01_基础画风.png",
+                                          "role":  "首要画风基准：轮廓、光照、配色与材质处理",
+                                          "source_relative_to_project":  "（已归档，见 Git 提交 2df260e）art_style_categories_unified_20261029/00_画风基准_原图保留.png",
+                                          "sha256":  "D7AA79DFF18ED6CF5F43E4FF18484722735DAD28F914CF26D5366CD80FC157BB"
+                                      },
+                                      {
+                                          "file":  "02_自然与物产.png",
+                                          "role":  "同画风分类参考：自然对象与物产",
+                                          "source_relative_to_project":  "（已归档，见 Git 提交 2df260e）art_style_categories_unified_20261029/01_自然与物产_统一版.png",
+                                          "sha256":  "0406053BF1E30B38C7713ACA7BEF10A114BAD78107840FF86963B06908AF4ABB"
+                                      },
+                                      {
+                                          "file":  "03_器具与用品.png",
+                                          "role":  "同画风分类参考：器具与用品",
+                                          "source_relative_to_project":  "（已归档，见 Git 提交 2df260e）art_style_categories_unified_20261029/02_器具与用品_统一版.png",
+                                          "sha256":  "0895636AD1A48973EAFD18853ECA52649DA4424E1389679A87AC9D68A06EC2E8"
+                                      }
+                                  ],
+                        "source_archive":  "原始生成目录 art_style_categories_unified_20261029 已于 2026-10-29 删除，生成记录与审阅记录保存在 Git 提交 2df260e 中。"
+                    }
+                ]
+}

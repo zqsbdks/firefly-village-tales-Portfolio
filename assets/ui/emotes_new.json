@@ -1,0 +1,382 @@
+{
+ "note": "2026-11-16 新增“在做什么”气泡：和现有 16 个同尺寸同外框；登记方式同 emote_bubbles.gd 的 asset_key（emotes/<名> → assets/ui/emotes_<名>.png）；接入由地图修复会话做。2026-11-21 补 8 个爱好气泡（game 到 walk），外框直接用 emotes_eat 挖空、中间换图案，做法见 art_work/emotes_hobby_20261121/compose.py。",
+ "emotes": {
+  "eat": {
+   "name_zh": "吃饭",
+   "asset_key": "emotes/eat",
+   "path": "res://assets/ui/emotes_eat.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "tea": {
+   "name_zh": "喝茶",
+   "asset_key": "emotes/tea",
+   "path": "res://assets/ui/emotes_tea.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "drink": {
+   "name_zh": "喝酒",
+   "asset_key": "emotes/drink",
+   "path": "res://assets/ui/emotes_drink.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "cook": {
+   "name_zh": "做饭",
+   "asset_key": "emotes/cook",
+   "path": "res://assets/ui/emotes_cook.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "music": {
+   "name_zh": "哼歌",
+   "asset_key": "emotes/music",
+   "path": "res://assets/ui/emotes_music.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "read": {
+   "name_zh": "看书",
+   "asset_key": "emotes/read",
+   "path": "res://assets/ui/emotes_read.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "study": {
+   "name_zh": "学习",
+   "asset_key": "emotes/study",
+   "path": "res://assets/ui/emotes_study.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "paint": {
+   "name_zh": "画画",
+   "asset_key": "emotes/paint",
+   "path": "res://assets/ui/emotes_paint.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "work": {
+   "name_zh": "干活",
+   "asset_key": "emotes/work",
+   "path": "res://assets/ui/emotes_work.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "clean": {
+   "name_zh": "打扫",
+   "asset_key": "emotes/clean",
+   "path": "res://assets/ui/emotes_clean.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "shop": {
+   "name_zh": "买东西",
+   "asset_key": "emotes/shop",
+   "path": "res://assets/ui/emotes_shop.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "fish": {
+   "name_zh": "钓鱼",
+   "asset_key": "emotes/fish",
+   "path": "res://assets/ui/emotes_fish.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "bug": {
+   "name_zh": "虫子",
+   "asset_key": "emotes/bug",
+   "path": "res://assets/ui/emotes_bug.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "flower": {
+   "name_zh": "赏花",
+   "asset_key": "emotes/flower",
+   "path": "res://assets/ui/emotes_flower.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "onsen": {
+   "name_zh": "泡汤",
+   "asset_key": "emotes/onsen",
+   "path": "res://assets/ui/emotes_onsen.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "pray": {
+   "name_zh": "参拜",
+   "asset_key": "emotes/pray",
+   "path": "res://assets/ui/emotes_pray.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "rain": {
+   "name_zh": "下雨",
+   "asset_key": "emotes/rain",
+   "path": "res://assets/ui/emotes_rain.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "cold": {
+   "name_zh": "冷",
+   "asset_key": "emotes/cold",
+   "path": "res://assets/ui/emotes_cold.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "hot": {
+   "name_zh": "热",
+   "asset_key": "emotes/hot",
+   "path": "res://assets/ui/emotes_hot.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "chat": {
+   "name_zh": "聊天",
+   "asset_key": "emotes/chat",
+   "path": "res://assets/ui/emotes_chat.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "hungry": {
+   "name_zh": "饿了",
+   "asset_key": "emotes/hungry",
+   "path": "res://assets/ui/emotes_hungry.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "game": {
+   "name_zh": "棋牌",
+   "asset_key": "emotes/game",
+   "path": "res://assets/ui/emotes_game.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "sport": {
+   "name_zh": "运动",
+   "asset_key": "emotes/sport",
+   "path": "res://assets/ui/emotes_sport.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "perform": {
+   "name_zh": "表演",
+   "asset_key": "emotes/perform",
+   "path": "res://assets/ui/emotes_perform.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "photo": {
+   "name_zh": "拍照",
+   "asset_key": "emotes/photo",
+   "path": "res://assets/ui/emotes_photo.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "craft": {
+   "name_zh": "手工",
+   "asset_key": "emotes/craft",
+   "path": "res://assets/ui/emotes_craft.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "radio": {
+   "name_zh": "听广播",
+   "asset_key": "emotes/radio",
+   "path": "res://assets/ui/emotes_radio.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "scenery": {
+   "name_zh": "看风景",
+   "asset_key": "emotes/scenery",
+   "path": "res://assets/ui/emotes_scenery.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  },
+  "walk": {
+   "name_zh": "散步",
+   "asset_key": "emotes/walk",
+   "path": "res://assets/ui/emotes_walk.png",
+   "size_px": [
+    104,
+    98
+   ],
+   "bubble_px": [
+    101,
+    97
+   ]
+  }
+ }
+}

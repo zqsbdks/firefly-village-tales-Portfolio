@@ -1,0 +1,23 @@
+{
+  "note": "巨脉蜻蜓部件拼装布局（测试，特大体型示例）。原点为胸部中心，y 向下；坐标约等于整只图的像素。四片翅平时就向两侧平展（wings_spread），elytron 当前翅、hindwing 当后翅。",
+  "source": "giant_dragonfly_parts_v1.png",
+  "fx_scale": 8.0,
+  "front": 129,
+  "wings_spread": true,
+  "legs": ["leg_front", "leg_mid", "leg_hind"],
+  "leg_base": [-69, 35, 53],
+  "parts": {
+    "thorax": {"file": "giant_dragonfly_parts/thorax.png", "pivot": [70, 100], "scale": 0.65, "at": [0, 0]},
+    "head": {"file": "giant_dragonfly_parts/head.png", "pivot": [80, 62], "scale": 0.725, "at": [0, -84]},
+    "abdomen": {"file": "giant_dragonfly_parts/abdomen.png", "pivot": [42, 0], "scale": 0.65, "at": [0, 13]},
+    "elytron": {"file": "giant_dragonfly_parts/elytron.png", "pivot": [6, 60], "scale": 0.87, "at": [24, -18], "rot": -4},
+    "hindwing": {"file": "giant_dragonfly_parts/hindwing.png", "pivot": [6, 60], "scale": 0.93, "at": [24, 12], "rot": 14},
+    "leg_front": {"file": "giant_dragonfly_parts/leg_front.png", "pivot": [12, 18], "scale": 0.7, "at": [22, -40]},
+    "leg_mid": {"file": "giant_dragonfly_parts/leg_mid.png", "pivot": [12, 18], "scale": 0.85, "at": [24, 25]},
+    "leg_hind": {"file": "giant_dragonfly_parts/leg_hind.png", "pivot": [12, 18], "scale": 0.8, "at": [26, 50]},
+    "head_belly": {"file": "giant_dragonfly_parts/head_belly.png", "pivot": [89, 62], "scale": 0.65},
+    "thorax_belly": {"file": "giant_dragonfly_parts/thorax_belly.png", "pivot": [72, 108], "scale": 0.63, "at": [0, 0]},
+    "abdomen_belly": {"file": "giant_dragonfly_parts/abdomen_belly.png", "pivot": [41, 0], "scale": 0.75, "at": [0, 13]}
+  },
+  "belly_joints": [[20, -40], [22, 25], [24, 50]]
+}

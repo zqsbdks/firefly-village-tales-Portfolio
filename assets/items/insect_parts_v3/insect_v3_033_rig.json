@@ -1,0 +1,226 @@
+{
+ "note": "灯笼蛾（第三版名单 033）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 228,216）。胸件 insect_033_rig_thorax_cut.png 是从 thorax 手工裁的：顶上那撮红毛和上面的毛沿一道弧线去掉、边缘羽化（整只图里被头的白胡子盖住，留着会把头整个盖住；11-11 大图复查前用直线取图框切，头一动直边就横在眼睛上，已改）。腹部是一盏灯笼（顶上红绳结、底下穗子），接点在绳结顶端；后翅连着珠子和穗子，按整只图里珠子的位置摆，后翅前半压在前翅下。前足照整只图朝前上方伸，用 flip_y 让膝朝外。预览工具的静止姿势取待机第 0 秒、翅膀半合；pv_033_rest.png 是待机 1.8 秒翅膀全开、转头和触角摆动归零的对照。",
+ "motion": "butterfly",
+ "wings_spread": true,
+ "hind_under": true,
+ "whole_origin": [
+  228,
+  216
+ ],
+ "body": 333,
+ "front": 131,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -9,
+  41,
+  48
+ ],
+ "belly_joints": [
+  [
+   25,
+   -53
+  ],
+  [
+   26,
+   -21
+  ],
+  [
+   24,
+   5
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_033_rig_thorax_cut.png",
+   "pivot": [
+    77,
+    160
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -7
+   ]
+  },
+  "head": {
+   "file": "insect_v3_033_rig_head.png",
+   "pivot": [
+    60,
+    98
+   ],
+   "scale": 0.74,
+   "at": [
+    0,
+    -62
+   ]
+  },
+  "mouth": {
+   "file": "insect_v3_033_rig_mouth.png",
+   "pivot": [
+    6,
+    18
+   ],
+   "scale": 0.3,
+   "rot": -90,
+   "at": [
+    0,
+    -30
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_033_rig_antenna.png",
+   "pivot": [
+    8,
+    105
+   ],
+   "tip": [
+    210,
+    50
+   ],
+   "scale": 0.63,
+   "rot": -10,
+   "at": [
+    13,
+    -67
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_033_rig_abdomen.png",
+   "pivot": [
+    110,
+    5
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -26
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_033_rig_elytron.png",
+   "pivot": [
+    8,
+    97
+   ],
+   "scale": 0.72,
+   "rot": 15,
+   "at": [
+    44,
+    -48
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_033_rig_hindwing.png",
+   "pivot": [
+    6,
+    60
+   ],
+   "scale": 1.0,
+   "rot": -6,
+   "at": [
+    47,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_033_rig_leg_front.png",
+   "pivot": [
+    8,
+    48
+   ],
+   "knee": [
+    110,
+    8
+   ],
+   "tip": [
+    205,
+    122
+   ],
+   "scale": 0.46,
+   "flip_y": true,
+   "at": [
+    27,
+    -56
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_033_rig_leg_mid.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    128,
+    8
+   ],
+   "tip": [
+    245,
+    120
+   ],
+   "scale": 0.61,
+   "at": [
+    30,
+    -16
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_033_rig_leg_hind.png",
+   "pivot": [
+    10,
+    70
+   ],
+   "knee": [
+    128,
+    8
+   ],
+   "tip": [
+    272,
+    150
+   ],
+   "scale": 0.7,
+   "at": [
+    27,
+    -1
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_033_rig_head_belly.png",
+   "pivot": [
+    72,
+    3
+   ],
+   "scale": 0.6,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_033_rig_thorax_belly.png",
+   "pivot": [
+    105,
+    3
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    -80
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_033_rig_abdomen_belly.png",
+   "pivot": [
+    86,
+    3
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -24
+   ]
+  }
+ },
+ "v3_name": "灯笼蛾"
+}

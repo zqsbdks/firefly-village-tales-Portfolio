@@ -1,0 +1,428 @@
+{
+ "id": "room_onsen_bath",
+ "title": "汤屋",
+ "size": [
+  22,
+  12
+ ],
+ "farm": false,
+ "start": [
+  9,
+  7
+ ],
+ "rows": [
+  "######################",
+  "######################",
+  "#Loo_LL_____LLooL#####",
+  "#______LLLL______#####",
+  "#________________LL_L#",
+  "#_L__L______________L#",
+  "#_L____________L__LLL#",
+  "##__L______L___L_LL_##",
+  "##L_____#o##L_______##",
+  "############________##",
+  "######################",
+  "######################"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    9,
+    8
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "cloud_onsen",
+   "text": "出门",
+   "arrive": [
+    9.5,
+    7.5
+   ],
+   "point": "汤屋门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    2,
+    2
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_onsen_men_change",
+   "text": "男汤",
+   "arrive": [
+    3.0,
+    3.5
+   ],
+   "point": "进门",
+   "arrive_name": "男汤门帘"
+  },
+  {
+   "at": [
+    14,
+    2
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_onsen_women_change",
+   "text": "女汤",
+   "arrive": [
+    15.0,
+    3.5
+   ],
+   "point": "进门",
+   "arrive_name": "女汤门帘"
+  }
+ ],
+ "spots": {
+  "柜台后": [
+   8.5,
+   2.5
+  ],
+  "柜台前": [
+   8.5,
+   4.5
+  ],
+  "大堂": [
+   13.5,
+   6.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "A",
+   "name": "大堂",
+   "rect": [
+    1,
+    2,
+    16,
+    2
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_slate",
+   "beam": -1
+  },
+  {
+   "key": "A",
+   "name": "大堂",
+   "rect": [
+    1,
+    4,
+    16,
+    3
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_slate",
+   "beam": 4
+  },
+  {
+   "key": "A",
+   "name": "大堂",
+   "rect": [
+    17,
+    4,
+    4,
+    3
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_slate",
+   "beam": 1
+  },
+  {
+   "key": "A",
+   "name": "大堂",
+   "rect": [
+    2,
+    7,
+    6,
+    2
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_slate",
+   "beam": 7
+  },
+  {
+   "key": "A",
+   "name": "大堂",
+   "rect": [
+    8,
+    7,
+    4,
+    1
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_slate",
+   "beam": 7
+  },
+  {
+   "key": "A",
+   "name": "大堂",
+   "rect": [
+    12,
+    7,
+    8,
+    3
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_slate",
+   "beam": 7
+  }
+ ],
+ "gaps": [],
+ "furniture": [
+  [
+   "w",
+   "onsen_noren_blue",
+   3.0,
+   2.12
+  ],
+  [
+   "w",
+   "extra/furniture/lamp_wall_wa",
+   5.5,
+   1.0
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   7.0,
+   1.22
+  ],
+  [
+   "w",
+   "window_shoji",
+   10.6,
+   1.22
+  ],
+  [
+   "w",
+   "onsen_noren_red",
+   15.0,
+   2.12
+  ],
+  [
+   "f",
+   "npc/ni_g_plants_1_1",
+   1,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   5,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "onsen_milk_fridge",
+   12,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/lanterns_pair_floor",
+   16,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "onsen_bath_counter",
+   7,
+   3,
+   4,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/abacus",
+   "onsen_bath_counter",
+   8.333,
+   4
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_iron",
+   "onsen_bath_counter",
+   9.667,
+   4
+  ],
+  [
+   "f",
+   "extra/special/onsen_towel_counter_down",
+   17,
+   4,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/lamp_stone_lantern_small",
+   20,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "onsen_lobby_bench",
+   2,
+   5,
+   1,
+   2
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab_open",
+   5,
+   5,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "extra/furniture/narrow_lowcab_open",
+   5.5,
+   6
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_side_right",
+   20,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "onsen_lobby_bench",
+   15,
+   6,
+   1,
+   2
+  ],
+  [
+   "f",
+   "extra/furniture/plant_big_fig",
+   18,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_lamps_1_1",
+   20,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rattan_trunk",
+   4,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/coat_stand_western",
+   11,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chabudai",
+   17,
+   7,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bowl_chopsticks",
+   "extra/furniture/chabudai",
+   18.0,
+   8
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   2,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/cupboard_side_left",
+   12,
+   8,
+   1,
+   1
+  ]
+ ]
+}

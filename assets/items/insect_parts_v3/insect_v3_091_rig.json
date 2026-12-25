@@ -1,0 +1,286 @@
+{
+ "note": "鼠妇（第三版名单 091）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在前半截（thorax，4 节背甲）后缘中点（整只图的 166,308）。部件后半截（abdomen，3 节＋尾节）按身体宽度放大后比整只图长很多（整只图里后几节叠得很紧），所以后半截往前收 80，前面一截像瓦片一样藏在前半截下面。7 对步足（真鼠妇 7 对）从前往后排在各节侧缘下面：前 2 对 leg_front、中 3 对 leg_mid、后 2 对 leg_hind，足尖对着整只图的足尖往后收。体形按 roller 动（逐节波浪步、会卷成球）。没有颚，不写 mandible。 11-11 大图复查：身体、腹面无缝无直边；足、触角重切时去紫边；部件足偏粉紫，整只图是灰褐，记进要重画。",
+ "motion": "roller",
+ "whole_origin": [
+  166,
+  308
+ ],
+ "body": 363,
+ "front": 253,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_4",
+  "leg_5",
+  "leg_6",
+  "leg_7"
+ ],
+ "leg_base": [
+  -6,
+  -2,
+  2,
+  7,
+  8,
+  13,
+  28
+ ],
+ "belly_joints": [
+  [
+   76,
+   -142
+  ],
+  [
+   84,
+   -100
+  ],
+  [
+   80,
+   -58
+  ],
+  [
+   72,
+   -20
+  ],
+  [
+   66,
+   15
+  ],
+  [
+   62,
+   45
+  ],
+  [
+   56,
+   77
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_091_rig_thorax.png",
+   "pivot": [
+    125,
+    250
+   ],
+   "scale": 0.84,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_091_rig_head.png",
+   "pivot": [
+    96,
+    90
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -200
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_091_rig_abdomen.png",
+   "pivot": [
+    112,
+    3
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    -80
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_091_rig_antenna.png",
+   "pivot": [
+    15,
+    42
+   ],
+   "tip": [
+    260,
+    44
+   ],
+   "scale": 0.56,
+   "rot": -17,
+   "at": [
+    36,
+    -47
+   ]
+  },
+  "leg_1": {
+   "file": "insect_v3_091_rig_leg_front.png",
+   "pivot": [
+    12,
+    40
+   ],
+   "knee": [
+    100,
+    6
+   ],
+   "tip": [
+    195,
+    85
+   ],
+   "scale": 0.39,
+   "at": [
+    73,
+    -176
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_091_rig_leg_front.png",
+   "pivot": [
+    12,
+    40
+   ],
+   "knee": [
+    100,
+    6
+   ],
+   "tip": [
+    195,
+    85
+   ],
+   "scale": 0.41,
+   "at": [
+    78,
+    -132
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_091_rig_leg_mid.png",
+   "pivot": [
+    12,
+    35
+   ],
+   "knee": [
+    110,
+    5
+   ],
+   "tip": [
+    215,
+    88
+   ],
+   "scale": 0.38,
+   "at": [
+    81,
+    -88
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_091_rig_leg_mid.png",
+   "pivot": [
+    12,
+    35
+   ],
+   "knee": [
+    110,
+    5
+   ],
+   "tip": [
+    215,
+    88
+   ],
+   "scale": 0.37,
+   "at": [
+    81,
+    -44
+   ]
+  },
+  "leg_5": {
+   "file": "insect_v3_091_rig_leg_mid.png",
+   "pivot": [
+    12,
+    35
+   ],
+   "knee": [
+    110,
+    5
+   ],
+   "tip": [
+    215,
+    88
+   ],
+   "scale": 0.36,
+   "at": [
+    73,
+    0
+   ]
+  },
+  "leg_6": {
+   "file": "insect_v3_091_rig_leg_hind.png",
+   "pivot": [
+    12,
+    40
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    213,
+    95
+   ],
+   "scale": 0.31,
+   "at": [
+    61,
+    44
+   ]
+  },
+  "leg_7": {
+   "file": "insect_v3_091_rig_leg_hind.png",
+   "pivot": [
+    12,
+    40
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    213,
+    95
+   ],
+   "scale": 0.28,
+   "at": [
+    45,
+    88
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_091_rig_head_belly.png",
+   "pivot": [
+    91,
+    110
+   ],
+   "scale": 0.7
+  },
+  "thorax_belly": {
+   "file": "insect_v3_091_rig_thorax_belly.png",
+   "pivot": [
+    130,
+    240
+   ],
+   "scale": 0.84,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_091_rig_abdomen_belly.png",
+   "pivot": [
+    117,
+    3
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    -80
+   ]
+  }
+ },
+ "v3_name": "鼠妇"
+}

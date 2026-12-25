@@ -1,0 +1,1764 @@
+{
+ "version": 3,
+ "date": "2026-11-10",
+ "status": "已换进游戏（2026-11-11）",
+ "note": "100 种虫全部重新设计（主管 2026-11-10 第二次更正）：同一类真实虫最多 2 种、彼此长相差别大；幻想虫约十分之一，原件的幻想虫优先；远古虫单独一档。每条字段：no 编号，name 名字，latin 学名或“幻想”，kind 真实／远古／幻想，shape 体形类，size 体长档（小、中、大、特大），look 外观，parts 特有部件，replace 顶替现在表里哪种（同一种改回原件名的也写在这里），origin 原件／现有／新加，differ 和相近种怎么分开，art 沿用现有图或新画，group 分组。",
+ "counts": {
+  "kind": {
+   "真实": 82,
+   "幻想": 10,
+   "远古": 8
+  },
+  "origin": {
+   "原件": 53,
+   "新加": 34,
+   "现有": 13
+  }
+ },
+ "insects": [
+  {
+   "no": "001",
+   "name": "独角仙",
+   "latin": "Trypoxylus dichotomus",
+   "kind": "真实",
+   "shape": "兜虫",
+   "size": "大",
+   "look": "红褐到黑褐、壳油亮；头上一根长角、末端分两叉，前胸另有一根短角。",
+   "parts": [
+    "头角（末端分叉）",
+    "胸角（短）"
+   ],
+   "replace": "日本独角仙",
+   "origin": "原件",
+   "differ": "深色、角短而分叉、身子短圆；长戟大兜虫是黄色鞘翅、两根长角像钳子。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "002",
+   "name": "长戟大兜虫",
+   "latin": "Dynastes hercules",
+   "kind": "真实",
+   "shape": "兜虫",
+   "size": "特大",
+   "look": "鞘翅橄榄黄、散着黑斑；前胸伸出一根比身子还长的弯角，和下面的头角对成一把大钳子。",
+   "parts": [
+    "超长胸角",
+    "头角（和胸角对成钳）"
+   ],
+   "replace": "大锹形虫",
+   "origin": "新加",
+   "differ": "黄色鞘翅、上下两角像钳子，身长是独角仙的两倍。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "003",
+   "name": "锹形虫",
+   "latin": "Prosopocoilus inclinatus",
+   "kind": "真实",
+   "shape": "锹甲",
+   "size": "大",
+   "look": "黑亮细长；一对又长又弯的大颚，内侧一排小锯齿。",
+   "parts": [
+    "弯长大颚（内侧锯齿）"
+   ],
+   "replace": "锯锹形虫",
+   "origin": "原件",
+   "differ": "黑色、颚弯成弧形不分叉；鹿角锹甲红褐带金毛、颚分叉上翘。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "004",
+   "name": "鹿角锹甲",
+   "latin": "Rhaetus westwoodi",
+   "kind": "真实",
+   "shape": "锹甲",
+   "size": "大",
+   "look": "红褐色带一层金色短绒毛；大颚向上翘、分出几根叉，像一对鹿角。",
+   "parts": [
+    "分叉上翘的鹿角状大颚"
+   ],
+   "replace": "深山锹形虫",
+   "origin": "新加",
+   "differ": "颚像鹿角一样分叉上翘、身上有金毛。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "005",
+   "name": "熔岩甲",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "甲虫",
+   "size": "大",
+   "look": "背壳像冷却的黑色岩块，裂缝里透出橙红的岩浆光，走过的地方冒细烟。",
+   "parts": [
+    "岩块背壳",
+    "发光裂纹"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "唯一满身岩石裂纹、透红光的甲虫，没有角也没有大颚。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "006",
+   "name": "狐火甲",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "甲虫",
+   "size": "中",
+   "look": "银白细长的身子，鞘翅边缘飘着几缕幽蓝的狐火，尾端拖出两三条狐狸尾巴一样的蓝色光焰。",
+   "parts": [
+    "鞘翅边缘的蓝色狐火",
+    "尾端狐尾状光焰"
+   ],
+   "replace": "星萤",
+   "origin": "原件",
+   "differ": "发光的是一圈蓝色火焰和狐尾光，不是尾灯；萤火虫是黄绿尾灯、洞穴萤全身蓝色脉络光。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "007",
+   "name": "彩虹吉丁虫",
+   "latin": "Chrysochroa fulgidissima",
+   "kind": "真实",
+   "shape": "吉丁虫",
+   "size": "中",
+   "look": "细长子弹形，满身金属绿，背上两道红紫竖纹，换个角度颜色就变。",
+   "parts": [
+    "金属光泽鞘翅"
+   ],
+   "replace": "日本吉丁虫",
+   "origin": "原件",
+   "differ": "子弹形细长、满身金属彩光；金龟子短圆、只有绿和铜两色。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "008",
+   "name": "瓢虫",
+   "latin": "Coccinella septempunctata",
+   "kind": "真实",
+   "shape": "瓢虫",
+   "size": "小",
+   "look": "红色半球形，背上七个黑点；头小、黑底两块白斑。",
+   "parts": [],
+   "replace": "七星瓢虫",
+   "origin": "原件",
+   "differ": "红色半球加黑点；龟甲虫是金色扁盾、带透明边。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "009",
+   "name": "龟甲虫",
+   "latin": "Charidotella sexpunctata",
+   "kind": "真实",
+   "shape": "叶甲",
+   "size": "小",
+   "look": "像一枚扁圆的金色小盾牌，四周一圈透明的边，透过边能看到藏在下面的头和脚。",
+   "parts": [
+    "透明盾边"
+   ],
+   "replace": "异色瓢虫",
+   "origin": "新加",
+   "differ": "金色、四周一圈透明边，扁的不是半球。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "010",
+   "name": "刺铁甲",
+   "latin": "Dactylispa angulosa",
+   "kind": "真实",
+   "shape": "叶甲",
+   "size": "小",
+   "look": "黑色小甲虫，全身长满向外伸的长刺，像个刺球。",
+   "parts": [
+    "满身长刺"
+   ],
+   "replace": "小锹形虫",
+   "origin": "新加",
+   "differ": "全身是刺，别的甲虫都没有。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "011",
+   "name": "天牛",
+   "latin": "Anoplophora malasiaca",
+   "kind": "真实",
+   "shape": "天牛",
+   "size": "中",
+   "look": "黑亮身子撒着白点；一对黑白相间的分节触角，比身子还长。",
+   "parts": [
+    "超长分节触角（黑白相间）"
+   ],
+   "replace": "星天牛",
+   "origin": "原件",
+   "differ": "黑底白点、触角特长；长臂天牛是彩色花纹、前腿特长。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "012",
+   "name": "长臂天牛",
+   "latin": "Acrocinus longimanus",
+   "kind": "真实",
+   "shape": "天牛",
+   "size": "大",
+   "look": "黑、橙红、灰绿交错的花纹像小丑服；前腿长得夸张，比身子长两倍。",
+   "parts": [
+    "超长前腿"
+   ],
+   "replace": "琉璃星天牛",
+   "origin": "新加",
+   "differ": "前腿特别长、花纹花哨。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "013",
+   "name": "金龟子",
+   "latin": "Popillia japonica",
+   "kind": "真实",
+   "shape": "金龟",
+   "size": "小",
+   "look": "短圆，头和前胸金属绿、鞘翅铜褐色，腹侧几簇白毛。",
+   "parts": [],
+   "replace": "日本丽金龟",
+   "origin": "原件",
+   "differ": "短圆绿头铜背，没有角也没有大颚；圣甲虫是黑色、推着粪球。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "014",
+   "name": "圣甲虫",
+   "latin": "Scarabaeus sacer",
+   "kind": "真实",
+   "shape": "金龟",
+   "size": "中",
+   "look": "黑色宽扁，头前缘像带齿的铲子；后腿推着一个比自己还大的粪球。",
+   "parts": [
+    "铲状头",
+    "推着的粪球"
+   ],
+   "replace": "粪金龟",
+   "origin": "新加",
+   "differ": "推着球、铲子头。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "015",
+   "name": "象鼻虫",
+   "latin": "Curculio sikkimensis",
+   "kind": "真实",
+   "shape": "象鼻虫",
+   "size": "小",
+   "look": "黄褐带细毛的圆身子，一根和身子一样长的细口吻，触角长在口吻中间。",
+   "parts": [
+    "细长口吻"
+   ],
+   "replace": "栗实象",
+   "origin": "原件",
+   "differ": "鼻子细长、脖子正常；长颈象鼻虫是红背长脖子。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "016",
+   "name": "长颈象鼻虫",
+   "latin": "Trachelophorus giraffa",
+   "kind": "真实",
+   "shape": "象鼻虫",
+   "size": "中",
+   "look": "黑色身子配一对鲜红鞘翅，脖子细长像长颈鹿，占身长一半。",
+   "parts": [
+    "长脖子"
+   ],
+   "replace": "法师蝉",
+   "origin": "新加",
+   "differ": "红背、长脖子。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "017",
+   "name": "虎甲",
+   "latin": "Cicindela japonica",
+   "kind": "真实",
+   "shape": "步甲",
+   "size": "小",
+   "look": "金属绿、红、蓝拼色带白点，大眼睛，一对弯刀似的大颚，腿长、跑得飞快。",
+   "parts": [
+    "弯刀大颚",
+    "长腿"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "彩色、长腿、大颚外露；提琴甲是扁平的褐色小提琴形。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "018",
+   "name": "提琴甲",
+   "latin": "Mormolyce phyllodes",
+   "kind": "真实",
+   "shape": "步甲",
+   "size": "大",
+   "look": "褐色鞘翅薄得透光、向两侧摊开成小提琴形，头和前胸细长。",
+   "parts": [
+    "提琴形扁平翅边",
+    "细长头胸"
+   ],
+   "replace": "食蜗步行虫",
+   "origin": "新加",
+   "differ": "整只扁得像把小提琴。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "019",
+   "name": "叩头虫",
+   "latin": "Alaus oculatus",
+   "kind": "真实",
+   "shape": "叩甲",
+   "size": "中",
+   "look": "细长，黑灰底撒满白点；前胸一对白边的大黑斑像两只眼睛，翻倒时“啪”地弹起来。",
+   "parts": [
+    "前胸假眼斑"
+   ],
+   "replace": "扁锹形虫",
+   "origin": "新加",
+   "differ": "背上一对大眼斑。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "020",
+   "name": "拟步甲",
+   "latin": "Onymacris bicolor",
+   "kind": "真实",
+   "shape": "拟步甲",
+   "size": "中",
+   "look": "圆滚滚的白色鞘翅，黑头黑腿；腿细长像踩高跷，常翘起屁股接雾水。",
+   "parts": [
+    "白色圆背",
+    "高跷长腿"
+   ],
+   "replace": "大绢斑蝶",
+   "origin": "新加",
+   "differ": "白背黑腿、站得很高。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "021",
+   "name": "埋葬虫",
+   "latin": "Nicrophorus japonicus",
+   "kind": "真实",
+   "shape": "埋葬甲",
+   "size": "中",
+   "look": "黑色，鞘翅上两道橙红的锯齿横带，触角末端是一对橙色小锤。",
+   "parts": [
+    "锤状触角（橙色）"
+   ],
+   "replace": "花潜金龟",
+   "origin": "新加",
+   "differ": "黑底两道橙带、锤子触角。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "022",
+   "name": "隐翅虫",
+   "latin": "Paederus fuscipes",
+   "kind": "真实",
+   "shape": "隐翅虫",
+   "size": "小",
+   "look": "细长，头黑、前胸橙红、短短的鞘翅蓝绿，露出的长腹部常往上翘。",
+   "parts": [
+    "短鞘翅",
+    "上翘的腹部"
+   ],
+   "replace": "平家萤",
+   "origin": "新加",
+   "differ": "鞘翅只盖住一小截、腹部翘起，橙蓝黑三色。",
+   "art": "新画",
+   "group": "甲虫"
+  },
+  {
+   "no": "023",
+   "name": "萤火虫",
+   "latin": "Nipponoluciola cruciata",
+   "kind": "真实",
+   "shape": "萤",
+   "size": "小",
+   "look": "黑色软鞘翅，橙红前胸上有黑十字，腹部末端发黄绿光。",
+   "parts": [
+    "发光的尾节"
+   ],
+   "replace": "源氏萤",
+   "origin": "原件",
+   "differ": "野外的黄绿尾灯；洞穴萤只在地下、全身蓝光。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "024",
+   "name": "洞穴萤",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "萤",
+   "size": "小",
+   "look": "半透明的乳白身子，全身沿着脉络发冷蓝光，停着时从身下垂下几条挂着光珠的丝。",
+   "parts": [
+    "蓝光脉络",
+    "垂下的光珠丝"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "全身蓝光、垂着光珠丝，只在地下。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "025",
+   "name": "龙虱",
+   "latin": "Cybister chinensis",
+   "kind": "真实",
+   "shape": "水生甲虫",
+   "size": "中",
+   "look": "橄榄墨绿、边缘一圈黄，扁圆流线型；后腿扁平带长毛，像一对船桨。",
+   "parts": [
+    "桨状后腿"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "水里的大扁圆甲虫；豉甲是水面打转的小黑点。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "026",
+   "name": "豉甲",
+   "latin": "Gyrinus japonicus",
+   "kind": "真实",
+   "shape": "水生甲虫",
+   "size": "小",
+   "look": "黑亮的小椭圆；眼睛上下分成两半，一半看水上一半看水下，在水面上转圈。",
+   "parts": [
+    "上下分开的复眼"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "水面上转圈的小黑点。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "027",
+   "name": "盲眼甲虫",
+   "latin": "Leptodirus hochenwartii",
+   "kind": "真实",
+   "shape": "洞穴甲虫",
+   "size": "小",
+   "look": "淡琥珀色，没有眼睛；前胸细长、鞘翅鼓成小球，腿和触角又细又长。",
+   "parts": [
+    "球形鞘翅",
+    "细长腿和触角"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "淡色无眼、球肚细腿，只在地下。",
+   "art": "沿用",
+   "group": "甲虫"
+  },
+  {
+   "no": "028",
+   "name": "凤蝶",
+   "latin": "Papilio xuthus",
+   "kind": "真实",
+   "shape": "蝴蝶",
+   "size": "中",
+   "look": "黄底黑纹的大翅，后翅边上有蓝点、红斑，各拖一条细长的尾突。",
+   "parts": [
+    "后翅尾突"
+   ],
+   "replace": "柑橘凤蝶",
+   "origin": "原件",
+   "differ": "黄黑纹、后翅拖尾巴。",
+   "art": "沿用",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "029",
+   "name": "枯叶蝶",
+   "latin": "Kallima inachus",
+   "kind": "真实",
+   "shape": "蝴蝶",
+   "size": "中",
+   "look": "合起翅膀是一片带叶脉、带霉斑的枯叶；张开时正面深蓝，斜着一道橙带。",
+   "parts": [
+    "枯叶形合翅"
+   ],
+   "replace": "大紫蛱蝶",
+   "origin": "原件",
+   "differ": "合翅像枯叶；叶䗛是绿叶、不会飞。",
+   "art": "新画",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "030",
+   "name": "霜蝶",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "蝴蝶",
+   "size": "中",
+   "look": "翅膀白里透蓝、边缘结满冰花，飞过的地方落下细霜；冬天才出来。",
+   "parts": [
+    "冰花翅缘",
+    "飘落的霜粉"
+   ],
+   "replace": "菜粉蝶",
+   "origin": "原件",
+   "differ": "冰白翅带冰花，冬天才有。",
+   "art": "新画",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "031",
+   "name": "冬尺蛾",
+   "latin": "Operophtera brumata",
+   "kind": "真实",
+   "shape": "蛾",
+   "size": "小",
+   "look": "灰褐带波浪细纹的薄翅；雌蛾翅膀退化成两片小芽、只会爬，冬夜出来。",
+   "parts": [
+    "雌蛾的退化小翅"
+   ],
+   "replace": "黄蝶",
+   "origin": "原件",
+   "differ": "冬夜灯下的灰褐小蛾。",
+   "art": "新画",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "032",
+   "name": "透翅天蛾",
+   "latin": "Cephonodes hylas",
+   "kind": "真实",
+   "shape": "蛾",
+   "size": "中",
+   "look": "子弹形胖身子黄绿带一圈红腰，翅膀透明；悬停在花前，长口器伸进花里，像只小蜂鸟。",
+   "parts": [
+    "透明翅",
+    "长口器",
+    "尾端毛刷"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "胖身透明翅、像蜂鸟悬停。",
+   "art": "沿用",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "033",
+   "name": "灯笼蛾",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "蛾",
+   "size": "中",
+   "look": "肚子鼓成一盏圆圆的纸灯笼，从里面透出暖橙色的光；翅膀小，像灯笼上垂的穗子。",
+   "parts": [
+    "灯笼形发光腹部"
+   ],
+   "replace": "天蚕蛾",
+   "origin": "原件",
+   "differ": "圆肚子发暖光像灯笼。",
+   "art": "新画",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "034",
+   "name": "月光天蚕蛾",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "蛾",
+   "size": "大",
+   "look": "淡月白的大翅，每片翅上一个弯月形斑，后翅拖两条长长的飘带尾，夜里发微光。",
+   "parts": [
+    "弯月斑",
+    "飘带长尾"
+   ],
+   "replace": "大水青蛾、月光蛾",
+   "origin": "原件",
+   "differ": "最大的蛾，月牙斑加飘带尾。",
+   "art": "新画",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "035",
+   "name": "石蛾",
+   "latin": "Stenopsyche marmorata",
+   "kind": "真实",
+   "shape": "毛翅",
+   "size": "中",
+   "look": "灰褐大理石纹、带细毛的翅膀像帐篷一样搭在背上，触角比身子长一倍，停在水边。",
+   "parts": [
+    "帐篷形毛翅",
+    "超长触角"
+   ],
+   "replace": "乌鸦凤蝶",
+   "origin": "新加",
+   "differ": "翅合成帐篷形、触角特长；蛾的翅是摊开的。",
+   "art": "新画",
+   "group": "蝴蝶、蛾、石蛾"
+  },
+  {
+   "no": "036",
+   "name": "红蜻蜓",
+   "latin": "Sympetrum frequens",
+   "kind": "真实",
+   "shape": "蜻蜓",
+   "size": "小",
+   "look": "全身通红，翅透明、翅尖一点褐色，秋天成群飞。",
+   "parts": [],
+   "replace": "秋赤蜻",
+   "origin": "原件",
+   "differ": "红色小蜻蜓；远古的巨脉蜻蜓大十几倍、青铜色。",
+   "art": "沿用",
+   "group": "蜻蜓、豆娘、蜉蝣"
+  },
+  {
+   "no": "037",
+   "name": "豆娘",
+   "latin": "Ischnura asiatica",
+   "kind": "真实",
+   "shape": "豆娘",
+   "size": "小",
+   "look": "细得像针，绿胸、蓝色尾尖，停下时透明翅合拢在背上。",
+   "parts": [
+    "针一样细的腹部"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "细针身、翅透明；日本色蟌是一对乌黑宽翅。",
+   "art": "沿用",
+   "group": "蜻蜓、豆娘、蜉蝣"
+  },
+  {
+   "no": "038",
+   "name": "日本色蟌",
+   "latin": "Calopteryx atrata",
+   "kind": "真实",
+   "shape": "豆娘",
+   "size": "中",
+   "look": "金属蓝绿的细长身子，一对宽宽的乌黑翅膀，飞起来像黑蝴蝶。",
+   "parts": [
+    "乌黑宽翅"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "黑翅、金属绿身。",
+   "art": "沿用",
+   "group": "蜻蜓、豆娘、蜉蝣"
+  },
+  {
+   "no": "039",
+   "name": "蜉蝣",
+   "latin": "Ephemera strigata",
+   "kind": "真实",
+   "shape": "蜉蝣",
+   "size": "中",
+   "look": "淡黄白，翅膀竖着立在背上，尾端拖三根比身子还长的细丝。",
+   "parts": [
+    "竖立的翅",
+    "三根长尾丝"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "翅竖起、三根长尾丝；衣鱼没有翅、是银色的。",
+   "art": "沿用",
+   "group": "蜻蜓、豆娘、蜉蝣"
+  },
+  {
+   "no": "040",
+   "name": "蝉",
+   "latin": "Graptopsaltria nigrofuscata",
+   "kind": "真实",
+   "shape": "蝉",
+   "size": "中",
+   "look": "粗壮的黑绿身子，翅膀不透明、褐色带斑，叫声像油锅响。",
+   "parts": [
+    "不透明褐翅"
+   ],
+   "replace": "油蝉",
+   "origin": "原件",
+   "differ": "褐色不透明翅；金蝉全身金色。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "041",
+   "name": "金蝉",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "蝉",
+   "size": "中",
+   "look": "通体金黄、翅脉像金丝，背后浮着一层蜕下的半透明金壳，像一圈光环。",
+   "parts": [
+    "金丝翅脉",
+    "背后的金色蜕壳光环"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "全身金色、背后有蜕壳光环。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "042",
+   "name": "角蝉",
+   "latin": "Bocydium globulare",
+   "kind": "真实",
+   "shape": "角蝉",
+   "size": "小",
+   "look": "小小的褐色身子顶着一根奇怪的“天线”，上面挂着几个毛茸茸的小球。",
+   "parts": [
+    "头顶带小球的突起"
+   ],
+   "replace": "熊蝉",
+   "origin": "新加",
+   "differ": "头上顶着挂小球的天线。",
+   "art": "新画",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "043",
+   "name": "提灯虫",
+   "latin": "Pyrops candelaria",
+   "kind": "真实",
+   "shape": "蜡蝉",
+   "size": "中",
+   "look": "绿色前翅布满黄点，后翅橙黄带黑尖；头前伸出一根长长的红色弯鼻子，像提着灯笼。",
+   "parts": [
+    "长长的红色前伸头突"
+   ],
+   "replace": "鸣鸣蝉",
+   "origin": "新加",
+   "differ": "红色长鼻子。",
+   "art": "新画",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "044",
+   "name": "椿象",
+   "latin": "Graphosoma rubrolineatum",
+   "kind": "真实",
+   "shape": "蝽",
+   "size": "小",
+   "look": "盾形宽背，红底上几道黑色竖条，像一块条纹小盾牌。",
+   "parts": [
+    "盾形背"
+   ],
+   "replace": "赤条蝽",
+   "origin": "原件",
+   "differ": "红黑竖条的盾背；轮背猎蝽是灰褐、背上一个齿轮。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "045",
+   "name": "轮背猎蝽",
+   "latin": "Arilus cristatus",
+   "kind": "真实",
+   "shape": "蝽",
+   "size": "中",
+   "look": "灰褐细长，背上竖着一个半圆形的齿轮；头小，长长的口针往前弯。",
+   "parts": [
+    "齿轮状背冠",
+    "弯刺口针"
+   ],
+   "replace": "暮蝉",
+   "origin": "新加",
+   "differ": "背上一个齿轮。",
+   "art": "新画",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "046",
+   "name": "田鳖",
+   "latin": "Kirkaldyia deyrolli",
+   "kind": "真实",
+   "shape": "田鳖",
+   "size": "大",
+   "look": "宽扁的褐色大身子，前足粗壮、弯成钩子，尾端一对短呼吸管。",
+   "parts": [
+    "钩状前足"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "水里最大、钩子前足。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "047",
+   "name": "红娘华",
+   "latin": "Laccotrephes japonensis",
+   "kind": "真实",
+   "shape": "蝎蝽",
+   "size": "中",
+   "look": "扁平褐色像片枯叶，前足像折刀，尾巴拖一根和身子一样长的呼吸管。",
+   "parts": [
+    "折刀前足",
+    "长呼吸管"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "尾巴拖一根长管。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "048",
+   "name": "水黾",
+   "latin": "Aquarius paludum",
+   "kind": "真实",
+   "shape": "黾蝽",
+   "size": "中",
+   "look": "细长的黑褐身子，中后腿极长、撑在水面上滑，脚下压出小凹窝。",
+   "parts": [
+    "极长的划水腿"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "站在水面上滑。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "049",
+   "name": "仰泳蝽",
+   "latin": "Notonecta triguttata",
+   "kind": "真实",
+   "shape": "仰泳蝽",
+   "size": "小",
+   "look": "船形，背朝下仰着游，白色的背像船底；后腿长毛，像一对桨。",
+   "parts": [
+    "船形白背",
+    "桨腿"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "仰面游、白背。",
+   "art": "沿用",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "050",
+   "name": "河童水虫",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "水生蝽",
+   "size": "中",
+   "look": "青绿色的水虫，头顶一圈白边的浅碟像河童的头盘，背上龟甲纹，前足带蹼。",
+   "parts": [
+    "头顶的碟子",
+    "龟甲纹背",
+    "带蹼前足"
+   ],
+   "replace": "无霸勾蜓",
+   "origin": "原件",
+   "differ": "头顶有河童的碟子。",
+   "art": "新画",
+   "group": "蝉、角蝉、蜡蝉、蝽"
+  },
+  {
+   "no": "051",
+   "name": "蟋蟀",
+   "latin": "Teleogryllus emma",
+   "kind": "真实",
+   "shape": "蟋蟀",
+   "size": "小",
+   "look": "黑亮粗壮，圆脑袋上一道黄眉，后腿粗，尾端一对短尾须。",
+   "parts": [
+    "尾须一对"
+   ],
+   "replace": "黄脸油葫芦",
+   "origin": "原件",
+   "differ": "黑亮圆头；金钟儿身子扁宽、翅透明。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "052",
+   "name": "金钟儿",
+   "latin": "Meloimorpha japonica",
+   "kind": "真实",
+   "shape": "蟋蟀",
+   "size": "小",
+   "look": "身子扁宽，一对透明宽翅像西瓜子，触角白而长，叫声像摇铃。",
+   "parts": [
+    "西瓜子形宽翅"
+   ],
+   "replace": "铃虫",
+   "origin": "原件",
+   "differ": "扁宽透明翅。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "053",
+   "name": "雷兽蟋",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "蟋蟀",
+   "size": "中",
+   "look": "乌云一样的灰黑身子，脖子一圈毛鬃；翅上的闪电纹会亮，触角是两道折线电光。",
+   "parts": [
+    "闪电纹翅",
+    "电光触角",
+    "颈部毛鬃"
+   ],
+   "replace": "惊雷蝉",
+   "origin": "原件",
+   "differ": "一身闪电和毛鬃。",
+   "art": "新画",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "054",
+   "name": "纺织娘",
+   "latin": "Mecopoda niponensis",
+   "kind": "真实",
+   "shape": "螽斯",
+   "size": "大",
+   "look": "褐色，宽大的前翅像一片卷起来的叶子，触角比身子长两倍。",
+   "parts": [
+    "叶状宽翅",
+    "超长触角"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "褐色宽翅、身子长；蝈蝈鲜绿胖墩、翅短。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "055",
+   "name": "蝈蝈",
+   "latin": "Gampsocleis gratiosa",
+   "kind": "真实",
+   "shape": "螽斯",
+   "size": "中",
+   "look": "鲜绿胖墩墩，翅膀短短的只盖住背的一半，粗腿上带刺。",
+   "parts": [
+    "短翅",
+    "胖肚子"
+   ],
+   "replace": "螽斯",
+   "origin": "新加",
+   "differ": "鲜绿胖、翅短。",
+   "art": "新画",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "056",
+   "name": "蚱蜢",
+   "latin": "Acrida cinerea",
+   "kind": "真实",
+   "shape": "蝗虫",
+   "size": "中",
+   "look": "绿色细长，脑袋尖尖像剑，触角扁平，后腿特别长。",
+   "parts": [
+    "尖头",
+    "扁剑形触角"
+   ],
+   "replace": "中华剑角蝗",
+   "origin": "原件",
+   "differ": "尖头细长；东亚飞蝗圆头粗壮。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "057",
+   "name": "东亚飞蝗",
+   "latin": "Locusta migratoria",
+   "kind": "真实",
+   "shape": "蝗虫",
+   "size": "中",
+   "look": "黄褐粗壮，圆头大眼，翅上褐斑，后腿粗大。",
+   "parts": [],
+   "replace": "",
+   "origin": "现有",
+   "differ": "圆头粗壮。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "058",
+   "name": "蝼蛄",
+   "latin": "Gryllotalpa orientalis",
+   "kind": "真实",
+   "shape": "蝼蛄",
+   "size": "中",
+   "look": "一身褐色绒毛像小鼹鼠，前足宽扁像两把铲子，在土里钻。",
+   "parts": [
+    "铲状前足"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "铲子手。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "059",
+   "name": "灶马",
+   "latin": "Diestrammena japanica",
+   "kind": "真实",
+   "shape": "灶马",
+   "size": "中",
+   "look": "驼背、没有翅，褐色带花斑，后腿和触角都极长。",
+   "parts": [
+    "驼背",
+    "极长后腿"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "驼背无翅。",
+   "art": "沿用",
+   "group": "蟋蟀、螽斯、蝗虫、蝼蛄、灶马"
+  },
+  {
+   "no": "060",
+   "name": "螳螂",
+   "latin": "Tenodera aridifolia",
+   "kind": "真实",
+   "shape": "螳螂",
+   "size": "大",
+   "look": "绿色细长，三角头大眼，前足是一对带刺的镰刀。",
+   "parts": [
+    "镰刀前足"
+   ],
+   "replace": "大刀螳螂",
+   "origin": "原件",
+   "differ": "绿色、大镰刀；兰花螳螂是粉的。",
+   "art": "沿用",
+   "group": "螳螂、竹节虫、叶䗛"
+  },
+  {
+   "no": "061",
+   "name": "兰花螳螂",
+   "latin": "Hymenopus coronatus",
+   "kind": "真实",
+   "shape": "螳螂",
+   "size": "中",
+   "look": "粉白色，腿上长着花瓣一样的宽片，整只像一朵兰花。",
+   "parts": [
+    "花瓣状腿"
+   ],
+   "replace": "宽腹螳螂",
+   "origin": "原件",
+   "differ": "粉色像花。",
+   "art": "新画",
+   "group": "螳螂、竹节虫、叶䗛"
+  },
+  {
+   "no": "062",
+   "name": "竹节虫",
+   "latin": "Ramulus mikado",
+   "kind": "真实",
+   "shape": "竹节虫",
+   "size": "大",
+   "look": "细长的褐绿色身子和腿，像一根带节的小树枝。",
+   "parts": [
+    "树枝状身体"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "像树枝。",
+   "art": "沿用",
+   "group": "螳螂、竹节虫、叶䗛"
+  },
+  {
+   "no": "063",
+   "name": "叶䗛",
+   "latin": "Phyllium pulchrifolium",
+   "kind": "真实",
+   "shape": "竹节虫",
+   "size": "大",
+   "look": "扁平宽大的鲜绿身子，边缘有叶脉和小缺口，腿上也长叶片，整只像一片叶子。",
+   "parts": [
+    "叶片状身体",
+    "叶片腿"
+   ],
+   "replace": "古竹节虫",
+   "origin": "新加",
+   "differ": "绿叶形；枯叶蝶是褐色、有翅会飞。",
+   "art": "新画",
+   "group": "螳螂、竹节虫、叶䗛"
+  },
+  {
+   "no": "064",
+   "name": "草蛉",
+   "latin": "Chrysoperla nipponensis",
+   "kind": "真实",
+   "shape": "脉翅",
+   "size": "小",
+   "look": "嫩绿细身子，一对金色眼睛，透明翅上网格翅脉像蕾丝。",
+   "parts": [
+    "蕾丝网翅",
+    "金眼"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "嫩绿蕾丝翅。",
+   "art": "沿用",
+   "group": "草蛉、螳蛉、蛇蛉、齿蛉、蝎蛉"
+  },
+  {
+   "no": "065",
+   "name": "螳蛉",
+   "latin": "Mantispa japonica",
+   "kind": "真实",
+   "shape": "脉翅",
+   "size": "小",
+   "look": "前半截像小螳螂（镰刀前足、细长前胸），后半截是一对透明网翅。",
+   "parts": [
+    "镰刀前足",
+    "透明网翅"
+   ],
+   "replace": "琥珀螳螂",
+   "origin": "新加",
+   "differ": "螳螂手配透明翅，只有螳螂的五分之一大。",
+   "art": "新画",
+   "group": "草蛉、螳蛉、蛇蛉、齿蛉、蝎蛉"
+  },
+  {
+   "no": "066",
+   "name": "蛇蛉",
+   "latin": "Inocellia japonica",
+   "kind": "真实",
+   "shape": "蛇蛉",
+   "size": "小",
+   "look": "前胸细长像蛇的脖子、头扁，能高高抬起；透明翅带一个黑斑。",
+   "parts": [
+    "蛇颈一样的前胸"
+   ],
+   "replace": "青凤蝶",
+   "origin": "新加",
+   "differ": "脖子长、能抬头。",
+   "art": "新画",
+   "group": "草蛉、螳蛉、蛇蛉、齿蛉、蝎蛉"
+  },
+  {
+   "no": "067",
+   "name": "巨齿蛉",
+   "latin": "Acanthacorydalis orientalis",
+   "kind": "真实",
+   "shape": "齿蛉",
+   "size": "大",
+   "look": "灰褐色大翅、软身子，头前伸出一对比头还长的弯獠牙。",
+   "parts": [
+    "獠牙状大颚"
+   ],
+   "replace": "麝凤蝶",
+   "origin": "新加",
+   "differ": "有翅的软虫配一对大獠牙。",
+   "art": "新画",
+   "group": "草蛉、螳蛉、蛇蛉、齿蛉、蝎蛉"
+  },
+  {
+   "no": "068",
+   "name": "蝎蛉",
+   "latin": "Panorpa japonica",
+   "kind": "真实",
+   "shape": "蝎蛉",
+   "size": "小",
+   "look": "黄黑斑翅，头往下拉成长长的鸟喙；雄的尾巴向上卷成蝎子尾。",
+   "parts": [
+    "鸟喙状口",
+    "蝎尾状尾节"
+   ],
+   "replace": "红蛱蝶",
+   "origin": "新加",
+   "differ": "长喙加蝎子尾。",
+   "art": "新画",
+   "group": "草蛉、螳蛉、蛇蛉、齿蛉、蝎蛉"
+  },
+  {
+   "no": "069",
+   "name": "雪蝎蛉",
+   "latin": "Boreus hyemalis",
+   "kind": "真实",
+   "shape": "蝎蛉",
+   "size": "小",
+   "look": "青铜色的小虫，翅膀退化成短刺，长喙、长腿，冬天在雪上蹦。",
+   "parts": [
+    "长喙",
+    "退化成刺的翅"
+   ],
+   "replace": "琉璃蛱蝶",
+   "origin": "新加",
+   "differ": "冬天雪上的青铜色长喙小虫；雪蚤是蓝黑小点、没有喙。",
+   "art": "新画",
+   "group": "草蛉、螳蛉、蛇蛉、齿蛉、蝎蛉"
+  },
+  {
+   "no": "070",
+   "name": "突眼蝇",
+   "latin": "Cyrtodiopsis whitei",
+   "kind": "真实",
+   "shape": "蝇",
+   "size": "小",
+   "look": "眼睛长在两根比身子还宽的长柄末端，像挑着一根扁担。",
+   "parts": [
+    "长眼柄"
+   ],
+   "replace": "酢浆灰蝶",
+   "origin": "新加",
+   "differ": "眼睛长在长柄上。",
+   "art": "新画",
+   "group": "蝇、蚊"
+  },
+  {
+   "no": "071",
+   "name": "大蚊",
+   "latin": "Holorusia mikado",
+   "kind": "真实",
+   "shape": "蚊",
+   "size": "大",
+   "look": "黄黑条纹的细长身子，腿极长极细，像一只巨型蚊子。",
+   "parts": [
+    "极长细腿"
+   ],
+   "replace": "绿灰蝶",
+   "origin": "新加",
+   "differ": "有翅的长腿虫；盲蛛没有翅、身子是个圆豆。",
+   "art": "新画",
+   "group": "蝇、蚊"
+  },
+  {
+   "no": "072",
+   "name": "蜜蜂",
+   "latin": "Apis cerana japonica",
+   "kind": "真实",
+   "shape": "蜜蜂",
+   "size": "小",
+   "look": "黄褐带黑条、毛茸茸的小蜜蜂，后腿上沾着花粉团。",
+   "parts": [
+    "花粉篮"
+   ],
+   "replace": "日本蜜蜂",
+   "origin": "原件",
+   "differ": "小、黄褐条纹；熊蜂又胖又黑。",
+   "art": "沿用",
+   "group": "蜂、蚂蚁、白蚁"
+  },
+  {
+   "no": "073",
+   "name": "熊蜂",
+   "latin": "Bombus ignitus",
+   "kind": "真实",
+   "shape": "蜜蜂",
+   "size": "中",
+   "look": "圆滚滚，全身黑色长绒毛，屁股一撮橙红毛。",
+   "parts": [
+    "厚绒毛"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "黑色毛球、橙屁股。",
+   "art": "沿用",
+   "group": "蜂、蚂蚁、白蚁"
+  },
+  {
+   "no": "074",
+   "name": "胡蜂",
+   "latin": "Vespa mandarinia",
+   "kind": "真实",
+   "shape": "胡蜂",
+   "size": "大",
+   "look": "橘黄大头，黑黄环纹的粗腹部，尾端毒针。",
+   "parts": [
+    "毒针"
+   ],
+   "replace": "大胡蜂",
+   "origin": "原件",
+   "differ": "橘黄大头；长尾姬蜂细、拖长丝。",
+   "art": "沿用",
+   "group": "蜂、蚂蚁、白蚁"
+  },
+  {
+   "no": "075",
+   "name": "长尾姬蜂",
+   "latin": "Megarhyssa jezoensis",
+   "kind": "真实",
+   "shape": "姬蜂",
+   "size": "中",
+   "look": "细长的黄黑身子，尾端拖着三根比身子长三倍的细丝。",
+   "parts": [
+    "超长产卵器（三根细丝）"
+   ],
+   "replace": "长脚蜂",
+   "origin": "新加",
+   "differ": "拖着三根长丝。",
+   "art": "新画",
+   "group": "蜂、蚂蚁、白蚁"
+  },
+  {
+   "no": "076",
+   "name": "蚂蚁",
+   "latin": "Camponotus japonicus",
+   "kind": "真实",
+   "shape": "蚁",
+   "size": "小",
+   "look": "黑色，头大、细腰，触角弯成肘状。",
+   "parts": [
+    "细腰"
+   ],
+   "replace": "日本弓背蚁",
+   "origin": "原件",
+   "differ": "黑色细腰；琥珀蚁琥珀色、颚往上翘。",
+   "art": "沿用",
+   "group": "蜂、蚂蚁、白蚁"
+  },
+  {
+   "no": "077",
+   "name": "白蚁",
+   "latin": "Coptotermes formosanus",
+   "kind": "真实",
+   "shape": "白蚁",
+   "size": "小",
+   "look": "乳白的软身子，配一个特大的橙褐硬头和一对黑色长颚（兵蚁）。",
+   "parts": [
+    "特大橙褐头",
+    "长颚"
+   ],
+   "replace": "蟪蛄",
+   "origin": "新加",
+   "differ": "白身子大橙头，没有细腰。",
+   "art": "新画",
+   "group": "蜂、蚂蚁、白蚁"
+  },
+  {
+   "no": "078",
+   "name": "蠼螋",
+   "latin": "Labidura riparia",
+   "kind": "真实",
+   "shape": "蠼螋",
+   "size": "小",
+   "look": "细长褐色，鞘翅很短，尾端一对弯钳子。",
+   "parts": [
+    "尾钳"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "尾巴上一对钳子。",
+   "art": "沿用",
+   "group": "其他小虫"
+  },
+  {
+   "no": "079",
+   "name": "衣鱼",
+   "latin": "Lepisma saccharina",
+   "kind": "真实",
+   "shape": "衣鱼",
+   "size": "小",
+   "look": "胡萝卜形，身上银色鳞片发亮，没有翅，尾端三根细尾丝。",
+   "parts": [
+    "银色鳞片",
+    "三根尾丝"
+   ],
+   "replace": "白尾灰蜻",
+   "origin": "新加",
+   "differ": "银色无翅；蜉蝣有竖起的翅。",
+   "art": "新画",
+   "group": "其他小虫"
+  },
+  {
+   "no": "080",
+   "name": "蛩蠊",
+   "latin": "Galloisiana nipponensis",
+   "kind": "真实",
+   "shape": "蛩蠊",
+   "size": "小",
+   "look": "淡琥珀黄、没有翅，身子细长；长触角，尾端一对长尾须，住在冷山和山洞里。",
+   "parts": [
+    "长尾须一对"
+   ],
+   "replace": "邯郸",
+   "origin": "新加",
+   "differ": "淡黄无翅细长；衣鱼是银色的、三根尾丝。",
+   "art": "新画",
+   "group": "其他小虫"
+  },
+  {
+   "no": "081",
+   "name": "雪蚤",
+   "latin": "Hypogastrura nivicola",
+   "kind": "真实",
+   "shape": "跳虫",
+   "size": "小",
+   "look": "蓝黑色的小点，身子短圆，腹下一根弹跳用的尾叉，冬天成片出现在雪上。",
+   "parts": [
+    "弹跳尾叉"
+   ],
+   "replace": "松虫",
+   "origin": "原件",
+   "differ": "雪上蹦的蓝黑小点。",
+   "art": "新画",
+   "group": "其他小虫"
+  },
+  {
+   "no": "082",
+   "name": "跳蛛",
+   "latin": "Plexippus paykulli",
+   "kind": "真实",
+   "shape": "蜘蛛",
+   "size": "小",
+   "look": "毛茸茸的黑白条纹，前面一对特大的圆眼睛，会跳。",
+   "parts": [
+    "一对特大前眼",
+    "螯肢",
+    "触肢"
+   ],
+   "replace": "蝇虎",
+   "origin": "原件",
+   "differ": "大眼睛、蹦着走；络新妇腿长、挂在网上。",
+   "art": "沿用",
+   "group": "蜘蛛、蝎子和它们的亲戚"
+  },
+  {
+   "no": "083",
+   "name": "络新妇",
+   "latin": "Trichonephila clavata",
+   "kind": "真实",
+   "shape": "蜘蛛",
+   "size": "中",
+   "look": "长条肚子上黄、蓝黑横带和红斑，八条细长的黄黑分节腿。",
+   "parts": [
+    "长腿",
+    "螯肢",
+    "触肢"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "长腿、黄黑横带。",
+   "art": "沿用",
+   "group": "蜘蛛、蝎子和它们的亲戚"
+  },
+  {
+   "no": "084",
+   "name": "盲蛛",
+   "latin": "Leiobunum japonicum",
+   "kind": "真实",
+   "shape": "盲蛛",
+   "size": "小",
+   "look": "豆子一样的圆身子，八条比身子长十几倍的细腿，没有腰。",
+   "parts": [
+    "极长细腿"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "豆子身加极长腿，没有翅。",
+   "art": "沿用",
+   "group": "蜘蛛、蝎子和它们的亲戚"
+  },
+  {
+   "no": "085",
+   "name": "鞭蛛",
+   "latin": "Damon medius",
+   "kind": "真实",
+   "shape": "鞭蛛",
+   "size": "大",
+   "look": "扁平宽大；一对带刺的捕捉钳，第一对腿变成两根极长的鞭子。",
+   "parts": [
+    "刺状捕捉钳",
+    "鞭状长腿"
+   ],
+   "replace": "悦目金蛛",
+   "origin": "新加",
+   "differ": "扁平加两根长鞭。",
+   "art": "新画",
+   "group": "蜘蛛、蝎子和它们的亲戚"
+  },
+  {
+   "no": "086",
+   "name": "骆驼蜘蛛",
+   "latin": "Galeodes arabs",
+   "kind": "真实",
+   "shape": "避日蛛",
+   "size": "大",
+   "look": "沙黄色、全身长毛，头前一对巨大的钳状颚，比头还大。",
+   "parts": [
+    "巨大钳状颚",
+    "触肢"
+   ],
+   "replace": "古蜘蛛",
+   "origin": "新加",
+   "differ": "沙黄长毛、巨颚。",
+   "art": "新画",
+   "group": "蜘蛛、蝎子和它们的亲戚"
+  },
+  {
+   "no": "087",
+   "name": "晶石蝎",
+   "latin": "幻想",
+   "kind": "幻想",
+   "shape": "蝎",
+   "size": "中",
+   "look": "紫黑的蝎子，钳子和背上长出一簇簇水晶，尾针是一根晶刺。",
+   "parts": [
+    "晶石钳",
+    "晶刺尾针"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "唯一的蝎子、满身水晶。",
+   "art": "沿用",
+   "group": "蜘蛛、蝎子和它们的亲戚"
+  },
+  {
+   "no": "088",
+   "name": "蜈蚣",
+   "latin": "Scolopendra subspinipes",
+   "kind": "真实",
+   "shape": "多足",
+   "size": "大",
+   "look": "扁平分节，墨绿身子、红头红腿，头下一对毒颚。",
+   "parts": [
+    "毒颚",
+    "二十一对足"
+   ],
+   "replace": "古蝎",
+   "origin": "新加",
+   "differ": "红头扁身多足；蚰蜒身子短、腿极长。",
+   "art": "新画",
+   "group": "蜈蚣、马陆、鼠妇、鲎"
+  },
+  {
+   "no": "089",
+   "name": "蚰蜒",
+   "latin": "Thereuonema tuberculata",
+   "kind": "真实",
+   "shape": "多足",
+   "size": "中",
+   "look": "短身子配十五对极长的腿和长触角，跑起来像一团流苏。",
+   "parts": [
+    "十五对极长的腿"
+   ],
+   "replace": "古螽斯",
+   "origin": "新加",
+   "differ": "一团长腿流苏。",
+   "art": "新画",
+   "group": "蜈蚣、马陆、鼠妇、鲎"
+  },
+  {
+   "no": "090",
+   "name": "穴居马陆",
+   "latin": "Antrokoreana gracilipes",
+   "kind": "真实",
+   "shape": "马陆",
+   "size": "中",
+   "look": "乳白半透明的圆柱身子，很多节、很多短腿，受惊就卷成一盘。",
+   "parts": [
+    "卷成盘",
+    "多对短足"
+   ],
+   "replace": "稻蝗",
+   "origin": "原件",
+   "differ": "白色圆柱、卷盘；古马陆是扁平的巨型板甲。",
+   "art": "新画",
+   "group": "蜈蚣、马陆、鼠妇、鲎"
+  },
+  {
+   "no": "091",
+   "name": "鼠妇",
+   "latin": "Armadillidium vulgare",
+   "kind": "真实",
+   "shape": "甲壳",
+   "size": "小",
+   "look": "灰色椭圆分节的背甲，一碰就卷成小球。",
+   "parts": [
+    "卷球背甲"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "灰色小球。",
+   "art": "沿用",
+   "group": "蜈蚣、马陆、鼠妇、鲎"
+  },
+  {
+   "no": "092",
+   "name": "鲎",
+   "latin": "Tachypleus tridentatus",
+   "kind": "真实",
+   "shape": "鲎",
+   "size": "特大",
+   "look": "橄榄褐的马蹄形大背甲，后面接一块带刺的腹甲和一根长剑尾，在海边浅水。",
+   "parts": [
+    "马蹄形背甲",
+    "剑尾"
+   ],
+   "replace": "碧伟蜓",
+   "origin": "新加",
+   "differ": "马蹄形壳加剑尾。",
+   "art": "新画",
+   "group": "蜈蚣、马陆、鼠妇、鲎"
+  },
+  {
+   "no": "093",
+   "name": "巨脉蜻蜓",
+   "latin": "Meganeura monyi",
+   "kind": "远古",
+   "shape": "蜻蜓",
+   "size": "特大",
+   "look": "翼展比鹰还宽的古代巨蜻蜓，青铜绿身子，翅上密密的网状翅脉。",
+   "parts": [
+    "网状翅脉"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "比红蜻蜓大十几倍、青铜色。",
+   "art": "沿用",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "094",
+   "name": "三叶虫",
+   "latin": "Trilobita",
+   "kind": "远古",
+   "shape": "三叶虫",
+   "size": "大",
+   "look": "椭圆分节的硬壳，从头到尾纵向分成三瓣，头盾两角拖着长刺，身下一排排小腿。",
+   "parts": [
+    "三瓣分节背甲",
+    "头盾长刺"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "三瓣纵分的椭圆壳。",
+   "art": "沿用",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "095",
+   "name": "板足鲎",
+   "latin": "Eurypterus remipes",
+   "kind": "远古",
+   "shape": "海蝎",
+   "size": "特大",
+   "look": "长条分节、像一只巨型蝎子，最后一对腿是宽扁的桨，尾端一根剑刺。",
+   "parts": [
+    "桨状游泳足",
+    "剑尾"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "桨足、没有钳子尾针；晶石蝎是钳子加晶刺。",
+   "art": "沿用",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "096",
+   "name": "原蜚蠊",
+   "latin": "Archimylacris eggintoni",
+   "kind": "远古",
+   "shape": "蟑螂",
+   "size": "大",
+   "look": "扁平宽大的古蟑螂，翅上褐色网纹，前胸一块大盾盖住头，触角很长。",
+   "parts": [
+    "前胸大盾"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "唯一的蟑螂样子。",
+   "art": "沿用",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "097",
+   "name": "琥珀蚁",
+   "latin": "Haidomyrmex scimitarus",
+   "kind": "远古",
+   "shape": "蚁",
+   "size": "中",
+   "look": "琥珀色、半透明的“地狱蚁”，大颚向上翘成镰刀，头顶一根角。",
+   "parts": [
+    "上翘的镰刀颚",
+    "头角"
+   ],
+   "replace": "",
+   "origin": "原件",
+   "differ": "琥珀色、颚往上翘；蚂蚁是黑的。",
+   "art": "沿用",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "098",
+   "name": "古马陆",
+   "latin": "Arthropleura armata",
+   "kind": "远古",
+   "shape": "马陆",
+   "size": "特大",
+   "look": "两米长的扁平巨型马陆，褐红色，背上一块块宽板甲。",
+   "parts": [
+    "宽板背甲"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "扁平巨型板甲。",
+   "art": "新画",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "099",
+   "name": "巨型古跳蚤",
+   "latin": "Pseudopulex jurassicus",
+   "kind": "远古",
+   "shape": "跳蚤",
+   "size": "大",
+   "look": "侧扁的大跳蚤，全身倒刺，口器像注射针，后腿粗长。",
+   "parts": [
+    "针状口器",
+    "倒刺"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "侧扁、满身倒刺。",
+   "art": "新画",
+   "group": "远古虫（琥珀复苏）"
+  },
+  {
+   "no": "100",
+   "name": "奇虾",
+   "latin": "Anomalocaris canadensis",
+   "kind": "远古",
+   "shape": "奇虾",
+   "size": "特大",
+   "look": "长身子两侧一排游泳叶片，头前一对带刺的弯钳，眼睛长在短柄上。",
+   "parts": [
+    "头前一对带刺弯钳",
+    "两侧游泳叶",
+    "柄眼"
+   ],
+   "replace": "",
+   "origin": "现有",
+   "differ": "两侧叶片、头前弯钳。",
+   "art": "新画",
+   "group": "远古虫（琥珀复苏）"
+  }
+ ]
+}

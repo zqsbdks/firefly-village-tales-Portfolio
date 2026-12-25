@@ -1,0 +1,619 @@
+{
+ "id": "room_repair_2f",
+ "title": "维修铺·二楼",
+ "size": [
+  28,
+  26
+ ],
+ "farm": false,
+ "start": [
+  24,
+  12
+ ],
+ "rows": [
+  "############################",
+  "############################",
+  "###LLLLLLL_LL_LL_LL__LL__###",
+  "#_______________________LL_#",
+  "#__________________________#",
+  "#__________________________#",
+  "#__LLLLL_LL_LL_____________#",
+  "#__________________________#",
+  "#L_LLLL_____________########",
+  "#___________________########",
+  "#_____LLLL__________########",
+  "#______L____________#LLoo__#",
+  "#___________________#L_____#",
+  "#L__LL_LL__________________#",
+  "#___________________########",
+  "#______________LLLL_########",
+  "#___________________########",
+  "#_______________________LL_#",
+  "#________________LL_LL_____#",
+  "#____LL_LL_________________#",
+  "#__________________________#",
+  "#L_____________________LLL_#",
+  "###_______LL__LL_____#######",
+  "###__________________#######",
+  "###__________________#######",
+  "############################"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    23,
+    11
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_repair",
+   "text": "下楼",
+   "arrive": [
+    24.0,
+    12.5
+   ],
+   "point": "楼梯下",
+   "arrive_name": "楼梯上"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    3,
+    2,
+    22,
+    1
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": -1
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    1,
+    3,
+    2,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    3,
+    3,
+    22,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 3
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    25,
+    3,
+    2,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    1,
+    8,
+    19,
+    9
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 8
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    1,
+    17,
+    19,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 17
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    20,
+    17,
+    7,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 14
+  },
+  {
+   "key": "S",
+   "name": "零件与待修品储藏",
+   "rect": [
+    3,
+    22,
+    18,
+    3
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_oldplank",
+   "beam": 22
+  },
+  {
+   "key": "H",
+   "name": "玄关走廊",
+   "rect": [
+    21,
+    11,
+    6,
+    3
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_wide_darkplank",
+   "beam": 8
+  }
+ ],
+ "gaps": [
+  [
+   20,
+   13
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "下楼",
+   23,
+   11,
+   2,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_x_shop_2_6",
+   12.0,
+   0.65
+  ],
+  [
+   "w",
+   "window_shoji",
+   16.0,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/hat_rack",
+   17.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_grid",
+   23.5,
+   0.65
+  ],
+  [
+   "f",
+   "parts_rack_wide",
+   3,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_rack_wide",
+   5,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_rack_narrow",
+   7,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "parts_drawer_cabinet",
+   8,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "repair_shelf",
+   11,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "repair_shelf",
+   14,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_shelf_doors",
+   17,
+   2,
+   2,
+   1
+  ],
+  [
+   "on",
+   "iv/soldering_station",
+   "extra/furniture/low_shelf_doors",
+   18.0,
+   3,
+   27.84
+  ],
+  [
+   "f",
+   "extra/furniture/low_bookshelf",
+   21,
+   2,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/book_stack",
+   "extra/furniture/low_bookshelf",
+   22.0,
+   3,
+   27.84
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_2_4",
+   24,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_rack_low",
+   3,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_rack_low",
+   5,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_bin",
+   7,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_left",
+   1,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_up",
+   3,
+   8,
+   4,
+   1
+  ],
+  [
+   "f",
+   "repair_shelf",
+   9,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "repair_shelf",
+   12,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "repair_bench",
+   6,
+   10,
+   3,
+   1
+  ],
+  [
+   "on",
+   "extra/special/repair_screw_tray",
+   "repair_bench",
+   7.0,
+   11,
+   29.95
+  ],
+  [
+   "on",
+   "extra/desk/radio",
+   "repair_bench",
+   8.0,
+   11,
+   29.95
+  ],
+  [
+   "f",
+   "seating/lab_stool",
+   7,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "parts_bin",
+   9,
+   10,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_3",
+   4,
+   13,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_3",
+   7,
+   13,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/work_stool_tall",
+   1,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "parts_crate_stack",
+   15,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_crate_stack",
+   17,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_3",
+   17,
+   18,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_3",
+   20,
+   18,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_drawer_cabinet",
+   24,
+   17,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_2_4",
+   24,
+   21,
+   2,
+   1
+  ],
+  [
+   "f",
+   "repair_shelf",
+   5,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "repair_shelf",
+   8,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_2_4",
+   10,
+   22,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   14,
+   22,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/manuscript",
+   "extra/furniture/wide_lowcab_drawers",
+   15.0,
+   23,
+   22.46
+  ],
+  [
+   "f",
+   "extra/furniture/floor_lamp_new",
+   23,
+   21,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   1,
+   21,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   22.5,
+   9.65
+  ],
+  [
+   "w",
+   "window_shoji",
+   24.0,
+   10.2
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   25.5,
+   9.65
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_navy",
+   25.5,
+   12.5
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   21,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   21,
+   12,
+   1,
+   1
+  ]
+ ]
+}

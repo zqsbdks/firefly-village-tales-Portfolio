@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.2.0",
+  "kind": "festival",
+  "ordinary_dialogue_slots_consumed": 0,
+  "runtime_ai_generation": false,
+  "entrances": {
+    "festival_talk": "before_core uses festival_npc_pre; after_core with npc_core_program_seen uses festival_npc_post; otherwise neutral pre only if before_core, no invented post",
+    "companion_talk": "selected companion, present, not_on_duty, festival_free_social; actual spouse first, actual dating second, friend_or_neutral otherwise",
+    "host_or_scripted": "explicit existing node trigger only; not random ambient conversation",
+    "annual_talk": "explicit player topic; B/C before_core, announced program, speaker available and not on duty; A returns existing pre entry through baseline adapter",
+    "story_recall": "explicit player memory topic; list only eligible completed source events mapped to current festival; select one event per request; recheck current relationship and all hard conditions before display"
+  },
+  "same_phase_replay": "lock first shown baseline ID by save/festival/year/npc/phase; repeat it on subsequent same-phase clicks; no additional rewards",
+  "branch_replay": "same selected companion and branch repeats same baseline ID; current relationship and contexts rechecked before display",
+  "priority": "scripted node > explicitly chosen annual/story topic > base festival/companion topic; never auto-splice memory into the host script; baseline V1.1 entries are unchanged",
+  "affection_gain": 0,
+  "friendship_threshold": null,
+  "meaning_of_friend": "neutral or ordinary companion; no heart threshold, no assumed romance",
+  "post_program_seen": "set per NPC only after actual assigned core segment or corresponding weather-fallback program; never infer player win/participation from this",
+  "physical_actions": "text never commits touch; any later animated acceptance needs explicit player choice, separate contact flag and no refusal penalty",
+  "missing_or_unknown_conditions": "reject and report config error; release cannot conceal with generation or another NPC text",
+  "content_authored_in_package": true,
+  "context_tag_contracts": {
+    "npc_present": "speaker belongs to current 56-person attendance instance and is physically available at the current valid festival interaction point; not mere name in list",
+    "player_speaking_to_npc": "player explicitly selected this speaker through festival/companion talk, not a background NPC-to-NPC conversation",
+    "companion_present": "this exact NPC is accepted current companion and in same reachable social zone; not merely high friendship",
+    "not_on_duty": "schedule adapter confirms current slot is free from hosting, round participation, or essential stage duty",
+    "festival_free_social": "free window before core, defined intermission, or SOCIAL; cannot interrupt a locked performance or judged round",
+    "npc_core_program_seen": "speaker completed own assigned core program or equivalent weather-fallback; tracked per NPC and instance, independent of player victory or whether player skipped visuals",
+    "player_seated_nearby": "player and speaker actually occupy nearby configured seats; invitation to sit alone does not set this",
+    "banquet_social_area": "both are in a configured banquet conversation area, on valid boat deck or shore banquet; this tag alone never proves boarding",
+    "annual_program_announced": "current frozen variant is published in program board/mail and available as validated optional program or same-content static fallback",
+    "story_recall_requested": "player explicitly requested the memory submenu/entry; not ambient NPC chatter",
+    "annual_addon_active": "script owns the validated addon instance; its exact state and choice are authoritative",
+    "annual_host_ready": "actual host physically present at the currently bound addon display, reserved without conflicting essential duty"
+  },
+  "current_relationship_validation": "read authoritative current relationship facts, reject inconsistent/stale state; no numeric-heart inference",
+  "missing_context_behavior": "do not invent seating or scene participation; disable that contextual entry, use same-NPC safe baseline for matching phase if eligible",
+  "story_memory_policy": {
+    "events": "required_events are ALL completed; heart level and wish completion cannot substitute",
+    "relation": "source requirement retained; actual current authoritative dating or spouse facts, never stale past partner",
+    "unknown": "unknown event or unrecorded required flag fails closed",
+    "public_text": "authored lines recall nonprivate core events; no automatic optional touch or private overnight memory",
+    "replay": "one chosen event per explicit request; repeat is read-only; no ordinary chat slots, affection, source-event or contact writes",
+    "late_progress": "if forbidden later events or flags are present remove that line; do not reset character development",
+    "unmapped_festival": "use the same NPC authored festival baseline; never generate a generic story-name line"
+  }
+}

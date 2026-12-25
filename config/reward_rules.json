@@ -1,0 +1,354 @@
+{
+ "schema": "reward_rules",
+ "note": "代码直接算的奖励（2026-11-15 规则表统一，从代码搬来，数值没变；读表 runtime/rule_tables.gd 的 rewards()）。物品写编号。别处已经是表的奖励不在这里重复：心愿谢礼在 config/villagers.json 各人 wishes.<星>.reward（钱、物品、体力上限、开放项），试炼之窟的古物、琥珀和旧矿的化石在 config/mine_rules.json，地上东西掉什么在 config/world_objects.json，钓鱼宝箱出现的几率在 config/fishing_feel.json。",
+ "fish_treasure": {
+  "note": "钓鱼宝箱里出什么（档案 §13：“鱼饵、宝石、矿石、稀有虫卵等”）：每一行 [物品编号, 数量, 权重]，按权重抽一样。按版本分开，每条抛竿记录记着用的哪一版，旧记录照旧版核对：第 1 版 2026-11-09 以前；第 2 版按新物品总表；第 3 版（2026-11-10 主管定）加宽永通宝、面子、玻璃弹珠、铁皮玩具车；第 4 版（2026-11-12）加鹿角钩、双鲤结。改了要加一版、把会话的新版本号（game_fishing.gd 的 TREASURE_POOL_VERSION）跟着改。",
+  "version": 4,
+  "pools": {
+   "1": [
+    [
+     "bait",
+     3,
+     4
+    ],
+    [
+     "copper_ore",
+     2,
+     3
+    ],
+    [
+     "iron_ore",
+     1,
+     2
+    ],
+    [
+     "quartz",
+     1,
+     1
+    ]
+   ],
+   "2": [
+    [
+     "bait",
+     5,
+     24
+    ],
+    [
+     "copper_ore",
+     3,
+     16
+    ],
+    [
+     "iron_ore",
+     2,
+     12
+    ],
+    [
+     "silver_ore",
+     1,
+     7
+    ],
+    [
+     "gold_ore",
+     1,
+     4
+    ],
+    [
+     "quartz",
+     2,
+     8
+    ],
+    [
+     "amethyst",
+     1,
+     6
+    ],
+    [
+     "agate",
+     1,
+     5
+    ],
+    [
+     "jade",
+     1,
+     4
+    ],
+    [
+     "ruby",
+     1,
+     2
+    ],
+    [
+     "sapphire",
+     1,
+     2
+    ],
+    [
+     "rare_egg",
+     1,
+     3
+    ]
+   ],
+   "3": [
+    [
+     "bait",
+     5,
+     24
+    ],
+    [
+     "copper_ore",
+     3,
+     16
+    ],
+    [
+     "iron_ore",
+     2,
+     12
+    ],
+    [
+     "silver_ore",
+     1,
+     7
+    ],
+    [
+     "gold_ore",
+     1,
+     4
+    ],
+    [
+     "quartz",
+     2,
+     8
+    ],
+    [
+     "amethyst",
+     1,
+     6
+    ],
+    [
+     "agate",
+     1,
+     5
+    ],
+    [
+     "jade",
+     1,
+     4
+    ],
+    [
+     "ruby",
+     1,
+     2
+    ],
+    [
+     "sapphire",
+     1,
+     2
+    ],
+    [
+     "rare_egg",
+     1,
+     3
+    ],
+    [
+     "relic_02_2",
+     1,
+     1
+    ],
+    [
+     "relic_03_5",
+     1,
+     1
+    ],
+    [
+     "relic_04_1",
+     1,
+     1
+    ],
+    [
+     "relic_04_2",
+     1,
+     1
+    ]
+   ],
+   "4": [
+    [
+     "bait",
+     5,
+     24
+    ],
+    [
+     "copper_ore",
+     3,
+     16
+    ],
+    [
+     "iron_ore",
+     2,
+     12
+    ],
+    [
+     "silver_ore",
+     1,
+     7
+    ],
+    [
+     "gold_ore",
+     1,
+     4
+    ],
+    [
+     "quartz",
+     2,
+     8
+    ],
+    [
+     "amethyst",
+     1,
+     6
+    ],
+    [
+     "agate",
+     1,
+     5
+    ],
+    [
+     "jade",
+     1,
+     4
+    ],
+    [
+     "ruby",
+     1,
+     2
+    ],
+    [
+     "sapphire",
+     1,
+     2
+    ],
+    [
+     "rare_egg",
+     1,
+     3
+    ],
+    [
+     "relic_02_2",
+     1,
+     1
+    ],
+    [
+     "relic_03_5",
+     1,
+     1
+    ],
+    [
+     "relic_04_1",
+     1,
+     1
+    ],
+    [
+     "relic_04_2",
+     1,
+     1
+    ],
+    [
+     "tackle_antler_hook",
+     1,
+     4
+    ],
+    [
+     "charm_twin_carp_knot",
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ "pet_dig": {
+  "note": "宠物挖宝（开发定，用户 2026-11-09 授权）：会挖宝的宠物每天在每张户外图有 chance 的机会埋一处宝（按宠物的挖宝训练度在两个数之间），挖出 items 里按权重抽的一样，一件。",
+  "chance": [
+   0.1,
+   0.25
+  ],
+  "items": [
+   {
+    "item": "stone",
+    "weight": 25
+   },
+   {
+    "item": "coal",
+    "weight": 15
+   },
+   {
+    "item": "copper_ore",
+    "weight": 10
+   },
+   {
+    "item": "iron_ore",
+    "weight": 10
+   },
+   {
+    "item": "clay",
+    "weight": 15
+   },
+   {
+    "item": "quartz",
+    "weight": 5
+   },
+   {
+    "item": "amber",
+    "weight": 3
+   },
+   {
+    "item": "pine_cone",
+    "weight": 15
+   },
+   {
+    "item": "shell_fossil",
+    "weight": 1
+   },
+   {
+    "item": "fish_fossil",
+    "weight": 1
+   },
+   {
+    "item": "relic_03_5",
+    "weight": 1
+   },
+   {
+    "item": "relic_04_1",
+    "weight": 1
+   },
+   {
+    "item": "relic_04_2",
+    "weight": 1
+   }
+  ]
+ },
+ "fish_book": {
+  "3": {
+   "money": 0,
+   "bait": 20
+  },
+  "6": {
+   "money": 2000,
+   "bait": 20
+  },
+  "9": {
+   "money": 0,
+   "bait": 0
+  },
+  "all": {
+   "money": 5000,
+   "bait": 0
+  },
+  "jingzhe": {
+   "money": 0,
+   "bait": 0,
+   "item": "龙神鳞",
+   "requires_species": "惊蛰鲤",
+   "quantity": 1
+  }
+ }
+}

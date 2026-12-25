@@ -1,0 +1,189 @@
+{
+ "id": "temple_haiden",
+ "title": "惊蛰宫拜殿",
+ "size": [
+  20,
+  12
+ ],
+ "farm": false,
+ "start": [
+  9,
+  11
+ ],
+ "rows": [
+  "####################",
+  "####################",
+  "#_LL___LLLLLL__LLL_#",
+  "#_LL___LLLLLL__LLL_#",
+  "#__________________#",
+  "#___L__________L___#",
+  "#__________________#",
+  "#__________________#",
+  "#___L__________L___#",
+  "#__________________#",
+  "#__________________#",
+  "#########oo#########"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    9,
+    11
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "misake",
+   "text": "出门",
+   "arrive": [
+    10.0,
+    10.5
+   ],
+   "point": "惊蛰宫拜殿前",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "守一": [
+   5.5,
+   4.5
+  ],
+  "小澄": [
+   13.5,
+   4.5
+  ],
+  "参拜": [
+   9.5,
+   5.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "a1",
+   "name": "惊蛰宫拜殿",
+   "rect": [
+    1,
+    2,
+    18,
+    9
+   ],
+   "wall": "wall_jingzhe",
+   "floor": "floor_wood_dark",
+   "beam": -1
+  }
+ ],
+ "gaps": [
+  [
+   9,
+   11
+  ],
+  [
+   10,
+   11
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "upgrade/haiden_altar",
+   7,
+   2,
+   6,
+   2
+  ],
+  [
+   "f",
+   "upgrade/haiden_drum",
+   2,
+   2,
+   2,
+   2
+  ],
+  [
+   "f",
+   "upgrade/haiden_ema",
+   15,
+   2,
+   3,
+   2
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   4,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   15,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   4,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/jingzhe_pillar",
+   15,
+   8,
+   1,
+   1
+  ]
+ ]
+}

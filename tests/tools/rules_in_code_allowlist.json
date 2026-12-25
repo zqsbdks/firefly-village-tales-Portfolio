@@ -1,0 +1,174 @@
+{
+ "note": "规则别写回代码的白名单（2026-11-15 规则表统一；检查 tests/tools/test_rules_not_in_code.py）。files：现有代码里还直接写着物品编号、物品名或掉落数量的文件，每个最多几处（item 物品编号、drop 带掉落数量的行）和为什么；只许变少。words：和物品编号同名、但在代码里是别的意思的词，不算。",
+ "words": {
+  "axe": "工具种类：代码按工具种类分支（砍树、敲石、锄地、浇水、钓鱼、捕虫），不是掉落规则",
+  "hoe": "工具种类（同 axe）",
+  "pickaxe": "工具种类（同 axe）",
+  "watering_can": "工具种类（同 axe）",
+  "rod": "工具种类（同 axe）",
+  "net": "工具种类、捉法名（网捉）",
+  "fish": "类别名（钓鱼、鱼的图鉴、物品类别 fish）",
+  "stone": "捉法名（翻石块）、地上东西的种类、矿点种类",
+  "water": "地形、水域、浇水动作",
+  "bait": "挂饵的开关、物品类别",
+  "wood": "能砍的树的种类名",
+  "amber": "特殊来源名（琥珀复苏）、矿点种类",
+  "chest": "摆设种类（箱子）",
+  "egg": "物品类别（蛋）",
+  "persimmon": "树种名（柿树）",
+  "虫肉": "喂虫的食物类别名（蔬菜、水果、鱼、花蜜、虫肉五类，见 config/game_rules.json 的 FEED_MAIN），不是物品"
+ },
+ "files": {
+  "core/battle_insight.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "斗虫解说里提到的工具名（镰刀），是说明文字不是规则"
+  },
+  "core/battle_tactics.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "斗虫核心按虫种（蝉）写的特例打法（打法算法的一部分，核心模块不读斗虫表）"
+  },
+  "core/livestock_domain.gd": {
+   "item": 15,
+   "drop": 1,
+   "why": "畜牧核心：牲畜产物和宠物用品编号（核心模块不读文件）；物品表 livestock 一节已有产物，核心这份待改成由会话传入"
+  },
+  "runtime/clear_world.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "地图登记：倒木、落石要的工具名（斧头、镐子，给玩家看的说明文字；断桥、旧船要交的材料 2026-11-15 已搬进 config/story_rules.json 的 world_gates）"
+  },
+  "runtime/economy_rules.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "旧示例经济规则里的两样作物（旧功能农场）"
+  },
+  "runtime/game_progression.gd": {
+   "item": 6,
+   "drop": 0,
+   "why": "进度的独立示例配置（芜菁、纤维……），只给旧功能农场和测试用"
+  },
+  "runtime/game_session.gd": {
+   "item": 71,
+   "drop": 5,
+   "why": "会话：按物品编号分支的玩法判断（孵化箱、育虫瓮、龙神鳞、惊蛰鲤、开局工具和见面礼……）；带数量的 5 行：第一晚家具、再生液和诱虫灯的消耗与收回，都是用一个收一个的玩法动作（温室修复花费、琥珀标本框 2026-11-15 已搬进 config/game_rules.json）"
+  },
+  "runtime/gathering_catalog.gd": {
+   "item": 22,
+   "drop": 0,
+   "why": "旧示例采集目录（旧功能农场），清透农场采集照物品表 forage"
+  },
+  "runtime/grandparents.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "旧记里遗物“针线盒”的标题（说明文字，和物品同名；谜题页挖什么、奶奶的菜谱 2026-11-15 已搬进 config/story_rules.json）"
+  },
+  "runtime/home_layout.gd": {
+   "item": 3,
+   "drop": 0,
+   "why": "自己家布局的默认家具（布局资料），待搬进 home_layouts 表"
+  },
+  "runtime/insect_ecology_catalog.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "虫子目录：物品表捉法写法“诱虫灯”对到代码 lamp 的对照（读物品表用的词表，不是规则；远古虫权重和金蝉 2026-11-15 已搬进虫子养成表）"
+  },
+  "runtime/item_catalog.gd": {
+   "item": 30,
+   "drop": 0,
+   "why": "物品表里系统还要用的旧物品（legacy.kept）编号清单：读表模块本身，认旧编号用"
+  },
+  "runtime/old_mine.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "旧矿矿点种类名 coal（煤石），和物品编号同名"
+  },
+  "runtime/save_validators/v13_fishing.gd": {
+   "item": 7,
+   "drop": 0,
+   "why": "旧存档核对：第 13 版存档的固定编号，不能改"
+  },
+  "runtime/save_validators/v13_fishing_ecology.gd": {
+   "item": 15,
+   "drop": 0,
+   "why": "旧存档核对：第 13 版存档的固定鱼表，旧档要按当时的写法核对，不能改"
+  },
+  "runtime/save_validators/v9_insect_life.gd": {
+   "item": 5,
+   "drop": 0,
+   "why": "旧存档核对：第 9 版存档的固定虫名，不能改"
+  },
+  "runtime/tv_programs.gd": {
+   "item": 10,
+   "drop": 0,
+   "why": "村广播的文字里提到的虫名（说明文字）"
+  },
+  "runtime/villager_hints.gd": {
+   "item": 6,
+   "drop": 0,
+   "why": "村民提示台词里提到的超自然虫（说明文字）"
+  },
+  "runtime/villagers.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "恋爱用的手环、戒指编号（玩法判断：送这两样是告白、求婚）"
+  },
+  "runtime/wild_debris.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "地上杂物：水洼的“水”（地形名，和物品同名）"
+  },
+  "runtime/world_objects.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "读表模块：any 展开成的四样工具（镰刀 tool_05_1 是工具种类）"
+  },
+  "ui/audio/audio_manager.gd": {
+   "item": 3,
+   "drop": 0,
+   "why": "声音：按地面、地板名挑脚步声（画面表现）"
+  },
+  "ui/clear_farm/home_overlay.gd": {"item": 24, "drop": 0, "why": "界面：主角家新做法（2026-11-23）的墙纸地板和摆设图名，从 area_view.gd 搬过来的画面表现对照"},
+  "ui/clear_farm/area_view.gd": {
+   "item": 25,
+   "drop": 0,
+   "why": "界面：色块室内的墙纸地板摆设图名（画面表现）"
+  },
+  "ui/clear_farm/asset_catalog.gd": {
+   "item": 17,
+   "drop": 0,
+   "why": "界面：作物、物品对图的名字（画面表现）"
+  },
+  "ui/clear_farm/farm.gd": {
+   "item": 65,
+   "drop": 0,
+   "why": "界面：按物品编号挑图、挑动作、提示文字（画面表现）"
+  },
+  "ui/clear_farm/insect_detail.gd": {
+   "item": 1,
+   "drop": 0,
+   "why": "界面：再生液按钮（画面表现）"
+  },
+  "ui/clear_farm/mine_view.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "界面：矿洞面板图例里的石头、煤（画面表现）"
+  },
+  "ui/clear_farm/notebook.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "界面：手账里按物品编号挑图和说明（画面表现）"
+  },
+  "ui/clear_farm/story_view.gd": {
+   "item": 2,
+   "drop": 0,
+   "why": "界面：剧情演出里的道具图（画面表现）"
+  },
+  "ui/components/insect_motion.gd": {
+   "item": 28,
+   "drop": 0,
+   "why": "界面：按虫种名挑走路动作模板（画面表现，不是玩法规则）"
+  }
+ }
+}

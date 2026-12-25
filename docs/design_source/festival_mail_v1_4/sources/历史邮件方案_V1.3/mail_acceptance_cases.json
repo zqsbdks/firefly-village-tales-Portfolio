@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "真实主程序接入后的人工或引擎自动化验收；离线脚本只检查本用例文件结构",
+  "execution_status": "needs_engine_execution",
+  "engine_executed": false,
+  "cases": [
+    {
+      "id": "mail_acceptance.01",
+      "title": "适配器未启用或出现未知条件时停止投递",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["保持交接包 runtime_enabled=false；准备一封其余条件均满足的信。"],
+      "steps": ["加载目录并经过一天。", "在隔离测试档启用适配器，但将该信的一项条件换成未注册操作符，再经过一天。"],
+      "expected": ["两个场景均不得投递、发附件或接任务。", "未知操作符有可定位信件 ID 的诊断，不被忽略或当成 true。"]
+    },
+    {
+      "id": "mail_acceptance.02",
+      "title": "相识与资格门槛在排队和投递时分别复核",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["准备未相识角色，以及已相识且满足某封信门槛的角色；保留原相识与好感日志。"],
+      "steps": ["让未相识角色满足测试用心数，再运行邮件调度。", "让另一封信排队后，在投递前使其门槛不再满足。"],
+      "expected": ["未相识角色不因心数或信件系统被自动认识。", "暂时不合格信件等待且不占当天投递预算，不修改其原有好感或剧情。"]
+    },
+    {
+      "id": "mail_acceptance.03",
+      "title": "56 人同时满足资格时的每日投递预算",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["56 名 NPC 均已相识，准备多种符合资格的新邮件；同一天另有原节日通知。"],
+      "steps": ["连续经过数个游戏日，记录每日普通邮件及发送者。", "每日重复进入信箱、保存读取，重新触发当日调度。"],
+      "expected": ["每日普通邮件至多 2 封，同一发送者至多 1 封；重复调度不增加预算。", "原节日通知保留原规则，不挤占或突破普通邮件预算。"]
+    },
+    {
+      "id": "mail_acceptance.04",
+      "title": "发送者冷却、候选公平排序与队列去重",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["同一发送者同时有问候、邀请和感谢信；另有多封长期等待的低优先级邮件。"],
+      "steps": ["记录首次入队日，推进游戏日并间隔保存读取。", "在同一天重复扫描资格，观察 7 日冷却和等待加权排序。"],
+      "expected": ["每定义至多一个待发实例，等待日不会因扫描或读档重置。", "普通邮件遵守发送者 7 日冷却，服务信和感谢信按豁免配置处理，仍受每日预算限制。", "有效优先级和同分顺序符合 policy，不靠现实时间或随机重抽。"]
+    },
+    {
+      "id": "mail_acceptance.05",
+      "title": "候选地点与时间占位符在投递时形成可读快照",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["在隔离测试地图绑定一个可达公共场地和候选见面时段；地图名称仅为测试数据。"],
+      "steps": ["投递邀请并检查正文。", "保存后更换候选绑定、修改当前时间，再读取旧信及尝试改约。"],
+      "expected": ["正文没有未展开的 {meeting_place} 或 {meeting_window}，并能辨识原投递日期。", "旧正文快照不被重写；行动按钮依据当前可用场地和时段重新核对、必要时改约。"]
+    },
+    {
+      "id": "mail_acceptance.06",
+      "title": "收信、读信、归档与行动保持独立",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["分别收到附件信、邀请信和委托信；记录背包、任务、配方、好感和每日聊天次数。"],
+      "steps": ["只打开三封信，不按任何行动按钮，然后归档、重开、存读档。"],
+      "expected": ["仅阅读时间与归档状态改变，不领物、不接任务、不学配方、不完成事件、不升心或消耗聊天次数。", "归档中的未领附件和有效行动仍可访问，信件不被删除。"]
+    },
+    {
+      "id": "mail_acceptance.07",
+      "title": "满包领取保持整个附件待领",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["收到数量大于 1 的礼物附件，背包容量仅能容纳部分，且没有足够叠放空间。"],
+      "steps": ["领取附件，保存读取，再整理出完整容量后领取。"],
+      "expected": ["第一次不发部分物品、不落地、不丢件，附件保持 pending，提示清楚。", "整理后一次领取全部，物品数量与回执相符。"]
+    },
+    {
+      "id": "mail_acceptance.08",
+      "title": "附件领取双击与中断具有同一事务回执",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["准备可领附件；引擎测试环境可在背包变更和回执持久化边界注入中断。"],
+      "steps": ["快速重复领取，并分别在事务提交前后中断进程后恢复。"],
+      "expected": ["每个 save_id/mail_instance_id/attachment_id 最多发一份。", "恢复结果只能是未领取且背包未增加，或已领取且背包增加一次，不出现白领或吞件。"]
+    },
+    {
+      "id": "mail_acceptance.09",
+      "title": "配方投递前跨背包、储物与待发信去重",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["分别准备已学会、背包持纸、任一玩家储物处持纸、已有待发或待领同配方的测试档。"],
+      "steps": ["对 11 种配方运行资格扫描和投递调度；交换配方纸的储存位置后再次扫描。"],
+      "expected": ["任何已有知识、实物或有效待发配方均阻止重复新发，不以金币替代。", "移动物品、读档或重新扫描不会生成第二个同配方奖励。"]
+    },
+    {
+      "id": "mail_acceptance.10",
+      "title": "信到后从别处得到或学会配方",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["配方信已到但附件未领，准备从既有商店等正常来源取得同配方。"],
+      "steps": ["分别测试先持有配方纸、先学习配方，再按邮件领取。"],
+      "expected": ["信件保留，附件转为 satisfied_elsewhere，不额外发纸、退款或金币。", "提示准确区分已持有与已学会，原商店与学习功能保持有效。"]
+    },
+    {
+      "id": "mail_acceptance.11",
+      "title": "误出货或丢失配方纸后从原信补买",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["原配方信已投递且首次附件已解决，玩家未学会，配方纸确已不在所有持有或在途位置。"],
+      "steps": ["打开原信或归档信，确认价格并补买；另测试无原信回执和首次附件仍待领。"],
+      "expected": ["符合条件时按 recovery 配置扣金币并发恰好 1 张既有配方纸。", "无投递回执或首次附件仍待领时不可补买，不借此提前解锁配方。", "原信不重新投递，首次免费领取回执不重置。"]
+    },
+    {
+      "id": "mail_acceptance.12",
+      "title": "补买现场守卫阻止持有重复、满包和套利",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["准备可显示补买按钮的原信，以及持纸、待出货、另一封待领、已学会、金币不足和满包分支。"],
+      "steps": ["逐一尝试补买；打开确认窗后再改变金币、持有状态或当前出货价格后确认。"],
+      "expected": ["每次确认重新核对实时状态，任何副本仍存在或在途、配方已知、容量或金币不足均不扣款发纸。", "补买价低于当前出货价时阻止交易并诊断，不能通过买卖循环增金。", "出货尚未结算时有明确说明，结算后才重新判定丢失。"]
+    },
+    {
+      "id": "mail_acceptance.13",
+      "title": "补买事务双击、中断与合法再次丢失",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["补买条件满足，测试环境可在扣币、发纸与补买回执边界注入中断。"],
+      "steps": ["重复发送同一次补买确认，分别在事务边界中断并恢复。", "完成一笔后再次合法丢失副本，以新操作发起第二笔补买。"],
+      "expected": ["相同 action nonce 只扣一次金币并发一次纸，持久化无半笔交易。", "新操作仍需全部资格并正常付费，不会重新领免费附件，也不被旧 nonce 错判成已完成。"]
+    },
+    {
+      "id": "mail_acceptance.14",
+      "title": "领取、学习和制作配方是三次独立操作",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["获得一封有厨具或房屋门槛的配方信，但尚无对应厨具、房屋等级或材料。"],
+      "steps": ["读信、领纸，随后使用既有 learn_recipe 操作，再尝试制作。"],
+      "expected": ["读信和领纸均不自动学习；学习按既有学习流程处理，不被制作厨具条件错误阻止。", "制作仍按锁定的材料数量、厨具和房屋要求检查，不因邮件绕过条件。"]
+    },
+    {
+      "id": "mail_acceptance.15",
+      "title": "旧存档激活只渐进投递当前新目录",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["使用邮件升级前的真实旧存档，包含已相识角色、已学配方及既有阅读日志。"],
+      "steps": ["迁移、经过数日，再重复迁移和存读档。"],
+      "expected": ["记录一次基准日，保留原阅读日志；旧档不收到新玩家欢迎信。", "当前合格的新目录邮件按预算渐进投递，迁移提示仅一次；不补演过去事件，不重发已知配方。"]
+    },
+    {
+      "id": "mail_acceptance.16",
+      "title": "旧奖励历史不明时隔离而非猜测",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["旧档含仅有显示姓名、无稳定 ID 或无奖励领取回执的历史记录。"],
+      "steps": ["迁移并尝试读取或领取疑似对应旧奖励；再提供已核定的显式迁移映射。"],
+      "expected": ["不得按相似姓名、当前心数或事件标题自行映射及补奖，异常进入待确认隔离并可诊断。", "只有权威映射明确后按原回执恢复；映射过程不新增相识或剧情完成标志。"]
+    },
+    {
+      "id": "mail_acceptance.17",
+      "title": "原 370 心愿与 370 事件完全隔离",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["分别准备普通、交往及婚后档，记录全部 wish/event/shared_fact/关系状态与原心愿台账。"],
+      "steps": ["收读所有邮件种类，完成一次普通见面和一次普通委托；检查原事件 ready 状态。"],
+      "expected": ["不创建原心愿的替代 ID，不接取、完成或升级原心愿，不设置任何偶数事件完成或选择标志。", "普通见面始终是独立轻量交谈，不冒充 ready 剧情邀请；原关系条件和旧档适配缺口仍由原系统处理。"]
+    },
+    {
+      "id": "mail_acceptance.18",
+      "title": "配偶便笺与邮箱共享单一回执",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["准备与发送者同住农场的婚后档，分别启用与禁用家中便笺适配器。"],
+      "steps": ["投递同一封中性信并跨便笺、邮箱、归档访问；投递后改变关系状态并再次调度。"],
+      "expected": ["支持时使用家中便笺，否则邮箱，只有一个邮件实例和附件回执。", "不得安排配偶回原住所或复制第二封奖励；已收正文不因关系变化重写，当前行动现场复核。"]
+    },
+    {
+      "id": "mail_acceptance.19",
+      "title": "六名儿童青少年只在白天公共场所见面",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["六名未成年 NPC 各有邀请；测试绑定分别含白天公共区、夜间时段、私人室内和无法确认公共性的区域。"],
+      "steps": ["逐人尝试预约与到访，并在预约后把可用时段推迟到夜间。"],
+      "expected": ["仅明确可达的白天公共安排能够成立；当前候选窗为 10:00–16:00，改动需重新审核。", "不适格安排要求改约，不自动切到私人或夜间地点，不出现恋爱选项或亲密动作。"]
+    },
+    {
+      "id": "mail_acceptance.20",
+      "title": "未绑定地图与断路不生成确定地点",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["原包所有地图与坐标字段保持 null；另准备一个配置名存在但实际路径不可达的测试绑定。"],
+      "steps": ["尝试投递和接受邀请或普通委托，然后测试已经预约后发生断路。"],
+      "expected": ["未就绪绑定不投递可执行邀约或开放交付，不能用默认坐标、猜测地名或传送补救。", "断路后保留原信和进度，提供改约，NPC 不穿越障碍或卡进未修复区域。"]
+    },
+    {
+      "id": "mail_acceptance.21",
+      "title": "邀请上限与时段预留在确认时原子校验",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["已有 2 项未解决邀请，准备两封同时可操作的邀请及互相冲突的时段。"],
+      "steps": ["以两个 UI 入口快速确认，或在确认窗期间加入第三项邀请；再尝试预约同一 NPC 的冲突时段。"],
+      "expected": ["接受时原子核对上限与角色、玩家时段，不出现第四项未解决邀请或重复预留。", "仅收到或阅读邀请不占用 NPC 活动时段；失败保留信件且无惩罚。"]
+    },
+    {
+      "id": "mail_acceptance.22",
+      "title": "节日、忙碌和天气导致安排变化时保护原日程",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["普通见面已预约；另有节日全员出席安排、角色正在执行剧情或天气使场地不可用。"],
+      "steps": ["分别触发以上冲突，尝试到场对话和委托交付。"],
+      "expected": ["邮件不强制覆盖节日日程或中断重要剧情，也不声称 NPC 缺席节日。", "普通见面进入改约，忙碌时暂停交付且无期限惩罚；任何天气备用场地仍须有效绑定。"]
+    },
+    {
+      "id": "mail_acceptance.23",
+      "title": "拒绝、错过及取消邀请后可从原信改约",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["一封已投递邀请，记录好感与聊天次数。"],
+      "steps": ["分别测试拒绝后重新考虑、错过时段、主动取消及改约成功。"],
+      "expected": ["按 declined/needs_reschedule/scheduled 正确迁移，取消和错过释放预留，不扣好感或聊天次数。", "所有操作继续使用同一邀请 ID；原正文显示为旧邀请快照，新的安排可辨认。"]
+    },
+    {
+      "id": "mail_acceptance.24",
+      "title": "一次普通交谈的完成与中途离开区别",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["预约有效且双方在场，所需 NPC 自带展示道具已由场景适配器就绪，不要求玩家交物。"],
+      "steps": ["先只接近或读信，再进入见面选择先离开；重新安排后选择聊一会儿并确认结束句。"],
+      "expected": ["只接近、读信或未说完即中断均不完成，释放预留并允许改约。", "完整交谈仅写 visit 回执，不暗算看图、走路、下棋或亲密动作，不给物品、配方、好感或原剧情进度。"]
+    },
+    {
+      "id": "mail_acceptance.25",
+      "title": "普通委托只能明确接取且受来源和上限约束",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["准备未接、已有 3 项普通委托、目标物无可达来源及交付点未绑定等状态。"],
+      "steps": ["分别收读委托信、按接取及重复点击；在确认期间改变来源和上限。"],
+      "expected": ["仅有效的明确接取产生 active 状态；读信、领取其他附件或反复点击不接取新任务。", "资源来源、交付绑定、上限须实时核对；失败时原信保留，不偷用原奇数心愿名额。"]
+    },
+    {
+      "id": "mail_acceptance.26",
+      "title": "委托只消耗玩家所选普通品质精确物品",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["已接委托；背包混有不足数量普通物、优质物、大型畜产品及变异品种，箱内另有普通物。"],
+      "steps": ["用不足数、替代品和高品质物交付，再补齐普通物并明确选择交付。"],
+      "expected": ["不足、替代或高品质均不被消耗，不自动从箱子抽取，也不部分交付。", "有效交付只消耗所选背包内精确数量普通物，确认窗列明物品与金币。"]
+    },
+    {
+      "id": "mail_acceptance.27",
+      "title": "普通委托取消和重接沿用同一 ID",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["准备可接委托，并记录物品、金币、好感、原心愿和任务回执。"],
+      "steps": ["拒绝后重接、接取后取消并重接多次，期间跨日和保存读取。"],
+      "expected": ["任务在 available/active/cancelled 间按规则迁移，重接保留同一 mailquest ID，不创建新奖励实例。", "取消不消耗物品、不扣好感；未完成任务无截止惩罚，不改变原心愿锁心状态。"]
+    },
+    {
+      "id": "mail_acceptance.28",
+      "title": "委托交付结算与感谢信只有一次",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["已接委托且物品充足；可在扣物、加金币、完成回执与感谢信排队边界注入中断。"],
+      "steps": ["重复交付并在各边界中断恢复，之后读、归档和反复打开感谢信。"],
+      "expected": ["扣物、金币与 completed 回执原子提交，不能丢物未结算或领两次报酬。", "只有结算提交成功才排队感谢信，重复恢复只留一封；感谢信没有第二份附件或金币。"]
+    },
+    {
+      "id": "mail_acceptance.29",
+      "title": "跨年、存读档与目录重载不重置一次性内容",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["测试档含已读信、已领附件、已完成见面、已结清委托、等待信和未领附件。"],
+      "steps": ["跨年度、反复存读档、重载相同定义版本，并按主程序规则加载更新后的文字版本。"],
+      "expected": ["一次性回执均保留，已完成内容不因新年或改文重新发奖；等待项和未领项仍可继续。", "已收正文保持投递时快照，普通邮件没有凭空生成的年度对白变体。"]
+    },
+    {
+      "id": "mail_acceptance.30",
+      "title": "11 种补买来源、价格和关系变化后的可用性",
+      "status": "needs_engine_execution", "engine_executed": false,
+      "preconditions": ["逐一准备 11 种配方的合格丢失状态；原 7 种商店来源仍可访问，4 种为候选补买价。"],
+      "steps": ["比对补买价格与资源锁、当前出货价，检查既有商店配方仍可购买。", "已收信后降低好感、改变婚姻关系或使发送者暂时忙碌，再补买。"],
+      "expected": ["7 种沿用既有商店价格快照，4 种标明新候选价等待平衡验收，所有价格至少 50G 且不低于当前出货价。", "补买从已收信发起，不新增确定商店、地名或商人身份，不移除既有来源。", "已收信补买不重新要求好感、关系或发送者在场，但仍核对知识、持有、余额、容量与事务资格。"]
+    }
+  ]
+}

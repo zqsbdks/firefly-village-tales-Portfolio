@@ -1,0 +1,414 @@
+{
+ "format": 1,
+ "note": "中英日文本表（路线图 M0-03）。简中是源语言；en、ja 是开发初译（status=draft），正式翻译和译审归 M3-08。规范见 docs/systems/文本与输入接口.md。",
+ "languages": [
+  {
+   "id": "zh",
+   "name": "简体中文"
+  },
+  {
+   "id": "en",
+   "name": "English"
+  },
+  {
+   "id": "ja",
+   "name": "日本語"
+  }
+ ],
+ "tables": [
+  "ui.json",
+  "input.json",
+  "errors.json",
+  "guide.json",
+  "battle.json",
+  "battle_effects.json",
+  "insect.json",
+  "codex.json",
+  "mail.json",
+  "tv.json",
+  "hint.json",
+  "world.json",
+  "npc_life.json",
+  "content.json"
+ ],
+ "migrated": [
+  {
+   "file": "ui/clear_farm/farm.gd",
+   "functions": [
+    "show_create_character",
+    "_confirm_create",
+    "_new_modal",
+    "_draw_hud",
+    "act",
+    "_use_held",
+    "battle_rate",
+    "_enter_tree",
+    "_bedroom_locked_text",
+    "_plant_tree_here",
+    "_draw_temple",
+    "show_festival",
+    "_festival_look_row",
+    "_festival_look",
+    "_festival_annual_pick",
+    "_festival_summary",
+    "_festival_game_menu",
+    "_fireworks_wish",
+    "_boat_dish",
+    "_craft_fields",
+    "_prayer_wish",
+    "_stamp_menu",
+    "_festival_point",
+    "festival_game_done",
+    "_update_festival_marks",
+    "_festival_point_action",
+    "_withdraw_exhibit",
+    "_join_festival",
+    "_build_exit_signs",
+    "_travel_tile",
+    "_draw_old_mine",
+    "_update_main_marks",
+    "_draw_ruins",
+    "_draw_boat",
+    "_draw_lore",
+    "show_ruin",
+    "show_treasury",
+    "_ruin_task",
+    "_read_lore",
+    "_boat",
+    "_repair_boat",
+    "_finish_main",
+    "_loading_then",
+    "_draw_gate",
+    "_enter_door",
+    "_arrive",
+    "_draw_pen",
+    "_hit_big",
+    "_hit_debris",
+    "_wild_plant",
+    "_tick_clock",
+    "_pet_look_around",
+    "_show_chest",
+    "show_machine_place",
+    "_show_breeding",
+    "_gu_seal",
+    "show_gu_result",
+    "watch_gu_match",
+    "watch_cup_bout",
+    "_confirm_fusion",
+    "_breed_command",
+    "_amber_command",
+    "_machine_command",
+    "_finish_errand",
+    "_take_board",
+    "_deliver_order",
+    "_no_net_hint",
+    "_shut_door_hint",
+    "_scare_nearby",
+    "_use_lamp",
+    "show_old_mine",
+    "_npc_buttons",
+    "_romance_rows",
+    "_romance",
+    "_tell_wedding",
+    "show_duel",
+    "_wish_rows",
+    "_day_text",
+    "_accept_wish_after",
+    "_offer_altar",
+    "_claim_chronicle",
+    "finish_story",
+    "_trade_insect",
+    "_show_dialogue",
+    "_duel_key_hint",
+    "_duel_state_of",
+    "_dialogue_icons",
+    "_build_controls",
+    "_unhandled_input",
+    "_run_action",
+    "show_activity_pause",
+    "_update_camera",
+    "_toggle_grid",
+    "_update_grid_overlay",
+    "_seat_tip",
+    "_lie_down",
+    "_capture_bug",
+    "_shake_tree",
+    "request_restore",
+    "_announce_stamina_cap",
+    "_announce_level_ups",
+    "_late_hints",
+    "_notes_write",
+    "show_fortune",
+    "_diary_tick",
+    "show_tower_board",
+    "_diary_text",
+    "_show_tip",
+    "_refresh_tip",
+    "reset_guide",
+    "_item_name",
+    "_crop_name",
+    "_error_text_for",
+    "_confirm",
+    "text_speed_name",
+    "set_language",
+    "ask_insect_look",
+    "_capture_binding",
+    "resolve_conflict",
+    "reset_bindings",
+    "request_new_game",
+    "_sickle",
+    "_finish_eat",
+    "start_new_game",
+    "_rod_equip",
+    "_rod_unequip",
+    "_ship_from_bag",
+    "_discard_slot",
+    "show_fertilizers",
+    "_select_fertilizer",
+    "_learn_from_backpack",
+    "show_seeds",
+    "_select_seed",
+    "_ui_warm_row",
+    "_trade_after",
+    "_backpack_after",
+    "_house_upgraded",
+    "_install_bought_cookware",
+    "_offer_note",
+    "_shop_tabs_node",
+    "_shop_card",
+    "_shop_sell_card",
+    "_plot_hint",
+    "show_pond",
+    "cast_rod",
+    "_show_fish_card",
+    "_finish_fishing",
+    "_land_fishing",
+    "request_fishing_abandon",
+    "_abandon_fishing",
+    "_craft_from_book",
+    "_calendar_date",
+    "_date_text",
+    "_read_letter",
+    "_claim_letter",
+    "_rebuy_letter",
+    "_enter_home",
+    "_open_drawer",
+    "show_decor",
+    "_decor_hold_start",
+    "_decor_rotate",
+    "_decor_cancel",
+    "_decor_undo_last",
+    "_go_home",
+    "show_naturalist",
+    "_donate_specimen",
+    "_claim_naturalist",
+    "show_pet",
+    "show_pet_pack",
+    "show_pet_gift",
+    "show_pet_rename",
+    "show_cooking",
+    "request_sleep",
+    "_reveal_day",
+    "show_orchard",
+    "show_pen",
+    "_receipt_row",
+    "show_weather",
+    "_switch_word",
+    "_tv_use",
+    "_phono_menu",
+    "_choose_talent",
+    "_insect_name",
+    "ask_insect_names",
+    "_save_insect_names",
+    "show_insect_rename",
+    "_save_insect_name",
+    "_start_grass_pop",
+    "_tick_grass_pop",
+    "_catch_grass_pop",
+    "_insect_arrivals",
+    "show_cage_full",
+    "_release_from_cage",
+    "_insect_command",
+    "start_battle",
+    "_open_battle_view",
+    "_settle_battle",
+    "_battle_continue",
+    "_show_battle_report",
+    "start_match",
+    "_dispatch_info",
+    "_confirm_wager",
+    "_confirm_concede",
+    "_dispatch",
+    "_match_grass",
+    "_match_switch",
+    "_match_withdraw",
+    "_concede_match",
+    "_abandon_battle",
+    "_save_info",
+    "_save_summary",
+    "_save_time_text",
+    "request_load",
+    "request_save_recovery",
+    "_perform_save_recovery",
+    "_load_save",
+    "request_delete_save",
+    "_delete_save",
+    "request_title",
+    "request_quit",
+    "_buff_text",
+    "_buff_name",
+    "_dish_effect",
+    "_draw_hud_values",
+    "show_tower"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/notebook.gd",
+   "functions": [
+    "_frame"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/input_bindings.gd",
+   "functions": [
+    "key_name",
+    "pad_name",
+    "key_label",
+    "pad_label",
+    "prompt",
+    "action_name"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/guide.gd",
+   "functions": [
+    "text",
+    "tick",
+    "problem_tip"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/settings_page.gd",
+   "functions": [
+    "render",
+    "help_lines",
+    "_slot_range",
+    "_onoff",
+    "_display",
+    "_sound",
+    "_bindings",
+    "_access",
+    "_help"
+   ]
+  },
+  {
+   "file": "ui/components/emote_bubbles.gd",
+   "functions": [
+    "snapshot",
+    "catalog"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/rod_card.gd",
+   "functions": [
+    "open",
+    "_slot",
+    "_choices"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/festival_game_view.gd",
+   "functions": [
+    "_start_round",
+    "_score",
+    "_next",
+    "_pick_hint",
+    "_draw_header"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/mine_view.gd",
+   "functions": [
+    "_buttons",
+    "_press",
+    "_draw",
+    "_hint"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/museum_view.gd",
+   "functions": [
+    "_after"
+   ]
+  },
+  {
+   "file": "ui/components/acquisition_view.gd",
+   "functions": [
+    "caption"
+   ]
+  },
+  {
+   "file": "ui/components/plot_watering.gd",
+   "functions": [
+    "presentation"
+   ]
+  },
+  {
+   "file": "ui/components/save_slots.gd",
+   "functions": [
+    "inspect",
+    "_status"
+   ]
+  },
+  {
+   "file": "ui/components/screen_keyboard.gd",
+   "functions": [
+    "_build",
+    "_hint"
+   ]
+  },
+  {
+   "file": "ui/components/world_weather.gd",
+   "functions": [
+    "weather_name",
+    "calendar_label",
+    "forecast_text"
+   ]
+  },
+  {
+   "file": "ui/components/battle_feedback.gd",
+   "functions": [
+    "event_name",
+    "event_text",
+    "summary_lines"
+   ]
+  },
+  {
+   "file": "ui/clear_farm/insect_box_view.gd",
+   "functions": [
+    "_put_all",
+    "_pick_food",
+    "_feed_all"
+   ]
+  },
+  {
+   "file": "ui/components/activity_canvas.gd",
+   "functions": [
+    "impact_labels",
+    "callout_for",
+    "fishing_phase_caption",
+    "fishing_distance_text",
+    "fishing_identity_text",
+    "fishing_geometry",
+    "precision_feedback_text",
+    "fishing_behavior_presentation",
+    "fishing_behavior_text",
+    "_draw_precision_feedback",
+    "fishing_feedback",
+    "actor_phase",
+    "battle_result_caption",
+    "_draw_final_feedback"
+   ]
+  }
+ ]
+}

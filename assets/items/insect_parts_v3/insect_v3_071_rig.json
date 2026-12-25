@@ -1,0 +1,180 @@
+{
+ "note": "大蚊（第三版名单 071）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 241,200）。触角和喙画在头图里，没有单独的触角件；头按两眼宽度和喙尖对上整只图，触角因此比整只图短、张得窄。腹部画得比整只图粗约一倍，按长宽折中缩放（略短略粗）。足图的腿节短、胫跗节很长，整只图里腿节长，静止时脚尖对上、膝比整只图靠里。蚊只有一对翅（elytron），整只图平展，写 wings_spread；翅切件时做成半透明烟灰，整只图只去紫边。胸图后角带着一对平衡棒。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  241,
+  200
+ ],
+ "body": 280,
+ "front": 100,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -9.6,
+  39.4,
+  60.4
+ ],
+ "belly_joints": [
+  [
+   20,
+   -62
+  ],
+  [
+   20,
+   -32
+  ],
+  [
+   13,
+   -12
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_071_rig_thorax.png",
+   "pivot": [
+    72,
+    184
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_071_rig_head.png",
+   "pivot": [
+    112,
+    200
+   ],
+   "scale": 0.59,
+   "at": [
+    0,
+    -71
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_071_rig_abdomen.png",
+   "pivot": [
+    41,
+    3
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_071_rig_elytron.png",
+   "pivot": [
+    10,
+    73
+   ],
+   "scale": 0.576,
+   "rot": 10.1,
+   "at": [
+    24,
+    -38
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_071_rig_leg_front.png",
+   "pivot": [
+    5,
+    66
+   ],
+   "knee": [
+    142,
+    5
+   ],
+   "tip": [
+    460,
+    143
+   ],
+   "scale": 0.468,
+   "at": [
+    24,
+    -58
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_071_rig_leg_mid.png",
+   "pivot": [
+    5,
+    66
+   ],
+   "knee": [
+    143,
+    5
+   ],
+   "tip": [
+    461,
+    148
+   ],
+   "scale": 0.643,
+   "at": [
+    20,
+    -19
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_071_rig_leg_hind.png",
+   "pivot": [
+    5,
+    68
+   ],
+   "knee": [
+    158,
+    5
+   ],
+   "tip": [
+    515,
+    154
+   ],
+   "scale": 0.522,
+   "at": [
+    17,
+    -8
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_071_rig_head_belly.png",
+   "pivot": [
+    171,
+    150
+   ],
+   "scale": 0.57
+  },
+  "thorax_belly": {
+   "file": "insect_v3_071_rig_thorax_belly.png",
+   "pivot": [
+    66,
+    217
+   ],
+   "scale": 0.41,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_071_rig_abdomen_belly.png",
+   "pivot": [
+    50,
+    3
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -1
+   ]
+  }
+ },
+ "v3_name": "大蚊"
+}

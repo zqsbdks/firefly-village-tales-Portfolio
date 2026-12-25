@@ -1,0 +1,229 @@
+{
+ "note": "巨齿蛉（第三版名单 067）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 228,270）。胸部件按宽度定比例后比整只图的胸长，前胸顶端压到头底下，后胸尖端压在腹前；腹部按这个交界正好对上长度和宽度。整只图四翅平摊，按整只图写 wings_spread；翅膀原图去紫边后偏粉，按名单“灰褐色”切件时做成半透明烟灰（褐斑保留），整只图只去紫边。大颚图齿朝下，右颚写 flip_y 让齿朝内。按有大颚的虫动（stag）。11-11 大图复查：头部腹面图原来口器朝后、还自带一对小颚和须，翻倒时大颚和头分开悬空；改成 flip_y 让口器朝前，另存 insect_067_rig_head_belly_clean.png（手工擦掉自带的颚和须，只留头壳和上唇；y 64 以上全留，往下只留以 80,66 为心的上唇），大颚根正好压在头壳前缘两角。中足大半压在翅下，根按真虫放在胸侧；整只图里前足短、中后足长，各足比例照整只图分别定。",
+ "motion": "stag",
+ "wings_spread": true,
+ "whole_origin": [
+  228,
+  270
+ ],
+ "body": 318,
+ "front": 268,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -54.8,
+  38.2,
+  52.6
+ ],
+ "belly_joints": [
+  [
+   21,
+   -83
+  ],
+  [
+   26,
+   -54
+  ],
+  [
+   21,
+   -22
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_067_rig_thorax.png",
+   "pivot": [
+    56,
+    266
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_067_rig_head.png",
+   "pivot": [
+    55,
+    66
+   ],
+   "scale": 0.63,
+   "at": [
+    0,
+    -104
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_067_rig_abdomen.png",
+   "pivot": [
+    49,
+    3
+   ],
+   "scale": 0.545,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_067_rig_mandible.png",
+   "pivot": [
+    6,
+    95
+   ],
+   "tip": [
+    253,
+    27
+   ],
+   "scale": 0.5,
+   "rot": -104.7,
+   "flip_y": true,
+   "at": [
+    17,
+    -36
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_067_rig_antenna.png",
+   "pivot": [
+    4,
+    58
+   ],
+   "tip": [
+    301,
+    1
+   ],
+   "scale": 0.42,
+   "rot": -32,
+   "at": [
+    21,
+    -26
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_067_rig_elytron.png",
+   "pivot": [
+    5,
+    96
+   ],
+   "scale": 0.472,
+   "rot": 4.6,
+   "at": [
+    20,
+    -52
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_067_rig_hindwing.png",
+   "pivot": [
+    5,
+    44
+   ],
+   "scale": 0.574,
+   "rot": 17.8,
+   "at": [
+    20,
+    -31
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_067_rig_leg_front.png",
+   "pivot": [
+    4,
+    34
+   ],
+   "knee": [
+    91,
+    6
+   ],
+   "tip": [
+    211,
+    114
+   ],
+   "scale": 0.357,
+   "at": [
+    21,
+    -80
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_067_rig_leg_mid.png",
+   "pivot": [
+    4,
+    36
+   ],
+   "knee": [
+    93,
+    5
+   ],
+   "tip": [
+    232,
+    105
+   ],
+   "scale": 0.7,
+   "at": [
+    21,
+    -35
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_067_rig_leg_hind.png",
+   "pivot": [
+    4,
+    38
+   ],
+   "knee": [
+    107,
+    4
+   ],
+   "tip": [
+    301,
+    131
+   ],
+   "scale": 0.6,
+   "at": [
+    21,
+    -8
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_067_rig_head_belly_clean.png",
+   "pivot": [
+    79,
+    -12
+   ],
+   "scale": 0.44,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_067_rig_thorax_belly.png",
+   "pivot": [
+    87,
+    298
+   ],
+   "scale": 0.37,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_067_rig_abdomen_belly.png",
+   "pivot": [
+    58,
+    3
+   ],
+   "scale": 0.527,
+   "at": [
+    0,
+    -1
+   ]
+  }
+ },
+ "v3_name": "巨齿蛉"
+}

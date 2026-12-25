@@ -1,0 +1,60 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://tools/art/map_format/tilesets/overrides_icons.res" id="1_u71uo"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i7vv5"]
+texture = ExtResource("1_u71uo")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/custom_data_0 = "block"
+0:0/0/custom_data_1 = "挡路"
+1:0/0 = 0
+1:0/0/custom_data_0 = "pass"
+1:0/0/custom_data_1 = "可走"
+0:1/0 = 0
+0:1/0/custom_data_0 = "till"
+0:1/0/custom_data_1 = "可耕"
+1:1/0 = 0
+1:1/0/custom_data_0 = "no_till"
+1:1/0/custom_data_1 = "不可耕"
+2:1/0 = 0
+2:1/0/custom_data_0 = "place"
+2:1/0/custom_data_1 = "可放置"
+3:1/0 = 0
+3:1/0/custom_data_0 = "no_place"
+3:1/0/custom_data_1 = "不可放置"
+4:1/0 = 0
+4:1/0/custom_data_0 = "build"
+4:1/0/custom_data_1 = "可盖房"
+5:1/0 = 0
+5:1/0/custom_data_0 = "no_build"
+5:1/0/custom_data_1 = "不可盖房"
+6:1/0 = 0
+6:1/0/custom_data_0 = "none"
+6:1/0/custom_data_1 = "都不行"
+0:2/0 = 0
+0:2/0/custom_data_0 = "step_grass"
+0:2/0/custom_data_1 = "草声"
+1:2/0 = 0
+1:2/0/custom_data_0 = "step_dirt"
+1:2/0/custom_data_1 = "土声"
+2:2/0 = 0
+2:2/0/custom_data_0 = "step_stone"
+2:2/0/custom_data_1 = "石声"
+3:2/0 = 0
+3:2/0/custom_data_0 = "step_wood"
+3:2/0/custom_data_1 = "木声"
+4:2/0 = 0
+4:2/0/custom_data_0 = "step_water"
+4:2/0/custom_data_1 = "水声"
+0:3/0 = 0
+0:3/0/custom_data_0 = "no_spawn"
+0:3/0/custom_data_1 = "不刷新"
+
+[resource]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "id"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "name"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_i7vv5")

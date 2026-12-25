@@ -1,0 +1,218 @@
+{
+ "note": "埋葬虫（第三版名单 021）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 179,191）。胸用取图框（0,38,174,120）只留带橙边的前胸背板，上面那截颈圈（会盖住复眼）和下面的中后胸都裁掉。大颚小、和头画在一起，没有单独的颚件。鞘翅是左片，右侧镜像；腹末露出鞘翅一截，和整只图一样。头腹面图按口器朝前翻过来用（flip_y）。",
+ "motion": "beetle",
+ "whole_origin": [
+  179,
+  191
+ ],
+ "body": 398,
+ "front": 140,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -25,
+  12,
+  43
+ ],
+ "belly_joints": [
+  [
+   50,
+   -56
+  ],
+  [
+   58,
+   -9
+  ],
+  [
+   56,
+   56
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_021_rig_thorax_pn.png",
+   "region": [
+    0,
+    20,
+    174,
+    145
+   ],
+   "pivot": [
+    87,
+    135
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_021_rig_head.png",
+   "pivot": [
+    64,
+    95
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -75
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_021_rig_antenna.png",
+   "pivot": [
+    6,
+    64
+   ],
+   "tip": [
+    267,
+    14
+   ],
+   "scale": 0.5,
+   "rot": -21,
+   "at": [
+    24,
+    -42
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_021_rig_abdomen.png",
+   "pivot": [
+    63,
+    4
+   ],
+   "scale": 1.0,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_021_rig_elytron.png",
+   "pivot": [
+    118,
+    8
+   ],
+   "scale": 0.7,
+   "at": [
+    1,
+    -2
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_021_rig_hindwing.png",
+   "pivot": [
+    11,
+    12
+   ],
+   "scale": 0.75,
+   "rot": 22,
+   "at": [
+    8,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_021_rig_leg_front.png",
+   "pivot": [
+    18,
+    71
+   ],
+   "knee": [
+    166,
+    11
+   ],
+   "tip": [
+    282,
+    128
+   ],
+   "scale": 0.47,
+   "flip_y": true,
+   "at": [
+    20,
+    -28
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_021_rig_leg_mid.png",
+   "pivot": [
+    14,
+    53
+   ],
+   "knee": [
+    163,
+    8
+   ],
+   "tip": [
+    289,
+    111
+   ],
+   "scale": 0.65,
+   "at": [
+    10,
+    20
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_021_rig_leg_hind.png",
+   "pivot": [
+    17,
+    68
+   ],
+   "knee": [
+    176,
+    11
+   ],
+   "tip": [
+    351,
+    146
+   ],
+   "scale": 0.7,
+   "at": [
+    6,
+    68
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_021_rig_head_belly.png",
+   "pivot": [
+    70,
+    35
+   ],
+   "scale": 0.62,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_021_rig_thorax_belly.png",
+   "pivot": [
+    86,
+    3
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -84
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_021_rig_abdomen_belly.png",
+   "pivot": [
+    73,
+    4
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    45
+   ]
+  }
+ },
+ "v3_name": "埋葬虫"
+}

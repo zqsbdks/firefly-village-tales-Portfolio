@@ -1,0 +1,211 @@
+{
+ "note": "瓢虫（第三版名单 008）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 158,112）。前胸背板原来用矩形取图框裁顶裁底，11-11 大图复查时发现顶上一道直边切过金色领口、下沿也是直边，改成用完整背板，只按下沿弧线手工裁掉后胸（另存 insect_008_rig_pronotum.png），往后压 8 像素，头前移 11 像素。鞘翅往里转 2 度、外挪 1 像素，合缝直、尾端合拢。头小，大半压在前胸背板下面，整只图前胸前角露出的眼睛骨架里看不见。鞘翅部件是右侧那片（合缝直边在左），尾端是圆的、离合缝较远。整只图的足很短，缩放逐条按整只图定。部件图前胸背板的白斑画在两侧边上，整只图的白斑靠里；鞘翅内缘下段是弧，合缝下端留一个比整只图深一点的缺口。",
+ "motion": "beetle",
+ "whole_origin": [
+  158,
+  112
+ ],
+ "body": 288,
+ "front": 74,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -30,
+  24,
+  46
+ ],
+ "belly_joints": [
+  [
+   33,
+   -35
+  ],
+  [
+   36,
+   8
+  ],
+  [
+   33,
+   50
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_008_rig_pronotum.png",
+   "pivot": [
+    77,
+    100
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    8
+   ]
+  },
+  "head": {
+   "file": "insect_v3_008_rig_head.png",
+   "pivot": [
+    69,
+    88
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -38
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_008_rig_antenna.png",
+   "pivot": [
+    8,
+    56
+   ],
+   "tip": [
+    249,
+    17
+   ],
+   "scale": 0.27,
+   "rot": -31,
+   "at": [
+    20,
+    -36
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_008_rig_abdomen.png",
+   "pivot": [
+    61,
+    5
+   ],
+   "scale": 0.85,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_008_rig_elytron.png",
+   "pivot": [
+    8,
+    28
+   ],
+   "scale": 0.88,
+   "rot": 2,
+   "at": [
+    2,
+    2
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_008_rig_hindwing.png",
+   "pivot": [
+    16,
+    18
+   ],
+   "scale": 0.75,
+   "rot": 12,
+   "at": [
+    6,
+    6
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_008_rig_leg_front.png",
+   "pivot": [
+    12,
+    30
+   ],
+   "knee": [
+    139,
+    39
+   ],
+   "tip": [
+    252,
+    112
+   ],
+   "scale": 0.34,
+   "flip_y": true,
+   "at": [
+    48,
+    -10
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_008_rig_leg_mid.png",
+   "pivot": [
+    12,
+    34
+   ],
+   "knee": [
+    92,
+    10
+   ],
+   "tip": [
+    268,
+    108
+   ],
+   "scale": 0.39,
+   "at": [
+    65,
+    38
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_008_rig_leg_hind.png",
+   "pivot": [
+    16,
+    64
+   ],
+   "knee": [
+    126,
+    10
+   ],
+   "tip": [
+    320,
+    108
+   ],
+   "scale": 0.35,
+   "at": [
+    62,
+    120
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_008_rig_head_belly.png",
+   "pivot": [
+    75,
+    140
+   ],
+   "scale": 0.55
+  },
+  "thorax_belly": {
+   "file": "insect_v3_008_rig_thorax_belly.png",
+   "pivot": [
+    99,
+    5
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -62
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_008_rig_abdomen_belly.png",
+   "pivot": [
+    75,
+    5
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    85
+   ]
+  }
+ },
+ "v3_name": "瓢虫"
+}

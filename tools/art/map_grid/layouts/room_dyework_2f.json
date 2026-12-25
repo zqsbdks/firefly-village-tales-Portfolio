@@ -1,0 +1,799 @@
+{
+ "id": "room_dyework_2f",
+ "title": "织部染织工坊·二楼",
+ "size": [
+  29,
+  27
+ ],
+ "farm": false,
+ "start": [
+  25,
+  14
+ ],
+ "rows": [
+  "#############################",
+  "#############################",
+  "###____LL___L#____________###",
+  "#________LL__#____________LL#",
+  "#___LL___L___#____LL___LL___#",
+  "#___LL_______#____LL___L____#",
+  "#___LL____LL_#____LL________#",
+  "#____________#__________L___#",
+  "#____________#LL______LL___L#",
+  "#____LL______#####_##########",
+  "#L___________#####_##########",
+  "########_#########_##########",
+  "########_#####LL____LL______#",
+  "########_#####__________oo_L#",
+  "#___________________________#",
+  "#__LLL___LL__#L__LL_________#",
+  "#____________################",
+  "#____LL______################",
+  "#____________################",
+  "#__________________LLL______#",
+  "#________________________L__#",
+  "#___________________________#",
+  "#_LL____________LLL_L_______#",
+  "#L___________________L______#",
+  "#####______LL_________#######",
+  "#####L________________#######",
+  "#############################"
+ ],
+ "codes": {
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    24,
+    13
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_dyework",
+   "text": "下楼",
+   "arrive": [
+    25.0,
+    14.5
+   ],
+   "point": "楼梯下",
+   "arrive_name": "楼梯上"
+  }
+ ],
+ "spots": {
+  "床边·织部沙耶": [
+   3.5,
+   6.5
+  ],
+  "床边·织部杏": [
+   17.5,
+   6.5
+  ],
+  "家里": [
+   5.5,
+   18.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "1_D",
+   "name": "沙耶房间",
+   "rect": [
+    3,
+    2,
+    10,
+    1
+   ],
+   "wall": "wall_aizome_ws",
+   "floor": "floor_tatami_mat",
+   "beam": -1
+  },
+  {
+   "key": "1_D",
+   "name": "沙耶房间",
+   "rect": [
+    1,
+    3,
+    2,
+    8
+   ],
+   "wall": "wall_aizome_ws",
+   "floor": "floor_tatami_mat",
+   "beam": 0
+  },
+  {
+   "key": "1_D",
+   "name": "沙耶房间",
+   "rect": [
+    3,
+    3,
+    10,
+    8
+   ],
+   "wall": "wall_aizome_ws",
+   "floor": "floor_tatami_mat",
+   "beam": 3
+  },
+  {
+   "key": "1_E",
+   "name": "杏的房间",
+   "rect": [
+    14,
+    2,
+    12,
+    1
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": -1
+  },
+  {
+   "key": "1_E",
+   "name": "杏的房间",
+   "rect": [
+    14,
+    3,
+    12,
+    6
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 3
+  },
+  {
+   "key": "1_E",
+   "name": "杏的房间",
+   "rect": [
+    26,
+    3,
+    2,
+    6
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "1_F",
+   "name": "小起居间",
+   "rect": [
+    1,
+    14,
+    12,
+    5
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_wide_darkplank",
+   "beam": 11
+  },
+  {
+   "key": "1_F",
+   "name": "小起居间",
+   "rect": [
+    1,
+    19,
+    12,
+    5
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_wide_darkplank",
+   "beam": 19
+  },
+  {
+   "key": "1_F",
+   "name": "小起居间",
+   "rect": [
+    13,
+    19,
+    15,
+    5
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_wide_darkplank",
+   "beam": 16
+  },
+  {
+   "key": "1_F",
+   "name": "小起居间",
+   "rect": [
+    5,
+    24,
+    17,
+    2
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_wide_darkplank",
+   "beam": 24
+  },
+  {
+   "key": "1_H",
+   "name": "走廊",
+   "rect": [
+    14,
+    12,
+    14,
+    4
+   ],
+   "wall": "wall_koshi_paper_ws",
+   "floor": "floor_pine",
+   "beam": 9
+  }
+ ],
+ "gaps": [
+  [
+   8,
+   11
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   8,
+   13
+  ],
+  [
+   18,
+   9
+  ],
+  [
+   18,
+   10
+  ],
+  [
+   18,
+   11
+  ],
+  [
+   13,
+   14
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "下楼",
+   24,
+   13,
+   2,
+   1
+  ],
+  [
+   "r",
+   "iv/rug_round_braided",
+   7.5,
+   7.5
+  ],
+  [
+   "w",
+   "window_tall",
+   2.5,
+   1.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/scroll_flower",
+   6.5,
+   0.6499999999999999
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_jars",
+   10.5,
+   0.6499999999999999
+  ],
+  [
+   "f",
+   "extra/furniture/low_bookshelf",
+   7,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   12,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/dresser",
+   9,
+   3,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/sewing_box",
+   "seating/dresser",
+   10.0,
+   4,
+   22.46
+  ],
+  [
+   "f",
+   "seating/dresser_stool",
+   9,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "sv:f01_04",
+   4,
+   4,
+   2,
+   3
+  ],
+  [
+   "f",
+   "extra/furniture/wardrobe_western",
+   10,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_table_square",
+   5,
+   9,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "extra/furniture/low_table_square",
+   5.667,
+   10,
+   17.25
+  ],
+  [
+   "on",
+   "extra/desk/vase_flowers",
+   "extra/furniture/low_table_square",
+   6.333,
+   10,
+   17.25
+  ],
+  [
+   "f",
+   "npc/ni_g_plants_1_1",
+   1,
+   10,
+   1,
+   1
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug01",
+   20.5,
+   5.5
+  ],
+  [
+   "w",
+   "window_tall",
+   16.5,
+   0.6499999999999999
+  ],
+  [
+   "w",
+   "npc/ni_f13_dyework_1_6",
+   20.5,
+   0.6499999999999999
+  ],
+  [
+   "w",
+   "iv/string_lights_star",
+   24.0,
+   0.7
+  ],
+  [
+   "f",
+   "f_wardrobe",
+   26,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "sv:f06_04",
+   18,
+   4,
+   2,
+   3
+  ],
+  [
+   "f",
+   "extra/furniture/writing_desk",
+   23,
+   4,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/notebook_open",
+   "extra/furniture/writing_desk",
+   23.667,
+   5,
+   17.28
+  ],
+  [
+   "on",
+   "extra/desk/pen_holder",
+   "extra/furniture/writing_desk",
+   24.333,
+   5,
+   17.28
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_up",
+   23,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/vanity_small",
+   24,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   14,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_bookshelf",
+   15,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   22,
+   8,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/book_stack",
+   "extra/furniture/wide_lowcab_drawers",
+   23.0,
+   9,
+   22.46
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   27,
+   8,
+   1,
+   1
+  ],
+  [
+   "r",
+   "f_rug_rect",
+   14.5,
+   21.5
+  ],
+  [
+   "w",
+   "window_shoji",
+   5.5,
+   12.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/photo_family_wide",
+   14.5,
+   17.65
+  ],
+  [
+   "w",
+   "iv/lamp_wall_lily",
+   22.5,
+   18.0
+  ],
+  [
+   "w",
+   "iv/lamp_pendant_washi_square",
+   24.0,
+   17.4
+  ],
+  [
+   "f",
+   "extra/furniture/sofa3_new_down",
+   3,
+   15,
+   3,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/plant_big_fig",
+   9,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chabudai",
+   5,
+   17,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "extra/furniture/chabudai",
+   6.0,
+   18,
+   13.44
+  ],
+  [
+   "f",
+   "iv/loom",
+   19,
+   19,
+   3,
+   1
+  ],
+  [
+   "f",
+   "dye_cloth_rack",
+   25,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_teacab",
+   2,
+   22,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/fruit_bowl",
+   "f_teacab",
+   3.0,
+   23,
+   22.46
+  ],
+  [
+   "f",
+   "extra/furniture/long_dining_table",
+   16,
+   22,
+   3,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/sewing_box",
+   "extra/furniture/long_dining_table",
+   17.0,
+   23,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/manuscript",
+   "extra/furniture/long_dining_table",
+   18.0,
+   23,
+   23.04
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_left",
+   20,
+   22,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   1,
+   23,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/floor_lamp_new",
+   21,
+   23,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   11,
+   24,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "extra/furniture/wide_lowcab_sliding",
+   11.667,
+   25,
+   22.46
+  ],
+  [
+   "on",
+   "extra/desk/vase_flowers",
+   "extra/furniture/wide_lowcab_sliding",
+   12.333,
+   25,
+   22.46
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   5,
+   25,
+   1,
+   1
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_navy",
+   20.5,
+   14.5
+  ],
+  [
+   "w",
+   "window_shoji",
+   16.5,
+   10.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   20.5,
+   10.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/photo_family_small",
+   23.0,
+   11.1
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   25.5,
+   10.65
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   14,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab",
+   15,
+   12,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/vase_flowers",
+   "extra/furniture/narrow_lowcab",
+   15.5,
+   13,
+   22.46
+  ],
+  [
+   "f",
+   "f_coatrack",
+   27,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_corner_two",
+   14,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_bookshelf",
+   20,
+   12,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   17,
+   15,
+   2,
+   1
+  ]
+ ]
+}

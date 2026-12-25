@@ -1,0 +1,258 @@
+{
+ "note": "板足鲎（第三版名单 095）的斗虫骨架，11-11 部件表第二次重画后重切、重拼，手工逐件看图定：单位是整只参考图的像素，原点在前体头甲后缘中点（整只图的 200,148）。前腹部 abdomen 挂在头甲后缘；新图的“后腹部连尾剑”一件里后腹几节是竖着往下收尖的、尾剑却从右侧横着伸出（两个方向画在一起），用矩形框拆会留直边，所以手描多边形各抠一份：insect_095_rig_postabdomen.png（只留后腹几节，当 abdomen_2，接在前腹 tip）、insect_095_rig_telson.png（从尾剑锥体根部那道环线起，只留尾剑，当 abdomen_3，接在后腹尖上朝正后方）。head 是挂螯肢的空节点；第二排第一件小钳当螯肢（mandible），照整只图朝外伸。部件仍只有 3 条步足（整只图 4 条加桨足），按主管 11-11 定复用：legs 是 leg_1、leg_2、leg_3、leg_2b（第二步足的图再用一次）、leg_4（桨足）；静止方向对整只图足尖。整只图头前的一对长触角部件没有，骨架不加。",
+ "motion": "spider",
+ "whole_origin": [
+  200,
+  148
+ ],
+ "body": 330,
+ "front": 110,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_2b",
+  "leg_4"
+ ],
+ "leg_base": [
+  0,
+  4,
+  10,
+  16,
+  30
+ ],
+ "belly_joints": [
+  [
+   40,
+   -34
+  ],
+  [
+   42,
+   -18
+  ],
+  [
+   42,
+   -2
+  ],
+  [
+   40,
+   14
+  ],
+  [
+   36,
+   30
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_095_rig_thorax.png",
+   "pivot": [
+    153,
+    190
+   ],
+   "scale": 0.53,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "at": [
+    0,
+    -70
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_095_rig_abdomen.png",
+   "pivot": [
+    130,
+    8
+   ],
+   "tip": [
+    130,
+    205
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    -26
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_095_rig_postabdomen.png",
+   "pivot": [
+    88,
+    14
+   ],
+   "tip": [
+    88,
+    168
+   ],
+   "scale": 0.6
+  },
+  "abdomen_3": {
+   "file": "insect_v3_095_rig_telson.png",
+   "pivot": [
+    212,
+    55
+   ],
+   "tip": [
+    375,
+    50
+   ],
+   "scale": 0.75,
+   "rot": 90
+  },
+  "mandible": {
+   "file": "insect_v3_095_rig_mandible.png",
+   "pivot": [
+    138,
+    30
+   ],
+   "tip": [
+    5,
+    40
+   ],
+   "scale": 0.56,
+   "rot": 176,
+   "at": [
+    60,
+    10
+   ],
+   "open": 25
+  },
+  "leg_1": {
+   "file": "insect_v3_095_rig_leg_1.png",
+   "pivot": [
+    12,
+    70
+   ],
+   "knee": [
+    100,
+    10
+   ],
+   "tip": [
+    283,
+    140
+   ],
+   "scale": 0.5,
+   "at": [
+    60,
+    -30
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_095_rig_leg_2.png",
+   "pivot": [
+    12,
+    58
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    228,
+    135
+   ],
+   "scale": 0.6,
+   "at": [
+    62,
+    0
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_095_rig_leg_3.png",
+   "pivot": [
+    8,
+    25
+   ],
+   "knee": [
+    110,
+    18
+   ],
+   "tip": [
+    245,
+    112
+   ],
+   "scale": 0.6,
+   "at": [
+    60,
+    30
+   ]
+  },
+  "leg_2b": {
+   "file": "insect_v3_095_rig_leg_2.png",
+   "pivot": [
+    12,
+    58
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    228,
+    135
+   ],
+   "scale": 0.6,
+   "at": [
+    58,
+    62
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_095_rig_leg_4.png",
+   "pivot": [
+    10,
+    60
+   ],
+   "knee": [
+    140,
+    40
+   ],
+   "tip": [
+    350,
+    140
+   ],
+   "scale": 0.52,
+   "at": [
+    50,
+    112
+   ]
+  },
+  "thorax_belly": {
+   "file": "insect_v3_095_rig_thorax_belly.png",
+   "pivot": [
+    186,
+    240
+   ],
+   "scale": 0.47,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_095_rig_abdomen_belly.png",
+   "pivot": [
+    145,
+    8
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -26
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_095_rig_abdomen_2_belly.png",
+   "pivot": [
+    122,
+    5
+   ],
+   "scale": 0.45
+  }
+ },
+ "v3_name": "板足鲎"
+}

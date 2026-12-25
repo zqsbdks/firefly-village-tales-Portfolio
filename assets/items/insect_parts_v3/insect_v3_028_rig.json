@@ -1,0 +1,243 @@
+{
+ "note": "凤蝶（第三版名单 028）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 249,178；11-11 大图复查前误读成 210，胸画得比整只图长一截，已按整只图重排胸、头、腹，各件位置换算到新原点）。cut_v3.py 会先读到 11-10 试画的 ip_028（菜粉蝶），这只是强制读 ip3_028 重切的。前后翅图画的就是右侧的样子，不翻转。三条足的图根部都多画了一节带爪的脚（两头都是脚），用取图框裁掉，接点放在腿节根上。整只图里中足、后足很细很长、伸出后翅边缘，部件图的足粗，照整只图的长度放会太粗，所以足按体形放小、大多藏在翅下，只有后足脚尖从腹部两侧露出来。预览工具的静止姿势取待机第 0 秒，蝶蛾这一刻翅膀半合、看着比整只图窄；pv_028_rest.png 是同一骨架取待机 1.8 秒（翅膀全开）的对照。",
+ "motion": "butterfly",
+ "wings_spread": true,
+ "hind_under": true,
+ "whole_origin": [
+  249,
+  178
+ ],
+ "body": 197,
+ "front": 92,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -3,
+  35,
+  70
+ ],
+ "belly_joints": [
+  [
+   13,
+   -59
+  ],
+  [
+   14,
+   -45
+  ],
+  [
+   14,
+   -29
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_028_rig_thorax.png",
+   "pivot": [
+    60,
+    180
+   ],
+   "scale": 0.37,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_028_rig_head.png",
+   "pivot": [
+    51,
+    95
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -55
+   ]
+  },
+  "mouth": {
+   "file": "insect_v3_028_rig_mouth.png",
+   "pivot": [
+    10,
+    22
+   ],
+   "scale": 0.2,
+   "rot": -90,
+   "at": [
+    0,
+    -12
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_028_rig_antenna.png",
+   "pivot": [
+    8,
+    100
+   ],
+   "tip": [
+    245,
+    8
+   ],
+   "scale": 0.476,
+   "rot": -30,
+   "at": [
+    8,
+    -37
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_028_rig_abdomen.png",
+   "pivot": [
+    43,
+    3
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    -2
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_028_rig_elytron.png",
+   "pivot": [
+    8,
+    192
+   ],
+   "scale": 0.78,
+   "rot": 14,
+   "at": [
+    18,
+    -32
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_028_rig_hindwing.png",
+   "pivot": [
+    6,
+    45
+   ],
+   "scale": 0.89,
+   "rot": 5,
+   "at": [
+    10,
+    -14
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_028_rig_leg_front.png",
+   "region": [
+    38,
+    0,
+    164,
+    92
+   ],
+   "pivot": [
+    4,
+    52
+   ],
+   "knee": [
+    62,
+    6
+   ],
+   "tip": [
+    160,
+    88
+   ],
+   "scale": 0.55,
+   "at": [
+    7,
+    -48
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_028_rig_leg_mid.png",
+   "region": [
+    58,
+    0,
+    213,
+    116
+   ],
+   "pivot": [
+    4,
+    72
+   ],
+   "knee": [
+    112,
+    6
+   ],
+   "tip": [
+    210,
+    112
+   ],
+   "scale": 0.6,
+   "at": [
+    8,
+    -32
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_028_rig_leg_hind.png",
+   "region": [
+    70,
+    0,
+    299,
+    156
+   ],
+   "pivot": [
+    5,
+    88
+   ],
+   "knee": [
+    130,
+    6
+   ],
+   "tip": [
+    295,
+    150
+   ],
+   "scale": 0.55,
+   "at": [
+    7,
+    -14
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_028_rig_head_belly.png",
+   "pivot": [
+    64,
+    3
+   ],
+   "scale": 0.45,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_028_rig_thorax_belly.png",
+   "pivot": [
+    83,
+    3
+   ],
+   "scale": 0.25,
+   "at": [
+    0,
+    -68
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_028_rig_abdomen_belly.png",
+   "pivot": [
+    57,
+    3
+   ],
+   "scale": 0.38,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "凤蝶"
+}

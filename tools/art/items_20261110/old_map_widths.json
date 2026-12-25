@@ -1,0 +1,986 @@
+{
+ "说明": "上一批（items_20261108）家具 100 件、装饰 40 件的地图版宽度（源像素，一格 64，主角高 104）。natural 是按实物大小定的宽：室内美术那批给村民屋里缩过的 55 件照用它的宽，其余开发定（2026-11-10，暂定）；width 是实际用的宽 = natural 和“占地格数 × 64 + 16”取小的，免得图比占地宽出太多。tiles 是 game_config.gd 的 _decor_size 按名字定的占地宽（本表不改占地）。 largest_only：母版里带进了隔壁那件的一块（旗杆右边有半个竹篓），只留最大的一块，图标也照清过的重出。",
+ "items": {
+  "decor_01_1": {
+   "name": "竹篱笆",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_01_2": {
+   "name": "木栅栏",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_01_3": {
+   "name": "矮石墙",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_01_4": {
+   "name": "树篱",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_01_5": {
+   "name": "铁栏杆",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_02_1": {
+   "name": "竹篱笆门",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_02_2": {
+   "name": "木栅栏门",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_02_3": {
+   "name": "石灯笼",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "开发定"
+  },
+  "decor_02_4": {
+   "name": "纸灯笼挂架",
+   "tiles": 1,
+   "natural": 48,
+   "width": 48,
+   "from": "开发定"
+  },
+  "decor_02_5": {
+   "name": "木电线杆路灯",
+   "tiles": 1,
+   "natural": 80,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_03_1": {
+   "name": "陶土花盆",
+   "tiles": 1,
+   "natural": 32,
+   "width": 32,
+   "from": "开发定"
+  },
+  "decor_03_2": {
+   "name": "木花箱",
+   "tiles": 1,
+   "natural": 48,
+   "width": 48,
+   "from": "开发定"
+  },
+  "decor_03_3": {
+   "name": "长条花槽",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_03_4": {
+   "name": "户外木长椅",
+   "tiles": 1,
+   "natural": 96,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_03_5": {
+   "name": "秋千",
+   "tiles": 1,
+   "natural": 110,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_04_1": {
+   "name": "狸猫摆件",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "开发定"
+  },
+  "decor_04_2": {
+   "name": "青蛙摆件",
+   "tiles": 1,
+   "natural": 30,
+   "width": 30,
+   "from": "开发定"
+  },
+  "decor_04_3": {
+   "name": "水车",
+   "tiles": 1,
+   "natural": 110,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_04_4": {
+   "name": "竹筒惊鹿",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "decor_04_5": {
+   "name": "洗手钵",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定"
+  },
+  "decor_05_1": {
+   "name": "鲤鱼旗",
+   "tiles": 1,
+   "natural": 80,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_05_2": {
+   "name": "风铃架",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "decor_05_3": {
+   "name": "晾衣竿",
+   "tiles": 1,
+   "natural": 96,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_05_4": {
+   "name": "红色邮筒",
+   "tiles": 1,
+   "natural": 36,
+   "width": 36,
+   "from": "开发定"
+  },
+  "decor_05_5": {
+   "name": "自动贩卖机",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定"
+  },
+  "decor_06_1": {
+   "name": "公用电话亭",
+   "tiles": 1,
+   "natural": 72,
+   "width": 72,
+   "from": "开发定"
+  },
+  "decor_06_2": {
+   "name": "自行车",
+   "tiles": 1,
+   "natural": 76,
+   "width": 76,
+   "from": "开发定"
+  },
+  "decor_06_3": {
+   "name": "三轮车",
+   "tiles": 1,
+   "natural": 84,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_06_4": {
+   "name": "手推车",
+   "tiles": 1,
+   "natural": 72,
+   "width": 72,
+   "from": "开发定"
+  },
+  "decor_06_5": {
+   "name": "稻草堆",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "decor_07_1": {
+   "name": "大水缸",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "decor_07_2": {
+   "name": "雪人",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "decor_07_3": {
+   "name": "门松",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "开发定"
+  },
+  "decor_07_4": {
+   "name": "七夕竹",
+   "tiles": 1,
+   "natural": 80,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_07_5": {
+   "name": "石桌石凳",
+   "tiles": 1,
+   "natural": 110,
+   "width": 80,
+   "from": "开发定"
+  },
+  "decor_08_1": {
+   "name": "木信箱",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "decor_08_2": {
+   "name": "鸟巢箱",
+   "tiles": 1,
+   "natural": 48,
+   "width": 48,
+   "from": "开发定"
+  },
+  "decor_08_3": {
+   "name": "旗杆",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定",
+   "largest_only": true
+  },
+  "decor_08_4": {
+   "name": "竹编垃圾篓",
+   "tiles": 1,
+   "natural": 34,
+   "width": 34,
+   "from": "开发定"
+  },
+  "decor_08_5": {
+   "name": "空白木牌",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "furn_01_1": {
+   "name": "圆矮桌",
+   "tiles": 2,
+   "natural": 120,
+   "width": 120,
+   "from": "室内美术 map_interior/f_lowtable.png 的宽"
+  },
+  "furn_01_2": {
+   "name": "被炉",
+   "tiles": 1,
+   "natural": 176,
+   "width": 80,
+   "from": "室内美术 map_interior/f_kotatsu.png 的宽"
+  },
+  "furn_01_3": {
+   "name": "坐垫",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "室内美术 map_interior/f_cushion.png 的宽"
+  },
+  "furn_01_4": {
+   "name": "藤椅",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "furn_01_5": {
+   "name": "木长椅",
+   "tiles": 1,
+   "natural": 96,
+   "width": 80,
+   "from": "开发定"
+  },
+  "furn_02_1": {
+   "name": "布艺沙发",
+   "tiles": 2,
+   "natural": 120,
+   "width": 120,
+   "from": "开发定"
+  },
+  "furn_02_2": {
+   "name": "木餐桌",
+   "tiles": 2,
+   "natural": 128,
+   "width": 128,
+   "from": "室内美术 map_interior/f_dtable.png 的宽"
+  },
+  "furn_02_3": {
+   "name": "木餐椅",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_dchair.png 的宽"
+  },
+  "furn_02_4": {
+   "name": "书桌",
+   "tiles": 2,
+   "natural": 112,
+   "width": 112,
+   "from": "开发定"
+  },
+  "furn_02_5": {
+   "name": "儿童学习桌",
+   "tiles": 2,
+   "natural": 96,
+   "width": 96,
+   "from": "开发定"
+  },
+  "furn_03_1": {
+   "name": "梳妆台",
+   "tiles": 2,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_dresser.png 的宽"
+  },
+  "furn_03_2": {
+   "name": "衣柜",
+   "tiles": 2,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_wardrobe.png 的宽"
+  },
+  "furn_03_3": {
+   "name": "碗柜",
+   "tiles": 2,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_cupboard.png 的宽"
+  },
+  "furn_03_4": {
+   "name": "茶具柜",
+   "tiles": 2,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_teacab.png 的宽"
+  },
+  "furn_03_5": {
+   "name": "书架",
+   "tiles": 2,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_bookshelf.png 的宽"
+  },
+  "furn_04_1": {
+   "name": "神龛",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_shrine.png 的宽"
+  },
+  "furn_04_2": {
+   "name": "黑白电视",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_tv_bw.png 的宽"
+  },
+  "furn_04_3": {
+   "name": "彩色电视",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_tv_color.png 的宽"
+  },
+  "furn_04_4": {
+   "name": "真空管收音机",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "室内美术 map_interior/f_radio.png 的宽"
+  },
+  "furn_04_5": {
+   "name": "留声机",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "furn_05_1": {
+   "name": "电冰箱",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_fridge.png 的宽"
+  },
+  "furn_05_2": {
+   "name": "双缸洗衣机",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_washer.png 的宽"
+  },
+  "furn_05_3": {
+   "name": "电风扇",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "室内美术 map_interior/f_fan.png 的宽"
+  },
+  "furn_05_4": {
+   "name": "煤油炉",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "开发定"
+  },
+  "furn_05_5": {
+   "name": "火盆",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "furn_06_1": {
+   "name": "电饭锅",
+   "tiles": 1,
+   "natural": 34,
+   "width": 34,
+   "from": "开发定"
+  },
+  "furn_06_2": {
+   "name": "热水瓶",
+   "tiles": 1,
+   "natural": 22,
+   "width": 22,
+   "from": "开发定"
+  },
+  "furn_06_3": {
+   "name": "转盘电话",
+   "tiles": 1,
+   "natural": 34,
+   "width": 34,
+   "from": "室内美术 map_interior/f_phone.png 的宽"
+  },
+  "furn_06_4": {
+   "name": "脚踏缝纫机",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_sewing.png 的宽"
+  },
+  "furn_06_5": {
+   "name": "挂钟",
+   "tiles": 1,
+   "natural": 34,
+   "width": 34,
+   "from": "室内美术 map_interior/f_wallclock.png 的宽"
+  },
+  "furn_07_1": {
+   "name": "闹钟",
+   "tiles": 1,
+   "natural": 22,
+   "width": 22,
+   "from": "开发定"
+  },
+  "furn_07_2": {
+   "name": "台灯",
+   "tiles": 2,
+   "natural": 28,
+   "width": 28,
+   "from": "开发定"
+  },
+  "furn_07_3": {
+   "name": "吊灯",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "开发定"
+  },
+  "furn_07_4": {
+   "name": "纸罩落地灯",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "室内美术 map_interior/f_lamp.png 的宽"
+  },
+  "furn_07_5": {
+   "name": "被褥",
+   "tiles": 1,
+   "natural": 112,
+   "width": 80,
+   "from": "开发定"
+  },
+  "furn_08_1": {
+   "name": "木床",
+   "tiles": 2,
+   "natural": 128,
+   "width": 128,
+   "from": "室内美术 map_interior/f_bed.png 的宽"
+  },
+  "furn_08_2": {
+   "name": "双层床",
+   "tiles": 2,
+   "natural": 128,
+   "width": 128,
+   "from": "室内美术 map_interior/f_bunkbed.png 的宽"
+  },
+  "furn_08_3": {
+   "name": "摇篮",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定"
+  },
+  "furn_08_4": {
+   "name": "土灶",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_kamado.png 的宽"
+  },
+  "furn_08_5": {
+   "name": "水槽",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_sink.png 的宽"
+  },
+  "furn_09_1": {
+   "name": "竹碗架",
+   "tiles": 2,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定"
+  },
+  "furn_09_2": {
+   "name": "米缸",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "室内美术 map_interior/f_ricejar.png 的宽"
+  },
+  "furn_09_3": {
+   "name": "饭桌罩",
+   "tiles": 2,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定"
+  },
+  "furn_09_4": {
+   "name": "插花花瓶",
+   "tiles": 1,
+   "natural": 28,
+   "width": 28,
+   "from": "室内美术 map_interior/f_vase.png 的宽"
+  },
+  "furn_09_5": {
+   "name": "盆栽松",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_bonsai.png 的宽"
+  },
+  "furn_10_1": {
+   "name": "挂轴",
+   "tiles": 1,
+   "natural": 36,
+   "width": 36,
+   "from": "室内美术 map_interior/f_scroll.png 的宽"
+  },
+  "furn_10_2": {
+   "name": "达摩不倒翁",
+   "tiles": 1,
+   "natural": 26,
+   "width": 26,
+   "from": "室内美术 map_interior/f_daruma.png 的宽"
+  },
+  "furn_10_3": {
+   "name": "招财猫",
+   "tiles": 1,
+   "natural": 26,
+   "width": 26,
+   "from": "室内美术 map_interior/f_luckycat.png 的宽"
+  },
+  "furn_10_4": {
+   "name": "木雕熊",
+   "tiles": 1,
+   "natural": 36,
+   "width": 36,
+   "from": "开发定"
+  },
+  "furn_10_5": {
+   "name": "雏人偶",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "开发定"
+  },
+  "furn_11_1": {
+   "name": "风铃",
+   "tiles": 1,
+   "natural": 20,
+   "width": 20,
+   "from": "开发定"
+  },
+  "furn_11_2": {
+   "name": "金鱼缸",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_goldfish.png 的宽"
+  },
+  "furn_11_3": {
+   "name": "鸟笼",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_birdcage.png 的宽"
+  },
+  "furn_11_4": {
+   "name": "竹编虫笼",
+   "tiles": 1,
+   "natural": 34,
+   "width": 34,
+   "from": "室内美术 map_interior/f_bugcage.png 的宽"
+  },
+  "furn_11_5": {
+   "name": "昆虫标本框",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_bugframe.png 的宽"
+  },
+  "furn_12_1": {
+   "name": "鱼拓",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_gyotaku.png 的宽"
+  },
+  "furn_12_2": {
+   "name": "地球仪",
+   "tiles": 1,
+   "natural": 30,
+   "width": 30,
+   "from": "室内美术 map_interior/f_globe.png 的宽"
+  },
+  "furn_12_3": {
+   "name": "挂历",
+   "tiles": 1,
+   "natural": 34,
+   "width": 34,
+   "from": "室内美术 map_interior/f_calendar.png 的宽"
+  },
+  "furn_12_4": {
+   "name": "风景挂画",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_painting.png 的宽"
+  },
+  "furn_12_5": {
+   "name": "穿衣镜",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "开发定"
+  },
+  "furn_13_1": {
+   "name": "衣帽架",
+   "tiles": 2,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_coatrack.png 的宽"
+  },
+  "furn_13_2": {
+   "name": "雨伞架",
+   "tiles": 2,
+   "natural": 32,
+   "width": 32,
+   "from": "开发定"
+  },
+  "furn_13_3": {
+   "name": "鞋柜",
+   "tiles": 2,
+   "natural": 88,
+   "width": 88,
+   "from": "开发定"
+  },
+  "furn_13_4": {
+   "name": "暖帘",
+   "tiles": 1,
+   "natural": 64,
+   "width": 64,
+   "from": "室内美术 map_interior/f_noren.png 的宽"
+  },
+  "furn_13_5": {
+   "name": "屏风",
+   "tiles": 2,
+   "natural": 120,
+   "width": 120,
+   "from": "开发定"
+  },
+  "furn_14_1": {
+   "name": "障子隔断",
+   "tiles": 1,
+   "natural": 96,
+   "width": 80,
+   "from": "开发定"
+  },
+  "furn_14_2": {
+   "name": "竹帘",
+   "tiles": 1,
+   "natural": 56,
+   "width": 56,
+   "from": "开发定"
+  },
+  "furn_14_3": {
+   "name": "蚊帐",
+   "tiles": 1,
+   "natural": 112,
+   "width": 80,
+   "from": "开发定"
+  },
+  "furn_14_4": {
+   "name": "圆形编织地毯",
+   "tiles": 2,
+   "natural": 128,
+   "width": 128,
+   "from": "室内美术 map_interior/f_rug_round.png 的宽"
+  },
+  "furn_14_5": {
+   "name": "长方形花地毯",
+   "tiles": 2,
+   "natural": 160,
+   "width": 144,
+   "from": "室内美术 map_interior/f_rug_rect.png 的宽"
+  },
+  "furn_15_1": {
+   "name": "茶道用具",
+   "tiles": 1,
+   "natural": 44,
+   "width": 44,
+   "from": "开发定"
+  },
+  "furn_15_2": {
+   "name": "铁壶",
+   "tiles": 1,
+   "natural": 30,
+   "width": 30,
+   "from": "开发定"
+  },
+  "furn_15_3": {
+   "name": "立式钢琴",
+   "tiles": 1,
+   "natural": 128,
+   "width": 80,
+   "from": "室内美术 map_interior/f_piano.png 的宽"
+  },
+  "furn_15_4": {
+   "name": "吉他",
+   "tiles": 1,
+   "natural": 30,
+   "width": 30,
+   "from": "开发定"
+  },
+  "furn_15_5": {
+   "name": "唱片架",
+   "tiles": 2,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_records.png 的宽"
+  },
+  "furn_16_1": {
+   "name": "积木玩具箱",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_toybox.png 的宽"
+  },
+  "furn_16_2": {
+   "name": "木马",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "开发定"
+  },
+  "furn_16_3": {
+   "name": "小黑板",
+   "tiles": 1,
+   "natural": 48,
+   "width": 48,
+   "from": "室内美术 map_interior/f_blackboard_s.png 的宽"
+  },
+  "furn_16_4": {
+   "name": "算盘",
+   "tiles": 1,
+   "natural": 36,
+   "width": 36,
+   "from": "开发定"
+  },
+  "furn_16_5": {
+   "name": "书法桌",
+   "tiles": 2,
+   "natural": 128,
+   "width": 128,
+   "from": "室内美术 map_interior/f_calligraphy.png 的宽"
+  },
+  "furn_17_1": {
+   "name": "长火钵",
+   "tiles": 1,
+   "natural": 112,
+   "width": 80,
+   "from": "开发定"
+  },
+  "furn_17_2": {
+   "name": "炭炉",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "室内美术 map_interior/f_charcoal.png 的宽"
+  },
+  "furn_17_3": {
+   "name": "小酒柜",
+   "tiles": 2,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_liquor.png 的宽"
+  },
+  "furn_17_4": {
+   "name": "落地钟",
+   "tiles": 1,
+   "natural": 46,
+   "width": 46,
+   "from": "室内美术 map_interior/f_grandclock.png 的宽"
+  },
+  "furn_17_5": {
+   "name": "针线盒",
+   "tiles": 1,
+   "natural": 32,
+   "width": 32,
+   "from": "开发定"
+  },
+  "furn_18_1": {
+   "name": "熨斗",
+   "tiles": 1,
+   "natural": 28,
+   "width": 28,
+   "from": "开发定"
+  },
+  "furn_18_2": {
+   "name": "洗脸盆架",
+   "tiles": 2,
+   "natural": 44,
+   "width": 44,
+   "from": "开发定"
+  },
+  "furn_18_3": {
+   "name": "木浴桶",
+   "tiles": 1,
+   "natural": 76,
+   "width": 76,
+   "from": "开发定"
+  },
+  "furn_18_4": {
+   "name": "脸盆",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "开发定"
+  },
+  "furn_18_5": {
+   "name": "毛巾架",
+   "tiles": 2,
+   "natural": 56,
+   "width": 56,
+   "from": "开发定"
+  },
+  "furn_19_1": {
+   "name": "小方凳",
+   "tiles": 1,
+   "natural": 36,
+   "width": 36,
+   "from": "开发定"
+  },
+  "furn_19_2": {
+   "name": "角柜",
+   "tiles": 2,
+   "natural": 60,
+   "width": 60,
+   "from": "室内美术 map_interior/f_cornercab.png 的宽"
+  },
+  "furn_19_3": {
+   "name": "电视柜",
+   "tiles": 2,
+   "natural": 120,
+   "width": 120,
+   "from": "开发定"
+  },
+  "furn_19_4": {
+   "name": "花架",
+   "tiles": 2,
+   "natural": 44,
+   "width": 44,
+   "from": "室内美术 map_interior/f_plantstand.png 的宽"
+  },
+  "furn_19_5": {
+   "name": "盆栽橡皮树",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "室内美术 map_interior/f_rubberplant.png 的宽"
+  },
+  "furn_20_1": {
+   "name": "吊兰",
+   "tiles": 1,
+   "natural": 40,
+   "width": 40,
+   "from": "开发定"
+  },
+  "furn_20_2": {
+   "name": "墙上搁板",
+   "tiles": 1,
+   "natural": 60,
+   "width": 60,
+   "from": "开发定"
+  },
+  "furn_20_3": {
+   "name": "窗边小桌",
+   "tiles": 2,
+   "natural": 56,
+   "width": 56,
+   "from": "开发定"
+  },
+  "furn_20_4": {
+   "name": "储物篮",
+   "tiles": 1,
+   "natural": 52,
+   "width": 52,
+   "from": "室内美术 map_interior/f_basket.png 的宽"
+  },
+  "furn_20_5": {
+   "name": "地炉",
+   "tiles": 1,
+   "natural": 160,
+   "width": 80,
+   "from": "室内美术 map_interior/f_irori.png 的宽"
+  }
+ }
+}

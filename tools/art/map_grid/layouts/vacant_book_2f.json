@@ -1,0 +1,91 @@
+{
+ "id": "vacant_book_2f",
+ "title": "风铃巷空屋（修书）二楼",
+ "size": [
+  12,
+  10
+ ],
+ "farm": false,
+ "start": [
+  6,
+  7
+ ],
+ "rows": [
+  "############",
+  "############",
+  "#LLLLL_LLL_#",
+  "#______LLL_#",
+  "#__________#",
+  "#__________#",
+  "#_LL_______#",
+  "#_____oo___#",
+  "#_____oo___#",
+  "############"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    6,
+    7
+   ],
+   "size": [
+    2,
+    2
+   ],
+   "to": "vacant_book_1f",
+   "text": "下一楼",
+   "arrive": [
+    8.5,
+    7.5
+   ],
+   "point": "从二楼下来",
+   "arrive_name": "从一楼上来"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": []
+}

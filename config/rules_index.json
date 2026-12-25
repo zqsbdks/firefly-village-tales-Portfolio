@@ -1,0 +1,1049 @@
+{
+ "schema": "rules_index",
+ "note": "规则表目录（2026-11-15 规则表统一，主管定；用户：“以后我只需要看这个总览表，就能知道所有了”）。列出一共有哪几张规则表、各管什么、读表模块在哪、对应全物品总览哪一页。能写成数字或条件的规则都在这些表里，代码只留计算公式；统一写法：名字走文本表、图按图名或路径、掉落和奖励按物品编号。新加一张规则表要在这里登记（测试 clear_farm_rules_tables 会查 config/ 下每个文件都登记了、每张表的图、物品编号、地图编号、文本键都对得上）；全物品总览从这里列的、带 overview 的表一起生成，并记下这些表内容的指纹（测试 tools 下 test_rules_overview 查总览是不是最新）。",
+ "check_kinds": {
+  "item": "物品编号（运行时编号，runtime/item_names.gd 的 known）",
+  "item_key": "物品表的键（config/items_v2.json 的 items 键，如 veg_01_1；@ 开头的是类别，不查）",
+  "item_keys": "这个字典的键都是物品编号",
+  "item_key_keys": "这个字典的键都是物品表的键",
+  "image": "图的路径（res:// 或项目根目录起的路径），文件要在",
+  "art": "图名（地图图册、scenery: 登记图、marks: 捉虫标记图），runtime/art_variants.gd 解析得出",
+  "area": "地图编号（runtime/clear_world.gd 的 AREAS）",
+  "text": "文本键（config/localization/*.json）",
+  "festival_keys": "这个字典的键都是节日编号（config/villagers.json 的 festivals）",
+  "gd_consts": "代码里的表（GDScript 常量），常量要在",
+  "item_or_name": "物品编号或中文物品名（读表时按名字换编号）",
+  "item_or_name_keys": "这个字典的键都是物品编号或中文物品名",
+  "item_name": "中文物品名（虫种、鱼按名字当键的表：虫子养成、斗虫被动），物品表里要有这个名字"
+ },
+ "path_syntax": "检查路径：用点分开一层层往下找，* 表示这一层的全部（字典的每个值、数组的每一项），数字表示数组第几项；找到数组时逐项查。",
+ "tables": [
+  {
+   "id": "items",
+   "kind": "rules",
+   "file": "config/items_v2.json",
+   "title": "物品表",
+   "manages": "全部物品（名字、类别、售价、图）和跟着物品走的规则：作物生长、果树、鱼和虫的出没与属性、采集物、料理配方、机器、合成、商店、牲畜、宠物、建筑、工具升级。唯一的一份，直接改表（2026-11-15 起没有生成脚本）。",
+   "reader": "runtime/item_catalog.gd（作物 runtime/seasonal_crop_catalog.gd，鱼 runtime/fishing_ecology_catalog.gd，虫 runtime/insect_ecology_catalog.gd）",
+   "overview": [
+    "物品",
+    "鱼的出没",
+    "虫的出没"
+   ],
+   "tests": [
+    "tests/tools/test_items_table.py"
+   ],
+   "check": {
+    "item_key": [
+     "items.*.grows",
+     "items.*.icon_from",
+     "machines.*.*.out",
+     "livestock.*.product",
+     "tool_upgrades.*.material"
+    ],
+    "item_key_keys": [
+     "recipes",
+     "craft",
+     "machines",
+     "recipes.*.in",
+     "craft.*.in",
+     "machines.*.*.in",
+     "shops.*.offers",
+     "buildings.*.in",
+     "buildings.*.upgrades.*.in"
+    ],
+    "image": [
+     "items.*.icon",
+     "items.*.map",
+     "items.*.codex",
+     "items.*.on_tree",
+     "items.*.texture",
+     "items.*.rig",
+     "livestock.*.art.act",
+     "livestock.*.art.walk",
+     "pets.*.art.act",
+     "pets.*.art.walk",
+     "buildings.*.art.master"
+    ],
+    "area": [
+     "items.*.insect.where"
+    ]
+   },
+   "area_extra": [
+    "trial_cave",
+    "old_mine",
+    "amber"
+   ]
+  },
+  {
+   "id": "world_objects",
+   "kind": "rules",
+   "file": "config/world_objects.json",
+   "title": "地上能碰的东西",
+   "manages": "开局障碍、每天补的杂物、野树、树桩、雷击焦木、翻找点、矿洞石头：怎么打、敲几下、体力、掉什么、会不会再有、在哪类地方；哪张图的大树另掉什么（area_tree_extras）、采集点顺手捡到的（forage_extras）。物品都写编号。",
+   "reader": "runtime/world_objects.gd",
+   "overview": [
+    "地上能碰的东西"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_world_objects.gd"
+   ],
+   "check": {
+    "item": [
+     "objects.*.drops.*.0",
+     "objects.tree_stump.hardwood.*.0",
+     "wild_species.*.seed",
+     "area_tree_extras.cicada_forest.*.0",
+     "forage_extras.*.item"
+    ],
+    "text": [
+     "objects.*.name",
+     "wild_species.*.name"
+    ],
+    "art": [
+     "objects.*.art"
+    ]
+   }
+  },
+  {
+   "id": "decor_rules",
+   "kind": "rules",
+   "file": "config/decor_rules.json",
+   "title": "背景装饰规则",
+   "manages": "房子、栅栏、路灯、装饰树、林子、石头摆设、室内家具这些不能互动（或只能按键互动）的东西：挡不挡路、挡哪几格、前后遮挡、影子、四季、能不能互动。",
+   "reader": "runtime/map_rules.gd（总览用 tools/qa/world_catalog/map_rules.py）",
+   "overview": [
+    "背景装饰"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_decor_rules.gd"
+   ],
+   "check": {
+    "image": [
+     "kinds.*.art"
+    ],
+    "area": [
+     "exceptions.*.map"
+    ]
+   }
+  },
+  {
+   "id": "ground",
+   "kind": "rules",
+   "file": "tools/art/map_format/map_defs.gd",
+   "format": "gdscript",
+   "title": "地面、地砖、耕地",
+   "manages": "地面种类（能不能走、能不能耕、能不能放东西、能不能盖房、能不能钓鱼、哪种水、脚步声）、玩家铺的地砖、耕地。还写在地图格式脚本里（改了要重跑 build_format_tilesets.gd），背景规则表的 ground 一节指向这里，游戏和总览都按它读，不另抄一份。",
+   "reader": "runtime/map_rules.gd 的 ground_kinds、floor_kinds、tilled_kinds",
+   "overview": [
+    "地板地面"
+   ],
+   "check": {
+    "gd_consts": [
+     "GROUND",
+     "FLOOR",
+     "TILLED"
+    ]
+   }
+  },
+  {
+   "id": "weather",
+   "kind": "rules",
+   "file": "config/weather.json",
+   "title": "天气和日历",
+   "manages": "各季每种天气的权重（下雨、大风、雷雨、下雪……的机会）、固定天气日（开春第一天、节日、惊蛰日）。节日日期在 villagers 表的 festivals。",
+   "reader": "runtime/weather_calendar.gd",
+   "overview": [
+    "天气节日"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_weather_calendar.gd"
+   ],
+   "check": {
+    "text": [
+     "weathers.*"
+    ],
+    "festival_keys": [
+     "festivals.except"
+    ]
+   }
+  },
+  {
+   "id": "villagers",
+   "kind": "rules",
+   "file": "config/villagers.json",
+   "title": "村民、节日、心愿",
+   "manages": "56 名村民的日程、住处、礼物喜好、心愿（要交什么、谢礼：钱、物品、体力上限、开放项）和节日（日期、场地、各人站位）。由 tools/data/build_villagers.py 从 docs/design_source/npc_v4_1/ 等原件生成；节日日期以 docs/design_source/festival_mail_v1_4/ 为准。",
+   "reader": "runtime/villagers.gd、runtime/village_life.gd（节日天气 runtime/weather_calendar.gd，心愿谢礼 runtime/game_config.gd 的 WISH_INFO）",
+   "overview": [
+    "天气节日",
+    "奖励"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_wishes.gd"
+   ],
+   "check": {
+    "area": [
+     "festivals.*.phases.*.center.0",
+     "festivals.*.phases.*.positions.*.0"
+    ]
+   }
+  },
+  {
+   "id": "balance",
+   "kind": "rules",
+   "file": "config/balance.json",
+   "title": "基础数值",
+   "manages": "体力上限和成长（起点、封顶、技能每级、修复每处、滋补料理）、技能等级阈值和做每件事给的经验、虫子锻炼。CROPS 等几节是早期示例农场的旧数值。",
+   "reader": "runtime/game_config.gd、runtime/game_progression.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "基础数值"
+   ],
+   "check": {
+    "item": [
+     "STAMINA.tonic_dishes"
+    ]
+   }
+  },
+  {
+   "id": "fishing_feel",
+   "kind": "rules",
+   "file": "config/fishing_feel.json",
+   "title": "钓鱼手感",
+   "manages": "钓鱼拉扯手感（bite 4 的拉力、拽、过载）、咬钩等待和试探、bite 3 起点和宽限、宝箱出现几率、竿每级加成。张力公式在 core/fishing_session.gd。",
+   "reader": "runtime/game_fishing.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_rod.gd"
+   ],
+   "check": {}
+  },
+  {
+   "id": "hit_feel",
+   "kind": "rules",
+   "file": "config/hit_feel.json",
+   "title": "打击手感",
+   "manages": "砍树、敲石头、割草的打击反馈（2026-11-15）：按被打的东西分类的顿帧、震屏、工具回弹、材料层音效、碎屑片数，最后一下和普通一下分开；震屏、回弹、树落地、碎屑物理和碎屑图（新图名约定与没图时的兜底区域）。只管表现，不碰结算。",
+   "reader": "ui/clear_farm/hit_feel.gd、ui/components/impact_fx.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_hit_feel.gd"
+   ],
+   "check": {
+    "image": [
+     "chip_art.fallback.*.image"
+    ]
+   }
+  },
+  {
+   "id": "mine",
+   "kind": "rules",
+   "file": "config/mine_rules.json",
+   "title": "矿洞",
+   "manages": "试炼之窟（层数、休息层、各段石头和琥珀石的比例、古物和琥珀几率、古物池）和九曲旧矿（层数、六段、每段矿点比例、宝石、矿物、化石、石头里顺带的东西、各矿点掉几个）。矿点本身的镐子等级、耐久、图在地上物件表。",
+   "reader": "runtime/old_mine.gd（九曲旧矿）、runtime/game_config.gd 和会话 _mine_drops（试炼之窟）",
+   "overview": [
+    "矿洞"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_mine.gd"
+   ],
+   "check": {
+    "item": [
+     "trial.stone.item",
+     "trial.amber_stone.item",
+     "trial.amber_stone.insect_amber",
+     "trial.amber_item",
+     "trial.relics",
+     "old_mine.gems.*.item",
+     "old_mine.minerals.*",
+     "old_mine.fossils",
+     "old_mine.stone_extras.*.item",
+     "old_mine.stone_item",
+     "old_mine.coal_item"
+    ],
+    "item_keys": [
+     "old_mine.ore_art"
+    ],
+    "text": [
+     "old_mine.segments.*.name",
+     "old_mine.segments.*.look"
+    ],
+    "art": [
+     "old_mine.ore_art.*",
+     "old_mine.ore_art_default"
+    ]
+   }
+  },
+  {
+   "id": "rewards",
+   "kind": "rules",
+   "file": "config/reward_rules.json",
+   "title": "奖励",
+   "manages": "代码直接算的奖励：钓鱼宝箱里出什么（按版本）、宠物挖宝。心愿谢礼在村民表、矿洞古物在矿洞表、地上东西掉什么在地上物件表。",
+   "reader": "runtime/game_fishing.gd 的 treasure_pool、runtime/game_config.gd 的 PET_TREASURE_*",
+   "overview": [
+    "奖励"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_pet.gd",
+    "tests/clear_farm/test_clear_farm_talents.gd"
+   ],
+   "check": {
+    "item": [
+     "fish_treasure.pools.*.*.0",
+     "pet_dig.items.*.item"
+    ]
+   }
+  },
+  {
+   "id": "battle",
+   "kind": "rules",
+   "file": "config/battle_rules.json",
+   "title": "斗虫",
+   "manages": "斗虫塔十层守关人（虫池、阵容、开放条件、每层奖励）、限定挑战、周六擂台赛、斗虫大会、试炼之窟斗虫台、营业时间、星级属性总值（dojo 一节）；140 招每招怎么算、按类分的名单、100 种虫各能学哪些招（skills 一节）；100 种虫各归哪一类（families）、对手按惊蛰宫修复进度能用哪些虫（rival_tiers）、攻防比指数和对局节奏（pace：试探期多长、伤害和出手间隔倍数、越打越急、残血加快、开打多少秒内打不倒、一场最多几秒；不进存档指纹）、100 种虫各自的习性被动（passives：机制、两个参数、叫法）。",
+   "reader": "runtime/dojo_config.gd、runtime/battle_skills.gd、runtime/battle_families.gd、runtime/rival_tiers.gd、runtime/battle_passive_adapter.gd、runtime/game_config.gd 的 BATTLE_PACE（经 runtime/rule_tables.gd）",
+   "overview": [
+    "斗虫"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_battle_ai.gd",
+    "tests/core/test_battle_mitigation.gd",
+    "tests/core/test_battle_tactics.gd"
+   ],
+   "check": {
+    "item_keys": [
+     "dojo.REWARDS.*.items",
+     "dojo.CUP_PRIZES.*.items"
+    ],
+    "item": [
+     "dojo.HALL_TROPHY",
+     "dojo.CHALLENGES.*.trophy"
+    ],
+    "item_name_keys": [
+     "passives.species"
+    ]
+   }
+  },
+  {
+   "id": "insects",
+   "kind": "rules",
+   "file": "config/insect_rules.json",
+   "title": "虫子养成",
+   "manages": "按虫种写的养成和捕捉规则：远古虫复苏权重和碎块、星级捕捉率和倍数、性格、食性、体长、旧招表和体型模板招、各种找法的几率、陷阱杯、鸣虫和叫声、飞着的体型、超自然虫怎么请出、稀有虫条件、村民换虫、天赋加成、珍虫之坛的金蝉。虫的出没、属性在物品表每种虫的 insect 一节。",
+   "reader": "runtime/game_insect_life.gd（远古虫权重和金蝉 runtime/insect_ecology_catalog.gd 也读，经 runtime/rule_tables.gd）",
+   "overview": [
+    "虫子养成"
+   ],
+   "tests": [
+    "tests/session/test_game_insect_life.gd",
+    "tests/clear_farm/test_clear_farm_insect_finding.gd"
+   ],
+   "check": {
+    "item_name_keys": [
+     "ANCIENT_WEIGHTS",
+     "ANCIENT_PIECES",
+     "INSECT_DIETS",
+     "LENGTHS_MM",
+     "SONGS",
+     "SUPERNATURAL",
+     "SPIRIT_CODEX",
+     "RARE_CONDITIONS"
+    ],
+    "item_name": [
+     "SINGERS",
+     "TRADE_SKIP",
+     "GOLDEN"
+    ],
+    "item": [
+     "SUPERNATURAL.*.item"
+    ]
+   }
+  },
+  {
+   "id": "game_rules",
+   "kind": "rules",
+   "file": "config/game_rules.json",
+   "title": "游戏汇总规则",
+   "manages": "原来写在 runtime/game_config.gd 里、按名字写的各节：虫食（什么能喂、练哪项、果冻、虫肉、各类主属性）、能生吃的野生物产、畜牧工具、肥料效果、博物笔记、季节大订单、额外设备（饲养箱、融合台、养蛊瓮）、洒水器范围、储物箱、农用设备和作用、护身符、额外合成（星石戒指、再生液）、额外摆设、家具占地和挂墙、宠物玩具、玩法开放、见面礼、训练师和考验者、工具升级用的矿石、挥工具的体力、厨具和料理效果的字、房子升级、能送的几样、练习委托、惊蛰宫 11 处修复花费、祭坛。",
+   "reader": "runtime/game_config.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "汇总规则"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_machines.gd",
+    "tests/clear_farm/test_clear_farm_season_orders.gd"
+   ],
+   "check": {
+    "item": [
+     "PEN_FEED",
+     "INSECT_FOOD_RULES.attack_feed",
+     "INSECT_MEAT",
+     "WILD_FOODS.*.0",
+     "ANIMAL_TOOLS",
+     "FERTILIZER_ITEMS.*",
+     "FARM_EQUIPMENT",
+     "TOOL_ORES",
+     "GIFT_ITEMS",
+     "TEMPLE_BASE_ITEMS",
+     "SPRINKLERS.*.craft",
+     "NATURALIST_CHAPTERS.*.items"
+    ],
+    "item_keys": [
+     "INSECT_FOOD_RULES.extra",
+     "STAT_JELLIES",
+     "ATTR_JELLIES",
+     "CHARMS",
+     "EQUIPMENT_EFFECTS",
+     "NATURALIST_CHAPTERS.*.reward",
+     "SEASON_ORDERS.*.*.items",
+     "SEASON_ORDERS.*.*.reward",
+     "HOUSE_UPGRADES.*.items",
+     "EXTRA_CRAFT.*.cost",
+     "EXTRA_MACHINES.*.cost",
+     "COOKWARE",
+     "PET_TOYS",
+     "TEMPLE_REGIONS.*.5",
+     "TRAINERS.*.items"
+    ],
+    "item_name": [
+     "NOT_INSECT_FOOD",
+     "NECTAR_NAMES",
+     "FRUITY_FORAGE",
+     "CLIMBING_CROPS",
+     "SWEET_WORDS",
+     "ALTARS.*.2",
+     "TRAINERS.*.team.*.0",
+     "NPC_GIFTS.*.species"
+    ]
+   }
+  },
+  {
+   "id": "board_requests",
+   "kind": "content",
+   "file": "config/board_requests.json",
+   "title": "告示板委托",
+   "manages": "委托人、话术、物品池、季节和数量档。",
+   "reader": "runtime/game_config.gd",
+   "overview": [],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_mine.gd"
+   ],
+   "check": {
+    "item_or_name": [
+     "requests.*.items.*.item"
+    ]
+   }
+  },
+  {
+   "id": "street_errands",
+   "kind": "content",
+   "file": "config/street_errands.json",
+   "title": "街坊小事",
+   "manages": "当事人、线索、搜索和交付点、交付材料、天气和季节。",
+   "reader": "runtime/game_config.gd",
+   "overview": [],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_mine.gd"
+   ],
+   "check": {
+    "item_or_name_keys": [
+     "errands.*.items"
+    ]
+   }
+  },
+  {
+   "id": "fishing_gear",
+   "kind": "rules",
+   "file": "config/fishing_gear.json",
+   "title": "渔具",
+   "manages": "钓竿（等级、能不能挂饵、装浮漂、竿饰格、张力）、饵（等待咬钩、大鱼、爱咬的性格、一件用几竿）、浮漂钓具、竿饰的效果，饵和钓具 bite 2 起的特别效果，钓到杂物的几率和杂物池，鱼池版本。手感数值在钓鱼手感表。",
+   "reader": "runtime/game_fishing.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "渔具"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_rod.gd",
+    "tests/session/test_game_fishing_bait.gd"
+   ],
+   "check": {
+    "item": [
+     "rods.*.id",
+     "baits.*.id",
+     "tackles.*.id",
+     "charms.*.id",
+     "plain.*",
+     "junk.sea",
+     "junk.fresh",
+     "junk.both"
+    ],
+    "item_name_keys": [
+     "bite_bait_wait",
+     "bite_bait_hook",
+     "bite_bait_style",
+     "tackle_v2",
+     "fish_pool.added.*"
+    ]
+   }
+  },
+  {
+   "id": "story_rules",
+   "kind": "rules",
+   "file": "config/story_rules.json",
+   "title": "主线与收集",
+   "manages": "惊蛰宫修复的额外前置（遗物、祭坛、石刻、特殊任务）、会叫的虫、古物说明牌、三年评价纪念品；27 项成就和谢礼；博物馆捐满的奖励和展厅奖励；祖父母线谜题页挖出什么、奶奶的菜谱学哪道；村里来信的附件。",
+   "reader": "runtime/main_story.gd、runtime/game_achievements.gd、runtime/museum.gd、runtime/grandparents.gd、runtime/game_letters.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "主线与收集"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_main_story.gd",
+    "tests/clear_farm/test_clear_farm_achievements.gd",
+    "tests/clear_farm/test_clear_farm_museum.gd",
+    "tests/clear_farm/test_clear_farm_grandparents.gd"
+   ],
+   "check": {
+    "item": [
+     "main_story.TIER_REWARDS.*",
+     "grandparents.DIGS.*.items.*.0",
+     "grandparents.RECIPES.*"
+    ],
+    "item_keys": [
+     "achievements.LIST.*.5",
+     "museum.TOTAL_REWARDS.*.2",
+     "museum.HALL_REWARDS.*",
+     "letters.ATTACHMENTS.*"
+    ],
+    "item_name": [
+     "main_story.CAGE_SINGERS",
+     "main_story.RUIN_NEEDS.*.*.name"
+    ],
+    "item_name_keys": [
+     "main_story.RELIC_NOTES"
+    ]
+   }
+  },
+  {
+   "id": "villager_emotes",
+   "kind": "rules",
+   "file": "config/villager_emotes.json",
+   "title": "村民头顶气泡",
+   "manages": "村民头上什么时候冒哪种气泡（2026-11-16）：按在做的事（吃饭、睡觉、干活、想事情、泡汤、歇着）隔一阵冒一次，两人闲聊一来一往，下雨赶路、节日当天，对着主角的反应（走近熟人、拿着他最爱或讨厌的东西、贴着他太久、生日），同屏上限和间隔。只管表现，不进存档，不影响日程和好感。",
+   "reader": "ui/clear_farm/npc_emotes.gd（经 runtime/rule_tables.gd）；气泡图和画法 ui/components/emote_bubbles.gd",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_npc_emotes.gd"
+   ]
+  },
+  {
+   "id": "villager_idle",
+   "kind": "rules",
+   "file": "config/villager_idle.json",
+   "title": "村民站着的小动作",
+   "manages": "站着做事的村民不发呆（2026-11-16）：在原地附近几格走一两步、停下、转向；店里看货架、偶尔去柜台结账，店主偶尔转身整理货架；等人的来回踱步、看花的换地方、散步巡查的沿一段路慢走、聊天的聊几句换位置。哪些固定动作不动、每类走多远停多久、各店的看货站和结账站。位置只由人、日子、点、到了多久决定，不进存档。",
+   "reader": "runtime/villager_idle.gd（村民日程 runtime/villagers.gd 的 _locate 用）",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_villager_idle.gd"
+   ]
+  },
+  {
+   "id": "villager_work_poses",
+   "kind": "rules",
+   "file": "config/villager_work_poses.json",
+   "title": "村民日程活动配动作",
+   "manages": "日程活动文字配补画的动作（2026-11-22）：按词表依次匹配扫地、写字、站着干活，排除词命中的不配；只给画了这格的人，站定、没坐、没背对镜头时才摆。",
+   "reader": "ui/clear_farm/work_poses.gd（ui/clear_farm/farm.gd 设给 npc_sprite.gd 的 work_pose）",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_villager_drawn_poses.gd"
+   ]
+  },
+  {
+   "id": "control_feel",
+   "kind": "rules",
+   "file": "config/control_feel.json",
+   "title": "操作手感",
+   "manages": "主角跑、走的速度（统一一套，不跟镜头缩放变），脚底碰撞框大小，顶着路口边上时自动擦角滑进去的距离和速度，顶墙停下离墙多近，挥工具过程中按键攒几下。只有界面读，不进存档指纹。检查和改前改后数值见 docs/gameplay/操作手感检查_20261115.md。",
+   "reader": "ui/clear_farm/farm.gd（经 runtime/rule_tables.gd）",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_control_feel.gd"
+   ]
+  },
+  {
+   "id": "home_layouts",
+   "kind": "content",
+   "file": "config/home_layouts.json",
+   "title": "自己家的格局",
+   "manages": "自己家各级的格局（进存档指纹）。",
+   "reader": "runtime/home_layout.gd",
+   "overview": []
+  },
+  {
+   "id": "carry_lamp_rules",
+   "kind": "rules",
+   "file": "config/carry_lamp_rules.json",
+   "title": "随身灯规则",
+   "manages": "随身灯有哪几种、各对应哪件物品、光的半径、颜色、亮度、闪动、晃动；背包里有就自动带最亮的那盏（2026-11-22 删换装后从装扮规则拆出）。",
+   "reader": "core/carry_lamps.gd",
+   "overview": [
+    "汇总规则"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_hero_look.gd"
+   ],
+   "check": {
+    "text": [
+     "lamps.*.text"
+    ],
+    "item": [
+     "lamps.*.item"
+    ]
+   }
+  },
+  {
+   "id": "seats",
+   "kind": "content",
+   "file": "config/seats.json",
+   "title": "座位",
+   "manages": "各地图能坐的座位。",
+   "reader": "runtime/seats.gd（tools/data/build_seats.py 生成）",
+   "overview": []
+  },
+  {
+   "id": "bedroom_doors",
+   "kind": "content",
+   "file": "config/bedroom_doors.json",
+   "title": "村民卧室的门",
+   "manages": "每户卧室门在哪、谁住、门的样式和墙纸；进门门槛（任一住户 2 心或结婚，rules.hearts、married_ok）。玩法说明 docs/gameplay/村民卧室的门.md。",
+   "reader": "runtime/bedroom_doors.gd（tools/data/build_bedroom_doors.py 生成）",
+   "overview": [],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_bedroom_doors.gd"
+   ],
+   "check": {
+    "area_keys": [
+     "doors",
+     "maps"
+    ]
+   }
+  },
+  {
+   "id": "bedroom_door_decor",
+   "kind": "content",
+   "file": "config/bedroom_door_decor.json",
+   "title": "村民卧室门挂饰",
+   "manages": "每扇村民卧室门对应的门上挂饰贴图路径、挂载方式（门板上半或门楣下）与名称说明；缺图时不显示、不报错。设计见 docs/art/村民卧室门_20261116.md。",
+   "reader": "runtime/bedroom_doors.gd",
+   "overview": [],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_bedroom_doors.gd"
+   ]
+  },
+  {
+   "id": "seat_combos",
+   "kind": "content",
+   "file": "config/seat_combos.json",
+   "title": "桌椅拆分（临时）",
+   "manages": "桌椅画在同一张图里的，按这张表拆成桌子和能拉出来的椅凳；美术拆开重画后删。",
+   "reader": "runtime/seats.gd",
+   "overview": []
+  },
+  {
+   "id": "museum_exhibits",
+   "kind": "content",
+   "file": "config/museum_exhibits.json",
+   "title": "博物馆展区展柜",
+   "manages": "参观式展区（先做水族馆，2026-11-16）每个展柜的位置、放哪些物品、鱼虫在柜里怎么动。",
+   "reader": "runtime/museum.gd（tools/data/build_museum_exhibits.py 生成；tools/art/map_grid/maps_interiors.py 按展柜格挡路）",
+   "overview": []
+  },
+  {
+   "id": "furniture_interact",
+   "kind": "content",
+   "file": "config/furniture_interact.json",
+   "title": "家具开关",
+   "manages": "能开关的家具（灯、火盆、火把、篝火、被炉、电视、收音机、留声机、风扇、竹帘、障子）：种类、默认开关、开关两种样子的图、光晕、开关音效、天黑时段、留声机收音机曲目。只有自己家和自己农场上摆的能碰；不进存档指纹。说明见 docs/gameplay/家具互动.md。",
+   "reader": "runtime/furniture_switch.gd",
+   "overview": []
+  },
+  {
+   "id": "room_lights",
+   "kind": "content",
+   "file": "config/room_lights.json",
+   "title": "村民室内照明",
+   "manages": "村民屋内灯具、炉火、被炉和电视的光色与光晕，顶灯、小夜灯、营业时段和昼夜乘色；只管画面，不进存档指纹。",
+   "reader": "tools/art/map_format/room_lights.gd",
+   "overview": []
+  },
+  {
+   "id": "spouse_rooms",
+   "kind": "content",
+   "file": "config/spouse_rooms.json",
+   "title": "配偶房",
+   "manages": "配偶房摆的东西。",
+   "reader": "runtime/home_layout.gd",
+   "overview": []
+  },
+  {
+   "id": "npc_places",
+   "kind": "content",
+   "file": "config/npc_places.json",
+   "title": "村民去处",
+   "manages": "村民日程里的地点。",
+   "reader": "tools/data/build_npc_places.gd 生成",
+   "overview": []
+  },
+  {
+   "id": "npc_roster",
+   "kind": "content",
+   "file": "config/npc_roster.json",
+   "title": "村民名册",
+   "manages": "村民名册（头像、称呼）。",
+   "reader": "tools/data/build_npc_roster.py 生成",
+   "overview": []
+  },
+  {
+   "id": "npc_dialogues",
+   "kind": "content",
+   "file": "config/npc_dialogues.json",
+   "title": "村民日常对白",
+   "manages": "日常对白（原件 npc_v4_1）。",
+   "reader": "tools/data/build_npc_dialogues.py 生成",
+   "overview": []
+  },
+  {
+   "id": "npc_mail",
+   "kind": "content",
+   "file": "config/npc_mail.json",
+   "title": "邮件",
+   "manages": "日常邮件（只按 data/mail_runtime_index.json 加载）。",
+   "reader": "tools/data/build_npc_mail.py 生成",
+   "overview": []
+  },
+  {
+   "id": "heart_events",
+   "kind": "content",
+   "file": "config/heart_events.json",
+   "title": "心事件",
+   "manages": "村民个人剧情。",
+   "reader": "tools/data/build_heart_events.py 生成",
+   "overview": []
+  },
+  {
+   "id": "festival_dialogues",
+   "kind": "content",
+   "file": "config/festival_dialogues.json",
+   "title": "节日对白",
+   "manages": "节日对白。",
+   "reader": "tools/data/build_festival_dialogues.py 生成",
+   "overview": []
+  },
+  {
+   "id": "festival_booths",
+   "kind": "content",
+   "file": "config/festival_booths.json",
+   "title": "节日摊位",
+   "manages": "节日摊位。",
+   "reader": "runtime/festival_years.gd",
+   "overview": []
+  },
+  {
+   "id": "festival_decor",
+   "kind": "content",
+   "file": "config/festival_decor.json",
+   "title": "节日临时摆设",
+   "manages": "节日地图的临时摆设。",
+   "reader": "tools/data/build_festival_decor.py 生成",
+   "overview": []
+  },
+  {
+   "id": "festival_decor_art",
+   "kind": "content",
+   "file": "config/festival_decor_art.json",
+   "title": "节日摆设的图",
+   "manages": "节日临时摆设的图。",
+   "reader": "runtime/festival_decor.gd（tools/data/build_festival_decor.py 生成）",
+   "overview": []
+  },
+  {
+   "id": "dialogue_selection",
+   "kind": "content",
+   "file": "config/dialogue_selection.json",
+   "title": "对白挑选",
+   "manages": "对白挑选的权重。",
+   "reader": "runtime/npc_dialogue.gd",
+   "overview": []
+  },
+  {
+   "id": "presentation",
+   "kind": "content",
+   "file": "config/presentation.json",
+   "title": "物品音效和界面图标",
+   "manages": "拾取与脚步音效、界面物品图标、家具互动入口。",
+   "reader": "runtime/rule_tables.gd 的 presentation()",
+   "overview": []
+  },
+  {
+   "id": "art_variants",
+   "kind": "content",
+   "file": "config/art_variants.json",
+   "title": "美术登记",
+   "manages": "scenery: 等登记图。",
+   "reader": "runtime/art_variants.gd",
+   "overview": []
+  },
+  {
+   "id": "content_registry",
+   "kind": "content",
+   "file": "config/content_registry.json",
+   "title": "内容登记",
+   "manages": "从原件提取的内容登记（历史来源记录）。",
+   "reader": "tools/data/build_content_registry.py 生成",
+   "overview": []
+  },
+  {
+   "id": "reference_catalog",
+   "kind": "content",
+   "file": "config/reference_catalog.json",
+   "title": "原件引用目录",
+   "manages": "原件引用目录。",
+   "reader": "tools/data/build_reference_catalog.py 生成",
+   "overview": []
+  },
+  {
+   "id": "items_v1_ids",
+   "kind": "content",
+   "file": "config/items_v1_ids.json",
+   "title": "旧物品编号",
+   "manages": "旧物品表的编号（认旧存档用）。",
+   "reader": "runtime/item_catalog.gd",
+   "overview": []
+  },
+  {
+   "id": "localization",
+   "kind": "content",
+   "file": "config/localization",
+   "title": "文本表",
+   "manages": "所有给玩家看的文字（中英日）。",
+   "reader": "runtime/localization.gd",
+   "overview": []
+  },
+  {
+   "id": "character_heights",
+   "kind": "rules",
+   "file": "config/character_heights.json",
+   "title": "人物站姿身高",
+   "manages": "运行时按年龄分档、个人修正及实测站姿统一动作缩放。",
+   "reader": "runtime/character_heights.gd",
+   "overview": [
+    "基础数值"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_regress_body.gd"
+   ]
+  },
+  {
+   "id": "insect_fusion_rules",
+   "kind": "rules",
+   "file": "config/insect_fusion_rules.json",
+   "title": "虫子融合规则",
+   "manages": "运行时决定部件归属、接口、比例限制和评分。",
+   "reader": "runtime/insect_fusion.gd",
+   "overview": [
+    "虫子养成"
+   ],
+   "tests": [
+    "tests/ui/test_insect_fusion_harmony.gd"
+   ]
+  },
+  {
+   "id": "insect_fusion_parts",
+   "kind": "content",
+   "file": "config/insect_fusion_parts.json",
+   "title": "融合部件图谱",
+   "manages": "运行时按虫种读取部件插槽、朝向和原生骨架。",
+   "reader": "runtime/insect_fusion.gd",
+   "overview": [
+    "虫子养成"
+   ],
+   "tests": [
+    "tests/ui/test_insect_fusion_layers.gd"
+   ],
+   "check": {
+    "image": [
+     "species.*.rig"
+    ]
+   }
+  },
+  {
+   "id": "insect_fusion_signatures",
+   "kind": "content",
+   "file": "config/insect_fusion_signatures.json",
+   "title": "虫种标志部件",
+   "manages": "运行时读取各虫种的识别部件，内容参加评分指纹。",
+   "reader": "runtime/insect_fusion.gd",
+   "overview": [
+    "虫子养成"
+   ],
+   "tests": [
+    "tests/clear_farm/test_insect_fusion_signatures.gd"
+   ]
+  },
+  {
+   "id": "insect_native_landmarks",
+   "kind": "content",
+   "file": "config/insect_native_landmarks.json",
+   "title": "原生虫体地标",
+   "manages": "构建输入，供原生静姿校准使用。",
+   "reader": "tools/art/insect_fusion/native_rest.py",
+   "overview": []
+  },
+  {
+   "id": "insect_native_registration",
+   "kind": "content",
+   "file": "config/insect_native_registration.json",
+   "title": "原生虫体配准",
+   "manages": "构建输入，烘焙原生姿态时读取。",
+   "reader": "tools/art/insect_fusion/bake_lookup.py",
+   "overview": []
+  },
+  {
+   "id": "insect_fusion_lookup",
+   "kind": "cache",
+   "file": "config/insect_fusion_lookup.zip",
+   "title": "融合几何查找包",
+   "manages": "构建工具派生的压缩包，运行时读取插槽几何和组合数据。",
+   "reader": "runtime/insect_fusion.gd、ui/components/insect_rig.gd",
+   "overview": [],
+   "tests": [
+    "tests/ui/test_insect_fusion_harmony.gd"
+   ]
+  },
+  {
+   "id": "insect_fusion_skins",
+   "kind": "cache",
+   "file": "config/insect_fusion_skins.zip",
+   "title": "融合外观贴图包",
+   "manages": "构建工具派生的压缩包，运行时读取部件贴图。",
+   "reader": "runtime/insect_fusion.gd、ui/components/insect_rig.gd",
+   "overview": [],
+   "tests": [
+    "tests/ui/test_insect_fusion_demo.gd"
+   ]
+  },
+  {
+   "id": "insect_fusion_flight",
+   "kind": "cache",
+   "file": "config/insect_fusion_flight.json",
+   "title": "融合飞行档查表",
+   "manages": "按融合构型、翼源和体型查飞行档。",
+   "reader": "runtime/insect_fusion.gd",
+   "overview": [
+    "虫子养成"
+   ],
+   "tests": [
+    "tests/session/test_fusion_flight.gd"
+   ]
+  },
+  {
+   "id": "rules_index",
+   "kind": "index",
+   "file": "config/rules_index.json",
+   "title": "规则表目录",
+   "manages": "本文件：一共有哪几张规则表。",
+   "reader": "runtime/rule_tables.gd 的 index()；总览 tools/qa/world_catalog/build_overview.py",
+   "overview": []
+  },
+  {
+   "id": "tile_map_facts",
+   "kind": "cache",
+   "file": "config/tile_map_facts.bin",
+   "title": "地图资料缓存",
+   "manages": "地图逐格资料的预先计算缓存（不是规则，地图或地图格式脚本改了要重建）。",
+   "reader": "runtime/tile_maps.gd",
+   "overview": []
+  },
+  {
+   "id": "outdoor_scale",
+   "kind": "content",
+   "file": "config/outdoor_scale.json",
+   "title": "户外比例尺",
+   "manages": "户外物件按比例尺型号的显示大小和缩放（2026-11-21 比例尺第 ③ 步）。",
+   "reader": "runtime/clear_world.gd、core/museum_exhibit.gd",
+   "overview": []
+  },
+  {
+   "id": "seat_layers",
+   "kind": "cache",
+   "file": "config/seat_layers.json",
+   "title": "坐卧分层表",
+   "manages": "人物坐、卧时各座位的前后分层；由 tools/data/build_seats.py 生成，不手改。",
+   "reader": "ui/clear_farm/seat_layers.gd",
+   "overview": []
+  },
+  {
+   "id": "wild_tree_positions",
+   "kind": "content",
+   "file": "config/wild_tree_positions.json",
+   "title": "野外能砍树位置",
+   "manages": "户外固定区能砍树的位置（在原碰撞格内按比例尺调整）。",
+   "reader": "tools/art/map_format/map_root.gd",
+   "overview": [],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_outdoor_view.gd"
+   ]
+  },
+  {
+   "id": "boat_trader",
+   "kind": "rules",
+   "file": "config/boat_trader.json",
+   "title": "船商久住航一",
+   "manages": "周二、周四海运杂货船的到港日期时段、暴风雨与节日停航、南北双航线货池、价格、库存与订货规则、码头停靠位置、贴图与对白文本键。",
+   "reader": "runtime/boat_trader_config.gd（规则 core/boat_trader_domain.gd；经 runtime/rule_tables.gd）",
+   "overview": [
+    "汇总规则"
+   ],
+   "tests": [
+    "tests/clear_farm/test_clear_farm_boat_trader.gd"
+   ],
+   "check": {
+    "item": [
+     "routes.*.seeds.*.item",
+     "routes.*.furniture.*.item",
+     "routes.*.baits.*.item",
+     "routes.*.charms.*.item",
+     "routes.*.insect_foods.*.item",
+     "special_egg.item"
+    ],
+    "image": [
+     "routes.*.flag_art",
+     "art.boat",
+     "art.stall",
+     "art.npc_walk",
+     "art.npc_portrait",
+     "art.flag_north",
+     "art.flag_south"
+    ],
+    "text": [
+     "routes.*.name_key",
+     "dialogues.greetings.*",
+     "dialogues.lore.*.*.*"
+    ]
+   }
+  }
+ ]
+}

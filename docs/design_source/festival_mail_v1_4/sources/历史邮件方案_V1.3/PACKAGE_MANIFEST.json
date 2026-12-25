@@ -1,0 +1,421 @@
+{
+  "package_version": "1.3.0",
+  "generated_at_utc": "2026-11-02T04:28:14.319771+00:00",
+  "scope": "56_npc_165_daily_letters_plus_preserved_v1_2_festivals",
+  "engine_implemented": false,
+  "engine_tests_executed": false,
+  "counts": {
+    "letters": 165,
+    "npc": 56,
+    "letter_kinds": {
+      "social": 56,
+      "invitation": 56,
+      "recipe": 11,
+      "gift": 12,
+      "commission_offer": 12,
+      "commission_thanks": 12,
+      "service_notice": 6
+    },
+    "invitations": 56,
+    "commissions": 12,
+    "unbound_location_bindings": 56,
+    "recipe_letters": 11,
+    "recipe_attachment_quantity": 11,
+    "recipe_recovery_entries": 11,
+    "recipe_recovery_existing_prices": 7,
+    "recipe_recovery_candidate_prices": 4,
+    "engine_acceptance_cases": 30,
+    "engine_cases_executed": 0
+  },
+  "daily_static_checks": 10920,
+  "daily_schema_valid": true,
+  "preservation_report": "SOURCE_PRESERVATION_V1.3.json",
+  "file_count_excluding_manifest": 77,
+  "files": [
+    {
+      "path": "00_先读我.md",
+      "bytes": 4603,
+      "sha256": "1d45b3cd0ae470fb1f2c4c54e48f8aeefcfe4c0c1978154ce40a354a575b09f3"
+    },
+    {
+      "path": "01_资料复核与设定优先级.md",
+      "bytes": 4899,
+      "sha256": "d1ce729167950881ae750293bb06563f9337d275b7620ba5c06bb75156dab688"
+    },
+    {
+      "path": "02_九场节日完整策划.md",
+      "bytes": 748357,
+      "sha256": "0ac726a76e7533195e2853224cd13517ff6402da4cf9354ab4173de143920e2e"
+    },
+    {
+      "path": "03_主程序接入指南.md",
+      "bytes": 11512,
+      "sha256": "2d7d13e89d39bee8ca94fbab6dc2e29e94dfe87e2bc3048f23e1dc8be6338d53"
+    },
+    {
+      "path": "04_审阅与验收清单.md",
+      "bytes": 13270,
+      "sha256": "dfe00089d61b92ffd4a9a9bad3f8cfed2dea86d745b5611ec7f1d0fb853237e9"
+    },
+    {
+      "path": "05_NPC覆盖与待办.md",
+      "bytes": 2433,
+      "sha256": "e7a9e20faaa27fd9b882e4a072c860da1392214f2ad57b62b4bfed0375573064"
+    },
+    {
+      "path": "06_春山巡游补充规则.md",
+      "bytes": 1323,
+      "sha256": "09d69058d2addd1b3edf1d2234fed6894b065920f182598b0c2846583d944d38"
+    },
+    {
+      "path": "07_对白编写与调用规则_V1.2.md",
+      "bytes": 3313,
+      "sha256": "f77c2ddb09945369dea3d74d934c29abbfcdb495b4b3518463a4c25046e77e61"
+    },
+    {
+      "path": "08_全员节日对白_便于审阅.md",
+      "bytes": 207288,
+      "sha256": "f5b416e4e80212b41868ae484f1a54432b4873791d9df3e8bc790051bde6b7ad"
+    },
+    {
+      "path": "09_年度变体节目与全员对白.md",
+      "bytes": 150408,
+      "sha256": "3b9430493e5c95b4077000c30fb244e9c8670d9811a8fbf684abdd203bfdd733"
+    },
+    {
+      "path": "10_个人剧情专属节日反应_370事件.md",
+      "bytes": 191695,
+      "sha256": "30d22d57d66cd8750152d2913ac3a91e502f4a3437ca7c2145cbf4727f92a9a1"
+    },
+    {
+      "path": "11_V1.2接入增补与调用示例.md",
+      "bytes": 8679,
+      "sha256": "e9e8bcb5c5ee4370ec55e6f525a95aa3201faa653073864a7af2ef748976c166"
+    },
+    {
+      "path": "12_NPC日常邮件_系统与内容策划.md",
+      "bytes": 12250,
+      "sha256": "f164eb619158871906546fdb37ffb9610bcd4ee9cded686c304141cdeefedcf7"
+    },
+    {
+      "path": "13_NPC日常邮件_165封全文.md",
+      "bytes": 140766,
+      "sha256": "3e0ecfc9f8a14716b1c2e9c19c93638aa3d22c330e486a3c83abcc972ae15df8"
+    },
+    {
+      "path": "14_NPC日常邮件_主程序接入指南.md",
+      "bytes": 8333,
+      "sha256": "6d9ae1be7415bd24c4a070a9464b0fac16f0962add5b30fd4e8773bac017705b"
+    },
+    {
+      "path": "15_NPC日常邮件_审阅清单与未完成项.md",
+      "bytes": 4319,
+      "sha256": "ce1f4fc550a418f6e5ccfa1fc94c7fcbc71e1d1dec59cb74194de2ac4223411e"
+    },
+    {
+      "path": "DAILY_MAIL_SCHEMA_VALIDATION.json",
+      "bytes": 169,
+      "sha256": "b9e0faf76030a111563acc3c14abac7ea5d5d07d8b8126b5def6beda73929599"
+    },
+    {
+      "path": "DAILY_MAIL_VALIDATION.json",
+      "bytes": 1277584,
+      "sha256": "1b59dd7546746687f76fa2a2fb6fc0e23c53fa825d4490c08e6d9ddd14672089"
+    },
+    {
+      "path": "data/acceptance_cases.json",
+      "bytes": 16677,
+      "sha256": "1b411debc0a54b0deb71d622b25041eaa019c119e76e44fab226fd422a619507"
+    },
+    {
+      "path": "data/annual_variants.json",
+      "bytes": 113102,
+      "sha256": "f85c4dc18fe91fd7a59fac42a2c529e68e5c534db4be16b91eac3e140d83693f"
+    },
+    {
+      "path": "data/common_rules.json",
+      "bytes": 12725,
+      "sha256": "7dcd83b1b575b63a3e9d891f0932c38896590d1d62c0b9ec886761c68d6203a1"
+    },
+    {
+      "path": "data/coverage.json",
+      "bytes": 16045,
+      "sha256": "eacd3c707f1797068e7a8c438a56dabd16e6273872e8973d40de888009f30782"
+    },
+    {
+      "path": "data/daily_mail.schema.json",
+      "bytes": 61612,
+      "sha256": "37e363b9a0569c7c6d3c7aabb07302973c31bc28f01653e87983aa20ca88eb7f"
+    },
+    {
+      "path": "data/daily_mail_catalog.json",
+      "bytes": 642510,
+      "sha256": "c6b0975bf770bec58082adba922c86e2255c5959d2b9c969c5a5a6c2ef955bd2"
+    },
+    {
+      "path": "data/daily_mail_identity_lock.json",
+      "bytes": 8545,
+      "sha256": "3db9438a7650e02ae60e2bc189af22260c6551f278e070642c7e81b3f639a751"
+    },
+    {
+      "path": "data/daily_mail_resource_lock.json",
+      "bytes": 42571,
+      "sha256": "832219d664498ffb7a17c9c344b6c7491e3eb7c0444aa617c5814de9bf1ceb26"
+    },
+    {
+      "path": "data/dialogue_expansion_manifest.json",
+      "bytes": 89787,
+      "sha256": "d0a41387a1d7ab23f07d72faff366fda86de1fd4e6b010e372497e1507fbf479"
+    },
+    {
+      "path": "data/dialogue_selection_rules.json",
+      "bytes": 5096,
+      "sha256": "ab6f0aa5171f55f4f4543c5cf40341ef6eadb83c3f76c9aa627df938814f0778"
+    },
+    {
+      "path": "data/dialogues.json",
+      "bytes": 3467818,
+      "sha256": "7bde57bd6facb490d77e1d6b023fa8efeb83fddd47d3ffa30488b7528829bc78"
+    },
+    {
+      "path": "data/expansion_acceptance_cases.json",
+      "bytes": 3910,
+      "sha256": "3d0f990cffef29d2355dc963e3c625b612234fa6e496bda20aac749b4bc08f7b"
+    },
+    {
+      "path": "data/expansion_v1_2_manifest.json",
+      "bytes": 107672,
+      "sha256": "b239c31dddea3c766af024d2d66812f47d794bd4a181368c6431db5ed19b849d"
+    },
+    {
+      "path": "data/expansion_v1_3_manifest.json",
+      "bytes": 705,
+      "sha256": "0f37b167f5656bb2ba55a7d001494f99b77484e643d9aa7327ef37aa694c6c58"
+    },
+    {
+      "path": "data/festival.schema.json",
+      "bytes": 3842,
+      "sha256": "385e1e00724219191164a65295ac22b45d5c4dd96f7ea9deb1d1fb7081c69052"
+    },
+    {
+      "path": "data/festivals/autumn_fishing.json",
+      "bytes": 99178,
+      "sha256": "93d7b4b1a3cde304c23051a83b8b95a54172573b09c88b560cb17623d8f7dc3f"
+    },
+    {
+      "path": "data/festivals/autumn_harvest.json",
+      "bytes": 101355,
+      "sha256": "99958b613b7bca13fe568072f86fde64c0a856a10cfd9708ba9bb3ef79b2c197"
+    },
+    {
+      "path": "data/festivals/autumn_night_parade.json",
+      "bytes": 106944,
+      "sha256": "cb0980dd3f8502b2e2ba3a17322d15cff60eeb1785fb50fda308ccb8aeb3c4f6"
+    },
+    {
+      "path": "data/festivals/sea_boat_banquet.json",
+      "bytes": 106082,
+      "sha256": "bbe705b868473ced4bbc0663cedee3498cd6c16a7d4ad937b243e9291427630a"
+    },
+    {
+      "path": "data/festivals/spring_circus.json",
+      "bytes": 102045,
+      "sha256": "c48c7a3407175d305b6b027b6e5c0800d645ea2d82b9457bc8d83be903463e38"
+    },
+    {
+      "path": "data/festivals/spring_water_fireworks.json",
+      "bytes": 103871,
+      "sha256": "1d4608059e79d5fda82f9513eb593d3bf38c7722f4b6ae6d2f90d1a6356276bc"
+    },
+    {
+      "path": "data/festivals/summer_insect_tournament.json",
+      "bytes": 108055,
+      "sha256": "ef1fe744f31b56a85ed2709f9edb29d288f99b3c1d38cd160734aaacd11cf2ab"
+    },
+    {
+      "path": "data/festivals/winter_craft_exhibition.json",
+      "bytes": 117675,
+      "sha256": "5ea664dbb5247460e3073a4ae1419402cd24bd7d0f39ae8c8b6e8777477b6661"
+    },
+    {
+      "path": "data/festivals/year_end_prayer.json",
+      "bytes": 105505,
+      "sha256": "f8bb0d4c4d53552318039ab3dd0cf12e8a2f999a1d8ff3c2913c688a15a20126"
+    },
+    {
+      "path": "data/mail_acceptance_cases.json",
+      "bytes": 20461,
+      "sha256": "d0ffe37df63eb30c28886413a7ab15dd6e923aa88bcf31bcf2558b921603ab44"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 1202,
+      "sha256": "5647513ae21ec2fcb8d65a8f1297373e5a285634383fedbab349094640d2490e"
+    },
+    {
+      "path": "data/npc_identity_lock.json",
+      "bytes": 60704,
+      "sha256": "d1f117bc03f8f2cf56e582df7184f78c2b3c0024852fba6b8bb696f020f0a89d"
+    },
+    {
+      "path": "data/source_event_lock.json",
+      "bytes": 452915,
+      "sha256": "3a44134f33eb16eb1240220a408293814df145fc9bdf1d0bbb85fbbeffb3914c"
+    },
+    {
+      "path": "data/spring_stamp_rally_attendance_addendum.json",
+      "bytes": 11893,
+      "sha256": "e05e50f0febafa91da5b7f461ee2859c6a7c5dd2c83204eb02649478824818a4"
+    },
+    {
+      "path": "data/story_reactions.json",
+      "bytes": 283651,
+      "sha256": "11d377b1a5e1fc8b6c2d737623d177645ff63d5c7b198c461532ba95db6798e3"
+    },
+    {
+      "path": "DIALOGUE_VALIDATION.json",
+      "bytes": 3268,
+      "sha256": "003e703593b1effd6e2f11ef1802daca29cb4d27a42cf11cfb4e6696da9522e7"
+    },
+    {
+      "path": "EXPANSION_VALIDATION_V1.2.json",
+      "bytes": 842,
+      "sha256": "29e467bff6ece63f6ac3200fab18e3cbcce0326c45ca9f50daa13f74d8ee1ece"
+    },
+    {
+      "path": "festivals/autumn_fishing.md",
+      "bytes": 74010,
+      "sha256": "a7aabb8e69e7396d9c2b652ecde71756d7fbef969c9e29a880b5b545484878e0"
+    },
+    {
+      "path": "festivals/autumn_harvest.md",
+      "bytes": 79138,
+      "sha256": "90d8a0808761ffb410c1e2bfa9f72365c7eee6ac874fcaf68c429f4251b8b4ea"
+    },
+    {
+      "path": "festivals/autumn_night_parade.md",
+      "bytes": 82957,
+      "sha256": "f04f4451b49ad95671001d8d029f48e09c7a99816da9d27aef7b635e4fc41dd5"
+    },
+    {
+      "path": "festivals/sea_boat_banquet.md",
+      "bytes": 85658,
+      "sha256": "66689a4b4e31f1593c6253cf6370f6d97ab76847356e0513c9a45f81f7da2aed"
+    },
+    {
+      "path": "festivals/spring_circus.md",
+      "bytes": 80271,
+      "sha256": "fcd6a1588cbbfa21fc0c5576dd68533b0a9b46b3ce8f3af9eae49dc3a3c1e38d"
+    },
+    {
+      "path": "festivals/spring_water_fireworks.md",
+      "bytes": 75279,
+      "sha256": "e90b8e7a2c7a46efc9fb29a4e72cbd2f5c524eeda71f95a120e5052191cf1002"
+    },
+    {
+      "path": "festivals/summer_insect_tournament.md",
+      "bytes": 81231,
+      "sha256": "e2e0b48ac6281f949cf5b170d2af15a531d2789769f8c836d2927a1085e32857"
+    },
+    {
+      "path": "festivals/winter_craft_exhibition.md",
+      "bytes": 102125,
+      "sha256": "258ecfecc7d8765cbc0cd368fb8bc8aa0fc53a21adabd85ba5215ddc9f4f551b"
+    },
+    {
+      "path": "festivals/year_end_prayer.md",
+      "bytes": 87270,
+      "sha256": "5ef9e5199382ef8bddd2452de3176ae43339c91f33a42dbda4a60c6d40181445"
+    },
+    {
+      "path": "reference_selector.py",
+      "bytes": 5951,
+      "sha256": "8e48bac6f328d7aaf1f196debf192847ed7a1b81a3126948b6f652acf21fee58"
+    },
+    {
+      "path": "SOURCE_PRESERVATION_V1.3.json",
+      "bytes": 2688,
+      "sha256": "70c97a5344d9ce06c734cdfdeb90710f6c9105e453c607dbccf9b10252797e06"
+    },
+    {
+      "path": "sources/clear_farm_npc_v4_1_original.zip",
+      "bytes": 2245819,
+      "sha256": "b3db857657ff7c162f9cde5e13fdd2f8f62f725232ec9968dd8c71bc423d4adc"
+    },
+    {
+      "path": "sources/festival_dialogues_v1_0.json",
+      "bytes": 141073,
+      "sha256": "ded34d3456285525136a967537e312116f3504bff3d44de66217c0015404df4f"
+    },
+    {
+      "path": "sources/festival_dialogues_v1_1.json",
+      "bytes": 1797038,
+      "sha256": "4ed4edcd8895d13d9fa6717fb922d0b24b4f40fee8d8301c808db23408df398c"
+    },
+    {
+      "path": "sources/referenced_conversation.json",
+      "bytes": 38406,
+      "sha256": "86ee8718210e65e09508ea60156cd7235f758804377b83c26d1ae21d0a962e15"
+    },
+    {
+      "path": "sources/source_inventory.json",
+      "bytes": 41575,
+      "sha256": "c995800b4d7e6c76679ca615f827eedaf8643c79b80b6c38308f7f19633fa426"
+    },
+    {
+      "path": "sources/历史交接清单/PACKAGE_MANIFEST_V1.2.json",
+      "bytes": 10280,
+      "sha256": "f05d8e27b432f912fe7c54be7f146e466aeac3bf6517530175db53db7d2d44ec"
+    },
+    {
+      "path": "sources/对白编写规则_V1.1_历史.md",
+      "bytes": 2695,
+      "sha256": "c6386e1ea7eb68fa575c1aa3fe92d779ae42304958510f41bf88f5c6fab0737d"
+    },
+    {
+      "path": "sources/日常邮件审计/recipe_and_engine_audit.json",
+      "bytes": 108315,
+      "sha256": "57bf58ac7edffd066e8dbb5ec41606b125aed8642368f2f955c4fe19cc8df52c"
+    },
+    {
+      "path": "sources/日常邮件审计/recipe_and_engine_audit.md",
+      "bytes": 4971,
+      "sha256": "782b6bc527ed0fe0cb56fc6f7bb49364301e9e9dd3545c8b4e2a72f550103415"
+    },
+    {
+      "path": "sources/日常邮件审计/source_contract_audit.md",
+      "bytes": 19618,
+      "sha256": "06d6bb93bbf70b03fb8eabaf79eae3bdc9a1236a7bde69cc100ca436efe9bedb"
+    },
+    {
+      "path": "sources/春山巡游盖章赛_原对话样板_原文.md",
+      "bytes": 16241,
+      "sha256": "692df4d5558ed480568ddaf43f61d8b610ca4ad72bb5840b7d1bee47bb778e2e"
+    },
+    {
+      "path": "validate.py",
+      "bytes": 5420,
+      "sha256": "6d7dd51628d049c1a32ff4bc0529f89ffdf14608dbdfdd3140e5685211bb7dd6"
+    },
+    {
+      "path": "validate_daily_mail.py",
+      "bytes": 39147,
+      "sha256": "5375a786335a7be774eac8757c501535f117f67ee93ca8381699bf6ca03bfd60"
+    },
+    {
+      "path": "validate_dialogues.py",
+      "bytes": 4193,
+      "sha256": "cefccacbd47e72320ab353ac0aba2502682e2648261e78c5ff4bb5169ccde5df"
+    },
+    {
+      "path": "validate_expansion.py",
+      "bytes": 8773,
+      "sha256": "f526b989401eebcabefe575076885c4f4d30841d005a3cd9c83c8f6c35da1434"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 2071,
+      "sha256": "310e9a528312f68de5d81a360aa01bb4a1eb1b35eb9c93f3127467ccbefacb8b"
+    }
+  ]
+}

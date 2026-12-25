@@ -1,0 +1,236 @@
+{
+ "note": "日本独角仙（照 11-01 老画法试画，2026-11-10）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 169,217）。头角单独一根长在头正中；胸角和前胸背板画在一起；前胸背板下面那截浅色的中胸用取图框裁掉（整只图里被鞘翅盖住）。整只参考图里看不见头和触角，头整个藏在前胸背板底下（2026-11-18 用户定：和整只图一样看不到眼睛；长角根仍压在胸角下、从胸角尖顺着接出），触角按真虫放小。",
+ "motion": "horn",
+ "horn": "single",
+ "whole_origin": [
+  169,
+  217
+ ],
+ "body": 270,
+ "front": 209,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -42,
+  34,
+  64
+ ],
+ "belly_joints": [
+  [
+   58,
+   -52
+  ],
+  [
+   62,
+   -10
+  ],
+  [
+   47,
+   36
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_001_rig_thorax.png",
+   "region": [
+    0,
+    0,
+    215,
+    200
+   ],
+   "pivot": [
+    108,
+    190
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_001_rig_head.png",
+   "pivot": [
+    70,
+    105
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -28
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_001_rig_mandible.png",
+   "pivot": [
+    12,
+    70
+   ],
+   "tip": [
+    200,
+    70
+   ],
+   "scale": 0.76,
+   "rot": -90,
+   "at": [
+    0,
+    -33
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_001_rig_antenna.png",
+   "pivot": [
+    6,
+    42
+   ],
+   "tip": [
+    135,
+    20
+   ],
+   "scale": 0.38,
+   "rot": -55,
+   "at": [
+    19,
+    -16
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_001_rig_abdomen.png",
+   "pivot": [
+    80,
+    8
+   ],
+   "scale": 0.66,
+   "at": [
+    0,
+    -14
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_001_rig_elytron.png",
+   "pivot": [
+    116,
+    3
+   ],
+   "scale": 0.7,
+   "at": [
+    0.5,
+    1
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_001_rig_hindwing.png",
+   "pivot": [
+    10,
+    12
+   ],
+   "scale": 0.68,
+   "at": [
+    6,
+    2
+   ],
+   "rot": 37
+  },
+  "leg_front": {
+   "file": "insect_v3_001_rig_leg_front.png",
+   "pivot": [
+    12,
+    33
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    225,
+    100
+   ],
+   "scale": 0.5,
+   "flip_y": true,
+   "at": [
+    56,
+    -27
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_001_rig_leg_mid.png",
+   "pivot": [
+    10,
+    35
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    248,
+    108
+   ],
+   "scale": 0.5,
+   "at": [
+    75,
+    10
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_001_rig_leg_hind.png",
+   "pivot": [
+    15,
+    75
+   ],
+   "knee": [
+    128,
+    5
+   ],
+   "tip": [
+    322,
+    140
+   ],
+   "scale": 0.47,
+   "at": [
+    70,
+    80
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_001_rig_head_belly.png",
+   "pivot": [
+    81,
+    8
+   ],
+   "scale": 0.62,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_001_rig_thorax_belly.png",
+   "pivot": [
+    119,
+    2
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -80
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_001_rig_abdomen_belly.png",
+   "pivot": [
+    94,
+    5
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    55
+   ]
+  }
+ },
+ "v3_name": "独角仙"
+}

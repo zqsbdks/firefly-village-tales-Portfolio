@@ -1,0 +1,6602 @@
+{
+ "version": 2,
+ "letters": [
+  {
+   "id": "v2.asakura_masaomi.gift_early",
+   "npc": "npc.asakura_masaomi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_05_3",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_06_4",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "廊下多出来的焙茶与素陶碗",
+   "body": "客人新落脚农庄，平日耕作定当辛苦。老朽清理社里茶柜时，见新焙的一罐厚叶焙茶尚有富余，旁边亦多备着一只口沿朴实无华的粗陶碗。\n\n若蒙不嫌礼轻，请将这一碗一茶带回屋檐下，避雨解渴时自饮便好，万勿见外拘礼。",
+   "signoff": "朝仓正臣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_masaomi.gift_close",
+   "npc": "npc.asakura_masaomi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "forage_01_3",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "seasoning_01_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "社后竹林边刚起出的鲜嫩春笋",
+   "body": "清晨清扫神社石阶侧径时，见竹阴下破土窜出几枝紧实饱满的鲜嫩竹笋，又巧逢店里酱油新送进一批醇酿老卤。\n\n老朽一人饭量浅薄，吃不尽这许多山鲜。托悠真匀出一半放于信箱，回灶间切片加酱焖炒，正是一顿素淡家常好味。",
+   "signoff": "朝仓正臣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_masaomi.recipe_03",
+   "npc": "npc.asakura_masaomi",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 975,
+   "subject": "不拘礼节一盏温顺素焙茶",
+   "body": "老朽昔日接待来客总把细瓷盖碗摆得过于庄重，反倒让客人不好意思起身离席；后来改沏这一盏不事铺张的家常焙茶——只取一份醇香焙茶叶沸水轻冲，出汤琥珀透亮。\n\n微带焦麦木香却绝不苦口涩胃，正可卸下一整日农活尘劳。方子付于后页，留作解乏之用。",
+   "signoff": "朝仓正臣",
+   "attachments": {
+    "recipe_food_19_2": 1
+   }
+  },
+  {
+   "id": "v2.asakura_masaomi.recipe_07",
+   "npc": "npc.asakura_masaomi",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1825,
+   "subject": "竹雨过后清香扑鼻的竹笋饭",
+   "body": "御岳山腰春雨落透以后，竹林新芽与山下新谷凑到一块，最宜煮这一锅朴素却丰润的竹笋饭：两份新稻穗配一根切薄片的嫩竹笋，略点一勺酱油合焖。\n\n掀盖时春林清气混着热米饭甜香四散开去，哪怕菜肴极简也能吃得舒坦踏实。法子誊写如后，盼合阁下胃口。",
+   "signoff": "正臣",
+   "attachments": {
+    "recipe_food_03_1": 1
+   }
+  },
+  {
+   "id": "v2.asakura_masaomi.story_02_invite",
+   "npc": "npc.asakura_masaomi",
+   "kind": "story_invite",
+   "event": "npc.asakura_masaomi.heart_02",
+   "subject": "白日若从山脚过，可进来饮盏温茶",
+   "body": "日头正好、山间清朗的白日里，老朽多半都在朝仓家一楼客间整理旧历简册。\n\n容我问一句，客人若巧从山脚路过又不赶忙，可愿进屋坐一会儿、喝一盏不拘虚礼的新温茶？",
+   "signoff": "朝仓正臣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_masaomi.story_06_followup",
+   "npc": "npc.asakura_masaomi",
+   "kind": "story_followup",
+   "event": "npc.asakura_masaomi.heart_06",
+   "subject": "收好贺帖后方才更见老友面目",
+   "body": "自那天同你展开你祖父留在清源石阶下的萤火虫旧速写，老朽回房便将匣底那些印满庄重头衔的贺帖全数封藏了起来。\n\n往后你在社务所外遇到我，再不必严守客套称呼什么宫司大人，随口唤一声朝仓先生便足矣。得空还请常上山闲叙。",
+   "signoff": "正臣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_masaomi.news_rain",
+   "npc": "npc.asakura_masaomi",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "山雨落进清源古柏之间清幽极了",
+   "body": "细雨顺着御岳古木枝叶落进殿前石槽，游人稀疏了许多，社前反倒透出难得的安静澄明。老朽特地在拜殿廊檐下备好了粗陶素碗与不拘礼数的小蒲团。\n\n若你在附近山林采集恰逢骤雨，只管上来廊下避湿喝茶，绝不添拘束。",
+   "signoff": "朝仓正臣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.gift_early",
+   "npc": "npc.asakura_nao",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "food_19_1",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "grain_01_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "案头理卷时分出来的清茶和荞麦",
+   "body": "阁下！整理社务所祭典物料单时，发觉早市批回的精荞麦与现煮绿茶均有多出两份余数。\n\n带回社库添冗，放着不吃亦可惜——还有第三种去处，那便是交到阁下那双忙碌于耕种的手中。东西置入信箱，算我预付日后向您讨教农事的茶资。",
+   "signoff": "朝仓直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.gift_close",
+   "npc": "npc.asakura_nao",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_16_3",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "grain_01_5",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "余下几块微苦耐味的红豆羊羹",
+   "body": "实不相瞒，我向来不喜欢一戳就破的虚浮糖壳，近来特地留了一块微苦回甘、切面利落的精制羊羹，另附两袋饱满赤红豆供你平时熬甜汤。\n\n并非随口客套，阁下耕作乏累时吃这一块正好抵过空口寒暄。收好便罢。",
+   "signoff": "直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.recipe_03",
+   "npc": "npc.asakura_nao",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 775,
+   "subject": "案头看书绝配的凝润红豆羊羹",
+   "body": "我在社务所夜里翻检历年水纹账本或俳句折子时，案角常设一碟清苦微甜的切块羊羹：两份上好红豆慢熬去壳起沙，按方子兑入两份白糖细搅熬浓，入模具压静凝定。\n\n入口凝练扎实，绝非轻飘飘的糖水块所能比。做法抄于背面，待阁下闲来试切一盘。",
+   "signoff": "朝仓直央",
+   "attachments": {
+    "recipe_food_16_3": 1
+   }
+  },
+  {
+   "id": "v2.asakura_nao.recipe_07",
+   "npc": "npc.asakura_nao",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 600,
+   "subject": "不掺多余花样的手切荞麦面",
+   "body": "祭务轮值交接紧张时，能定神的一餐莫过于自己手切一碗利索清爽的荞麦面。取两份荞麦掺一份面粉揉匀压薄切丝，落锅沸水急煮过凉。\n\n不必繁冗配菜，清汤一盏足以吃出谷麦真味，一如不拐弯抹角的爽快对局。配方谨呈给阁下。",
+   "signoff": "直央",
+   "attachments": {
+    "recipe_food_04_3": 1
+   }
+  },
+  {
+   "id": "v2.asakura_nao.story_02_invite",
+   "npc": "npc.asakura_nao",
+   "kind": "story_invite",
+   "event": "npc.asakura_nao.heart_02",
+   "subject": "白日里社务所添了两本难拆的账单",
+   "body": "白日里风朗光足时，我通常守在御岳社务所办公桌前分拣祭典杂务账册。\n\n桌头恰摆着两桩看似两难的筹算账目，总觉着还有第三种更妥贴的折中法子。阁下若顺道上山，不妨过来搭一搭手、帮在下参详一二。",
+   "signoff": "朝仓直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.story_08_followup",
+   "npc": "npc.asakura_nao",
+   "kind": "story_followup",
+   "event": "npc.asakura_nao.heart_08",
+   "subject": "旧录角落那几行你祖父母的签条",
+   "body": "昨日已将那本记着历年雨水泉位的《清源泉水节气旧录》妥帖归回内库书架。夜里独坐灯下重翻时，犹能看出当年你祖父蹲在案旁仔细核对虫出没时节、你祖母坐一侧工整替他誊写古字条的安静光景。\n\n前人踏实手迹留存至此，实在胜过万千口头虚赞。",
+   "signoff": "直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.dating",
+   "npc": "npc.asakura_nao",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "不再拐弯设局，只约你去海边吹风",
+   "body": "今日神社交班事宜下午四点前便全盘落定，折扇留在柜上，棋盒我也没随身带出来。\n\n傍晚六点过后若有闲，来潮风坂那张看海的长椅走一程好吗？往后想见阁下之时，我不再递那两个让人挑的假选项，只管明明白白相邀便是。",
+   "signoff": "朝仓直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.spouse_away",
+   "npc": "npc.asakura_nao",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今日回社务所帮父亲盘清季度采买",
+   "body": "神社初季几笔大宗用品须避嫌细核清楚，今日我回御岳社务所办公桌替父亲与杏把本季清单对完入账。\n\n朝夕诗册正压在书案镇纸底下，晚间餐食食材已切妥搁进冷橱。傍晚日沉前我便下山回农舍，勿念。",
+   "signoff": "你的直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.anniversary",
+   "npc": "npc.asakura_nao",
+   "kind": "anniversary",
+   "subject": "『朝夕』诗册满了一整载光景",
+   "body": "案头那册在月影竹林题名为『朝夕』的小诗本，不知不觉已被咱们从初夏填到了次年花信又开。\n\n我这人昔日行事总爱先把进退二路算尽再多备一计；唯独遇见你、搬来这方屋檐同吃早饭晚茶之后，才知道最完满的第三种选择原是并肩同住朝夕相伴。周年快乐，今晚留灯同酌一杯清茶。",
+   "signoff": "直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_nao.news_autumn",
+   "npc": "npc.asakura_nao",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "秋叶映过清源枫阶时正好咏半句俳",
+   "body": "深秋风过清源神社前庭，石阶两边老枫叶转作深绯色，每日千夏拿着大扫帚清理落叶总要故意先用枯叶拼出怪脸吓我一跳，再哈哈逃往社务所后门。\n\n微凉天气最宜沏一盏绿茶慢慢批文。阁下秋收虽忙，亦当留片刻歇息。",
+   "signoff": "朝仓直央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.gift_early",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "egg",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "strawberry",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "绝对不是耍戏法变出来的新鲜蛋与草莓",
+   "body": "看官请注意！以下绝非社务所魔术秀，纯粹是家里早晨进多了两颗圆溜鸡蛋跟水红草莓，刚准备当早饭吃又发觉袖口太小根本藏不住——穿帮啦，其实就是我想直接分给你嘛！\n\n拿回厨房炒蛋配早饭或者空口嚼草莓都可以，不用跟我客气！",
+   "signoff": "朝仓千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.gift_close",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "dango",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "food_16_1",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "排练劈了嗓子留给你解渴的甜团子",
+   "body": "刚才跟小布偶练习快口腹语顺口溜练得直破音，幸好兜里早先备了一串粉白绿三色团子还有一块软樱饼顺嗓！\n\n这回没躲没藏机关，老实包了双份送给头号看官大人啦！干活休息的时候掏出来吃一口，甜得很哟！",
+   "signoff": "千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.story_02_invite",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "story_invite",
+   "event": "npc.asakura_chinatsu.heart_02",
+   "subject": "授与所的木匣子近来居然学着开口了",
+   "body": "这几天白日里我都乖乖守在御岳清源神社授与所柜台前看摊呢。\n\n不过刚才台面上那只旧木匣不知怎地居然自己讲起笑话来啦！看官白日上山走动时敢不敢过来听两句？事先说好，可不许偷低头往柜台底下瞧呀！",
+   "signoff": "朝仓千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.story_10_followup",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "story_followup",
+   "event": "npc.asakura_chinatsu.heart_10",
+   "subject": "把大舞台让给哥哥他真站稳了耶",
+   "body": "昨天神乐殿一开场我跟杏差点憋笑咬破舌头——你瞧我哥原本老爱缩在幕后捏着扇骨算计这算计那，被咱们齐力一把推到台前中央照样气派稳当极了嘛！\n\n下次真有重要大典礼，看官还跟我一左一右偷偷搭手推他上台好不好？",
+   "signoff": "千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.dating",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "今儿不藏机关袖口，去潮池踩水好不好",
+   "body": "下午三点半社务所一轮值完，我立马脱掉木屐换上轻便布鞋！咱们去潮音滩潮池踩踩清凉海浪顺便捡好看贝壳行不行？\n\n发誓这回袖筒里绝没塞小道具也不会冷不丁吓唬看官啦，就想光明正大牵着你的手晃一整个傍晚！",
+   "signoff": "朝仓千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.spouse_away",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今天回山社替杏顶半日正班",
+   "body": "杏前天染布忙扭了小拇指，我清早先上山替她在清源神社社务所顶完这轮接待和整叠祈福签分类，顺便趁午休帮老爹晒晒柜里的旧绸子。\n\n发誓没扮“厨房精灵”乱翻你早餐锅灶哦！晚上天黑我一准顺小路跑回农场吃晚饭！",
+   "signoff": "你的千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.anniversary",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "anniversary",
+   "subject": "床头布偶都笑看着咱们满一周年啦",
+   "body": "清晨睁开眼对着床头柜并排靠在一起那对穿着社衣和小农夫布褂的手缝布偶发呆了半分钟——穿帮啦，原来不知不觉已跟我的头号看官在农场过完一整整年没彩排的日子啦！\n\n从前总怕冷场才拼命耍宝抖包袱，现下哪怕啥也不演安静靠在你肩膀边啃一只饭团，每天也是最精彩的好戏。周年快乐，今晚去溪边捉两只萤火虫玩吧！",
+   "signoff": "千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.asakura_chinatsu.news_spring",
+   "npc": "npc.asakura_chinatsu",
+   "kind": "news",
+   "season": "spring",
+   "hearts": 2,
+   "subject": "春风吹暖赶紧搬出新编小布偶晒太阳",
+   "body": "春天大太阳一露脸，我就把衣柜里那几只冬里发蔫的布偶伙计全搬到朝仓家走廊竹竿上晒得蓬松软和，连条纹彩袜也一并夹起来迎春风晃呀晃。\n\n老哥经过时边叹气边替我扶稳防风夹子呢！你地里翻完泥土也快出来透口气！",
+   "signoff": "朝仓千夏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_moriichi.gift_early",
+   "npc": "npc.kuze_moriichi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "dried_persimmon",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "廊檐下风干透的柿子与麻绳",
+   "body": "老伙计，惊蛰宫檐下今年挂晒的涩柿已经褪尽涩味，风出了一层细白柿霜，手头闲着试打活扣多下来的两段柔韧麻绳也叠好了。\n\n留着在山社也是慢嚼，捎一份下山给你。下田干完重活，嚼颗耐咬的干柿子正提精神，绳子捆柴用也顺手。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_moriichi.gift_close",
+   "npc": "npc.kuze_moriichi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "fruit_02_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "persimmon",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "树梢留过秋霜最甜的两颗果",
+   "body": "山坡角有几颗蜜柑和红柿子总留到霜打才熟透，连鸟雀都抢着啄食。昨天小澄顺路替我摘了一兜下山，水份甜度都足得很。\n\n这倒值得想想——与其老头子自个儿慢慢啃，还不如分些最完好的进你信箱。吃着舒坦便好，不必多谢。",
+   "signoff": "守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_moriichi.story_02_invite",
+   "npc": "npc.kuze_moriichi",
+   "kind": "story_invite",
+   "event": "npc.kuze_moriichi.heart_02",
+   "subject": "午后檐下晒背，过来陪我解团老棉绳",
+   "body": "午后太阳暖洋洋照进院子里那会儿，老头子我爱把矮凳转半圈，搁在惊蛰宫庭院晒晒背。\n\n手头恰好攒了一团拧死结的旧棉绳，总觉得顺着纹理倒能理出个讲究来。你要是午后闲着上山散步，过来帮老伙计瞧一眼呗？",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_moriichi.story_08_followup",
+   "npc": "npc.kuze_moriichi",
+   "kind": "story_followup",
+   "event": "npc.kuze_moriichi.heart_08",
+   "subject": "你祖父留给我的双环活结",
+   "body": "前天在围炉间翻出那张没写完的“双环结”花绳草纸后，昨晚我坐在灯下又顺着旧痕绕了两遍。\n\n你祖父当年背着标本箱离开石阶搬去农场前，故意留出那个一抽便动、不绑死手的活扣。人老了才明白，凡事留一处能松动的余地，比刻成标准答案自在得多。",
+   "signoff": "守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_moriichi.news_autumn",
+   "npc": "npc.kuze_moriichi",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "深秋惊蛰宫院檐挂满串串红柿子",
+   "body": "秋天落叶一扫，惊蛰宫东廊屋檐照老规矩全挂起了削皮的柿串，橘红一排映在旧木栏上，冷清山社顿时暖气浓了不少。\n\n小澄清晨扫尽了连接两社石阶上的败叶，我坐矮凳歇息晒背，倒是一年里顶舒坦的季节。山下秋收辛苦啦。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.gift_early",
+   "npc": "npc.kuze_kozumi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_05_2",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "fruit_01_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "山下捎回的清脆日本梨与绿茶",
+   "body": "朋友。前日去商店替祖父补买日用品时，顺手挑了两颗果肉清甜爽脆的日本梨，连同一小袋常沏的绿茶叶装妥。\n\n……我留着一人饮用太久容易走味。放进你农场门口信箱了，干完田活回来尝两口润润喉。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.gift_close",
+   "npc": "npc.kuze_kozumi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_19_2",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "food_18_5",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "廊下留温后多装出来的一壶暖茶",
+   "body": "清晨照惯例煮了满满一壶浓香焙茶与清凉麦茶准备端上庭院坐席，发觉水壶装得过满，留给祖父之后还足足余出半壶。\n\n思量片刻还是托人连保温瓶送去了山下。不管何时回来喘口气，愿你桌前总有一盏温热茶水可饮。",
+   "signoff": "小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.story_02_invite",
+   "npc": "npc.kuze_kozumi",
+   "kind": "story_invite",
+   "event": "npc.kuze_kozumi.heart_02",
+   "subject": "山里起雾湿冷时，廊下备着干坐垫",
+   "body": "上午山里飘雨起雾、林道发湿那会儿，我多在御岳神官住处门口廊檐下守着。\n\n刚晾干铺好了两块粗织干爽坐垫。若你在半山遇上潮气寒风，尽管上来廊前避一避、歇半口气再走，用不着多讲客套。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.story_06_followup",
+   "npc": "npc.kuze_kozumi",
+   "kind": "story_followup",
+   "event": "npc.kuze_kozumi.heart_06",
+   "subject": "社库旧杉木匣里的几页笔记",
+   "body": "昨日又顺着祖父提起的旧事翻了一遍社库旧杉木匣，将你祖母手录的候鸟清扫杂记，与你祖父附在纸角绘制的甲虫翅脉、树洞避雨图重新拿吸水纸隔平妥存。\n\n两座山各护一方水土与四时节律的规矩原如此平实。往后何时想重看这几页旧迹，随时上山便是。",
+   "signoff": "小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.dating",
+   "npc": "npc.kuze_kozumi",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "傍晚六点半惊蛰宫庭院吹晚风",
+   "body": "白日香火与扫阶琐事皆已打理周全，风铃擦净挂回檐角啦。下午五点半过后风清林静，可否请你来惊蛰宫庭院或神木前并肩坐片刻？\n\n这回只备了两杯温茶与切好的梨。我……一直在此处留着你的座位。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.spouse_away",
+   "npc": "npc.kuze_kozumi",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今日上御岳照看惊蛰宫庭院与祖父",
+   "body": "清早趁山阶无露先上山替祖父擦净石灯笼并理顺石阶积叶，午后还需随同整理社库旧物，傍晚日斜方能折返山下。\n\n农场茶壶温在灶边布巾下，粗织坐垫亦为你晒在门廊向阳处。太阳落坡前我必回到你身边，不必牵挂。",
+   "signoff": "你的小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.anniversary",
+   "npc": "npc.kuze_kozumi",
+   "kind": "anniversary",
+   "subject": "走廊上的新坐垫陪着过完第一载春秋",
+   "body": "早上按惯例按住风吹掀起的布帘角才悄然察觉，这座农舍木廊与门口信箱，已随咱俩安安稳稳走过整整一年时光。\n\n昔日独自守在惊蛰宫时，习惯停在沉默里不轻许诺；自从与你同住屋檐下，每日替你留温那一壶晨间焙茶、傍晚迎你踏进门廊，便成了我留得最笃定的承诺。周年安好，今晚一同安静听风。",
+   "signoff": "小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuze_kozumi.news_fog",
+   "npc": "npc.kuze_kozumi",
+   "kind": "news",
+   "weather": "fog",
+   "hearts": 2,
+   "subject": "山雾浓重时林鸟声听得愈发分明",
+   "body": "晨雾漫过御岳山道石阶以后，眼前五步外景致皆隐在白纱里，唯独老杉林深处栖息的林鸟鸣唱穿透湿雾声声清晰。\n\n祖父坐庭院里慢条斯理编着草绳，听见两声叫唤还猜是哪种山雀。雾大湿冷，下田干活切忌急赶路，留意石阶青苔。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_sohei.gift_early",
+   "npc": "npc.fujino_sohei",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "grain_01_4",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "veg_07_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "村务所筹备余下的杂豆和落花生",
+   "body": "诸位乡亲听好了——昨天大伙一块理顺村务所杂物架，前阵子拔河比赛后还留下来好几袋饱满黄大豆跟炒香酥落花生。\n\n春枝说拿出来给刚把新农场支棱起来的年轻人添点茶水小零嘴最合适。这得算大家一份热乎心意，先装袋放你信箱了！",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_sohei.gift_close",
+   "npc": "npc.fujino_sohei",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "wood",
+     "quantity": 5,
+     "weight": 3
+    },
+    {
+     "item": "food_18_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "修完公共长凳匀出来的干净木料",
+   "body": "昨天哲夫带着修缮好几根旧木长凳剩下的好杉木全搁村务所走廊了，另外春枝顺手塞了两块脆生生酱油米饼让我带出来。\n\n老头子我这回不署什么长长头衔也没打花哨封条，纯当村里老邻居互相帮衬一把，你收好用吧。",
+   "signoff": "宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_sohei.story_02_invite",
+   "npc": "npc.fujino_sohei",
+   "kind": "story_invite",
+   "event": "npc.fujino_sohei.heart_02",
+   "subject": "广场几张新刷亮的长凳等着试坐呢",
+   "body": "白日里趁天色敞亮、大伙都在镇上走动的工夫，我寻思着把商店街广场新干透清漆的三张长木凳拉上麻绳、插面彩旗办个简单剪彩礼。\n\n诸位乡亲全坐过才作数嘛！你白天闲来进广场时，替我老头子凑个人场帮衬帮衬！",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_sohei.story_10_followup",
+   "npc": "npc.fujino_sohei",
+   "kind": "story_followup",
+   "event": "npc.fujino_sohei.heart_10",
+   "subject": "没刻名字的那张公园新长椅",
+   "body": "今早走过樱坂公园瞧见昨晚咱们安放好的那张光净新木椅，两位刚从市场提菜出来的老乡亲正坐着歇腿拉家常。\n\n椅子角上连个“村长敬献”的小牌子也没钉，大伙儿坐上去却格外自然自在。春枝还笑我，说老头子总算学会图心里踏实而不是图牌面热闹啦！",
+   "signoff": "宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_sohei.news_spring",
+   "npc": "npc.fujino_sohei",
+   "kind": "news",
+   "season": "spring",
+   "hearts": 2,
+   "subject": "开春后风物志第一页翻开新章啦",
+   "body": "春风吹化水井边的冻土，今年头一回见着村口新田重又冒出嫩绿秧苗，连我案头上那本旧《流萤风物志》看着都精神了几分。\n\n农忙虽说事多繁杂，但有半村邻里互相搭把手总能圆圆满满熬过去。往后有什么缺少照应之处，随时来村务所找我开口！",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_harue.gift_early",
+   "npc": "npc.fujino_harue",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "food_18_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_05_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "茶点盒里满出来的脆米饼跟绿茶",
+   "body": "哎哟，茶要凉！方才正给宗平倒水，又听收音机讲个逗段子笑得差点把茶杯倒歪，顺带才想起来家里多备了好几包酥脆酱油米饼和清绿茶叶！\n\n这回没光顾着瞎乐，老老实实装整齐放你门前去，泡茶配着吃正好解乏呀。",
+   "signoff": "藤野春枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_harue.gift_close",
+   "npc": "npc.fujino_harue",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_05_3",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_05_1",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "留给你的香焙茶与软年糕块",
+   "body": "昨儿晚上打完花札留了两块白胖厚实的小年糕块，今天开罐发现我私藏的焙茶叶也还富余半罐，索性一块儿分给你带回农场去。\n\n烘软年糕配温润焙茶吃着多惬意呀！忙农活间隙歇一口，别累着自己咯。",
+   "signoff": "春枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_harue.recipe_03",
+   "npc": "npc.fujino_harue",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1125,
+   "subject": "廊下配笑声最合拍的御手洗团子",
+   "body": "当年和你奶奶缩在神社廊檐下边聊边笑时，手边最爱端上一串热乎甜咸御手洗团子：稻穗蒸透搓圆小团子烤微焦，再泼一层酱油加糖熬出来的浓亮甜汁！\n\n一口一个糯叽叽带焦酱香，笑起来还老怕把酱沾鼻尖呢。方子留给你，快尝尝这股暖心甜味。",
+   "signoff": "藤野春枝",
+   "attachments": {
+    "recipe_food_15_3": 1
+   }
+  },
+  {
+   "id": "v2.fujino_harue.recipe_07",
+   "npc": "npc.fujino_harue",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1550,
+   "subject": "老头子迎春必捧的大碗家常杂煮",
+   "body": "天气冷或者家里要盼喜庆事时，宗平那老头子非要吃上一碗热滚滚的家常杂煮不可！嫩年糕片切好煮进滚沸清鲜鲣节汤，再丢进一把绿油油的小松菜叶。\n\n清甜热汤滚着拉丝绵年糕，连着吃两大碗浑身透亮暖呼呼。做法抄给咱的好孩子，天冷随时熬上一碗！",
+   "signoff": "春枝",
+   "attachments": {
+    "recipe_food_07_1": 1
+   }
+  },
+  {
+   "id": "v2.fujino_harue.story_02_invite",
+   "npc": "npc.fujino_harue",
+   "kind": "story_invite",
+   "event": "npc.fujino_harue.heart_02",
+   "subject": "老头子不在屋的下午，来听听逗笑唱片",
+   "body": "这阵子午后太阳懒洋洋晒窗台那会儿，老头子常泡村务所里翻账本去啦，我正好独自留在村长家客厅放落语唱片、喝着热茶等老姐妹。\n\n你下午闲在街上路过的话，进屋坐会儿听段趣闻配碟脆米饼呗？包管笑得茶都要凉！",
+   "signoff": "藤野春枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_harue.story_10_followup",
+   "npc": "npc.fujino_harue",
+   "kind": "story_followup",
+   "event": "npc.fujino_harue.heart_10",
+   "subject": "静静听人哭完比十个笑话管用多啦",
+   "body": "打从周二那天按住手铃安静听佳乃把积了一肚子委屈的话全部讲透之后，我这两天独自整理唱片架时一直在回想呢。\n\n从前总以为拼命逗乐人家、替人家笑过去才算热心肠；原来学会闭紧嘴安安静静陪着哭一会儿，反倒更让人贴心舒畅。这回真是跟后辈和老姐妹学到了了不得的大本事！",
+   "signoff": "春枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.fujino_harue.news_snow",
+   "npc": "npc.fujino_harue",
+   "kind": "news",
+   "weather": "snow",
+   "hearts": 2,
+   "subject": "大雪天屋里炭火热茶可太舒坦啦",
+   "body": "外头飘雪花时节，宗平早早把院门道铲清完就乖乖回到热被炉边端盏喝茶了。今天唱片放到段子最妙处，我笑得差点又把茶水全含嘴里咽不下去——好在茶还烫，没等它彻底凉透！\n\n雪下得这么密，出门铲雪注意添件厚衣衫。",
+   "signoff": "藤野春枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_kosuke.gift_early",
+   "npc": "npc.matsubara_kosuke",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "material_02_3",
+     "quantity": 4,
+     "weight": 2
+    }
+   ],
+   "subject": "店里拆完大货箱剩的包装绳",
+   "body": "老主顾！早上杂货铺刚卸完两板车箱货，退下来几截结实的捆货麻绳与干爽垫箱稻草。\n\n这笔归我，算不上铺面出货，纯粹图个仓库清亮！你农场捆菜束、垫箱底正是白捡的顺手材料，直接丢你门口信箱里了。",
+   "signoff": "松原恒介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_kosuke.gift_close",
+   "npc": "npc.matsubara_kosuke",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_06_1",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "baked_sweet_potato",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "不算利润账的一包干菌跟热红薯",
+   "body": "前阵子老在算盘珠子上计较一进一出合不划算，昨天反倒心血来潮在灶灰边闷了一兜热烘烘烤红薯，外带柜台里多留出来的整袋晒透干香菇。\n\n管他值几文钱呢，热乎吃进嘴里顺心最划算！分一半给你尝尝鲜。",
+   "signoff": "恒介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_kosuke.story_02_invite",
+   "npc": "npc.matsubara_kosuke",
+   "kind": "story_invite",
+   "event": "npc.matsubara_kosuke.heart_02",
+   "subject": "铺子开张那会儿过来聊聊旧绳头",
+   "body": "老主顾！平日铺门敞开、街面客人还不算挤的白天那阵，我基本都站在松原杂货店一楼柜台前盘整手头旧包装绳。\n\n你进街购置菜种肥料那会儿顺路来柜台前晃一圈嘛，看我老汉怎么把两截废麻绳接顺了照样稳妥当！",
+   "signoff": "松原恒介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_kosuke.story_10_followup",
+   "npc": "npc.matsubara_kosuke",
+   "kind": "story_followup",
+   "event": "npc.matsubara_kosuke.heart_10",
+   "subject": "把白瓷珠小算盘摆上床头柜啦",
+   "body": "昨天在广场收到的那把温润白瓷珠小算盘，我擦得发亮摆在床头柜上了。昨晚临睡前忍不住拨弄了十来下——奇了怪了，明明半个买卖数也没算，光听清脆的珠响心里倒无比松快！\n\n难得挑一回不算回报、只图欢喜的心头好，感觉真不赖。",
+   "signoff": "恒介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_kosuke.news_autumn",
+   "npc": "npc.matsubara_kosuke",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "秋风一吹杂货店进货单跟着厚实起来",
+   "body": "迈进秋天之后，城里货车拖来的整箱菌干、干豆子和新磨面粉一天比一天沉。清早帮晴人卸货搬上柜面，两只老胳膊虽发酸，心里瞧着满铺热乎干货却是亮堂堂的。\n\n你地里秋收要是多出好东西，尽管抱来店里谈公道价钱！",
+   "signoff": "松原恒介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_noriko.gift_early",
+   "npc": "npc.matsubara_noriko",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "seasoning_02_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "剪完豆袋余出的厚棉布与多余面粉",
+   "body": "手快了！本来只是替店里裁几只耐磨拎散豆子的小棉袋，结果一剪刀下去顺手多裁出两块齐整厚布；架上新到的精细面粉也多拆了两袋。\n\n留着放后屋容易串味受潮。顺手塞进你门前信箱，布留着垫篮子，粉拿回灶间炸煎饼刚好！",
+   "signoff": "松原纪子",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_noriko.gift_close",
+   "npc": "npc.matsubara_noriko",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "tomato",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "seasoning_02_5",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "今早进货时挑出的顶新鲜番茄跟香油",
+   "body": "趁着早晨货刚进门还没让别人挑完，我眼疾手快先掐了最红亮沉手的两颗大番茄，外带一瓶纯白芝麻香油。这回可记着分出一份给农场的你，没全自己囤柜底！\n\n拌凉菜炒蛋皆顶香，拿回去晚饭直接开火用。",
+   "signoff": "纪子",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_noriko.recipe_03",
+   "npc": "npc.matsubara_noriko",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1900,
+   "subject": "三两下就端上桌的黄金蛋包饭",
+   "body": "杂货店忙着理货赶着开饭点的时候，叶太总嚷着饿得前胸贴后背，我三下五除二就端出一大盘黄金蛋包饭——稻穗、红番茄和甜洋葱猛火拌炒妥当，铺上两颗新鲜鸡蛋摊出的嫩黄蛋皮卷紧。\n\n酸甜鲜香全裹在里头，出锅快吃着更痛快。配方给你，农忙赶饭点正合用。",
+   "signoff": "松原纪子",
+   "attachments": {
+    "recipe_food_01_5": 1
+   }
+  },
+  {
+   "id": "v2.matsubara_noriko.recipe_07",
+   "npc": "npc.matsubara_noriko",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1850,
+   "subject": "锅气旺到冒香的酱香炒面",
+   "body": "平时教叶太手快不如步子稳，可到了这一锅酱香炒面，火头却偏要旺才出彩！耐嚼好面粉抖散下热锅，撒入爽脆卷心菜丝，淋上醇酱油滋啦翻炒匀净。\n\n面条根根裹紧酱色油润不糊，几分钟便够全家人连添两碗。单子留信封里，别炒塌菜叶哟！",
+   "signoff": "纪子",
+   "attachments": {
+    "recipe_food_05_2": 1
+   }
+  },
+  {
+   "id": "v2.matsubara_noriko.story_02_invite",
+   "npc": "npc.matsubara_noriko",
+   "kind": "story_invite",
+   "event": "npc.matsubara_noriko.heart_02",
+   "subject": "一早开铺补货架，来帮我按住筐子",
+   "body": "早晨刚开门铺货最乱腾那半晌，新鲜菜蔬全堆在松原杂货店货架边等着一筐筐分摆上架。\n\n每次我一急起来又老容易手快全自己揽了——你若早上来买东西正巧看见，快伸手帮我稳住筐角慢慢理一遍！",
+   "signoff": "松原纪子",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_noriko.story_10_followup",
+   "npc": "npc.matsubara_noriko",
+   "kind": "story_followup",
+   "event": "npc.matsubara_noriko.heart_10",
+   "subject": "樱坂公园大树底下的歌牌好安逸",
+   "body": "前天星期三在公园大树底跟娃娃们打歌牌时，我手心冒汗憋住两次没去抢拍你眼前的那张好牌，最后看大家笑闹着收齐最后一张，反而觉着心里前所未有地松畅！\n\n把步子故意慢半拍让别人露一回手，原是这么畅快的一件事啊。",
+   "signoff": "纪子",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_noriko.news_sun",
+   "npc": "npc.matsubara_noriko",
+   "kind": "news",
+   "weather": "sun",
+   "hearts": 2,
+   "subject": "大晴天一早理货排得像队列一样齐整",
+   "body": "日头还没升太高前，我跟恒介把门口五只竹菜筐擦净露水、按黄红绿码顺，连莉央都点头说今天摆得格外精神。太阳好时干起活来实在手脚痛快！\n\n农舍门口晒干菜的话记得趁这日头翻个面。",
+   "signoff": "松原纪子",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.gift_early",
+   "npc": "npc.matsubara_haruto",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "fruit_03_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_04_5",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "早市匀出来的好酸橘与顺滑菜油",
+   "body": "今天早市来卸货的小哥跟修船屋那头正聊着合页生锈的事，我给二位搭句话顺带一起替柜台多进了一箱清亮菜籽油，另外筐底还挑出几颗绿皮多汁的鲜酸橘。\n\n干重体力活擦把酸橘皮闻闻提神，瓶里的油拿去灶间或给木盒子合页抹一层全好使，这就放你信箱了！",
+   "signoff": "松原晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.gift_close",
+   "npc": "npc.matsubara_haruto",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "beeswax",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_06_1",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "擦完种子盒匀下的蜂蜡和干菇",
+   "body": "昨天拿了块润蜂蜡仔细把货架那只画虫翅的杉木种子箱合页抹顺滑了，余出大半块留着没处放；另外妈昨天给我盛多了两把晒透肥厚干香菇。\n\n全塞进干净布袋搁门前箱里，农舍做活炖汤都顺当！",
+   "signoff": "晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.story_02_invite",
+   "npc": "npc.matsubara_haruto",
+   "kind": "story_invite",
+   "event": "npc.matsubara_haruto.heart_02",
+   "subject": "上午来站牌边一块接接外乡进来的货车",
+   "body": "上午进村头班货车停靠那阵，我多半守在终点站巴士站牌边卸货清箱子，顺便给新下车问路的两位远客搭句话。\n\n要是你早上得空到镇口散步，过来搭把手拎两筐橘子，顺道也认识两个远道来的新面孔！",
+   "signoff": "松原晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.story_08_followup",
+   "npc": "npc.matsubara_haruto",
+   "kind": "story_followup",
+   "event": "npc.matsubara_haruto.heart_08",
+   "subject": "昨晚那张没带旁人的看海长椅",
+   "body": "从前总觉得只有场面上两边都照顾周全、聊得热热闹闹才算没白过一天，前晚在潮风坂长椅上谁也不用牵线、单纯和你并排吹海风，回到屋里居然满脑子都是安静清甜的滋味。\n\n多亏你提醒，下回我也懂得先把自个儿留出来陪着你啦。",
+   "signoff": "晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.dating",
+   "npc": "npc.matsubara_haruto",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "晚上不搭线他人，咱俩单独广场散步",
+   "body": "今晚七点前店铺全数盘完关门，这回本子上别的邀约全划掉挪明天啦！\n\n天黑后要不要去商店街广场那块石阶边慢慢转两圈、再听一会儿双人慢步舞曲？这趟我只跟你说说话。",
+   "signoff": "松原晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.spouse_away",
+   "npc": "npc.matsubara_haruto",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今天帮爹跑邻镇集市接新货回来",
+   "body": "杂货铺下季种子跟干货箱子进得太紧，我爸一个人挪不动整车箱板，一早我跟着进山接驳点帮店里验完新货发车，傍晚落暮前就顺道拐回农舍。\n\n柜上两杯热水温着呢！晚上回来给你买最爱吃的脆零食带家。",
+   "signoff": "你的晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.anniversary",
+   "npc": "npc.matsubara_haruto",
+   "kind": "anniversary",
+   "subject": "门廊挂双把钥匙已经稳稳叮当一周年",
+   "body": "早起摸着门廊挂钩并排挂着的两把黄铜钥匙，才发觉咱俩居然已把同一本家用日记翻过一整圈春夏秋冬！\n\n以前忙着替满村东家长西家短牵线，唯独对自个儿的事含糊晃过去；现下每天收工归家点一盏灯、替你温一壶茶，才懂得专心经营两个人这一方小家是多大的福气。周年快乐！",
+   "signoff": "晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_haruto.news_wind",
+   "npc": "npc.matsubara_haruto",
+   "kind": "news",
+   "weather": "wind",
+   "hearts": 2,
+   "subject": "大风天在站牌边接住飞跑的草帽和票",
+   "body": "今天海边倒灌上来的大风劲足，早班巴士刚停稳，一个下车客人的浅草帽“呼”一声掀出去两丈远，连带我的小备忘便条也差点飞走！\n\n好在我跟圭介叔一左一右全按住了。风大天走路留神脚底，农舍晾衣服也夹稳妥哦。",
+   "signoff": "松原晴人",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.gift_early",
+   "npc": "npc.matsubara_rio",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_19_1",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "清理账台抽屉退出来的多余包纸",
+   "body": "同学，公事，公事！店里核对季初订单剩下几张完好干净的和纸，放账本底下垫着嫌厚，另外柜后刚烧好泡茶多余一盏素绿茶。\n\n全当作杂货店老主顾的包装耗材补给顺道放进你信箱了，用不着特意过来道谢。",
+   "signoff": "松原莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.gift_close",
+   "npc": "npc.matsubara_rio",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_19_2",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "food_20_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "算完账顺手多泡的暖茶",
+   "body": "……今天可不是因为你那句没完没了的玩笑才多留茶点的。晚上翻蓝布账册核清了月账，茶壶里顺带多沏出一壶微苦回甘的热焙茶和一罐柚子茶。\n\n留到明早再热就跑味了，趁温放在门口信箱——赶紧喝掉，公事，公事。",
+   "signoff": "莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.story_02_invite",
+   "npc": "npc.matsubara_rio",
+   "kind": "story_invite",
+   "event": "npc.matsubara_rio.heart_02",
+   "subject": "店里记账时顺手领走那支硬芯铅笔",
+   "body": "铺门开张的白天，我照常留在松原杂货店柜台后头对货单、记流水账。\n\n你要是拿着笔尖秃了的破铅笔来算这季作物钱数可容易出岔子！进街买种子那会儿，顺手到我柜台拿那支早就替你削尖的硬芯备用笔吧，公事，公事。",
+   "signoff": "松原莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.story_10_followup",
+   "npc": "npc.matsubara_rio",
+   "kind": "story_followup",
+   "event": "npc.matsubara_rio.heart_10",
+   "subject": "寄回自己手里那张背面不留空的卡片",
+   "body": "昨天在柜台趁爸妈没盯紧的时候，把那张挑好背面留白的蓝灰海岸明信片工工整整贴了邮票投进邮筒，收件栏老老实实只填了我自己名字与喜好。\n\n原来大大方方把心意写给自己看，一点也不算浪费邮票嘛。",
+   "signoff": "莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.dating",
+   "npc": "npc.matsubara_rio",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "打烊后去潮风坂顺路走那一圈",
+   "body": "今天店门五点半刚落锁，账目已经顺顺当当合拢完毕了。\n\n要是你正好在坡下歇脚，傍晚来潮风坂那张看海的长椅走一圈吧——这趟不谈半笔交割价格，就是单纯跟你并排看看海面颜色。",
+   "signoff": "松原莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.spouse_away",
+   "npc": "npc.matsubara_rio",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "回杂货铺帮忙盘结这一季货款底账",
+   "body": "今天爸爸临时要清查上半年批发进项总单，妈那急脾气核账老爱抢拍算跳行，我早上回松原杂货店柜台替他们把整套总簿算清楚。\n\n桌角“小惊喜”记账盒我锁严实啦。傍晚一算完立刻回家，晚上咱们煮热茶配蔬菜吃。",
+   "signoff": "你的莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.anniversary",
+   "npc": "npc.matsubara_rio",
+   "kind": "anniversary",
+   "subject": "灯下一直削尖着的那第二支硬芯铅笔",
+   "body": "翻到新屋家计簿头一页时，才发现咱俩从杂货店柜台并肩核账那天算起，共同记下这本生活账竟然已经满整整一年啦。\n\n从前哪怕心意动了九分，嘴上还硬顶着一句“公事，公事”；如今书桌角永远摆着两支削得锋利顺手的硬芯铅笔，一笔一划全是咱俩一起添上去的平顺日常。周年快乐，今晚别再熬夜趴桌上打盹啦。",
+   "signoff": "莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_rio.news_winter",
+   "npc": "npc.matsubara_rio",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "冬日柜台底下泡一壶暖茶刚好护手",
+   "body": "天寒起来，翻账纸时指尖最容易冻发僵。今天早晨我早早往脚边搬了只小炭火盆，顺手冲好一大壶热茶收在柜台内侧慢慢暖着手。\n\n抽屉里新收了几张冬雪蓝灰色的远方风景明信片，经过杂货店时可进来瞥一眼。",
+   "signoff": "松原莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_yota.gift_early",
+   "npc": "npc.matsubara_yota",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "stone",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "bamboo_pole",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "打磨亮堂的顺手圆石头和小竹节",
+   "body": "同伙！这也算嘛——昨天我在公园墙根底挑出几颗磨得圆溜溜平顺的小石子和两根直溜清竹杆，本来想搭弹珠过桥赛道用，结果位置摆满还多余一整把！\n\n拿回农场摆路边或者扎架子都能顶大用，放你门前啦，不客气！",
+   "signoff": "松原叶太",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_yota.gift_close",
+   "npc": "npc.matsubara_yota",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "strawberry",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "fruit_01_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "当裁判赢下来的甜红大草莓",
+   "body": "全票当选总裁判的时候，莉央姐赏了我一把刚熟透的亮红草莓和脆青梅，夸我总算公平判了一整回绝不乱吹黑哨！\n\n分你一半放信箱里头！咱们同伙有甜的好东西一定平摊着吃！",
+   "signoff": "叶太",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_yota.story_02_invite",
+   "npc": "npc.matsubara_yota",
+   "kind": "story_invite",
+   "event": "npc.matsubara_yota.heart_02",
+   "subject": "放学去广场重开一局痛快的弹珠赛",
+   "body": "下午放了学、太阳还没斜进山头的空当，我已经在流萤商店街广场平石板上画妥一圈新界线啦！\n\n上回左手捞出界那局肯定不算嘛，这回我掏出擦得贼亮的气泡弹珠重立新规矩，同伙得空一定要到广场跟我再分个高低！",
+   "signoff": "松原叶太",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_yota.story_10_followup",
+   "npc": "npc.matsubara_yota",
+   "kind": "story_followup",
+   "event": "npc.matsubara_yota.heart_10",
+   "subject": "当上全票总裁判威风了一整天",
+   "body": "前天在樱坂公园举着哨子吹完一整届公平大赛以后，回家我把那枚木哨擦得比新买的还亮呢！谁也挑不出我偏心哪一头。\n\n下回再摆赛台，我还等着同伙来给我站头一排压场子！",
+   "signoff": "叶太",
+   "attachments": {}
+  },
+  {
+   "id": "v2.matsubara_yota.news_fog",
+   "npc": "npc.matsubara_yota",
+   "kind": "news",
+   "weather": "fog",
+   "hearts": 1,
+   "subject": "起雾天在树边试吹了竹虫鸣哨",
+   "body": "清晨满巷子白雾飘起来跟仙境似的，我捧着那支旧木箱里的竹虫鸣哨溜到林子口试了三种长短鸣叫声，居然真有一只藏在枯草底下“唧唧”回了两声！\n\n明天晴了我一定抓着竹哨带你们几个再去试一回！",
+   "signoff": "松原叶太",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_shogo.gift_early",
+   "npc": "npc.hanai_shogo",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "seasoning_01_3",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "veg_08_5",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "后厨大坛分出来的熟酿酱油",
+   "body": "老饭友！店里早起新起封了整整一大桶头道酱油，香味冲得半条街都闻见了，顺便还从恒介摊上多捎了几捆嫩白水灵的大葱。\n\n年轻人守着新农场，灶上缺不得这两样提味的底料。先给你装信箱去，哪天起锅炒菜下两勺，准保香！",
+   "signoff": "花井庄吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_shogo.gift_close",
+   "npc": "npc.hanai_shogo",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_14_5",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_06_4",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "留给老饭友的一只饭团和厚陶碗",
+   "body": "昨晚下班前炉膛还余着红炭火，多烤了一枚表面金黄脆焦的酱油饭团，另挑了一只瓷釉实在、捧着不烫手的厚底老陶碗一块托人捎给你。\n\n还是那一口实在饭食最贴肚皮。收着拿来盛汤配热粥，结实得很！",
+   "signoff": "庄吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_shogo.recipe_03",
+   "npc": "npc.hanai_shogo",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1825,
+   "subject": "大汤锅翻滚一天的醇厚拉面",
+   "body": "这村里头论夜宵最勾人脚步的，还数花井大灶上沸腾了一整天的热拉面——两份好面粉手切劲道细面，卧一枚整鸡蛋，泼足醇鲜老酱油高汤，顶头厚厚一把葱花。\n\n热气裹着面条呼噜咽下去，满身疲累全散一半。配方给你，下回雨晚自己在家起锅煮一碗！",
+   "signoff": "花井庄吾",
+   "attachments": {
+    "recipe_food_04_5": 1
+   }
+  },
+  {
+   "id": "v2.hanai_shogo.recipe_07",
+   "npc": "npc.hanai_shogo",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 6225,
+   "subject": "下海鲜大货才拿得出手的生鱼片拼盘",
+   "body": "遇着汐见港船工收成丰盛的日子，老汉我就爱片上一整盘冰镇透亮的生鱼片拼盘待客！新鲜真鲷、肥润鲣鱼加厚实鰤鱼三味凑全，刃口一刀利落带出脆嫩甜味。\n\n好鱼不需要猛火厚酱，现捞现切片就够绝。做法写下给你备着，得了海鲜大鱼再切！",
+   "signoff": "庄吾",
+   "attachments": {
+    "recipe_food_15_1": 1
+   }
+  },
+  {
+   "id": "v2.hanai_shogo.story_02_invite",
+   "npc": "npc.hanai_shogo",
+   "kind": "story_invite",
+   "event": "npc.hanai_shogo.heart_02",
+   "subject": "午市歇下那阵，进后厨尝尝头锅新汤底",
+   "body": "下午午市人潮散净、晚市还没忙起来那会儿，老汉我通常独自蹲在花井餐馆后厨灶台前熬那口老味高汤。\n\n老饭友若闲在街口晃荡，听见里头铁勺敲锅盖声就直接掀门帘进来，我给你舀半碗热鲜底汤先品一品！",
+   "signoff": "花井庄吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_shogo.story_10_followup",
+   "npc": "npc.hanai_shogo",
+   "kind": "story_followup",
+   "event": "npc.hanai_shogo.heart_10",
+   "subject": "一家四口各自熬出来的好滋味",
+   "body": "周二打烊关门那顿家里试吃席我高兴得整宿没合眼！佳乃的梅茶解腻、悠那颗烤焦边饭团香脆，连结衣都把甜点案板稳稳接过去了。\n\n原想着总得守住老辈一只老锅不肯松手，如今才看出，各自带出的滋味其实全在一口汤锅里头相辅相成。真是好啊！",
+   "signoff": "庄吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_shogo.news_winter",
+   "npc": "npc.hanai_shogo",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "冬天餐馆暖帘一掀热气能飘半条街",
+   "body": "寒风刮起那阵子，餐馆后厨高汤火盆从早炖到晚一刻没停，白汽顺着门缝往外钻，老熟客一踩进店门就直搓手笑称光闻味就暖透一半了。\n\n下田地忙冻了手脚随时进来喝热汤，别跟自己客气！",
+   "signoff": "花井庄吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_kano.gift_early",
+   "npc": "npc.hanai_kano",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "fruit_01_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_03_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "柜台蜜饯罐里多抓出来的一把甜梅",
+   "body": "邻桌！今天收拾餐馆前台，柜上那只玻璃糖罐里的咸甜梅子和鲜脆青梅又添得冒尖了，装好一小包放你门前。\n\n嘴里酸酸甜口干活才不犯困嘛——顺便问一句，听说你农场昨儿又扩新田了？能说的那半截呢，下回进店喝茶再细讲给我听呀！",
+   "signoff": "花井佳乃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_kano.gift_close",
+   "npc": "npc.hanai_kano",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "seasoning_01_4",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "food_19_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "新开缸的农家味噌与温润焙茶",
+   "body": "前阵子托澄江和春枝姐姐从老作坊一块儿分来的赤味噌今天开缸啦，香味浓郁不死咸！还顺手多倒了一罐顺口暖脾胃的焙茶托悠真放你信箱。\n\n这次纯粹是邻里照应，可半点不是为了套话！煮汤喝茶自己留着享用吧。",
+   "signoff": "佳乃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_kano.recipe_03",
+   "npc": "npc.hanai_kano",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 3000,
+   "subject": "一口咬出甜汁的稻荷寿司做法",
+   "body": "赶上街坊办喜事或者春游凑桌，最受欢迎的还是我亲手包的稻荷寿司：香甜油炸豆腐口袋仔仔细细塞进拌好米醋跟白糖的松软米饭。\n\n甜中带一丝微酸，连小朋友都一口吞俩不沾手！做法替你抄写清楚放在信末，带去农场田头干活歇脚当干粮也特别方便。",
+   "signoff": "花井佳乃",
+   "attachments": {
+    "recipe_food_03_4": 1
+   }
+  },
+  {
+   "id": "v2.hanai_kano.recipe_07",
+   "npc": "npc.hanai_kano",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 4450,
+   "subject": "逢年过节摆上主桌的筑前煮",
+   "body": "每逢家里聚齐人手或邻里开宴，饭桌正中我准要炖一大盘热腾腾的筑前煮：脆牛蒡、莲藕、胡萝卜和绵芋头切滚刀，淋上酱油细细收光汤汁。\n\n根根脆菜混着绵滑芋块裹上琥珀亮油酱香，端上桌最撑台面。单子给你留着，往后招朋友进农舍做客准用得上！",
+   "signoff": "佳乃",
+   "attachments": {
+    "recipe_food_07_2": 1
+   }
+  },
+  {
+   "id": "v2.hanai_kano.story_02_invite",
+   "npc": "npc.hanai_kano",
+   "kind": "story_invite",
+   "event": "npc.hanai_kano.heart_02",
+   "subject": "午后前堂清净，快来邻桌聊聊热乎话",
+   "body": "下午前堂收拾妥当、客座清静下来那会儿，我爱守在花井餐馆前堂柜台擦着糖罐子歇口气。\n\n刚巧听说了村西头半截妙事，正差个眼里有活的邻桌帮着推敲下半截呢！得空走过街面就推门进来歇歇脚。",
+   "signoff": "花井佳乃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_kano.story_08_followup",
+   "npc": "npc.hanai_kano",
+   "kind": "story_followup",
+   "event": "npc.hanai_kano.heart_08",
+   "subject": "真学会把秘密捂紧到最后那刻啦",
+   "body": "这回真是托你与美穗姐姐的点醒，昨天好几桌老街坊故意拿眼睛试探我前晚听到的筹备动静，我竟稳稳当当笑呵呵递上梅子茶、硬是半个字没漏！\n\n原来替人死守住大喜讯等到揭开那刻，心里比抢先抖包袱舒畅太多啦。",
+   "signoff": "佳乃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_kano.news_autumn",
+   "npc": "npc.hanai_kano",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "秋爽时候店门口街坊天天坐满聊家常",
+   "body": "秋风一吹进餐馆前廊，晚上来歇脚吃饭的街坊明显多了一大圈。大家一边嗦面一边报各自田里、林里的零碎近况，我光在柜台边收盘子耳朵都要忙不过来了。\n\n庄吾新熬的热汤味顺极了，哪天收工晚就来前堂填饱肚子。",
+   "signoff": "花井佳乃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.gift_early",
+   "npc": "npc.hanai_yui",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "strawberry",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "berry_jam",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "刚试完甜点配方多余的小瓶草莓酱",
+   "body": "试味员！我昨天趁锅热连着熬了两锅酸甜莓果酱，又从仁叔那边挑了几颗水灵透红的大草莓！\n\n本来想拿一小勺果酱拌盐海苔夹面包试个新味，结果先被庄吾爸抢了一整碟！余下一份赶紧封瓶丢进你信箱，记得替我鉴定一下甜度！",
+   "signoff": "花井结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.gift_close",
+   "npc": "npc.hanai_yui",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "egg",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "milk",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "烘焙台多备下的鲜蛋跟香浓牛奶",
+   "body": "等等，这个能配！今天上午准备替明天下午茶拼盘备料时，不小心照双份量领回了一篮嫩黄鸡蛋和两瓶早奶——不过用来直接煎滑蛋吐司配奶香甜汤照样绝配嘛！\n\n多出半份就交给我一号试味员啦，快趁鲜料理掉！",
+   "signoff": "结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.recipe_03",
+   "npc": "npc.hanai_yui",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1600,
+   "subject": "白软奶油抱住鲜草莓的水果三明治",
+   "body": "每次看见白绵云彩夹着粉红晚霞，我脑子里就立刻蹦出这一口水果三明治！两片软面粉烤就的面包夹住浓醇鲜牛奶打成的奶油，正中间嵌一颗大熟草莓。\n\n一刀切开红白分明漂亮极了，一口咬下去甜得在舌尖打转。配方给你啦，收完草莓立刻做一个尝尝！",
+   "signoff": "花井结衣",
+   "attachments": {
+    "recipe_food_18_3": 1
+   }
+  },
+  {
+   "id": "v2.hanai_yui.recipe_07",
+   "npc": "npc.hanai_yui",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1300,
+   "subject": "晃一晃能坐进甜味云朵里的焦糖布丁",
+   "body": "心情发闷或者试做卡壳的时候，看着甜品台上这枚滑溜晃动的鸡蛋布丁就能立刻复活过来：新鲜鸡蛋、纯牛奶加糖慢蒸凝成嫩豆腐般的奶冻，浇一圈金亮微苦焦糖汁。\n\n不用什么花哨摆盘就甜滑透亮。方子送给你这位头号试味员留着备用！",
+   "signoff": "结衣",
+   "attachments": {
+    "recipe_food_17_5": 1
+   }
+  },
+  {
+   "id": "v2.hanai_yui.story_02_invite",
+   "npc": "npc.hanai_yui",
+   "kind": "story_invite",
+   "event": "npc.hanai_yui.heart_02",
+   "subject": "午后去广场仰脖子找那片夹心大白云",
+   "body": "试味员！下午后厨歇火准备下午茶前那阵空当，我常跑去流萤商店街广场散心找甜点灵感呢！\n\n刚一仰头竟瞥见天边飘着一朵层层叠叠、长得像极千层酥配夹馅的好看云彩——你要是恰好也在街上，快凑过来跟我一块儿看！",
+   "signoff": "花井结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.story_08_followup",
+   "npc": "npc.hanai_yui",
+   "kind": "story_followup",
+   "event": "npc.hanai_yui.heart_08",
+   "subject": "沙耶姐闷头吃光蒸糕一句话没插",
+   "body": "昨天端着温州蜜柑焙茶蒸糕去风铃巷染织工坊茶席，原以为挑剔光影的沙耶姐定会先挑剔半天盘花，结果她连那句常喊的“让我多看一会儿”全忘了，只顾埋头再要半块！\n\n原来不塞满花样、安安静静把食材本味衬出来才真勾人呀。",
+   "signoff": "结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.dating",
+   "npc": "npc.hanai_yui",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "周二店休去潮池野餐吃饭团",
+   "body": "难得周二店休不用盯后厨啦！下午两点到四点半，我拎着装满脆海苔饭团和酸甜梅子点心的小篮子去潮音滩潮池等你！\n\n这回不是找你抓虫也不是拿你当试吃裁判，就是想陪你靠在海岸晒晒太阳分一口吃的。",
+   "signoff": "花井结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.spouse_away",
+   "npc": "npc.hanai_yui",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "回花井餐馆试新季甜点案板啦",
+   "body": "爸爸昨晚打发悠来传信说店里要更新这季菜单上的和果小甜盘，我早上先回花井餐馆后厨把几样新搭配熬出来定型，顺便帮妈打打下午茶前堂的下手。\n\n灶边温了一碗奶香蛋花汤！天黑前我拎两盒新鲜脆点心回农舍陪你开饭！",
+   "signoff": "你的结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.anniversary",
+   "npc": "npc.hanai_yui",
+   "kind": "anniversary",
+   "subject": "碗柜里的果酱标签排成一长列纪念日啦",
+   "body": "刚刚数了数农舍厨房碗柜里贴着小字条的瓶瓶罐罐，春草莓、夏桃子、秋葡萄到冬蜜柑，咱俩居然已经手牵手尝完一整圈四季餐桌啦！\n\n等等，这个能配——最配那杯热茶和点心的，还是傍晚纸罩灯底下一直等我回家的你。周年快乐！今晚甜点加倍管够！",
+   "signoff": "结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yui.news_spring",
+   "npc": "npc.hanai_yui",
+   "kind": "news",
+   "season": "spring",
+   "hearts": 2,
+   "subject": "春天头一茬红草莓甜得发亮啦",
+   "body": "一进春天整个餐馆甜点案板都变得粉嫩香甜！早市挑回来第一篮熟透红草莓香气扑鼻，我刚试着加了一丝清香紫苏碎熬酱，结果香味妙极了。\n\n你在春耕田里忙完也别忘了尝一口春天第一份鲜果甜呀！",
+   "signoff": "花井结衣",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yu.gift_early",
+   "npc": "npc.hanai_yu",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "bamboo_pole",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_18_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "练手多出的竹竿跟半包米饼",
+   "body": "咱们组今天算账特别顺手——哎不对，刚才多点进两根直竹竿没数清楚！这题我重来：其实是真帆姐给我车竹杯多留了整两根顺直青竹，还有妈分给我的脆米饼。\n\n留房里太占床边了，通通塞给你带去农场用啦！",
+   "signoff": "花井悠",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yu.gift_close",
+   "npc": "npc.hanai_yu",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "onigiri",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "方格写完剩下的干净厚白纸",
+   "body": "信彦老师借给我的方格记事纸还留着几张空和纸没画完！今天爸在灶间也顺便帮我多烤捏了两只饱满盐味饭团让我当放学零嘴。\n\n我一顿吃不了一大盒，挑最工整没捏散的放你门前箱里，农忙记数和垫肚子正好都能派上用场！",
+   "signoff": "小悠",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yu.story_06_invite",
+   "npc": "npc.hanai_yu",
+   "kind": "story_invite",
+   "event": "npc.hanai_yu.heart_06",
+   "subject": "店休那天的午后，来餐馆餐桌前比比叠杯",
+   "body": "赶上家里餐馆闭店歇业那天的下午闲空，我和小树把花井餐馆前堂的大长木桌腾干净，支起两排竞技练习杯！\n\n这回哪怕手晃塌了我也绝对不嚷嚷“这题我重来”！咱们组还缺一名稳得住气的裁判帮忙看着，有空记得溜达过来搭一把！",
+   "signoff": "花井悠",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yu.story_10_followup",
+   "npc": "npc.hanai_yu",
+   "kind": "story_followup",
+   "event": "npc.hanai_yu.heart_10",
+   "subject": "贴进硬壳本里那张没打分的涂鸦页",
+   "body": "一散场回到屋里我就赶忙找胶水把那张画着歪扭塌杯塔、写满咱们组签名和文奶奶夸奖的方格纸，端端正正夹进硬壳本第一页里了！\n\n原来记事不是非得画满分勾勾才算数，把一起大笑过的日子画上去才叫最值钱的宝物呀。",
+   "signoff": "小悠",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hanai_yu.news_summer",
+   "npc": "npc.hanai_yu",
+   "kind": "news",
+   "season": "summer",
+   "hearts": 1,
+   "subject": "夏天放学后跟小树比了一轮公园接力",
+   "body": "夏天太阳落得慢，放了学我和小树拎着叠杯跟秒表跑到樱坂公园树阴下狂练接力，虽然中途还是被一阵风掀翻了两回杯塔，但小树喊我别撕表重新跑，居然比原先还快两秒！\n\n夏天真精神！干活累了喝冰凉井水特别舒服。",
+   "signoff": "花井悠",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_shugo.gift_early",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_04_2",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_06_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "润嗓的罐装野蜜与佐粥干",
+   "body": "各位早间收听诊所广播的听众朋友注意啦！换季干咳老不好，多半是整天闷头干活忘了润嗓子——好吧，其实只是家里蜂蜜和脆萝卜干多买了两罐，笑点在后头，先别急着找袋子。\n\n东西塞你门前信箱啦，冲温水或配早粥吃都合适。",
+   "signoff": "水泽修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_shugo.gift_close",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_05_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "egg",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "诊所后屋匀出来的新鲜鸡蛋",
+   "body": "奈绪昨天去村口顺路拎了一大筐鲜鸡蛋和几包嫩绿茶叶回来，结果发现二楼厨柜根本放不下这么多。\n\n这回不是什么包袱，纯粹怕放久不新鲜！挑最匀整的留给农舍，记得蒸碗热乎吃补充体力。",
+   "signoff": "修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_shugo.recipe_03",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1475,
+   "subject": "像诊所里安静候诊般的茶碗蒸",
+   "body": "其实我平日讲那么多废话逗病人放松，自己回家最想吃的却是一份安静温柔的茶碗蒸：打匀一颗鲜鸡蛋兑上高汤，放进香菇片和少许鲣节，进蒸笼小火慢慢焐熟。\n\n刚掀盖时表面平滑得像面镜子，一勺下去热气软滑地顺进胃里，话多的人也瞬间安静了。单子给你，想歇神的时候蒸一碗。",
+   "signoff": "水泽修吾",
+   "attachments": {
+    "recipe_steamed_egg": 1
+   }
+  },
+  {
+   "id": "v2.mizusawa_shugo.recipe_07",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1825,
+   "subject": "清爽补铁的一盘凉拌菠菜",
+   "body": "在诊所嘱咐老乡们多吃深绿菜蔬说了八百遍，倒不如直接甩给你一份看家凉拌菜谱：鲜嫩绿菠菜焯水过凉攥干，淋上少许酱油，顶部撒一撮香气扑鼻的鲣节碎。\n\n不用开大油锅烟熏火燎，三分钟就能拌完端上桌，清爽极了！方子贴信尾，记得照着补充营养。",
+   "signoff": "修吾",
+   "attachments": {
+    "recipe_food_12_1": 1
+   }
+  },
+  {
+   "id": "v2.mizusawa_shugo.story_08_invite",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "story_invite",
+   "event": "npc.mizusawa_shugo.heart_08",
+   "subject": "傍晚下诊上二楼喝汤，顺道帮父子俩评理",
+   "body": "傍晚门诊关灯锁门以后，透常顺路回到诊所二楼客厅里帮我调那支总飘忽的旧体温计。\n\n各位听众朋友，桌边还摊着我新写的半张“双面处方笺”没封口呢！你傍晚闲下来时来楼上喝口热汤、替我们父子俩当回裁判呗。",
+   "signoff": "水泽修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_shugo.story_10_followup",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "story_followup",
+   "event": "npc.mizusawa_shugo.heart_10",
+   "subject": "笑话集末页没配插科打诨的那章",
+   "body": "昨天散场整理书架时，我重翻了一遍那本《水泽家冷笑话集》。从前每逢冷场我都急得抓耳挠腮想圆过去，反倒是那晚末页空白处“唯余未解”三个字，全家翻出来笑得最开怀。\n\n不用强塞台本也能接住的快乐，原来就在生活里头蹲着呀。",
+   "signoff": "修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_shugo.news_winter",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "入冬头一件事记得裹严领口",
+   "body": "冷风刚进樱坂两天，诊所候诊长凳上便坐满了一早不肯戴围巾结果打着喷嚏来讨热茶的老相识！顺便趁排队给大家念了两个关于热萝卜和老棉袄的冷段子，候诊厅里反倒暖了不少。\n\n你在农场起早摸黑喂牲口或除雪时可务必护住脖子别受风。",
+   "signoff": "水泽修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_nao.gift_early",
+   "npc": "npc.mizusawa_nao",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "包扎练手剩的布头和整裁和纸",
+   "body": "小老师！昨天我在诊所柜台试着学用素色包袱布打结法收纳病历卡，借试三天完事把正经样本全叠整齐了，另外还富余两块素白棉布与几张干净和纸！\n\n放在我抽屉里占地方，直接送去农舍给小农庄贴药草标签、包种子用啦！",
+   "signoff": "水泽奈绪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_nao.gift_close",
+   "npc": "npc.mizusawa_nao",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "carrot",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "bamboo_pole",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "写生画完就快放过期的脆胡萝卜",
+   "body": "原本买回几根色泽橘红饱满的胡萝卜和两根细竹竿，是想照着光影画张超漂亮的叠色练习卡，结果练完手顺便多出好几根。\n\n水灵灵的留着放柜里蔫掉太可惜，先托悠真放你门口信箱！快抓紧吃掉，别浪费啦。",
+   "signoff": "奈绪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_nao.story_02_invite",
+   "npc": "npc.mizusawa_nao",
+   "kind": "story_invite",
+   "event": "npc.mizusawa_nao.heart_02",
+   "subject": "下午门诊快清场那阵，过来瞧瞧我的萝卜画",
+   "body": "小老师！下午诊所常规看病结束、天色还没全暗那阵空当，我多留在樱坂诊所一楼柜台前理杂物、练几笔画。\n\n前阵子偷偷拿彩铅试画了一叠嫩萝卜叠色草图，正愁没人帮着看个准数呢！得空进街记得往门里探个头叫我一声。",
+   "signoff": "水泽奈绪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_nao.story_10_followup",
+   "npc": "npc.mizusawa_nao",
+   "kind": "story_followup",
+   "event": "npc.mizusawa_nao.heart_10",
+   "subject": "清干净试用抽屉只留着这串铜铃",
+   "body": "昨晚一口气把塞得鼓囊囊的“三日试用抽屉”搬空并一一还归原主了！架子空下来一大半，独独茶柜中央还摆着那只没准过拍子的黄铜小手铃。\n\n原来不逼着自己每样玩意都学成名家大师，做个开开心心摇铃的初学者最轻松自在啦。",
+   "signoff": "奈绪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_nao.news_rain",
+   "npc": "npc.mizusawa_nao",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "雨天闲着把诊所色卡全翻了一遍",
+   "body": "雨哗啦哗啦下个没完，来看感冒扭伤的人零星几个，正巧把药房柜台那些贴满旧色条的小铁盒全掏出来顺色摆了一长排。\n\n修吾在诊室里一边哼唱怪调一边写新谜签，雨天诊所倒像是安静的小茶水屋，欢迎随时进来避雨喝温水！",
+   "signoff": "水泽奈绪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.gift_early",
+   "npc": "npc.mizusawa_toru",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "beeswax",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_04_5",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "维修铺余下的顺滑机用油脂和蜂蜡",
+   "body": "昨天修完两台旧电扇与水泵外壳，工作台边剩了两块养护木箱用的防潮蜂蜡，还余一小瓶纯菜籽油。\n\n别指望我先写保修单再送。你农场合页发涩、农具把干裂都抹得上，用顺了直接算工具保养常备料就好。",
+   "signoff": "水泽透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.gift_close",
+   "npc": "npc.mizusawa_toru",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "copper_ingot",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "glass_shard",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "拆改完后多出的一块铜料与厚玻璃",
+   "body": "凭哪一下判断零件还有用？其实一听敲上去的清脆回音就心里有数啦。今天清理废品柜底，翻出两片厚实完整玻璃与一块精炼铜锭。\n\n你做灯罩修温室或造洒水器正用得上。懒得拎袋子找我废话了，径直投信箱去。",
+   "signoff": "透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.story_02_invite",
+   "npc": "npc.mizusawa_toru",
+   "kind": "story_invite",
+   "event": "npc.mizusawa_toru.heart_02",
+   "subject": "白日来维修铺耳边听听到底哪一下怪响",
+   "body": "铺门开着的白日时分，我一准窝在商店街维修铺一楼柜台后头拧螺丝拆机壳。\n\n听说你农舍那几样老物件总传出些毛病声响？别光翻说明书瞎猜了，顺路直接拎进铺里放到我耳边一听，凭哪一下回音就能辨明真坏假坏。",
+   "signoff": "水泽透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.story_08_followup",
+   "npc": "npc.mizusawa_toru",
+   "kind": "story_followup",
+   "event": "npc.mizusawa_toru.heart_08",
+   "subject": "涂了蜂蜡的那截旧竹筒声响还真清脆",
+   "body": "昨晚按往常给那截从幼时存到现在的空心竹筒抹了遍薄蜂蜡。搁到耳边试敲了两下，木音照样沉实又透亮。\n\n你祖母当年说的话不虚，山里轻声只有安静下来、屏着气贴近听才捉得住，往后做事我也记住不急着先否定。",
+   "signoff": "透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.dating",
+   "npc": "npc.mizusawa_toru",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "星期六不拿工具箱去湖边坐会儿",
+   "body": "周六维修铺休业一整天，下午五点半过后风清气净，我打算只拎两杯热饮去天镜湖木钓台靠着栏杆看湖光。\n\n这回螺丝刀、万用表全锁柜里不带半件，也不要求谁先开口摆证据——单想挨着你吹完这一阵傍晚的风。",
+   "signoff": "水泽透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.spouse_away",
+   "npc": "npc.mizusawa_toru",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今天守在商店街铺里赶两单检修",
+   "body": "镇里两台急着抽水的农田老水泵早上运进铺子，必须今儿抢着绕完新线圈测好转速，傍晚落锁之前才能回家。\n\n早饭鸡蛋汤温小火灶上了，桌旁零件盒没锁。晚上我绕花井顺道提两碗热炖菜回来，等我开门。",
+   "signoff": "你的透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.anniversary",
+   "npc": "npc.mizusawa_toru",
+   "kind": "anniversary",
+   "subject": "双人工作台上的防滑垫装稳满一年啦",
+   "body": "清晨检查门口那只从不妄下断言的信箱时，突然醒觉屋角那张贴着橡胶减振垫的工作台已经安安稳稳摆满一年了。\n\n以往啥事都要追问凭哪一下才敢信，和你一屋同住以后，早晨一起收听收音机、傍晚踏实吃顿汤碗的安稳日子，原本根本不必找第二件证词来证明。周年快乐，晚上早点歇。",
+   "signoff": "透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.mizusawa_toru.news_wind",
+   "npc": "npc.mizusawa_toru",
+   "kind": "news",
+   "weather": "wind",
+   "hearts": 2,
+   "subject": "高处风大了电波信号反而透彻",
+   "body": "今日大风刮透流萤村山谷，原本在铺里受山雾闷着沙沙杂响的老式收音机，拧高两寸天线之后电台口播声居然像贴着耳朵说话一般清亮。\n\n大风吹动室外木棚支架响声大，别老疑神疑鬼以为木柱松了——听准底座铆钉没动弹就稳着呢。",
+   "signoff": "水泽透",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_nobuhiko.gift_early",
+   "npc": "npc.kashiwagi_nobuhiko",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_05_2",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "教员室换茶剩的几包绿茶叶",
+   "body": "等茶沉一沉，叶底也就舒展开了。整理樱坂小学校教员室铁罐时，发觉上一批清香绿茶叶和裁剩的书写和纸还有多出来的份额。\n\n年轻人住进新农场要学的农活杂事多，心切反而容易忙中出错。沏一盏淡茶慢点喝，这便托人捎进你信箱了。",
+   "signoff": "柏木信彦",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_nobuhiko.gift_close",
+   "npc": "npc.kashiwagi_nobuhiko",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_19_1",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "给忙里抽闲者的茶饮与垫板",
+   "body": "还在想的那位朋友——上回听你说农场谷仓门边缺个平整垫木，我趁木工坊裁教具书架边角时顺手留了两块细滑厚木板，外带一壶现沏微温的淡绿茶。\n\n忙一阵子不妨停下手歇半刻。有些道理急不来，田里的收成和教书原是一样的。",
+   "signoff": "信彦",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_nobuhiko.story_02_invite",
+   "npc": "npc.kashiwagi_nobuhiko",
+   "kind": "story_invite",
+   "event": "npc.kashiwagi_nobuhiko.heart_02",
+   "subject": "娃娃们刚散学那阵，教室后头沏了一壶淡茶",
+   "body": "还在想的那位，放了学学生陆续离校、校园静下来那会儿，我惯常留在樱坂小学校教室后桌旁沏一盏温茶，陪铃和悠收拾书包。\n\n若是下午路过学校不急着走，推门进来坐上片刻也无妨。茶碟底压着半张空白方格纸，等你点过头便展开来。",
+   "signoff": "柏木信彦",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_nobuhiko.story_10_followup",
+   "npc": "npc.kashiwagi_nobuhiko",
+   "kind": "story_followup",
+   "event": "npc.kashiwagi_nobuhiko.heart_10",
+   "subject": "第一回没等茶凉便举起的手",
+   "body": "自打在家里聊完那场之后，今天上午翻看下学期的乡土自然观察草案，索性把第一站写成了“前往流萤村农场田边旁听学习”。\n\n从前总怕抢在娃娃们前头定调子，现在反倒懂得：有时候主动先伸出一只手领着走，一样可以留出许多宽容的余地呢。",
+   "signoff": "信彦",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_nobuhiko.news_spring",
+   "npc": "npc.kashiwagi_nobuhiko",
+   "kind": "news",
+   "season": "spring",
+   "hearts": 2,
+   "subject": "水沟泥沙沉清了才见青鳉游动",
+   "body": "春水刚涨起来那两天，村口排水沟总是混着泥水。今天带着低年级的娃娃们在公园石桥边静等了一刻钟，水面泥沙终于沉定下去，一群透明青鳉立刻清清楚楚显出身影。\n\n娃娃们屏住气数得入迷。春日风轻，祝你农田春耕一样顺遂平稳。",
+   "signoff": "柏木信彦",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_miki.gift_early",
+   "npc": "npc.kashiwagi_miki",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "stone",
+     "quantity": 4,
+     "weight": 2
+    }
+   ],
+   "subject": "词卡接龙多裁的卡片与压角石",
+   "body": "上一个！刚才我在桌前又冒出一连串脑洞词，拿和纸剪了一大把空白字卡准备找大伙接龙，结果剪太多桌上堆不下啦，还余几块光滑鹅卵石原准备拿去广场压风用。\n\n接你这个词就得赶紧交接！全部塞信箱啦，拿回农场写备忘标签超好用！",
+   "signoff": "柏木美纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_miki.gift_close",
+   "npc": "npc.kashiwagi_miki",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "bamboo_pole",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "排皮影戏台余下的白棉布与竹竿",
+   "body": "自从上回在家里拉起一块白布玩灯影戏后，铃跟孩子们简直玩上了瘾！今天重新绷了一张大幕布，余出两截顺滑素棉布和两根撑杆竹子。\n\n留着不嫌多余的话就送你拿回农舍裁围裙或搭花棚吧，剩下的奇思妙想，咱们回头接着编！",
+   "signoff": "美纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_miki.story_02_invite",
+   "npc": "npc.kashiwagi_miki",
+   "kind": "story_invite",
+   "event": "npc.kashiwagi_miki.heart_02",
+   "subject": "下课后讲台旁这半段怪童话等你来接下一词",
+   "body": "放学后走廊没人挤闹的那段安静空当，我常躲在樱坂小学校讲台旁翻理教具箱里的木球道具。\n\n刚刚脑子里忽地蹦出个“掉进茶壶里的秋蝉”开头，偏卡半空没找着接下一句的上一个！你若是走过樱坂，过来帮我把小木球一滚接下半截吧！",
+   "signoff": "柏木美纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_miki.story_08_followup",
+   "npc": "npc.kashiwagi_miki",
+   "kind": "story_followup",
+   "event": "npc.kashiwagi_miki.heart_08",
+   "subject": "昨晚那场灯影戏到现在还想续写",
+   "body": "昨天散场以后，铃睡前还在被窝里举着指头往白墙上比画长耳朵猫猫和竹节虫影子呢！\n\n比起提前写死一万个剧本句子，果然还是把光打亮、让每只伸进光圈的手各自编出一段活蹦乱跳的故事更好玩百倍，你觉得对不对？",
+   "signoff": "美纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_miki.news_rain",
+   "npc": "npc.kashiwagi_miki",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "雨天在家折了一桌子奇葩纸船",
+   "body": "雨丝绵绵下个不停，出门踩泥巴不如铺开满客厅废纸盒！今天教铃把各种零碎彩纸折成带烟囱、长翅膀的怪船队，信彦在旁泡完淡茶索性也拿了一页草纸跟着折出艘菱角小艇。\n\n你一个人在农舍躲雨要是闷得慌，随时来柏木家凑一桌接词呀！",
+   "signoff": "柏木美纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.gift_early",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_03_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "揣衣兜里捂得刚好解乏的酸梅干",
+   "body": "批改完午后的低年级小测，从讲桌抽屉翻出两张挺括的白和纸书签条，顺带分两颗酸甜解乏的自家梅干包进小纸包里。\n\n不是因为我刻意挑给你……只是农活累人，犯困或者嘴里没味道时噙一颗最顶用，就当朋友间顺路照应罢。",
+   "signoff": "柏木纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.gift_close",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "apple",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_05_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "偷偷挑出最红的两颗脆苹果",
+   "body": "其实……前阵子总把心思憋着不说，现在总算坦白舒心多了。今早买水果备茶点时，我挑出表皮最圆润透亮的两颗甜红苹果，连同一小罐提神绿茶叶一并送过去。\n\n这回不是什么生硬公事啦——就偏我一下，收完以后早点尝尝甜不甜好吗？",
+   "signoff": "纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.recipe_03",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 725,
+   "subject": "夹在春风春花里的樱饼做法",
+   "body": "春天刚入学那会孩子们坐不住板凳，课间休息我总爱做这么一盘粉润小樱饼留在茶桌：一份细腻稻穗蒸压包裹柔绵红豆馅，加糖带出温软微甜。\n\n外头清香淡雅、内里豆沙绵密得化在舌尖，吃一块心情都跟着柔顺起来。单子折在信封里，愿你在春风里吃口甜点。",
+   "signoff": "柏木纱穗",
+   "attachments": {
+    "recipe_food_16_1": 1
+   }
+  },
+  {
+   "id": "v2.kashiwagi_saho.recipe_07",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 425,
+   "subject": "寒夜看书备在桌角的一碗甘酒",
+   "body": "冬夜改完练习册冷得手脚发僵，爸爸常劝我煮一碗热甘酒暖身。只要稻穗加足糖耐着性子发酵温热透，端起来没有辛辣酒气，只有清甜米酿顺滑进胃里。\n\n捧在手心热气直冒，心里焦躁的疙瘩也跟着一并化开。把做法给你留一份，晚上别冻着。",
+   "signoff": "纱穗",
+   "attachments": {
+    "recipe_food_19_3": 1
+   }
+  },
+  {
+   "id": "v2.kashiwagi_saho.story_02_invite",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "story_invite",
+   "event": "npc.kashiwagi_saho.heart_02",
+   "subject": "放学后教室后排，双人书签留出半格给你写",
+   "body": "白日教完课、孩子们陆续走出校门后的清闲工夫，我总还在樱坂小学校教室后面批改几页作业，顺便理理桌角的小手工袋。\n\n新近裁好了一打背面特意留白半格的双人字谜书签。你若下午有暇经过学校……能偏我一下，进来挑走一张再走么？",
+   "signoff": "柏木纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.story_10_followup",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "story_followup",
+   "event": "npc.kashiwagi_saho.heart_10",
+   "subject": "说出口以后胸口果然透亮多啦",
+   "body": "昨晚独自坐窗台下整理教案时还在轻轻笑呢——原来亲口承认自己过去那点小心眼的醋意与嫉妒，竟不会叫人变得丑陋，反而彻底卸下了压在胸口好多年的块垒。\n\n往后再不必往敬称背后躲啦，谢谢你一直稳稳等着我。",
+   "signoff": "纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.dating",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "周末约去潮风坂交换新字谜",
+   "body": "这周六下午三点到五点半，不用带备课本也不必赶返校，我带了两枚亲手缝边的布面专属字谜书签去潮风坂看海的长椅。\n\n虽然口头上总说自己不急，其实还是悄悄盼着早一点看见你。来陪我一起解这一句好吗？",
+   "signoff": "柏木纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.spouse_away",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今日在小学校陪父亲盘清教具与试卷",
+   "body": "学校这周组织低年级娃娃做乡土笔记展示，信彦爸爸一个人归理那些厚卷子实在繁琐，我今天放学后要留在樱坂小学校多整理到黄昏。\n\n早饭桌边包着两颗梅干饭团，字谜糖纸我也压在茶杯底下啦！傍晚收拾停当我就立刻回农舍做晚饭。",
+   "signoff": "你的纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.anniversary",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "anniversary",
+   "subject": "一整盒字谜书签满一年的空白新格",
+   "body": "数了数玄关木盒里从初见到结婚后的这整整一排字谜书签和旧糖纸，竟然已经跟你共用一张早饭桌过完满整一年啦。\n\n偶尔还会拌句嘴，偶尔也会小小闹点脾气，可每回只要听你直白呼唤名字，心里就立刻软下来了。今晚月色好，我想在院子里剥颗糖，把留给下十年的新空白讲给你听。",
+   "signoff": "纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_saho.news_winter_snow",
+   "npc": "npc.kashiwagi_saho",
+   "kind": "news",
+   "season": "winter",
+   "weather": "snow",
+   "match": "any",
+   "hearts": 2,
+   "subject": "雪天放学前在教员室先煮了一壶暖梅饮",
+   "body": "外头下起雪花，小学校园的泥地全冻得硬实实的，课间我帮信彦爸爸备了一壶加了整颗咸梅干的热茶，顺便替铃画了十张冬季雪景新字谜纸卡。\n\n天寒风硬，巡视温室与畜舍的时候记得捂热手脚再干活呀。",
+   "signoff": "柏木纱穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_suzu.gift_early",
+   "npc": "npc.kashiwagi_suzu",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "在我的那边多出来的纸屋顶备料",
+   "body": "在我的那边，小纸猫刚刚搬完新客厅，剩下的那两张透光薄和纸和一块平滑的小木板暂时用不着啦！\n\n它们不能吃，但可以垫在高一点的桌台上让窗户亮起来。放在信箱里面啦，你要是不改动原位置我就分给你用！",
+   "signoff": "柏木铃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_suzu.gift_close",
+   "npc": "npc.kashiwagi_suzu",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "flower_01_5",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_07_4",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "窗台长凳上摆给小鸟看的叶片与小花",
+   "body": "今早在公园石板边缘捡到两枚会转圈飘的完整枫树翅果，妈妈又分给我一枝没被风吹蔫的紫蓝三色堇。\n\n在纸镇里面，这些都是最温柔的琉璃花园装饰，我挑最平整完好的一套悄悄放进了你的信箱，别弄皱哦。",
+   "signoff": "小铃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_suzu.story_02_invite",
+   "npc": "npc.kashiwagi_suzu",
+   "kind": "story_invite",
+   "event": "npc.kashiwagi_suzu.heart_02",
+   "subject": "放学回家啦，来桌底下认认我的影子街门",
+   "body": "在我的那边，小纸猫刚刚住进最里面那排新屋子！下午放了学回到家里那会儿，我都和奶奶在柏木家客厅桌子底下摆开整座新纸镇街区。\n\n只要进来时先蹲低视线打个招呼、别碰挪屋顶位置，我就指给你看茶匙底下躺着的小影子大门牌哦。",
+   "signoff": "柏木铃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_suzu.story_06_followup",
+   "npc": "npc.kashiwagi_suzu",
+   "kind": "story_followup",
+   "event": "npc.kashiwagi_suzu.heart_06",
+   "subject": "纸镇广场正中间新添了大家挑好的屋顶",
+   "body": "昨天在樱坂公园拼完猫咪小屋的银杏叶透光窗后，昨晚回家我就小心地把整座新屋顶放回客厅桌面最显眼的广场中心了！\n\n大家一起挑定颜色的窗户，比我一个人悄悄折出来的好看又暖和好多倍，谢谢你没有随便换位子！",
+   "signoff": "小铃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kashiwagi_suzu.news_sun",
+   "npc": "npc.kashiwagi_suzu",
+   "kind": "news",
+   "weather": "sun",
+   "hearts": 1,
+   "subject": "晴天阳光能透进我的纸镇琉璃窗",
+   "body": "太阳照到窗台矮桌上的时候，纸镇钟楼用薄纸糊出来的每一扇小窗都会透出蜜一样淡淡的光影，好像真的有纸片小人准备提篮子去早市逛街似的！\n\n今天天气这么晴朗，我在窗台多给纸镇添了一块干净扁平树叶当遮阳棚。",
+   "signoff": "柏木铃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_genzo.gift_early",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "coal",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "iron_ore",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "挑剩的硬煤和几块粗铁矿",
+   "body": "后生，铁匠铺新进一车矿石，我挑完做重犁的好料，边角余下几块实在的硬煤跟粗铁矿。\n\n留着丢墙角也是绊脚。你农场往后打架子或者修工具准用得上，拿回去先囤着，我这张老脸认的东西绝不含糊。",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_genzo.gift_close",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "iron_ingot",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "charcoal",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "多余一炉火候匀净的好铁锭",
+   "body": "昨晚教岳控炉温时顺手多炼出一整块好铁锭，外加几大块烧透无烟的硬木炭。\n\n这成色连铃音那挑剔丫头都挑不出半根刺儿！不用客套回谢，直接搬到你的工作台使便是。",
+   "signoff": "源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_genzo.story_02_invite",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "story_invite",
+   "event": "npc.kurokawa_genzo.heart_02",
+   "subject": "炉火正旺的白日来铁匠铺前瞧桩老手艺",
+   "body": "后生，铺里生旺炉火干活的那半天功夫，老夫一准站在黑川铁匠铺炉子前盯火色、敲铁件。\n\n手边摆了张补了三道扎实铁箍的裂纹老木凳，正打算找新农庄人看看啥叫咬紧筋骨。进了商店街，顺脚来铺里瞅上一眼！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_genzo.story_10_followup",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "story_followup",
+   "event": "npc.kurokawa_genzo.heart_10",
+   "subject": "丫头精细那摊事就交她自己了",
+   "body": "前阵子我还老操心铃音敲不响自家招牌，直到见她亲手打出来的那几枚带叶纹黄铜扣摆上素绒垫，老头子这回总算是彻底服了气！\n\n精细金工交由她自己定名立规矩，我专心看紧我的大炉火便是。你往后多关照她些。",
+   "signoff": "源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_genzo.news_snow",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "news",
+   "weather": "snow",
+   "hearts": 2,
+   "subject": "大雪天倒是铁匠炉前最暖和",
+   "body": "门外下着鹅毛雪，铺里反倒比哪季都热火朝天！岳清早把门阶积雪一铲干净，进门拉起风箱热得只穿一件单褂，连冻僵的手指头都跟着活络。\n\n雪大天干农活别硬顶寒风，路过商店街随时进来烤烤手。",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.gift_early",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "copper_ore",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "摆展台换下来的素棉与铜矿",
+   "body": "试摆月牙小饰扣时，觉得那两块新进的铜矿石纹理微糙不大搭银器；挑完底衬也剩了几块手感柔韧的素棉布。\n\n留着放仓库占空。我还是喜欢干脆把好料交给合适的人，悄悄放到你门前箱里。",
+   "signoff": "黑川铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.gift_close",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "silver_ore",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_15_5",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "备在茶边的一颗软大福与银矿石",
+   "body": "午后看推理小说随手带了两颗柔绵大福配茶，另一边打饰扣剩了少许成色清亮的银矿石，正好打包托悠真送去给你。\n\n平时干活那样辛苦，歇手时记得吃点甜的顺顺气呀。银矿收着以后总有用处。",
+   "signoff": "铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.story_02_invite",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "story_invite",
+   "event": "npc.kurokawa_suzune.heart_02",
+   "subject": "铺子亮堂那会儿来前柜瞧一眼新打的月牙扣",
+   "body": "铺门敞开、日光亮堂照到前厅那阵，我多半守在黑川铁匠铺前柜理货盘、擦绒布垫。\n\n这几天试敲了一排不带花俏镀边的素月牙银扣，垫在素绒布上虽雅净，总不知旁人瞧着是不是太冷清。路过铁匠铺时方便帮我瞄一眼吗？",
+   "signoff": "黑川铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.story_08_followup",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "story_followup",
+   "event": "npc.kurokawa_suzune.heart_08",
+   "subject": "背面终于敲下只属于我的印记",
+   "body": "谢谢那天在柜台前肯定的点头！今天清晨一开铺，我把每一件新饰品的背面都郑重敲上了那枚小小的银叶纹印记。\n\n不再借父亲名号撑场面之后，哪怕客人一时少一些，心里也是前所未有的踏实安心。",
+   "signoff": "铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.dating",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "周日不带谜题上潮风坂吹风",
+   "body": "周日铁匠铺全天歇业，我终于能名正言顺把锤子和工作围裙全锁进柜里啦。\n\n下午三点去潮风坂那张看海的长椅坐会儿好吗？这一回我不把想说的心事绕进小说里当谜题，只想直接面对面告诉你。",
+   "signoff": "黑川铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.spouse_away",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今早在娘家铁匠铺前赶完银扣",
+   "body": "早上清点柜台发现前两日接的一对银叶胸针急着明日交货，我先回黑川铁匠铺前工作台替父亲守完今日柜面与锻打，顺便把新烧的茶汤热给爸爸喝。\n\n案头早饭留盘里盖好布巾啦。傍晚关门我就直接回家。",
+   "signoff": "你的铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.anniversary",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "anniversary",
+   "subject": "素绒匣里的并蒂印记满一年啦",
+   "body": "擦拭窗台那只咱俩合制的素绒饰品匣子时，才惊觉已经搬来农场一起生活整整一个年头了。\n\n从前哪怕再慢热固执，也总习惯替自己留条退路；直到把印记并排刻进同一张桌板之后，才知道踏实安居是什么模样。今晚早些歇手，我在屋里泡好了热茶等你。",
+   "signoff": "铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kurokawa_suzune.news_autumn",
+   "npc": "npc.kurokawa_suzune",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "秋凉时候的午后茶与轻推理",
+   "body": "天气凉快下来后，打完细银件指尖也不再冒汗黏糊。午休时捧着轻推理书读两章，伴着红豆味糕点和热茶，耳边只有父亲偶尔清两声嗓的响动。\n\n秋高气爽最惬意不过，你地里秋收也别累垮了自己。",
+   "signoff": "黑川铃音",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.gift_early",
+   "npc": "npc.katagiri_gaku",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "onigiri",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "多备的两条汗巾和捏得特实诚的饭团",
+   "body": "搭档！干重体力活没几条吸汗白棉布巾可怎么行？我多领的两条干干净净没拆封，顺便早上在后灶照平时大份量多捏了两个饭团，揣口袋里都不容易散！\n\n拿回农舍垫在桌上吃，绝对够劲抗饿！",
+   "signoff": "片桐岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.gift_close",
+   "npc": "npc.katagiri_gaku",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "coal",
+     "quantity": 4,
+     "weight": 3
+    },
+    {
+     "item": "copper_ore",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "夜里练手攒下的煤块和铜料",
+   "body": "最近每晚加练半个钟头砸基础毛坯，炉边总算出了一大批废渣和富余煤块，连铜矿石也捎带多清出来几块好的！\n\n这回我先问准了师傅再匀给你的，可没有夸大其词乱担保！直接拿回去炼或者添炉吧！",
+   "signoff": "阿岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.recipe_03",
+   "npc": "npc.katagiri_gaku",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 2300,
+   "subject": "挥汗完必吃三大碗的喷香炒饭",
+   "body": "每天轮完大铁锤下班，没吃进一盘实实在在油亮喷香的蛋炒饭根本扛不住明天晨操！稻穗配一颗整鸡蛋、一把切碎大葱和两滴香油猛火颠锅翻炒，粒粒米饭都要跳起来才算过关！\n\n做法抄在纸上给你，跑完农活也别亏待肚子！",
+   "signoff": "片桐岳",
+   "attachments": {
+    "recipe_food_02_4": 1
+   }
+  },
+  {
+   "id": "v2.katagiri_gaku.recipe_07",
+   "npc": "npc.katagiri_gaku",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 2100,
+   "subject": "料足到舀不完的铁匠屋咖喱饭",
+   "body": "铃音师姐说我练起功夫太容易忘饭点，有回特地教我炖这么一大锅咖喱饭留作晚饭：土豆、胡萝卜、洋葱配一面粉调浓稠，浇上足足两份稻穗热饭！\n\n连菜带汤一勺舀着往嘴里送，一碗顶两顿的劲头！单子贴信里，照着炖一锅保证浑身发热。",
+   "signoff": "阿岳",
+   "attachments": {
+    "recipe_curry_rice": 1
+   }
+  },
+  {
+   "id": "v2.katagiri_gaku.story_04_invite",
+   "npc": "npc.katagiri_gaku",
+   "kind": "story_invite",
+   "event": "npc.katagiri_gaku.heart_04",
+   "subject": "铺子休业的那天上午去广场甩两轮花步跳绳",
+   "body": "搭档！碰上铁匠铺熄炉公休的爽朗上午，我都会拎一根自己编的粗麻绳跑去商店街广场石阶前练交叉步跳绳，顺便甩开胳膊松松筋骨。\n\n你若是得空上街买菜闲逛，来广场替我数几声拍子吧！这回拌着裤脚我就喊再给我一回！",
+   "signoff": "片桐岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.story_08_followup",
+   "npc": "npc.katagiri_gaku",
+   "kind": "story_followup",
+   "event": "npc.katagiri_gaku.heart_08",
+   "subject": "放低袖口看清师姐节拍真管用",
+   "body": "前天按你的劝把袖口放下两寸、先停半口气看清师姐落锤节拍再去接力之后，昨晚我试打了五副粗耙齿，不仅腕子半点不发飘，敲完手臂也比往日省力整整三成！\n\n肯虚心看人怎么干再动手，原来比傻使蛮力强多啦！",
+   "signoff": "阿岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.dating",
+   "npc": "npc.katagiri_gaku",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "周日约去潮风坂吹海风聊天",
+   "body": "这周日终于全天放假不用站炉台啦！下午两点半咱们约在潮风坂那张看海的长椅碰头好吗？\n\n我早上多捏好两只实在的梅干大饭团带着，咱俩边迎着海风边慢悠悠聊聊以后怎么收拾农场屋子。",
+   "signoff": "片桐岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.spouse_away",
+   "npc": "npc.katagiri_gaku",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今天替师傅守一趟重锤旺火",
+   "body": "黑川师傅上午腰腿有点泛酸，几副急用铁犁头还得今儿抢打出来，我一大早回铺里替他顶上拉风箱跟抡锤的活。\n\n你的干粮饭团包进木饭盒放院廊啦！傍晚铺门一落锁我立刻大步跑回家吃晚饭，等我！",
+   "signoff": "你的阿岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.anniversary",
+   "npc": "npc.katagiri_gaku",
+   "kind": "anniversary",
+   "subject": "门口小铁锤木牌一眨眼亮堂一整年啦",
+   "body": "清晨出院子磨完镰刀一回头，猛然看见咱家门框边那方刻着小铁锤跟麦穗的护木牌匾已经被咱们擦得油光发亮，居然住到一块整整一年啦！\n\n以前莽撞总先拍胸脯再出汗，现在早起有你在旁递热茶，每天干起农活和锻铁来心底都格外安稳有底气。周年快乐，今天收工早点庆祝！",
+   "signoff": "阿岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katagiri_gaku.news_spring",
+   "npc": "npc.katagiri_gaku",
+   "kind": "news",
+   "season": "spring",
+   "hearts": 2,
+   "subject": "春风吹暖后早晨在门前抡两圈跳绳正爽",
+   "body": "春天到了天亮得早，我每天还没开炉就在商店街门口甩五十下交叉跳绳热身，风吹进领口舒爽得要命！\n\n铺里找来磨春耕锄头的乡亲一天比一天多。你田里春耕的农具要是钝了，随时拎过来找我修刃！",
+   "signoff": "片桐岳",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_tetsuo.gift_early",
+   "npc": "npc.morita_tetsuo",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "wood",
+     "quantity": 5,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "下料后尺寸够用的边角杉木",
+   "body": "东家，昨儿开料裁完两套立柜门板，工作台旁边还堆着几根木纹直溜的杉木原条和刨平毛刺的方板。\n\n做正经家具短了两分——总还差那么一点火候，可你农场补菜畦挡板、做工具匣子再合用不过。装筐捎你信箱去了。",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_tetsuo.gift_close",
+   "npc": "npc.morita_tetsuo",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "thunder_wood",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "processed_02_5",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "留压箱底的硬木与陈年大漆",
+   "body": "挑木头讲究年份，当年收进工坊阁楼阴干透的几块硬木心材，敲起来沉实发脆；柜角还存着一小瓶润亮纯生漆。\n\n留在我手里反倒不知何年何月才舍得动锯。送东家带回去用——做趁手的家具木柄或修院门再好不过。",
+   "signoff": "哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_tetsuo.story_02_invite",
+   "npc": "npc.morita_tetsuo",
+   "kind": "story_invite",
+   "event": "npc.morita_tetsuo.heart_02",
+   "subject": "早间开工那半晌来摸摸新卯好的长木椅",
+   "body": "东家，店门开张后早间木香最足那半晌，我正好守在森田木工坊工作台前给一张新长椅敲进收尾木楔。\n\n指腹老觉得靠背边棱还差零点一寸平顺——你早上路过商店街若腾得出空手来，进工坊替我手背试试触感吧？",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_tetsuo.story_08_followup",
+   "npc": "npc.morita_tetsuo",
+   "kind": "story_followup",
+   "event": "npc.morita_tetsuo.heart_08",
+   "subject": "船木桌上特意留下的那道刨痕",
+   "body": "前天星期四跑去汐见港修船屋搭把手回来，直到昨晚坐着喝茶我还一直端详那块顺下来的备用船板！\n\n原本拼命想把木面打得像镜面般溜光，现在摸着这几道匀净的手推刨纹，才觉着留点实实在在的活气比死光溜舒心多了。",
+   "signoff": "哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_tetsuo.news_rain",
+   "npc": "npc.morita_tetsuo",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "湿雨天不出漆，关门打胶楔",
+   "body": "外头下雨湿气大，摆出来的木料不好上生漆，反倒适合在木工坊闭着门重新修整那堆老客户寄放的旧木凳卯榫。\n\n真帆窝在角落把玩铁滑轮叮叮当当直响，我嫌她吵，她倒笑说这叫配合木槌的二重奏！雨天干活注意保暖。",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_fumie.gift_early",
+   "npc": "npc.morita_fumie",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "fruit_02_3",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "fruit_03_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "摆桌配色挑剩的鲜亮果子",
+   "body": "今天穿素色衣衫来回走动，总嫌院里色调太闷，便摘了几颗明晃晃金澄澄的夏橙和翠绿酸橘摆木桌旁赏颜色！\n\n看够了眼福当然不能浪费好滋味。拣了最饱满多汁的一份送给你，剥开闻着提神得紧，趁新鲜吃掉吧。",
+   "signoff": "森田文枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_fumie.gift_close",
+   "npc": "npc.morita_fumie",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "beeswax",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "涂饰家具余下的打蜡棉布与蜜蜡",
+   "body": "偏要这一抹亮泽才能点醒老杉木沉闷的纹路！昨天给刚出炉的立柜擦过一遍亮蜡后，剩下的净软棉布跟两块黄润蜂蜡还有不少。\n\n收着给你农场里头木框农具磨抛护光用，擦完摸上去软软润润的可舒服啦。",
+   "signoff": "文枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_fumie.recipe_03",
+   "npc": "npc.morita_fumie",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 2075,
+   "subject": "亮红衬褐的脆爽金平牛蒡",
+   "body": "平时刷漆讲究颜色跳脱，连进厨房做菜我都忍不住看重这一盘金平牛蒡——浅棕脆牛蒡丝配进鲜红亮眼胡萝卜丝，拿酱油呛香快速炒断生。\n\n端上桌红褐相映生辉，咬一口咔嘣生脆还带酱甜。做法塞信封了，做一盘替餐桌提提色！",
+   "signoff": "森田文枝",
+   "attachments": {
+    "recipe_food_11_5": 1
+   }
+  },
+  {
+   "id": "v2.morita_fumie.recipe_07",
+   "npc": "npc.morita_fumie",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1025,
+   "subject": "冬雪天暖透指尖的红豆汤",
+   "body": "哲夫跟真帆父女俩关在工作台前冻得脸颊发白时，我最拿手熬这一锅滚烫浓稠的红豆汤：饱满红豆加糖慢火熬起沙，再掷进烘得胖鼓鼓的白年糕。\n\n白瓷碗衬着深枣红豆沙，光盯着看就暖出一身劲。单子留给你天凉时候用。",
+   "signoff": "文枝",
+   "attachments": {
+    "recipe_food_17_2": 1
+   }
+  },
+  {
+   "id": "v2.morita_fumie.story_02_invite",
+   "npc": "npc.morita_fumie",
+   "kind": "story_invite",
+   "event": "npc.morita_fumie.heart_02",
+   "subject": "早上开店趁光好，进铺帮我撞一撞颜色板",
+   "body": "早上工坊刚开门、日头斜透前窗最显色那阵，我通常站在森田木工坊柜台前挑着各色刷好漆的样板。\n\n偏要这一抹亮才精神嘛！今天摆了块浅灰杉木怎么配都不够味，你要是一早经过街面，进来给我当回挑色帮手呗？",
+   "signoff": "森田文枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_fumie.story_08_followup",
+   "npc": "npc.morita_fumie",
+   "kind": "story_followup",
+   "event": "npc.morita_fumie.heart_08",
+   "subject": "原来留出空白也得足足的胆气",
+   "body": "前天从沙耶店里看布回来后，昨晚我捏着刷子站在没上漆的白杉木盒前停了半个钟头，愣是忍住没再往木节边填满重色！\n\n放空一大半素面原木出来后，边角那一点茜红色倒显得前所未有的醒神好看呢。",
+   "signoff": "文枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_fumie.news_summer",
+   "npc": "npc.morita_fumie",
+   "kind": "news",
+   "season": "summer",
+   "hearts": 2,
+   "subject": "盛夏漆色比花坛还要热热闹闹",
+   "body": "到了盛夏，日头亮堂得连工坊门口晾着的蓝黄花盆漆样都跟着鲜艳起来。上午哼着老歌刷完两架木梯，真帆立刻凑过来要把梯子腿改成折叠撑脚。\n\n干起喜欢的涂装来浑身舒坦极了。你田里开花的时候记得叫我去瞧瞧新鲜颜色！",
+   "signoff": "森田文枝",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.gift_early",
+   "npc": "npc.morita_maho",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "steel_nail",
+     "quantity": 4,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "拆改新机关省下的钉子与好木片",
+   "body": "头号帮手！昨天我原本要把菜篮改装成三段弹簧自动翻盖桶，结果直接换了更顺手的卡榫结构，原准备上的粗铁钉跟两片平整切板全富余出来啦。\n\n拿回农场钉新棚架或修理松动围栏绝对杠杠耐用！塞信箱里了，别客气。",
+   "signoff": "森田真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.gift_close",
+   "npc": "npc.morita_maho",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "rope",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "copper_ingot",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "留给你试新花样的滑轮绳跟铜条",
+   "body": "借我试个怪的——今天终于把仓库提水滑轮配平啦，边上还多裁出来好几股结实滑轮麻绳和一块车过边角的纯铜锭！\n\n你地头若是有什么工具把卡住或者想加个挂钩，这套备料正称手。放你门口啦，有好想法随时叫我过去改！",
+   "signoff": "真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.story_02_invite",
+   "npc": "npc.morita_maho",
+   "kind": "story_invite",
+   "event": "npc.morita_maho.heart_02",
+   "subject": "上午工坊台面刚磨好绝不掉进汤碗的怪勺夹",
+   "body": "头号帮手！上午工坊开工干正事那会儿，我正埋头在森田木工坊工作台前锉磨第二版碗沿防滑搁勺夹呢！\n\n这回绝对调松了卡扣弧度，绝不会再把汤勺当飞镖弹飞进厨房啦！早饭后顺路进街快上来帮我试夹试汤！",
+   "signoff": "森田真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.story_06_followup",
+   "npc": "npc.morita_maho",
+   "kind": "story_followup",
+   "event": "npc.morita_maho.heart_06",
+   "subject": "绕五步启动的小推车彻底拆简啦",
+   "body": "昨天被高桥大哥挨个拧螺丝质问之后，我回到工作台盯着那张五步繁琐推车图发了半宿呆——干脆锯掉三根炫技的连杆，只留一根拉把跟稳当轴销。\n\n今天空车推行简直轻巧得像踩风一样！果然省力才是硬道理啊。",
+   "signoff": "真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.dating",
+   "npc": "npc.morita_maho",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "打烊后去风铃巷井边挂盏灯吹风",
+   "body": "快收工啦，下午五点半后非店休忙完木屑清理，咱们去风铃巷共用水井旁挂好新做的防风小灯笼好不好？\n\n今天不带工具箱也不念图纸，就纯牵着你的手散散步，聊聊下季农场想先建什么屋子。",
+   "signoff": "森田真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.spouse_away",
+   "npc": "npc.morita_maho",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "回老爸木工坊赶制两扇实木仓门",
+   "body": "老爸接了两户急用的修门活有点转不开手，我清早骑车赶回森田木工坊帮着刨料合榫，这批实木门下午四点前就能装车送走。\n\n早餐热面包在木盘盖着。等天擦黑我带点妈烤的好果子一道回农场吃晚饭！",
+   "signoff": "你的真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.anniversary",
+   "npc": "npc.morita_maho",
+   "kind": "anniversary",
+   "subject": "双人小轮车的夜灯今天亮得更足啦",
+   "body": "头号帮手——不对，现在该叫家里的大东家啦！算算这辆装在院角棚底的双人小木轮车，已经陪咱俩走过一整个春秋冬夏。\n\n从前只顾自己埋头改奇葩机关，直到住进农舍后你放手陪着我试各种怪主意，连最简单的木凳我都做出幸福劲了。周年快乐，今晚骑出去溜一圈吧！",
+   "signoff": "真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.morita_maho.news_wind",
+   "npc": "npc.morita_maho",
+   "kind": "news",
+   "weather": "wind",
+   "hearts": 2,
+   "subject": "起大风正好测试防风折页车棚",
+   "body": "今儿广场穿过来的顺风力道足得很！一清早我就推着加装活动布篷的折叠推车到风口迎风实测了两圈，骨架稳稳当当连半丝晃响都没发出来。\n\n老妈在门口喊我大风天别老往外野跑，不过试验成功真是痛快啊！你也记得固定好田里的篷架。",
+   "signoff": "森田真帆",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_shokichi.gift_early",
+   "npc": "npc.hamano_shokichi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "bait",
+     "quantity": 5,
+     "weight": 3
+    },
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "鱼具摊富余的活饵和捆线绳",
+   "body": "往坏处猜啊，明天起风鱼口一紧，多半又要空着手光瞪眼回村……可今儿桶里挖多了活蚯蚓，架上也剩了两捆搓紧的麻线绳。\n\n留摊里捂着要坏，顺手塞你信箱去。下河碰碰运气也行，绑园子里架子也成！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_shokichi.gift_close",
+   "npc": "npc.hamano_shokichi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_06_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_05_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "趁好风晒够盐味的海鲜",
+   "body": "好天气先生这几天念叨着准能丰收，老头子我倒提前替大伙忧心潮水变凉。不过昨天这批晒出来的海鱼干盐度正巧，海滩又拾了几个鲜文蛤。\n\n家里一口锅吃不了这许多，全给你匀半份送过去了。火边烤一下热着吃香着呢！",
+   "signoff": "庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_shokichi.recipe_03",
+   "npc": "npc.hamano_shokichi",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 675,
+   "subject": "渔港汉子收工必啃的盐烤秋刀鱼",
+   "body": "别老嫌咱老渔民手艺粗，海鱼就讲究少折腾才能压出本味——秋末起水肥厚秋刀鱼一整条，只用两指海盐均匀擦身，架火烤得鱼皮冒油起脆泡。\n\n夹一筷鱼腹挤点鲜汁，再配一碗大白米饭，比啥花哨酒席都痛快。做法留给你啦。",
+   "signoff": "滨野庄吉",
+   "attachments": {
+    "recipe_grilled_fish": 1
+   }
+  },
+  {
+   "id": "v2.hamano_shokichi.recipe_07",
+   "npc": "npc.hamano_shokichi",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 3475,
+   "subject": "下饭最抢碗的照烧鰤鱼",
+   "body": "当年同船老友收工聚桌最认这口酱油糖香的照烧鰤鱼：挑厚实鰤鱼块下锅煎定两面，调上酱油跟味醂收出浓亮甜汁。\n\n别拿旁的小杂鱼冒数啊，非得脂厚肉紧的鰤鱼才配这一口浓酱！小凪在旁馋得口水都快滴灶台上了，单子给你抄好。",
+   "signoff": "庄吉",
+   "attachments": {
+    "recipe_food_08_2": 1
+   }
+  },
+  {
+   "id": "v2.hamano_shokichi.story_02_invite",
+   "npc": "npc.hamano_shokichi",
+   "kind": "story_invite",
+   "event": "npc.hamano_shokichi.heart_02",
+   "subject": "晌午去汐见港鱼具摊看眼老海民的粗便当",
+   "body": "晌午太阳悬在港面上、吃饭歇口气那会儿，我照常蹲在汐见港鱼具摊守棚子，把小凪装的冷饭盒掏出来啃两口——虽说还是先往坏处猜待会潮头一变说不定又收摊了。\n\n大忙人要是走过港边码头，凑过来搭两句话解闷呗！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_shokichi.story_08_followup",
+   "npc": "npc.hamano_shokichi",
+   "kind": "story_followup",
+   "event": "npc.hamano_shokichi.heart_08",
+   "subject": "寄走包裹总算没瞎猜破碗",
+   "body": "前天用你帮着垫稳防震干草的箱子把挑好的老礼物寄往女儿那边了。换作过去我肯定夜夜瞎猜是不是颠碎了一只碗，这回倒忍住只静等回信。\n\n真是多亏大伙陪老头子壮回胆子。等那边信到请你吃鲜煎鱼！",
+   "signoff": "庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_shokichi.news_winter",
+   "npc": "npc.hamano_shokichi",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "冬风紧了蹲家里补旧刺网",
+   "body": "进入冬天以后海风硬得抽脸，老船没法天天往外海撒大网，我跟凑索性搬出旧刺网在院屋里蹲着一格一格补线头。\n\n嘴上虽然照旧念叨来年海货怕是不好寻，小凪在旁拿着笔一字一句记着大伙的闲话，倒把冷屋烘得暖融融的。",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.gift_early",
+   "npc": "npc.hamano_minato",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "forage_05_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_06_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "退潮礁缝边摸到的贝鲜",
+   "body": "同船的，今早潮退得早，我在潮音滩左半边浅沙缝摸到一篮饱满干净的蛤蜊和河蚬。\n\n家里一口汤锅搁不下这许多，挑出吐完泥沙最肥的留给农场。晚上滚汤放两颗提鲜，稳当。",
+   "signoff": "滨野凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.gift_close",
+   "npc": "npc.hamano_minato",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "bait_lugworm",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "food_16_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "防风林下留给你的甜块与海饵",
+   "body": "昨天跑去买新沙蚕鱼饵的时候，顺便又多带了块常吃的蜜豆羊羹。我想了半晌——我心里偏这边，还是把好东西分你一头最痛快。\n\n有空去溪口或码头抛两竿，累了就咬口羊羹垫补下，别勉强干过头。",
+   "signoff": "凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.recipe_03",
+   "npc": "npc.hamano_minato",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1050,
+   "subject": "清晨暖身最顺口的蚬味噌汤",
+   "body": "跑完夜潮早上回来浑身带潮气，喝上一大海碗热乎蚬味噌汤比穿两件棉袄还管用。把两份吐净沙的鲜河蚬放冷水慢慢推滚，掀壳后化开一勺味噌立即离火。\n\n汤清味鲜不顶喉咙，早起喝稳妥得很。方子收好。",
+   "signoff": "滨野凑",
+   "attachments": {
+    "recipe_food_07_5": 1
+   }
+  },
+  {
+   "id": "v2.hamano_minato.recipe_07",
+   "npc": "npc.hamano_minato",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 200,
+   "subject": "防风林荫下歇气时常吃的蕨饼",
+   "body": "午后避开太阳躲在海岸防风林里歇一会儿，我包里老揣一小盒清凉蕨饼。面粉配一份糖慢火搅拌成滑韧凉糕块，切开咬着冰滑清爽又不黏手。\n\n出海忙活完坐着安静尝一块，脑子特别清明。单子写给你了。",
+   "signoff": "凑",
+   "attachments": {
+    "recipe_food_17_4": 1
+   }
+  },
+  {
+   "id": "v2.hamano_minato.story_02_invite",
+   "npc": "npc.hamano_minato",
+   "kind": "story_invite",
+   "event": "npc.hamano_minato.heart_02",
+   "subject": "退潮露出沙滩那会儿去潮池听浪拍子",
+   "body": "同船的，午后潮水渐渐退干净、海浪节奏最沉稳那段空当，我多在潮音滩潮池岩石边试试新木响板的手感。\n\n那边左侧岩缝净是水鲜。你要是有半刻闲心看海吹风，直接走过来挨着礁石站站吧。",
+   "signoff": "滨野凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.story_08_followup",
+   "npc": "npc.hamano_minato",
+   "kind": "story_followup",
+   "event": "npc.hamano_minato.heart_08",
+   "subject": "岩壁旧水线跟浪拍是一个调子",
+   "body": "前天跟朔在潮音滩对完水线刻度回来，昨晚睡前闭眼又听着远潮拍礁的声音，才发现岩壁划痕和海声节奏原是同一条脉。\n\n他眼睛看得准，我耳朵听得稳，以后咱们几个人凑着干点事倒真稳当得很。",
+   "signoff": "凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.dating",
+   "npc": "npc.hamano_minato",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "傍晚潮风坂长椅带了凉糕",
+   "body": "今天船只靠港归槽比平时早半个钟头。下午五点半后若收完地里活，来潮风坂那张看海的长椅坐会儿好吗？\n\n荷叶包里我特意留了两块现切的冰甜糕。我只想静静牵着你听一会儿晚风。",
+   "signoff": "滨野凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.spouse_away",
+   "npc": "npc.hamano_minato",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "搭父子渔船跑一趟远水",
+   "body": "趁今儿平潮稳浪，清早跟庄吉叔父一道驾船去外海深水礁区起长笼，中午赶不回来吃茶。\n\n灶台铁壶已压着温火，早起晒在廊下的衣衫我也收妥了。太阳下山前船准靠港，晚上我一准早点回家陪你。",
+   "signoff": "你的凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.anniversary",
+   "npc": "npc.hamano_minato",
+   "kind": "anniversary",
+   "subject": "屋檐水声也成了家里的节拍",
+   "body": "摆在咱家窗台那块海蓝玻璃石今天晒足一整年太阳啦。以前只在码头灯下辨暗浪声找稳当，如今在农场每天早晨听着屋檐接水滴的声响醒来，觉得心里头比任何深水锚还要定。\n\n同船的，往后漫长岁月也只管往我这边靠稳。周年快乐。",
+   "signoff": "凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_minato.news_fog",
+   "npc": "npc.hamano_minato",
+   "kind": "news",
+   "weather": "fog",
+   "hearts": 2,
+   "subject": "起海雾的码头只听得见拍木桩声",
+   "body": "厚雾把远山礁石全裹白以后，视觉反倒不顶用了，全靠双脚站稳听潮水敲打防波木桩的深浅拍子来辨潮位。\n\n雾大视野窄，今天早早停船回屋泡热茶歇手。你巡视田埂也小心慢点踩，别磕着石头。",
+   "signoff": "滨野凑",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_konagi.gift_early",
+   "npc": "npc.hamano_konagi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "forage_06_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_05_5",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "签发好正式编号的漂亮海贝",
+   "body": "清清嗓子——请当事人听讲！我在沙滩潮池边巡查的时候，发现两只没被海浪砸碎边角的新鲜樱贝跟干净螺壳，已经给它们记完了今日到港台账！\n\n这回决定派送给你当新邻居的见面小礼，请妥善收好哦。",
+   "signoff": "滨野小凪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_konagi.gift_close",
+   "npc": "npc.hamano_konagi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_05_1",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "爷爷晒干裙带菜顺便捎的会议纸",
+   "body": "爷爷上午收回来好几条风干平整的绿裙带菜，我自个儿也多裁了两张可以用来做海螺小名片的硬朗和纸！\n\n写大事小事都特别工整不会毛边，裙带菜丢汤锅里还能添一股海味鲜甜。都塞你门前箱子啦！",
+   "signoff": "小凪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_konagi.story_02_invite",
+   "npc": "npc.hamano_konagi",
+   "kind": "story_invite",
+   "event": "npc.hamano_konagi.heart_02",
+   "subject": "放了学在码头木箱主持海螺名片签发会",
+   "body": "请当事人留意听讲！下午刚下学、太阳照在港水发亮那会儿，我在汐见港码头矮木箱边摆开桌布，给新近漂上岸的漂亮螺壳一一签发名片。\n\n这会儿需要一位高个子帮忙认一认螺旋纹路方向，请务必到场旁听指导哦！",
+   "signoff": "滨野小凪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_konagi.story_06_followup",
+   "npc": "npc.hamano_konagi",
+   "kind": "story_followup",
+   "event": "npc.hamano_konagi.heart_06",
+   "subject": "自己画完寄出的海风信",
+   "body": "那封绝不准大人代写客套话的画信昨天已经投进邮务站红色大铁箱里了！信纸里头我照你陪我选的样子画了一片会冒泡泡的海浪，外加两行歪扭认真的字。\n\n妈妈收到一定一眼就认出是我亲笔画出来的海风！",
+   "signoff": "小凪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hamano_konagi.news_summer",
+   "npc": "npc.hamano_konagi",
+   "kind": "news",
+   "season": "summer",
+   "hearts": 1,
+   "subject": "夏天潮池水里的小居民全忙坏了",
+   "body": "夏天一退潮，太阳把浅水湾晒得温呼呼的，小小寄居蟹全背着新壳在石壁下开碰头会！我蹲着替它们数了一遍，今天共有七位新迁来的房客没丢家。\n\n爷爷说晚上涨潮就会淹掉脚印，还好我早早记进小册子啦！",
+   "signoff": "滨野小凪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_seiichi.gift_early",
+   "npc": "npc.hayase_seiichi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "wood",
+     "quantity": 4,
+     "weight": 3
+    },
+    {
+     "item": "pine_cone",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "清理林道枯枝劈出来的干柴与松果",
+   "body": "照字面讲，昨天巡林时清理了阻碍东侧步道通行的两段干枯杉枝，地上还捡回几颗饱满干燥的大松果。\n\n留着堆在护林屋门口会增加火险，全部锯齐劈妥送进你的农场信箱。你拿回去烧火盆或者修木桩，全部合规可用。",
+   "signoff": "早濑诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_seiichi.gift_close",
+   "npc": "npc.hayase_seiichi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "birch_bark",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "替换完老林标牌后多出的平整板料",
+   "body": "今晨替蝉时雨森林三处交叉口更换了新的防潮导向木牌，裁料后剩余两块笔直厚木板，外带树身上自然脱落、擦净虫卵的完好桦树皮。\n\n这回不是“把木头送人情”，就是实质材料交接，你修仓房用得上。",
+   "signoff": "早濑诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_seiichi.story_02_invite",
+   "npc": "npc.hayase_seiichi",
+   "kind": "story_invite",
+   "event": "npc.hayase_seiichi.heart_02",
+   "subject": "早间进蝉时雨森林古树那头校对步数标线",
+   "body": "护林日志上标出的几个森林岔路距离似乎差了一步半步。早上露水干爽、风朗好认路那半晌，我固定在蝉时雨森林古树下复核地面步距。\n\n照字面讲，古树根本身下辈子也不挪地方，不过你想摸清深林道口，上午过来走一趟顶稳妥。",
+   "signoff": "早濑诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_seiichi.story_04_followup",
+   "npc": "npc.hayase_seiichi",
+   "kind": "story_followup",
+   "event": "npc.hayase_seiichi.heart_04",
+   "subject": "关于“伤神”一词的正经澄清",
+   "body": "昨天在水泽医生诊室问明了白，“伤神”按词义确是指睡眠不足引起的心力疲乏，而并非树木具备神经并对我施加物理伤害。\n\n昨晚我严格依照医嘱在十点整熄灯安睡，今早巡山果然步伐轻健许多。感谢你先前陪着解释。",
+   "signoff": "诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_seiichi.news_winter",
+   "npc": "npc.hayase_seiichi",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "冬季林道防滑与积雪清扫简报",
+   "body": "入冬气温下降后，林间背阴石阶出现结霜情况。今早我将九曲山道连通森林边缘的八处防滑木栏全部检查了一遍，紧固了四根斜桩。\n\n小树在门前廊下写云影本时穿够了厚棉衣，你冬日进林子伐木也要注意防寒防滑。",
+   "signoff": "早濑诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_azusa.gift_early",
+   "npc": "npc.hayase_azusa",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "forage_01_1",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_01_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "苗圃畦边刚冒头的新鲜山菜",
+   "body": "咱们这边的泥土真会报喜！早起我巡着苗圃田埂除完草，拐角阴湿处一下子窜出一大丛嫩绿肥厚的蜂斗菜和楤木芽。\n\n恰好我妈寄来的咸菜缸还没见底，顺手摘了一把鲜的丢进你信箱啦！正好呀，晚上拿进灶间炒一盘春山菜配米饭。",
+   "signoff": "早濑梓",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_azusa.gift_close",
+   "npc": "npc.hayase_azusa",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "wild_berry",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "product_07_1",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "山林树荫底下摘下的酸甜野果",
+   "body": "早上带着苗圃新分株的小木箱去坡上采种，碰见一丛熟透得发亮的紫红野木莓，顺带捡了两颗形状完好的杉果！\n\n正好呀，咱们刚好一人一半嘛。果子直接吃水灵酸甜，塞进果酱锅里煮成草莓红的甜酱也很美！",
+   "signoff": "阿梓",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_azusa.recipe_03",
+   "npc": "npc.hayase_azusa",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 875,
+   "subject": "春风里炸得酥脆的山菜天妇罗",
+   "body": "在苗圃忙完春季移栽，最叫人惦记的就是那口咯吱作响的山菜天妇罗啦！把鲜采的楤木芽、蜂斗菜掸净水珠，裹上薄面粉糊下热锅炸得金黄疏松。\n\n苦香带回甘的味道扑面而来，比店里大鱼大肉还抢手。单子拿好，春天采了山菜赶紧试试！",
+   "signoff": "早濑梓",
+   "attachments": {
+    "recipe_food_12_5": 1
+   }
+  },
+  {
+   "id": "v2.hayase_azusa.recipe_07",
+   "npc": "npc.hayase_azusa",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 3500,
+   "subject": "整屋飘满秋林香气的松茸饭",
+   "body": "大林子对咱们从来都不吝啬！每到秋深拾回一朵肉厚肥美的松茸，手撕成细片和两份稻穗同焖，添一勺好酱油吊鲜。\n\n揭锅那瞬间，整座护林员小屋都仿佛搬进了暖融融的秋山树荫里！做法传给你，秋采找着松茸一定要做一次。",
+   "signoff": "阿梓",
+   "attachments": {
+    "recipe_food_03_2": 1
+   }
+  },
+  {
+   "id": "v2.hayase_azusa.story_02_invite",
+   "npc": "npc.hayase_azusa",
+   "kind": "story_invite",
+   "event": "npc.hayase_azusa.heart_02",
+   "subject": "早间苗圃晒着好多排歪成笑脸的新彩花盆",
+   "body": "正好呀！早上林梢刚透下太阳、给苗圃新幼苗喷水翻土那会儿，我都在蝉时雨森林苗圃忙活呢。\n\n昨天随手排开的那两列歪嘴老陶盆居然顺着日光拼成了一张大笑脸，看得人心里发甜！上午进山经过森林时过来瞧一瞧呗！",
+   "signoff": "早濑梓",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_azusa.story_08_followup",
+   "npc": "npc.hayase_azusa",
+   "kind": "story_followup",
+   "event": "npc.hayase_azusa.heart_08",
+   "subject": "歪花盆边上不用多说的半小时",
+   "body": "前天我看着被暴雨砸垮的小苗直发蔫，原本生怕你像旁人那样一个劲喊我快点笑起来。可你就那样搬张小凳坐在旁边陪我吹风，直到我也自个缓过神。\n\n土跟人心一样都要喘口气呀。谢谢你这么懂分寸。",
+   "signoff": "阿梓",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_azusa.news_spring",
+   "npc": "npc.hayase_azusa",
+   "kind": "news",
+   "season": "spring",
+   "hearts": 2,
+   "subject": "春风吹暖了苗圃所有新花盆",
+   "body": "春季地气回暖得真快！早上掀开防风草帘，冬里埋进苗床里的山樱籽跟新茶苗全顶破湿土探出绿尖儿了，连诚一板着脸巡林回来都忍不住蹲下看半天。\n\n你在农场播种也正趁这股顺风吧？祝今年地里全是好收成！",
+   "signoff": "早濑梓",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_itsuki.gift_early",
+   "npc": "npc.hayase_itsuki",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_07_3",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "树底下捡的帽子橡子还有空白小卡纸",
+   "body": "我在古树底下蹲着看云影的时候，草里滚过来好几颗带着完整小圆帽的干净橡子。妈还多裁了两张给我做口袋本的空白和纸。\n\n虽然算我半个有点不好意思直接敲你农场大门，我还是悄悄放进你的信箱了！收着玩吧。",
+   "signoff": "早濑树",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_itsuki.gift_close",
+   "npc": "npc.hayase_itsuki",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "charcoal",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_18_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "画速写剩下的炭棒跟一片咸脆饼",
+   "body": "上回跟你们几个一块玩完叠杯赛回来，我在桌上理画夹，多出两截最顺手的细木炭条，妈烤米饼也分了一大包给我装书包。\n\n我自己老吃不完那么多，炭条拿来起火画画都合用，匀出一份放门前啦！",
+   "signoff": "小树",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_itsuki.story_02_invite",
+   "npc": "npc.hayase_itsuki",
+   "kind": "story_invite",
+   "event": "npc.hayase_itsuki.heart_02",
+   "subject": "下午光影拉长时要不要一块儿蹲树下数云影",
+   "body": "下午放了学或清闲时候，太阳把树叶影拉出好远那阵，我常躲在蝉时雨森林古树下摊开硬壳口袋本记天边飘过的云影。\n\n虽然只是自己瞎涂瞎数……算我半个小向导吧，如果你也正好林边走过，要来看看我画的表格吗？",
+   "signoff": "早濑树",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_itsuki.story_08_followup",
+   "npc": "npc.hayase_itsuki",
+   "kind": "story_followup",
+   "event": "npc.hayase_itsuki.heart_08",
+   "subject": "那回大声跑出去喊人真管用",
+   "body": "昨晚躺被窝里想了好久，星期天我在广场主动跑去喊住大家组队玩接力赛的时候，心口砰砰乱跳得比跑百米还响，可真喊出来以后，那块压着的硬石头一下子就散了！\n\n多亏你在旁没催我，以后我也敢先张嘴招呼伙伴啦。",
+   "signoff": "小树",
+   "attachments": {}
+  },
+  {
+   "id": "v2.hayase_itsuki.news_wind",
+   "npc": "npc.hayase_itsuki",
+   "kind": "news",
+   "weather": "wind",
+   "hearts": 1,
+   "subject": "今天风吹着云朵跑得飞快",
+   "body": "刮大风的日子云朵影子穿过草坡简直一溜烟就没影了！我蹲在溪石边按秒表数拍子，纸页哗啦哗啦直翻页，笔尖差点跟不上云角。\n\n不过风把林子里闷热气全吹走了，呼吸特别舒服。外头风硬，你在田里记得扣牢草帽。",
+   "signoff": "早濑树",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_jin.gift_early",
+   "npc": "npc.tadokoro_jin",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "hay",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "material_02_3",
+     "quantity": 4,
+     "weight": 2
+    }
+   ],
+   "subject": "新晒透的干草和垫棚稻草",
+   "body": "庄稼把式！今天趁风硬在田所牧场把新割的草料翻晒了一轮，太阳晒得蓬松金黄，手里富余几捆。\n\n留着牛舍也堆满了，装好匀些放你门前，垫畜舍、铺棚底或者护果苗根都好使。沉手吧，拿去！",
+   "signoff": "田所仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_jin.gift_close",
+   "npc": "npc.tadokoro_jin",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "turnip",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "pumpkin",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "地里起出来的实心好菜",
+   "body": "来，让我瞧瞧——上午在坡脚菜垄起出了两颗特别沉实的好货，份量压手得紧，一掂就知道水土足。\n\n挑个头最端正的塞进信箱送你尝鲜。拿回灶上切块炖烂了，甜味保准不输集市上抢着买的头等品。",
+   "signoff": "老仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_jin.recipe_03",
+   "npc": "npc.tadokoro_jin",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 3000,
+   "subject": "沙糯香甜的炖南瓜",
+   "body": "每回地里收起第一批厚皮大日本南瓜，我总要先掂它几斤几两，挑出最压手的那颗交给厨房切块——淋酱油和白糖各一勺进砂锅慢慢焖。\n\n焖熟的南瓜边角绵沙沙的，汤汁拌饭能连干两碗，庄稼人干完重活吃这一锅最补力气。做法写给你。",
+   "signoff": "田所仁",
+   "attachments": {
+    "recipe_food_12_4": 1
+   }
+  },
+  {
+   "id": "v2.tadokoro_jin.recipe_07",
+   "npc": "npc.tadokoro_jin",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 2725,
+   "subject": "一筷子能夹出面香的芋头炖菜",
+   "body": "秋里头拔起水田边土里的毛芋头，刮净皮扔进锅里，照样是酱油和糖各一配清水耐着性子煨。\n\n炖到芋心透着软滑、外皮挂着亮糖汁才起锅，吃着稳当实在，连澄江都夸比点心还暖肚。纸条留给你照着做。",
+   "signoff": "老仁",
+   "attachments": {
+    "recipe_food_12_3": 1
+   }
+  },
+  {
+   "id": "v2.tadokoro_jin.story_02_invite",
+   "npc": "npc.tadokoro_jin",
+   "kind": "story_invite",
+   "event": "npc.tadokoro_jin.heart_02",
+   "subject": "早间牧场头茬拔菜，快来瞧两眼稀罕货",
+   "body": "来，让我瞧瞧——早间干劲最足那半天，老头子正拎着大竹筐在田所牧场自家菜垄里起收头茬蔬菜呢！\n\n刚拔出个长得特别稀奇古怪的壮实大萝卜，实在拿手掂不够！你是正经庄稼把式，上午顺脚上坡帮我掌掌眼！",
+   "signoff": "田所仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_jin.story_08_followup",
+   "npc": "npc.tadokoro_jin",
+   "kind": "story_followup",
+   "event": "npc.tadokoro_jin.heart_08",
+   "subject": "日和昨天居然真听进去啦",
+   "body": "你瞧日和那孩子，以前我越是满口夸她虫威风她越不往心里去，前天按你说先讲清她哪里护短、再真格夸出她稳妥之处，这回倒真低头思量半响还笑眯眯应下来啦！\n\n老头子我这回也是学到了实在本事。",
+   "signoff": "老仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_jin.news_autumn",
+   "npc": "npc.tadokoro_jin",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "秋收一忙起来肩膀都带劲",
+   "body": "秋风一吹过牧场草坡，田垄里根茎菜全长实了心。早晨拎起竹筐一路摸过去，每颗萝卜南瓜拿手一掂都沉甸甸的。\n\n澄江在屋里分拣奶瓶边听收音机笑我嗓门震天响。趁秋晴抢收，咱两家农场一块加油干！",
+   "signoff": "田所仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_sumie.gift_early",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "milk",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "egg",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "今早刚分装好的一瓶鲜奶",
+   "body": "早晨牛舍收奶特别顺，分拣完牧场主屋的日定货量，还多余两瓶热乎鲜牛奶跟一盒圆滚滚的新鲜鸡蛋。\n\n我替你系了一圈小麻绳放在箱子里了。早晨下完田回来别空着肚子，温热了喝一碗可舒服啦。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_sumie.gift_close",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_02_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_20_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "加点好风味的奶香小礼",
+   "body": "听着午后广播剧刚好冲了杯醇厚的牛奶咖啡，想起你农场干活忙得脚不沾地，顺手又舀了两瓶清甜的山羊奶一并装篮托悠真送去。\n\n干活别老绷着一根弦，偶尔歇下来，就当是个约会呗，哪怕只跟一杯热奶坐五分钟也是好的呀。",
+   "signoff": "澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_sumie.recipe_03",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 2275,
+   "subject": "给鲜牛奶换个去处的奶油炖菜",
+   "body": "天天在分拣台前转着奶瓶，久了总想给浓醇鲜牛奶找个热乎新去处——土豆、胡萝卜、洋葱和面粉各备一份，进砂锅小火拌进牛奶炖得粘稠发亮。\n\n天冷时盛一大碗，连田所先生都能连着把碗底刮干净。单子抄好给你留着，什么时候蔬菜齐了再慢悠悠开火呗。",
+   "signoff": "田所澄江",
+   "attachments": {
+    "recipe_food_07_4": 1
+   }
+  },
+  {
+   "id": "v2.tadokoro_sumie.recipe_07",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1025,
+   "subject": "听广播剧时配着的软糯大福",
+   "body": "午后靠着分拣台听电台广播剧，嘴里不嚼点软绵甜点总觉少了一拍。把年糕、红豆和糖备匀各一份，在甜品台仔细包成圆溜溜的软大福。\n\n咬进去又软又滑，甜得恰恰好。方子给你啦，往后农忙歇息的下午别光顾着赶活，记得留份甜给自己呗。",
+   "signoff": "澄江",
+   "attachments": {
+    "recipe_food_15_5": 1
+   }
+  },
+  {
+   "id": "v2.tadokoro_sumie.story_02_invite",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "story_invite",
+   "event": "npc.tadokoro_sumie.heart_02",
+   "subject": "白日分拣台前系了整排细缎带瓶，帮挑挑颜色",
+   "body": "白日牧场收完奶、在主屋分拣台前把粗陶奶瓶码齐包扎那会儿，我翻出一盒新捎回来的彩缎带在桌边发呆好久啦。\n\n怎么搭配颜色才显得又精神又好认呢？要是你正好上田所牧场晃悠，进来替我拿个主意呗？",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_sumie.story_10_followup",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "story_followup",
+   "event": "npc.tadokoro_sumie.heart_10",
+   "subject": "星光下的海风约会真让人舒心",
+   "body": "昨晚照你鼓励的那样，坦坦荡荡直接向田所先生开口说想去潮风坂看星星，他原本一愣，结果拎着热水瓶走得比我还快呢！\n\n吹完十分钟晚风下山时我俩都在笑。原来把真心话说出口，一点也没想象中那么难嘛。",
+   "signoff": "澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_sumie.news_rain",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "落雨听广播剧最惬意不过",
+   "body": "外头哗啦啦下着雨，分拣台窗台上顺手插了一束湿漉漉的河边野花，屋里的老收音机正好播着新一回广播剧。\n\n仁在门廊擦完挤奶桶凑进来听了一耳，差点被剧情里的傻男主角急得拍桌子，真是叫人好笑。雨天在家喝杯热的歇着呗。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.gift_early",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "pickles",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "干农活擦汗好使的粗布巾和脆菜",
+   "body": "新来的！看你这阵子开垦田垄挺猛，专门留了两块厚实耐磨的棉布汗巾，还有一小坛我妈刚拌好的酸辣脆腌菜。\n\n热了拿布擦一把，饭点掏点脆菜下干饭特别带劲。别跟自己客气，东西给你放门前箱了。",
+   "signoff": "田所日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.gift_close",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_06_3",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "milk",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "练虫休息时的酸脆萝卜干",
+   "body": "今天在田边陪独角仙练了一上午耐力，喘气间隙顺手拎了包爽口萝卜干跟两瓶大牛奶。\n\n我的位置分你一半，好吃的零嘴也照样少不了你那份！干完活赶紧吃点补力气，下回咱再约一局实战。",
+   "signoff": "日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.story_02_invite",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "story_invite",
+   "event": "npc.tadokoro_hiyori.heart_02",
+   "subject": "午后歇手那会儿，牧场门前长凳分你坐一半",
+   "body": "新来的！下午刚把畜舍槽沟扫完、在牧场喘口气歇晌那会儿，我多半揣一罐腌脆菜坐在田所牧场畜舍门口的木长凳上吹风。\n\n要是干活路过这边觉得脚酸，尽管过来分我这半截长凳靠一靠，顺手抓块萝卜吃！",
+   "signoff": "田所日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.story_08_followup",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "story_followup",
+   "event": "npc.tadokoro_hiyori.heart_08",
+   "subject": "真输了也没什么不痛快的",
+   "body": "昨天广场台面上那局可比得真够硬碰硬！输给你以后我仔细回味了一晚上，光凭一股冲劲儿确实撞不赢讲究耐力和换步的排兵。\n\n长凳那半截分给赢家坐一点不冤——不过下回再撞上，我可不会轻松让位咯！",
+   "signoff": "日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.dating",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "傍晚水车边那张加宽凳等你",
+   "body": "快收工啦！今天不聊虫不搬草料，五点前后太阳没那么刺眼了，来萤川水车旁那张加宽木长凳吹吹风好吗？\n\n我早就多备了一罐脆菜和麦茶。这回可是连我旁边整半截位子全都单留给你的。",
+   "signoff": "田所日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.spouse_away",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "回娘家牧场搭把重活",
+   "body": "我爸早上托人传话，说牧场畜舍东墙那排木栏松了几根，新下的羊羔也得清一清栏舍，我今儿得回田所牧场搭把手干到下午。\n\n早起院里的饲料桶已全加满了。傍晚我一定踩点回农场，顺道带两瓶鲜奶回来！",
+   "signoff": "你的日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.anniversary",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "anniversary",
+   "subject": "咱们那条木长凳越坐越亮堂啦",
+   "body": "一眨眼居然住进同一个屋檐整整一年了！今天摸着屋前那张双人打磨长凳，木面被咱俩靠得光滑透亮，连一点毛刺也没了。\n\n以前总觉着一个人冲在前头才算痛快，如今早起分两份饲草、晚上并肩坐在屋里歇气，才发现有你在旁边搭着肩才最踏实。周年快乐！",
+   "signoff": "日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tadokoro_hiyori.news_summer_sun",
+   "npc": "npc.tadokoro_hiyori",
+   "kind": "news",
+   "season": "summer",
+   "weather": "sun",
+   "match": "all",
+   "hearts": 2,
+   "subject": "夏晴天最适合带虫出门找人过招",
+   "body": "夏天一放晴，整个商店街斗虫用品店门口和广场台阶上全是晃着虫笼跑的小伙子小姑娘！我的大甲虫也养得油光水滑，正愁没个势均力敌的好手试两把。\n\n干完田里农活别光躲屋里乘凉，拎上虫包出来热闹热闹吧！",
+   "signoff": "田所日和",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.gift_early",
+   "npc": "npc.oribe_saya",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_01_5",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "染缸旁匀出的素布与青艾",
+   "body": "今天早市染坊试色，拆开一匹胚布裁了整匹布头，留下两块手感软实的素棉布；采来熬浅绿染汁的艾草也还多余一大把。\n\n留着不经放，我想起你农舍平时常需垫桌擦具或干草煮茶，便托人捎去。晒透日光后的布面格外洁净舒服。",
+   "signoff": "织部沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.gift_close",
+   "npc": "npc.oribe_saya",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_04_3",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_04_4",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "织机轴上裁下来的细腻丝料",
+   "body": "前几日坐在窗前赶完一匹季节茶席，织机尾轴还留下几寸质地极滑润的生丝与半幅细绸布。色泽染得温润，裁去边角实在舍不得。\n\n想起你手巧，做个小布囊或缝块垫布正好看。留了一小段空白的光影给你，收好吧。",
+   "signoff": "沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.recipe_03",
+   "npc": "npc.oribe_saya",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 775,
+   "subject": "冬日茶席必不可少的柚子茶",
+   "body": "风铃巷的冬季格外慢，我习惯把一颗厚皮黄柚连皮带肉细细片下来，拌上足量甜糖渍透封罐。等窗前光线变软时，舀一勺进温水化开，便是清亮暖胃的柚子茶。\n\n先酸后甜，像极了染缸刚起色时那份耐人寻味的层次。方子放在后面，冬晚试着泡一杯。",
+   "signoff": "织部沙耶",
+   "attachments": {
+    "recipe_food_20_2": 1
+   }
+  },
+  {
+   "id": "v2.oribe_saya.recipe_07",
+   "npc": "npc.oribe_saya",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 500,
+   "subject": "盛夏染坊晾布歇脚时的梅子汁",
+   "body": "夏季热浪上来时，守在染缸前整天总觉喉咙微燥。摘几枚新鲜青梅挑去苦蒂，加一分甜糖慢慢渍出澄亮果浆，兑上冷泉水就是最消暑的梅子汁。\n\n一口含在嘴里，连午后的风都跟着清透起来。把这份方子抄给你，夏日干完活回来歇歇吧。",
+   "signoff": "沙耶",
+   "attachments": {
+    "recipe_food_20_5": 1
+   }
+  },
+  {
+   "id": "v2.oribe_saya.story_02_invite",
+   "npc": "npc.oribe_saya",
+   "kind": "story_invite",
+   "event": "npc.oribe_saya.heart_02",
+   "subject": "午后门前晒透光，邀你来看染缸旁的浅青布",
+   "body": "午后日头斜斜照进染织工坊前门、把空气照得柔和清透那会儿，新染的那匹浅青棉布挂出来正显色呢。\n\n农事稍歇之际，可否劳驾移步柜台前帮我轻牵布角？我想借着这一刻光线，让我多看一会儿这抹青。",
+   "signoff": "织部沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.story_08_followup",
+   "npc": "npc.oribe_saya",
+   "kind": "story_followup",
+   "event": "npc.oribe_saya.heart_08",
+   "subject": "送出去那匹秋染布的余韵",
+   "body": "原以为把亲手盯了好几天的秋褐色染布亲手交给结衣配成花井茶席，回到楼上心里多少会觉着空落落的。\n\n可昨晚坐在檐下喝茶时却发现半点也不空，仿佛那道温柔的秋光去了更多人的桌前发亮。谢谢你陪着我学会放心送出去。",
+   "signoff": "沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.dating",
+   "npc": "npc.oribe_saya",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "今夜竹林湖边悄悄摆桌茶",
+   "body": "傍晚六点半过后风清凉爽，工坊打烊以后，我想拎只紫砂小壶去月影竹林湖边铺一块新染的蓝麻席。\n\n不用忙着说很多话，就那样靠在湖光里喝两杯清茶、听一会儿竹叶风响，你愿意来吗？",
+   "signoff": "织部沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.spouse_away",
+   "npc": "npc.oribe_saya",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今日在工坊守这缸深靛染",
+   "body": "风铃巷那缸养了半个月的靛青染料昨晚终于起花到位了，织机上还有半匹要染给老客户的长布，今天得待在染缸前照看浸染与投洗。\n\n早起熬的粥温在锅边了。日落洗净手上的青染，我马上就回农场陪你吃晚饭。",
+   "signoff": "你的沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.anniversary",
+   "npc": "npc.oribe_saya",
+   "kind": "anniversary",
+   "subject": "换上新一季的桌布啦",
+   "body": "算算日子，桌中央那方四季茶席布已经随咱俩在纸罩灯下轮过一遍春秋。\n\n从前在工坊二楼，我总在等一缕留白的光影迟迟不敢动剪子；如今陪你在农场迎着晨露收衣晾被，才懂得最耐看的颜色是和你过完的每一个平凡日子。周年快乐。",
+   "signoff": "沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_saya.news_autumn",
+   "npc": "npc.oribe_saya",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "秋阳最宜晒柿染麻布",
+   "body": "入秋以后日头不再那么锋利，风里又添了股干爽，正是最适合在风铃巷河边晒柿皮褐染麻布的好时节。\n\n杏今天居然老老实实没把干货签混在晾杆上，难得有半日下午的安静留白，真令人惬意。",
+   "signoff": "织部沙耶",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_anzu.gift_early",
+   "npc": "npc.oribe_anzu",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "打包布匹顺带多出的一点余料",
+   "body": "这位行家，今天我在染坊打包发货到手软，清点出几张边角带折但没写字的厚和纸，加两捆绑箱顺手的细绳。\n\n合着我还得自己找地方塞？想想还是先送给你拿回农场贴箱签、扎蔬菜捆，省得浪费。",
+   "signoff": "织部杏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_anzu.gift_close",
+   "npc": "npc.oribe_anzu",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "bamboo_pole",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_18_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "拿稳点，别学我哥那样慢吞吞",
+   "body": "今早在社务所替前辈核完物资单，发觉后屋多出两根直溜细竹竿；午后我姐又在屋里烤多了几块脆米饼塞给我当零嘴。\n\n竹竿拿去撑花架正结实，米饼也是实实在在香脆的——别多问，收好便是！",
+   "signoff": "阿杏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_anzu.story_02_invite",
+   "npc": "npc.oribe_anzu",
+   "kind": "story_invite",
+   "event": "npc.oribe_anzu.heart_02",
+   "subject": "上午社务所当班，来赏鉴一匣荒唐旧货签",
+   "body": "这位行家，早间清源神社社务所香客还没闹起来那半天，我都老老实实坐在柜台后头理杂物账。\n\n刚巧从库箱底拖出一整盒前任留下的莫名其妙纸货签，笑掉牙了！上午有闲爬上山的话，凑柜台来看看啥叫稀奇古怪！",
+   "signoff": "织部杏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_anzu.story_08_followup",
+   "npc": "npc.oribe_anzu",
+   "kind": "story_followup",
+   "event": "npc.oribe_anzu.heart_08",
+   "subject": "那句神木长蜜柑让我乐了半天",
+   "body": "打从昨天公园散场回来，我就把你脱口而出那句“神木长蜜柑”老老实实抄进《奇怪语录》头一页了！怎么想出来的，可比干巴巴念两句正经贺词顺耳多了。\n\n合着直白夸人的话这么管用，害我昨晚自己偷偷翻了三遍。",
+   "signoff": "杏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.oribe_anzu.news_wind",
+   "npc": "npc.oribe_anzu",
+   "kind": "news",
+   "weather": "wind",
+   "hearts": 2,
+   "subject": "风太大，差点追丢半匹蓝布",
+   "body": "今早才把那两排新晒布挂上竹竿，忽然刮起好大一阵妖风！我正蹲门槛核发单，抬头一瞧布角差点卷飞进泉川里，拎着竹叉满院乱追。\n\n结果我姐端着茶杯在窗边悠哉哉看了半天戏！你在农场也盯着点晒架，别给风掀翻了。",
+   "signoff": "织部杏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.gift_early",
+   "npc": "npc.tachibana_yuma",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "邮局清柜分出来的封箱绳和厚签纸",
+   "body": "旅伴！今天本大爷在邮务站清点上一轮发剩的耗材，翻出几卷结实捆邮绳和厚签纸，先取个响亮名号叫“踏破山风补给组”——其实就是顺路匀给你的包装料啦！\n\n农场出货扎草箱或系木牌正耐使，这就塞你信箱里。",
+   "signoff": "橘悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.gift_close",
+   "npc": "npc.tachibana_yuma",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_18_5",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "food_20_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "跑完山路顺道替你带的饮品",
+   "body": "今日绕青叶峡送急件算得上是此行有名——其实风硬得很，差点没把单车斗吹翻！回商店街赶紧买杯热饮喘口大气，顺便多带一份搁你门前。\n\n麦茶清润解渴，牛奶咖啡顶困，不管哪样都趁温度还没退赶紧喝掉！",
+   "signoff": "悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.story_08_invite",
+   "npc": "npc.tachibana_yuma",
+   "kind": "story_invite",
+   "event": "npc.tachibana_yuma.heart_08",
+   "subject": "下午巴士进站前去站牌守一件要紧医药箱",
+   "body": "这回没起半个虚张声势的大名头，纯属紧要正事！下午城里班车进站前后那阵，我必须蹲在终点站巴士站牌盯着水泽医生托运的冷链箱顺利接手。\n\n圭介叔千叮咛万嘱咐要收稳。旅伴顺路经过站台的话，快来替我搭把手、当个稳妥见证人！",
+   "signoff": "橘悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.story_10_followup",
+   "npc": "npc.tachibana_yuma",
+   "kind": "story_followup",
+   "event": "npc.tachibana_yuma.heart_10",
+   "subject": "只写了流萤村傍晚那张木签",
+   "body": "那张在九曲山道观景点只写了“流萤村傍晚”五字的签子，今天摆在枕边又反复端详了半天。没添半个威风后缀，越看心里反而越踏实。\n\n谢谢旅伴陪我吹完那阵山风，往后咱们慢下来逛遍每个山头。",
+   "signoff": "悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.dating",
+   "npc": "npc.tachibana_yuma",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "收工后去河边晃晃",
+   "body": "邮车今天五点半准时锁库！忙完信件分拣，要不要一道去风铃巷水井边或者海边长椅坐坐？\n\n这回我发誓不背半句夸张开场白——顶多就是单纯想牵着你手听水声吹风而已！",
+   "signoff": "悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.spouse_away",
+   "npc": "npc.tachibana_yuma",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "今天有一批外乡挂号信要送",
+   "body": "村务所今晨来了一大包赶着发去镇外渡口的加急件，今天跑这趟得一直忙到傍晚才返程。\n\n早起我在门口木牌挂了“晚间准时凯旋”签！你下田累了先回家歇着，晚饭等我带点心回来一块开伙。",
+   "signoff": "你的悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.anniversary",
+   "npc": "npc.tachibana_yuma",
+   "kind": "anniversary",
+   "subject": "填上新日期的行李签",
+   "body": "翻开客厅抽屉上层，看见当年留好的那两张空白行李签，不知不觉咱俩已经平平顺顺走过整整一个大年头啦。\n\n这次我提笔没再绞尽脑汁拟什么传说题目，就工整填了今天日期跟咱们两人的名字。往后每一季我都陪你把农场的活计担起来。",
+   "signoff": "橘悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.tachibana_yuma.news_wind",
+   "npc": "npc.tachibana_yuma",
+   "kind": "news",
+   "weather": "wind",
+   "hearts": 2,
+   "subject": "顶风骑车衣摆吹得猎猎响",
+   "body": "今早风劲太大，沿着潮风坂下坡派报时，外套后摆被海风兜起来真像穿了战袍一样！可惜刚喊完半句口号迎面吃了一嘴沙。\n\n好在袋里信封用绳绑得死紧，一封也没吹跑。风大天小心田里竹架吹歪，及时插稳桩子。",
+   "signoff": "橘悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.gift_early",
+   "npc": "npc.sakaki_reiji",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "insect_honey",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "insect_jelly",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "试配多出来的虫粮",
+   "body": "店里试配黑糖水和虫用果冻，多做了几小瓶。\n\n放店里久了潮。你有养甲虫或去林里诱虫的话用得着，不用客气，先搁进你信箱。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.gift_close",
+   "npc": "npc.sakaki_reiji",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "beeswax",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "yarn",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "涂笼子剩的蜂蜡和软布",
+   "body": "昨晚给松木虫箱涂音板，蜂蜡切大了块，擦灰的素棉布也多撕了两条。\n\n你农场保养木手柄、擦农具表面或者给小箱子防潮都好用。拿去。",
+   "signoff": "怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.story_02_invite",
+   "npc": "npc.sakaki_reiji",
+   "kind": "story_invite",
+   "event": "npc.sakaki_reiji.heart_02",
+   "subject": "铺子开着那会儿，进门帮瞧瞧发响的湿度计",
+   "body": "店门打开着的白日里，我基本守在斗虫用品店柜台旁边。刚调过一只老虫箱的湿度计，敲一敲总觉得里头游丝声音不大顺溜。\n\n顺路经过商店街的话推门进来瞅一眼就行。门给你留条缝，别绕虚礼。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.story_08_followup",
+   "npc": "npc.sakaki_reiji",
+   "kind": "story_followup",
+   "event": "npc.sakaki_reiji.heart_08",
+   "subject": "那晚四个人都很安静",
+   "body": "本以为合租屋挤进四个人肯定吵得脑仁疼，真大家一齐戴耳机盯完那段短片倒还安稳。\n\n看来只要大伙专心听着同一阵风声，屋门敞开点也不碍事。下回录完新带子还叫你来听。",
+   "signoff": "怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.dating",
+   "npc": "npc.sakaki_reiji",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "打烊后去溪边",
+   "body": "傍晚六点店铺落锁以后，我在老地方带了两副接好分线头的耳机。\n\n今夜不想一个人守着录音机听杂音了，你要有空就来月影竹林湖畔碰个面，陪我坐半小时。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.spouse_away",
+   "npc": "npc.sakaki_reiji",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "回店铺换批木屑垫料",
+   "body": "货架几只冬蛰甲虫箱的木屑垫料受潮了，我今天得回斗虫用品店一一翻晒换过，顺带盘盘这个月店里的账。\n\n桌角那盒蜂蜡和茶壶已温好。傍晚店门一锁我就径直走回家，不用等太晚。",
+   "signoff": "怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.anniversary",
+   "npc": "npc.sakaki_reiji",
+   "kind": "anniversary",
+   "subject": "把耳机收抽屉里了",
+   "body": "从前搬进合租屋总习惯留单边耳听外头，怕屋太静又怕太吵。跟你住进农场满了一整年，不知何时起抽屉里那副耳机已经积了半层浅灰。\n\n夜里水壶咕嘟声和风吹瓦片声就在耳边，不用磁带录下来也够清楚。今晚别忙了，早点睡。",
+   "signoff": "你的怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.sakaki_reiji.news_summer_rain",
+   "npc": "npc.sakaki_reiji",
+   "kind": "news",
+   "season": "summer",
+   "weather": "rain",
+   "match": "all",
+   "hearts": 2,
+   "subject": "夏雨敲在店门口竹棚上",
+   "body": "夏天下透雨的时候，客人都不爱进店，反倒给我腾出整块清静时光坐在门边录雨声。\n\n竹棚滴落水珠的节奏比山林木梢硬朗许多，重低音浑得很。这卷录好了叫你先听。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_tatsuo.gift_early",
+   "npc": "npc.katayama_tatsuo",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "bamboo_pole",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "搭完小戏台剩下的竹材和白纸",
+   "body": "台下诸君请看好了——咳，其实是在屋里扎折腿小纸偶时多裁出了几根直溜竹竿，边上还余两张挺括的白纸。\n\n老头子我这回不用借点掌声，单想分给你拿回农场插豆架或写货签。趁干燥塞进信封啦。",
+   "signoff": "片山辰夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_tatsuo.gift_close",
+   "npc": "npc.katayama_tatsuo",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "processed_03_2",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "product_05_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "劈匀实了的细竹篾条",
+   "body": "前天照着老本子修好折扇骨架，顺手把竹筒多劈了几根柔韧细篾，外带一包文翻出来嫌多占柜的香焙茶叶。\n\n竹篾拿来编菜筐边条或者捆秧苗都轻巧得紧。谢幕不用回礼，留着用便是！",
+   "signoff": "辰夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_tatsuo.story_02_invite",
+   "npc": "npc.katayama_tatsuo",
+   "kind": "story_invite",
+   "event": "npc.katayama_tatsuo.heart_02",
+   "subject": "早间客厅里排折扇新小戏，借一位看客捧场",
+   "body": "台下诸君有礼——早晨刚烧好早茶、院里阳光晃晃悠悠照上门槛那会儿，老汉我常在风铃巷片山家廊前反复排演一段《递把折扇》的短小戏。\n\n家里那位老太婆嫌我啰嗦愣是不肯给半下掌声！你早上进巷若闲着，进屋凑个热闹、给我借点掌声可好？",
+   "signoff": "片山辰夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_tatsuo.story_08_followup",
+   "npc": "npc.katayama_tatsuo",
+   "kind": "story_followup",
+   "event": "npc.katayama_tatsuo.heart_08",
+   "subject": "只报了两句幕却掌声响亮",
+   "body": "昨晚躺下我还一直在回味！前天下午在片山家只念了头尾两句报幕词，把中场留给修吾念冷笑话和叶太敲响雷板，连向来挑剔的文都忍不住咧嘴笑出声。\n\n看来不挤在灯下抢台词，戏台照样热热闹闹呢。",
+   "signoff": "辰夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_tatsuo.news_winter",
+   "npc": "npc.katayama_tatsuo",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "冬闲正好缩屋里糊新纸偶",
+   "body": "北风吹进风铃巷后，老头子我索性不出远门了，整日缩在客厅围炉旁剪纸糊来年春天要演的新虫神将面具。\n\n老太婆嘴里一边叨叨碎纸屑掉进棋格里亏得慌，一边还是替我续了两壶热麦茶。冬闲虽短，你在农场倒可少熬些夜。",
+   "signoff": "片山辰夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_fumi.gift_early",
+   "npc": "npc.katayama_fumi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "veg_04_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "seasoning_01_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "烤米果用剩的小绿椒和酱油",
+   "body": "对家，早起在园角摘了一把微辣的狮子唐辣椒，本来预备碾碎刷在烤米饼上提神，买回的浓酱油也捎多了一瓶。\n\n这招可一点不亏，拿去炒青菜或者拌面条开胃得很。放在你门前箱子啦。",
+   "signoff": "片山文",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_fumi.gift_close",
+   "npc": "npc.katayama_fumi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_18_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "rice",
+     "quantity": 3,
+     "weight": 2
+    }
+   ],
+   "subject": "烘得嘎嘣脆的牌桌零嘴",
+   "body": "这帮老棋友下起棋来磨磨蹭蹭，光等他们落子我都快瞌睡了，索性多烤了一盘刷薄酱油的小米饼备在牌桌旁。\n\n咬起来比他们那几招棋干脆得多。匀一袋给农场干活的人垫胃，趁脆早点吃。",
+   "signoff": "阿文",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_fumi.recipe_03",
+   "npc": "npc.katayama_fumi",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1050,
+   "subject": "熬夜复盘离不开的脆米饼",
+   "body": "我们那张牌桌谁要走了昏招，下盘前必先啃两片酱油米饼醒醒神——抓一份好稻穗蒸碾成形压薄，刷匀一勺酱油进火边烘脆。\n\n放凉以后照样咔嚓作响，既不腻嘴也不脏手捏棋子。方子写下给你留着，别学我下棋吃到半夜。",
+   "signoff": "片山文",
+   "attachments": {
+    "recipe_food_18_2": 1
+   }
+  },
+  {
+   "id": "v2.katayama_fumi.recipe_07",
+   "npc": "npc.katayama_fumi",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1725,
+   "subject": "外皮带焦边的酱油烤饭团",
+   "body": "老头子折腾半下午纸偶还不肯收手时，我就按着一个饭团两面刷足酱油烤得微焦。做法简单得不用摆排场，刚离火那股焦咸饭香能把半条巷子馋出来。\n\n干重体力活揣两颗顶半天饿。方子给你啦，烤糊了可算你火候没掐准。",
+   "signoff": "阿文",
+   "attachments": {
+    "recipe_food_14_5": 1
+   }
+  },
+  {
+   "id": "v2.katayama_fumi.story_02_invite",
+   "npc": "npc.katayama_fumi",
+   "kind": "story_invite",
+   "event": "npc.katayama_fumi.heart_02",
+   "subject": "午后屋里牌桌空着，正缺一位对家来过两招",
+   "body": "下午老家伙不叨念戏台、客厅耳根终于清净那会儿，我便把风铃巷片山家那张老牌桌抹平，顺手摆开一盘将棋。\n\n可别装什么客气让子废话！你要是有胆识，下午闲了直接推门过来充我这盘棋的新对家，实打实走两步看看！",
+   "signoff": "片山文",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_fumi.story_08_followup",
+   "npc": "npc.katayama_fumi",
+   "kind": "story_followup",
+   "event": "npc.katayama_fumi.heart_08",
+   "subject": "小悠那步弃子奇招",
+   "body": "花井家那小子前两天走的那步弃子，我拿回家又在灯底下拆了半宿才算勉强找出一条脱身活路！这招亏得慌——亏在我险些真让他将死。\n\n年轻孩子肯动脑筋真耐看，下回咱们牌桌也该多叫他来。",
+   "signoff": "阿文",
+   "attachments": {}
+  },
+  {
+   "id": "v2.katayama_fumi.news_rain",
+   "npc": "npc.katayama_fumi",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "雨天没法上广场蹲斗虫",
+   "body": "雨丝落得密，广场石阶上没法摆木台比甲虫，我只好在窗边泡开一壶焙茶，把去年记下的胜负谱拿出来重挑毛病。\n\n辰夫在边上念他的台词本倒也安静。雨水潮气大，你地里刚收的作物记得挪屋檐里头。",
+   "signoff": "片山文",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saeki_shiro.gift_early",
+   "npc": "npc.saeki_shiro",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "新裁的记录条和捆扎绳",
+   "body": "目击者！我前几日裁了一叠田野观察便条纸，原本想把虫翅花纹、前足刚毛分布全印作表格，结果一算数量多出整整一刀，顺手替你卷了两根防潮细麻绳一块寄去。\n\n田里采收时贴标签或扎菜捆正好顺手。原本还有三句感想——算了，我少讲一句，东西放信箱了。",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saeki_shiro.gift_close",
+   "npc": "npc.saeki_shiro",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "fruit_01_3",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "apple",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "product_05_3",
+     "quantity": 1,
+     "weight": 1
+    }
+   ],
+   "subject": "看图鉴差点啃忘了的水灵果子",
+   "body": "实在不好意思！昨天在研究住处盯着老前辈画的叶虫草图入了神，律把洗好的梨和红苹果摆在桌面我也顾不上咽下去。\n\n等回过神已经过半天了，剩下的挑完最好的放你信箱里。一边看风景一边吃才脆甜，千万别学我光顾着记笔记。",
+   "signoff": "史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saeki_shiro.story_02_invite",
+   "npc": "npc.saeki_shiro",
+   "kind": "story_invite",
+   "event": "npc.saeki_shiro.heart_02",
+   "subject": "博物馆开馆的白日里，新收了一号怪异甲虫",
+   "body": "只要流萤村博物馆敞开着门迎客的白日时段，我多半都扎在一楼展柜前核对标本细节。\n\n昨天收来了一号前足结构十分蹊跷的稀罕甲虫，背面叶痕看着极其怪异，好想找个靠得住的目击者帮忙盯出五条细处！我少讲一句，进商店街定来馆里转转！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saeki_shiro.story_10_followup",
+   "npc": "npc.saeki_shiro",
+   "kind": "story_followup",
+   "event": "npc.saeki_shiro.heart_10",
+   "subject": "憋住没插嘴的奇遇茶会",
+   "body": "直到今天早上烧开水泡茶时，律还在笑着表扬我昨天那场茶会整整一个钟头居然一句反问都没打断！\n\n其实听你慢条斯理讲完山林里那些没见过的细碎动静，比我急吼吼抛出十个问题记在纸上还要有收获得多。下回再凑半天清闲喝茶听故事！",
+   "signoff": "史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saeki_shiro.news_summer",
+   "npc": "npc.saeki_shiro",
+   "kind": "news",
+   "season": "summer",
+   "hearts": 2,
+   "subject": "夏草坡上的长尾姬蜂",
+   "body": "夏日的捕虫草地真是热闹极了，早上蹲在草茎下看一只长尾姬蜂围着枯枝绕圈寻木缝产卵，我连大气都不敢出，生怕震跑了它。\n\n心里攒了足足半页疑问想拽着律念叨，摸摸胸口的笔记本硬是忍住没出声。夏日阳光烈，你在田里除草记得扣稳草帽。",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.gift_early",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "product_05_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "归整档案剩下的格纹纸",
+   "body": "先定一个词：整洁。今晨把博物馆历年风物观察记录按月重新分盒，退下来几张没落墨的厚白纸和一小罐馆长常备的清绿茶叶。\n\n你记作物播种期或轮茬天数正适用。观察员，这些顺手放到你信箱里了。",
+   "signoff": "南条律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.gift_close",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "food_19_2",
+     "quantity": 1,
+     "weight": 1
+    }
+   ],
+   "subject": "拼装标本架多出来的平滑木料",
+   "body": "昨天在研究住处打新架子，裁出两块纹理笔直的无毛刺薄木板，连带多余的装订粗麻绳。\n\n留着没再开新盒，我挑出来替你捎过去了。拿去修补农舍搁板或者做小工具架都结实得很。",
+   "signoff": "阿律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.story_02_invite",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "story_invite",
+   "event": "npc.nanjo_ritsu.heart_02",
+   "subject": "下午林里光线斜透树梢，去古树下看个怪咬痕",
+   "body": "观察员，午后森林雾散、光线刚好斜打进树叶背面的那阵功夫，我会留在蝉时雨森林古树下采集昆虫咬痕样本。\n\n刚才遇到一道半月牙的虫咬缺口，怎么核对也装不进原有两栏旧表里！若下午有空入林，顺脚过来帮我一同看看！",
+   "signoff": "南条律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.story_08_followup",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "story_followup",
+   "event": "npc.nanjo_ritsu.heart_08",
+   "subject": "没记上本子的黄昏云色",
+   "body": "昨晚回房摊开随身观察簿准备补全表格，翻到星期日那栏时我停住了笔——整片橘红晚霞透进树梢的样子，好像不管定多少精确形容词都会写薄了。\n\n那页就让它空白留着吧。有时候记住光影，比记住数字重要得多。",
+   "signoff": "律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.dating",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "不带本子的傍晚散步",
+   "body": "今天下午把馆里展签全校对了一遍，眼睛盯着铅字发酸。待会五点收工后，要不要一道沿着天镜湖边或林荫道慢慢走一圈？\n\n这回我故意把记录本和铅笔留在书桌抽屉里了，单纯陪你散散心。",
+   "signoff": "南条律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.spouse_away",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "在馆里核对新入库标本",
+   "body": "博物馆昨晚整理出一批新捐赠的古矿石与冬季甲虫标本，佐伯馆长急着想按年代重排二楼展柜，我今天得在馆里一直核到天色擦黑。\n\n中午饭盒放在农场厨房凉架上了。我下班就往回赶，别等太晚吃饭。",
+   "signoff": "你的律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.anniversary",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "anniversary",
+   "subject": "观察志的第一年",
+   "body": "刚在壁炉边重新翻了一遍咱俩合写的那本《双人观察志》，扉页你随手画的歪扭小甲虫还贴在角上。先定一个词：安稳。\n\n从前总觉得人生每件事都要先归类定词才敢落笔，如今陪着你在田埂边看四时轮转，才发觉不必急着起标题也足够珍贵。周年快乐。",
+   "signoff": "律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nanjo_ritsu.news_rain",
+   "npc": "npc.nanjo_ritsu",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "雨天清点旧图鉴色铅序号",
+   "body": "落雨出不了野地，一整日都在研究住处帮佐伯老师重排去年的湿度记录。翻出几盒老色铅，按浅青、灰蓝逐支削好摆回铁盒。\n\n听着雨点敲窗台慢慢选准每个词的感觉其实很舒坦，只是茶容易放凉。你也记得多添盏热茶。",
+   "signoff": "南条律",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_iwao.gift_early",
+   "npc": "npc.urata_iwao",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "修船边上多裁出的木板和麻绳",
+   "body": "街坊，昨天在船架边补完旧舢板，手头多裁下两块耐水的老杉木板，还有几股搓紧的备用缆绳。\n\n留着放墙角吃海雾容易起潮。你农场修门板、捆柴架能派上用场么？我托实拿绳系好，直接搁信箱旁了。",
+   "signoff": "浦田岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_iwao.gift_close",
+   "npc": "npc.urata_iwao",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_06_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "processed_02_5",
+     "quantity": 1,
+     "weight": 2
+    },
+    {
+     "item": "steel_nail",
+     "quantity": 5,
+     "weight": 1
+    }
+   ],
+   "subject": "晒透的海货和一点生漆",
+   "body": "庄吉上回送来的鱼干在港边风干透了，正巧熬桐油时又多撇出半罐纯正生漆，留着刷木篱笆最防水。\n\n老头子我这回可没别的事拜托你，就是街坊间匀口鲜物。拿去下酒或是护木头都行，收着吧。",
+   "signoff": "岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_iwao.recipe_03",
+   "npc": "npc.urata_iwao",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 2800,
+   "subject": "下港船工爱吃的红烧鲽鱼",
+   "body": "早年下海补船那会儿，晚饭摆上这一盘红烧鲽鱼最顶累——现捞的鲜鲽鱼切花刀，靠酱油与老姜片咕嘟烧出浓汁。\n\n姜味把海腥压得服服帖帖，连鱼刺边上的甜汁都能拌两大碗饭。方子搁信里，下回弄到鲽鱼照着炖。",
+   "signoff": "浦田岩男",
+   "attachments": {
+    "recipe_food_08_5": 1
+   }
+  },
+  {
+   "id": "v2.urata_iwao.recipe_07",
+   "npc": "npc.urata_iwao",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 3075,
+   "subject": "一锅热闹的码头什锦锅",
+   "body": "在码头凑邻里拼桌饭，我最认这锅热热闹闹的什锦锅：白菜垫底，搁一块鲜鳕鱼、几方嫩豆腐再加香菇同焖。\n\n谁手里有什么好东西便往大砂锅里丢，不用计较谁出得多谁出得少，吃得额头冒汗便是最好的交情。配方写给你。",
+   "signoff": "岩男",
+   "attachments": {
+    "recipe_mixed_casserole": 1
+   }
+  },
+  {
+   "id": "v2.urata_iwao.story_04_invite",
+   "npc": "npc.urata_iwao",
+   "kind": "story_invite",
+   "event": "npc.urata_iwao.heart_04",
+   "subject": "午后海船不出港那阵，来船架前看老夫熬熟桐油",
+   "body": "街坊！趁着午后湿冷海气没法出港干大活那阵子，我正好支起炭炉守在汐见港修船屋的木船架前慢慢熬一罐防水熟桐油。\n\n有空顺道走过来帮老头子我匀一只手的活么？顺便装半勺桐油让你拎回农场刷护木栏板，防水顶好用。",
+   "signoff": "浦田岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_iwao.story_10_followup",
+   "npc": "npc.urata_iwao",
+   "kind": "story_followup",
+   "event": "npc.urata_iwao.heart_10",
+   "subject": "码头那顿吃干净的豆腐锅",
+   "body": "昨晚在汐见港码头吃的那顿拼桌饭痛快！大伙把整锅豆腐连汤带水刮得一干二净，连庄吉那老家伙都笑得拍大腿。\n\n其实不记谁欠谁几碗汤、谁搭了几把手，街坊才处得长久。下回再凑桌，你还坐我右手边。",
+   "signoff": "岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_iwao.news_rain",
+   "npc": "npc.urata_iwao",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "雨声敲屋顶正宜刨木料",
+   "body": "潮水借雨势拍打码头木桩，修船屋屋顶敲得啪啪响，反倒省下出海打鱼的忙乱，正好静心刨几根新龙骨备料。\n\n实蹲在门边替他的宝贝陶盆接雨水，叔侄俩各干各的倒也不算闷。雨天泥路滑，出门干活记得穿防滑靴。",
+   "signoff": "浦田岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_minoru.gift_early",
+   "npc": "npc.urata_minoru",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "clay",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "veg_08_5_seed",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "留出来捏盆底剩下的细土和葱籽",
+   "body": "昨天自己动手揉了批泥料捏育苗浅盆，还富余几块细腻黏土，盒底也剩下一小包饱满的大葱种子。\n\n你农场田大土厚，把葱籽撒地里一准长得比我这小盆舒展得多。这就放你信箱了，试试看。",
+   "signoff": "浦田实",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_minoru.gift_close",
+   "npc": "npc.urata_minoru",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "veg_08_5",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "seasoning_02_3",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "窗台拔下来最甜的几根小葱",
+   "body": "咱俩算得上懂种地那点安静乐子的人啦！窗台那盆新分株的葱早晨长得水灵灵的，挑出几根嫩绿大葱和多余嫩豆腐留给你。\n\n不管生切蘸酱还是进汤锅焖都清甜，这就挺美，不求什么大道理。",
+   "signoff": "阿实",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_minoru.recipe_03",
+   "npc": "npc.urata_minoru",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 2100,
+   "subject": "葱香满盘的家常冷豆腐",
+   "body": "夏傍晚帮完叔父收刨花懒得起猛火，我就喜欢切这么一盘冷豆腐：白嫩豆腐滤净水，现磨一勺鲜生姜碎，再厚厚铺满细切大葱丝。\n\n咬上去先是凉滑豆香，接着姜葱香气在舌尖直往上窜，省心又舒坦。做法写纸上给你留着。",
+   "signoff": "浦田实",
+   "attachments": {
+    "recipe_food_11_2": 1
+   }
+  },
+  {
+   "id": "v2.urata_minoru.recipe_07",
+   "npc": "npc.urata_minoru",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 250,
+   "subject": "滑溜热乎的素手打乌冬面",
+   "body": "说出来也不怕你笑话，叔侄俩在修船屋忙累了，最常煮的还是简单清汤乌冬面——两份好面粉配一撮海盐仔细揉透醒好，滚水煮熟便成。\n\n顶上撒几圈自家窗台种出来的鲜葱花，吃得肚皮暖暖和和，比讲究排场自在多了。抄给你！",
+   "signoff": "阿实",
+   "attachments": {
+    "recipe_food_04_4": 1
+   }
+  },
+  {
+   "id": "v2.urata_minoru.story_02_invite",
+   "npc": "npc.urata_minoru",
+   "kind": "story_invite",
+   "event": "npc.urata_minoru.heart_02",
+   "subject": "上午门口日头正好，来看那根站直腰杆的小弯葱",
+   "body": "咱俩倒真是心意相通！趁着上午太阳刚照暖汐见港修船屋矮墙根底下那阵，前几天被风压弯腰的那盆小葱苗昨晚浇透水，今早居然自己挺直半截了！\n\n这可真是喜事——这就挺美。你上午走港边路过时记得停步瞅两眼。",
+   "signoff": "浦田实",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_minoru.story_08_followup",
+   "npc": "npc.urata_minoru",
+   "kind": "story_followup",
+   "event": "npc.urata_minoru.heart_08",
+   "subject": "小凪贴墙上的采访纸页",
+   "body": "你瞧小凪多厉害，她把昨天采访我这个“大葱当事人”的整页纸贴在修船屋木柱旁，连叔父路过都要凑近笑读两遍。\n\n原本还怕自己拿小盆菜当主菜太小气，见大伙吃得舒坦开心，才觉着小日子这样就挺美。",
+   "signoff": "阿实",
+   "attachments": {}
+  },
+  {
+   "id": "v2.urata_minoru.news_spring_sun",
+   "npc": "npc.urata_minoru",
+   "kind": "news",
+   "season": "spring",
+   "weather": "sun",
+   "match": "all",
+   "hearts": 2,
+   "subject": "趁晴天把陶盆搬出晒日头",
+   "body": "春天头一回晒透太阳，我清早就把窗台七只浅陶盆一字排开挪到修船屋门槛上，连新分株的两棵小白菜苗也晒得叶子舒展开来。\n\n海风温和，闻着新刨的木花和泥土青气干活，浑身懒洋洋的真痛快。",
+   "signoff": "浦田实",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_yuki.gift_early",
+   "npc": "npc.takahashi_yuki",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "写稿剩的空白纸和木牌料",
+   "body": "把社务所和村务所本季排号牌重新归整完，桌角多出几张厚实和纸与裁好毛边的木牌料。\n\n留着放仓库容易发潮。你农场平时贴种菜记事牌、包杂物都算顺手，按规矩算不上送礼，单纯清理余料，收好便是。",
+   "signoff": "高桥由纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_yuki.gift_close",
+   "npc": "npc.takahashi_yuki",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "yarn",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_05_2",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "pickles",
+     "quantity": 1,
+     "weight": 1
+    }
+   ],
+   "subject": "缝完柜台擦布匀出的余布",
+   "body": "昨天替社务所柜台赶制了几块擦茶盏的素布巾，挑的细支棉布和修剪整齐剩下的碎茶恰好留下一份干净的。\n\n本来只缝自家用的量，多裁了一块，顺路放你信箱了。拿去擦水壶或下农田用都挺耐脏。",
+   "signoff": "由纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_yuki.story_02_invite",
+   "npc": "npc.takahashi_yuki",
+   "kind": "story_invite",
+   "event": "npc.takahashi_yuki.heart_02",
+   "subject": "白日里在御岳社务所擦拭排号木牌，过来核个准数",
+   "body": "这回按什么排，总不能乱着来。白日里社务所敞着大门的值班时段，我都在御岳社务所桌前按先后次序逐个擦齐登记木牌。\n\n你若白日正好爬山上御岳逛逛，按秩序过来打个照面，我在前桌给你留着号，一块把旧牌盒抹抹干净。",
+   "signoff": "高桥由纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_yuki.story_08_followup",
+   "npc": "npc.takahashi_yuki",
+   "kind": "story_followup",
+   "event": "npc.takahashi_yuki.heart_08",
+   "subject": "摆上桌角的新例外牌",
+   "body": "昨天多亏你与航把那套先分门、再排号的新办法试顺了手，今天“长辈优先”那张白木牌一摆上社务所桌角，前来登记的后生都主动退让半步。\n\n原以为定一条例外会乱了规矩，真说亮在桌面上，大家反而全服气。",
+   "signoff": "由纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_yuki.news_winter",
+   "npc": "npc.takahashi_yuki",
+   "kind": "news",
+   "season": "winter",
+   "hearts": 2,
+   "subject": "冬日里核对明年第一份排班表",
+   "body": "风一冷下来，来广场打羽毛球的人少了些，我正好躲进高桥家客厅把年终稿件与明年各社值班表一道理顺。\n\n修虽嘴上喊我少操两件闲心，倒也没真偷懒，顺手帮我把煤油炉搬到了桌角旁。天寒，别只顾着清积雪忘了添衣。",
+   "signoff": "高桥由纪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_osamu.gift_early",
+   "npc": "npc.takahashi_osamu",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_05_1",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_05_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "少跑一趟顺手分出的干货",
+   "body": "出门倒垃圾正碰见邮务站的小车，索性托他捎你一程，免得我再多跑半条田埂路。\n\n包里塞了两块切好的干年糕和两张紫菜，放火边一烘就能填肚子，比现起锅炒菜省心多了。",
+   "signoff": "高桥修",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_osamu.gift_close",
+   "npc": "npc.takahashi_osamu",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "food_18_5",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_06_4",
+     "quantity": 1,
+     "weight": 2
+    },
+    {
+     "item": "product_05_2",
+     "quantity": 1,
+     "weight": 1
+    }
+   ],
+   "subject": "免得一直往厨间续水的宽碗",
+   "body": "上回顺路收了一只大口径粗陶碗，端一次水能顶半下午，省得口渴时老起身来回折腾。这回见铺里又多出一只品相不错的，捎给你一块用。\n\n另加一壶凉麦茶解渴。躺椅放好就别老站着干苦力，喘口气再接着忙。",
+   "signoff": "修",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_osamu.recipe_03",
+   "npc": "npc.takahashi_osamu",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1075,
+   "subject": "一碗滚水就齐活的茶泡饭",
+   "body": "由纪老嫌我三餐糊弄，可要论少洗锅又顺口，还得算这一碗茶泡饭：米饭扣进大碗里，铺上绿茶叶和紫菜，热水一浇便齐活。\n\n连菜碟都省得端两个，干完早活想赶紧喘口气时最好使。单子贴背面，照着浇就行。",
+   "signoff": "高桥修",
+   "attachments": {
+    "recipe_food_01_3": 1
+   }
+  },
+  {
+   "id": "v2.takahashi_osamu.recipe_07",
+   "npc": "npc.takahashi_osamu",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 625,
+   "subject": "翻一面就算熟的烤年糕",
+   "body": "冬天围着火盆不想开灶台的懒招，非烤年糕莫属。手里只需一块年糕，往炭火铁网上搁定，听见噗嗤鼓泡再翻面就成了。\n\n既不用配菜也不脏锅铲，嚼着暖和又顶饿。这法子写给你冬天偷个懒。",
+   "signoff": "修",
+   "attachments": {
+    "recipe_food_14_4": 1
+   }
+  },
+  {
+   "id": "v2.takahashi_osamu.story_04_invite",
+   "npc": "npc.takahashi_osamu",
+   "kind": "story_invite",
+   "event": "npc.takahashi_osamu.heart_04",
+   "subject": "周末下午公园长椅最省腿，带着竹枕过来晒太阳",
+   "body": "闲着不用干重活的周末午后，樱坂公园长椅被太阳照得暖烘烘的时候，信彦老师常提着一壶淡茶坐在那儿晒呆。\n\n我也懒得跑远，带着旧竹枕过去靠着眯会儿眼，正好捎你一程清静！下午得空就过来顺脚坐着吹半天风吧。",
+   "signoff": "高桥修",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_osamu.story_08_followup",
+   "npc": "npc.takahashi_osamu",
+   "kind": "story_followup",
+   "event": "npc.takahashi_osamu.heart_08",
+   "subject": "扛完大书架那觉睡得真香",
+   "body": "原以为周末在公园帮信彦老师搬沉木书架会累垮半条命，谁知道回家躺上枕头连梦都没做一个，睡到天亮浑身反倒松快。\n\n不过话先说前头，这等费劲的重活一个月有一回也就够了，平时还是晒太阳实在。",
+   "signoff": "修",
+   "attachments": {}
+  },
+  {
+   "id": "v2.takahashi_osamu.news_sun",
+   "npc": "npc.takahashi_osamu",
+   "kind": "news",
+   "weather": "sun",
+   "hearts": 2,
+   "subject": "太阳晒暖石阶才肯出门",
+   "body": "日头晒暖和了风铃巷的共用水井台，我才肯披上外衣出门逛半圈，算好只走大平路绝不爬高坡。\n\n其实去你农场的田埂路近来修得比从前平整不少，走顺脚了也就多迈几步的事。下回赶巧，顺道在你门口喝口凉茶。",
+   "signoff": "高桥修",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_toshi.gift_early",
+   "npc": "npc.saegusa_toshi",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "forage_01_5",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "夹标本顺带晒出来的纸和艾草",
+   "body": "识货的，老身清早翻旧叶夹，发觉裁好的吸水薄纸还富余几张，筐角也留着一束晾透的新艾草。\n\n这草叶子背面绒毛细密得很，留着泡茶或者包干果都舒坦。老身舍不得扔，装进信封捎给你。",
+   "signoff": "三枝登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_toshi.gift_close",
+   "npc": "npc.saegusa_toshi",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "product_08_2",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "product_07_4",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "fruit_02_2",
+     "quantity": 2,
+     "weight": 1
+    }
+   ],
+   "subject": "山腰拾回来的饱满栗子",
+   "body": "原想把日向坡背阴处拾回来的果子全留在篮底，可航偏说放坏了反倒糟蹋这片心意。想想还是匀一半装进你的信箱。\n\n里头那几颗壳色发亮的栗子最扎实，趁润烤来垫肚最好不过。",
+   "signoff": "登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_toshi.recipe_03",
+   "npc": "npc.saegusa_toshi",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 975,
+   "subject": "秋山拾归的栗子饭",
+   "body": "有一回秋末去森林捡完落叶下山，筐子沉得压手，进灶间抓两份新收稻穗配两颗剥好的栗子同焖，揭盖那股焦糯甜香立刻溢满整屋。\n\n火候到了，连平时挑食的航都能一连添两碗。这方子简单扎实，留给你做晚饭。",
+   "signoff": "三枝登志",
+   "attachments": {
+    "recipe_chestnut_rice": 1
+   }
+  },
+  {
+   "id": "v2.saegusa_toshi.recipe_07",
+   "npc": "npc.saegusa_toshi",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1200,
+   "subject": "压过细纱的栗金团",
+   "body": "我这人挑点心最看重本味，不喜虚头巴脑的糖壳。两颗栗子捣成粗茸，和入一份熟红薯再加一点糖收水，捏成金黄团子。\n\n咬一口有栗粉颗粒又有绵软甜香，配热茶最合拍。趁兴誊了这张方子送给你尝鲜。",
+   "signoff": "登志",
+   "attachments": {
+    "recipe_food_18_1": 1
+   }
+  },
+  {
+   "id": "v2.saegusa_toshi.story_02_invite",
+   "npc": "npc.saegusa_toshi",
+   "kind": "story_invite",
+   "event": "npc.saegusa_toshi.heart_02",
+   "subject": "上午药草坡日光透亮，帮老身一起挑几片好叶",
+   "body": "识货的，上午斜阳正正穿过日向坡药草坡那会儿，树叶背面的纤细虫痕与绒毛在亮光底下照得一根不漏。\n\n老身准备上坡去寻几片带圆孔的夏叶压册子。你若是上午正顺坂而上干活，顺道过来帮我掌掌眼、捡几张！",
+   "signoff": "三枝登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_toshi.story_08_followup",
+   "npc": "npc.saegusa_toshi",
+   "kind": "story_followup",
+   "event": "npc.saegusa_toshi.heart_08",
+   "subject": "腾轻了的竹篮子",
+   "body": "把惊蛰宫庭院那两筐积年的旧落叶分送给小澄和镇上邻里后，今早拎起篮子出门，肩窝竟松快出好大一截。\n\n那片山樱叶安稳夹在布册头一页，老身总算琢磨明白，舍得腾空篮子才能盛进往后的好叶脉。",
+   "signoff": "登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_toshi.news_autumn",
+   "npc": "npc.saegusa_toshi",
+   "kind": "news",
+   "season": "autumn",
+   "hearts": 2,
+   "subject": "红叶掉得满坡都是",
+   "body": "入秋风紧，日向坡坡背那几棵老枫树换叶快，清晨去转一圈，布包立刻塞得鼓囊囊的。\n\n这片红透的叶尖带了半个缺口，这片带了两圈蝉纹，哪一张都想喊一句“这片得留”。航总笑我篮子要胀破了。",
+   "signoff": "三枝登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_wataru.gift_early",
+   "npc": "npc.saegusa_wataru",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "product_05_2",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "product_05_3",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "比到最后多出的那盒茶叶",
+   "body": "买茶的时候我在杂货店货架前对比了绿茶清苦和焙茶温润整整二十分钟，最后索性两种各抱一罐回家。\n\n桌角摆不下那么多，分一小包放到你门前。你帮我参谋参谋，究竟哪种更解渴。",
+   "signoff": "三枝航",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_wataru.gift_close",
+   "npc": "npc.saegusa_wataru",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "grain_01_5",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "food_18_2",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "挑选红豆时顺手带的双份",
+   "body": "参谋，帮我核算完外村的月账本来想买一袋豆子煮点心，柜台偏有细红豆和现成米饼两格货，容我再比一比就又多捎了一份。\n\n把多余的红豆和脆米饼装袋放你信箱了，农忙歇手时刚好垫补一下。",
+   "signoff": "航",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_wataru.recipe_03",
+   "npc": "npc.saegusa_wataru",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 850,
+   "subject": "上下两片刚好兜住红豆的铜锣烧",
+   "body": "替大伙算账算得很快，一挑自己要吃的甜馅我却总在红豆与奶油之间来回晃。后来我学乖了：面粉、鸡蛋、红豆和糖各备一份，用甜品台煎成圆溜溜的铜锣烧。\n\n两片软饼挟住甜润蜜豆，再也不用切半块为难啦。单子送给你。",
+   "signoff": "三枝航",
+   "attachments": {
+    "recipe_food_16_4": 1
+   }
+  },
+  {
+   "id": "v2.saegusa_wataru.recipe_07",
+   "npc": "npc.saegusa_wataru",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 500,
+   "subject": "外皮微焦酥脆的鲷鱼烧",
+   "body": "上回在广场摊前差点又因为选先咬鱼头还是鱼尾错失热乎点心，回家自己用面粉、红豆和糖各一试着在甜品台模子里翻烤出来。\n\n刚脱模的鲷鱼烧外壳脆、红豆芯滚烫，其实先吃哪一头都痛快得很。你也试试！",
+   "signoff": "航",
+   "attachments": {
+    "recipe_food_16_5": 1
+   }
+  },
+  {
+   "id": "v2.saegusa_wataru.story_06_invite",
+   "npc": "npc.saegusa_wataru",
+   "kind": "story_invite",
+   "event": "npc.saegusa_wataru.heart_06",
+   "subject": "午后家里桌面摆出了两股岔路木骨牌，快来救场",
+   "body": "参谋！午后算完远程账簿闲下来那会儿，我在日向坡三枝家饭桌上排好了一条两头分岔的木骨牌阵，可比来比去还是拿不定究竟先推哪一头。\n\n容我再比一比就天黑了——你要是下午空得出手，快来三枝家帮我直接推倒这一列呗！",
+   "signoff": "三枝航",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_wataru.story_08_followup",
+   "npc": "npc.saegusa_wataru",
+   "kind": "story_followup",
+   "event": "npc.saegusa_wataru.heart_08",
+   "subject": "难得抢在收摊前买着的那份馅",
+   "body": "昨天在商店街广场收摊前赶着买完红豆糕，摊主大叔递纸袋时居然笑夸我这回动作比拨算盘还利落。\n\n虽说一路拎回家还在回味怎么能选得这么干脆，但不用盯着空摊位发呆的感觉可真是太好了！",
+   "signoff": "航",
+   "attachments": {}
+  },
+  {
+   "id": "v2.saegusa_wataru.news_rain",
+   "npc": "npc.saegusa_wataru",
+   "kind": "news",
+   "weather": "rain",
+   "hearts": 2,
+   "subject": "雨天在家替两份账本比对墨水色",
+   "body": "下雨出不去门，正好坐在书桌前核算寄来的两叠远程货账。旁人十分钟就能签字结清的事，我光挑哪支笔写批注又前后试了三张草纸。\n\n窗外雨声匀净，奶奶泡好了茶叫我歇歇脑筋，也就顺带把这份安闲寄给你。",
+   "signoff": "三枝航",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_keisuke.gift_early",
+   "npc": "npc.nomura_keisuke",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "steel_nail",
+     "quantity": 3,
+     "weight": 3
+    },
+    {
+     "item": "plank",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "修完站牌余下的零料",
+   "body": "清点昨晚修巴士站牌和樱坂路桩剩的备料，多了几枚防锈铁钉和两块切齐的厚木板。\n\n留着也是压工具箱底，你农场补栅栏或钉木牌刚好用得上。早晨路过顺手放进信箱了，准点收好。",
+   "signoff": "野村圭介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_keisuke.gift_close",
+   "npc": "npc.nomura_keisuke",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "fruit_01_3",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "apple",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "food_19_2",
+     "quantity": 1,
+     "weight": 1
+    }
+   ],
+   "subject": "揣兜里的脆果",
+   "body": "一道走的各位常说我包里除了时刻表只装脆梨。今天进城带了双份，回来还有富余，挑两颗匀果放进你信箱。\n\n干完田里一阵活咬一口最解渴，别搁到发蔫再吃。",
+   "signoff": "圭介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_keisuke.story_02_invite",
+   "npc": "npc.nomura_keisuke",
+   "kind": "story_invite",
+   "event": "npc.nomura_keisuke.heart_02",
+   "subject": "早班车发走后那会儿，来站牌边校对新时刻表",
+   "body": "一道走的各位都在问进城车次安不安全、合不合趟，平时早班发车过去、路牌漆面亮堂着的那半上午，我都在终点站巴士站牌挨个核对时刻板与路线桩。\n\n你要是上午进镇经过车站，停一步过来帮着瞅一眼新贴的板面吧！",
+   "signoff": "野村圭介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_keisuke.story_08_followup",
+   "npc": "npc.nomura_keisuke",
+   "kind": "story_followup",
+   "event": "npc.nomura_keisuke.heart_08",
+   "subject": "没看表的那趟散步",
+   "body": "昨晚散步回到风铃巷推开门，美穗问我走了几刻钟，我才发觉一路压根没摸口袋里的怀表。\n\n头一回觉着，“天擦黑前慢慢溜达”比卡死几点几分还让人省心。下回晴天傍晚再一道走桥头去。",
+   "signoff": "圭介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_keisuke.news_fog",
+   "npc": "npc.nomura_keisuke",
+   "kind": "news",
+   "weather": "fog",
+   "hearts": 2,
+   "subject": "大雾天发车慢了三分钟",
+   "body": "清晨大雾罩住回车场，头班巴士拐出山弯慢了整整三分钟。换作早先我早把表掏出来搓磨了，今晨倒顺手帮等车的街坊扶正了反光牌。\n\n雾浓路滑，你早晨出门巡田也放慢些步子，别赶时间。",
+   "signoff": "野村圭介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_miho.gift_early",
+   "npc": "npc.nomura_miho",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "yarn",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "分拣台余下的防潮纸",
+   "body": "早上帮牧场打包装菜箱，分拣完还多出两张厚实和纸与一块耐擦的素棉布，折叠整齐留着也没处放。\n\n你田里收了鲜菜需要裹潮气、垫木箱正好拿去用。若有哪里使不顺手，再告诉我一声。",
+   "signoff": "野村美穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_miho.gift_close",
+   "npc": "npc.nomura_miho",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "pickles",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "seasoning_02_3",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "food_18_2",
+     "quantity": 2,
+     "weight": 1
+    }
+   ],
+   "subject": "新开坛的爽口酸菜",
+   "body": "家里早饭那坛爽口酸菜昨天刚好腌透，桃嫌酸总夹给爸爸，圭介一个人吃不完又怕放久了变软。\n\n分了一小罐和嫩豆腐托悠真顺手送进你信箱。晚上煮碗热汤配着下饭，比单啃冷干粮强多啦。",
+   "signoff": "美穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_miho.recipe_03",
+   "npc": "npc.nomura_miho",
+   "kind": "recipe",
+   "hearts": 3,
+   "rebuy": 1200,
+   "subject": "一碗暖胃的炖萝卜",
+   "body": "刚来流萤村安家那年，房子还没收拾顺手，我常靠一锅炖萝卜撑过忙天——大根削块下锅，加一份酱油小火慢慢煨透。\n\n萝卜吸足酱香软乎得不用费牙口，圭介加完班回来喝口汤脸色都缓和下来。做法抄在后面，你忙完农活也试一锅。",
+   "signoff": "野村美穗",
+   "attachments": {
+    "recipe_food_13_2": 1
+   }
+  },
+  {
+   "id": "v2.nomura_miho.recipe_07",
+   "npc": "npc.nomura_miho",
+   "kind": "recipe",
+   "hearts": 7,
+   "rebuy": 1050,
+   "subject": "慢火煮一锅汤豆腐",
+   "body": "天凉时家里争着说话最容易嗓子干，我就会摆上这一锅汤豆腐：嫩豆腐切方入清水汤底，撒点鲣节提鲜就行。\n\n不用急着大火翻滚，小火晃着热气端上桌，大伙一边吹凉一边听对方把话说完，谁也抢不了话头。方子给你留着。",
+   "signoff": "美穗",
+   "attachments": {
+    "recipe_food_11_3": 1
+   }
+  },
+  {
+   "id": "v2.nomura_miho.story_02_invite",
+   "npc": "npc.nomura_miho",
+   "kind": "story_invite",
+   "event": "npc.nomura_miho.heart_02",
+   "subject": "上午牧场分拣台前正折包装纸盒，过来歇个脚",
+   "body": "平时牧场上午开着门收完早奶那阵，我通常站在田所牧场主屋分拣台前把一叠叠牛皮纸盒折平垫好。\n\n你要是上山走过牧场觉得脚乏，千万过来坐一坐那张多留出来的矮椅子，顺手挑几张防潮牛皮纸拿回农场用！",
+   "signoff": "野村美穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_miho.story_08_followup",
+   "npc": "npc.nomura_miho",
+   "kind": "story_followup",
+   "event": "npc.nomura_miho.heart_08",
+   "subject": "相册第一页的新合照",
+   "body": "广场拍的那张合照昨晚取回来了，这回我可一点没躲到边角去，正正好好夹在相册头一页。\n\n从前总怕替人添麻烦便往边上挪半步，有你在旁替我开口留住位置，心里暖和极了。",
+   "signoff": "美穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_miho.news_winter_snow",
+   "npc": "npc.nomura_miho",
+   "kind": "news",
+   "season": "winter",
+   "weather": "snow",
+   "match": "any",
+   "hearts": 2,
+   "subject": "雪天围炉糊旧相角",
+   "body": "外头下起雪，牧场分拣的活计缓了下来，正适合坐在客厅里重新糊贴旧相角。\n\n桃把去年春天画的小黄狗插进信纸夹层，圭介也乖乖放慢语速陪我们唠家常。雪路滑，屋里碳火常备着，得空来喝杯热茶吧。",
+   "signoff": "野村美穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_momo.gift_early",
+   "npc": "npc.nomura_momo",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "flower_01_5",
+     "quantity": 1,
+     "weight": 3
+    },
+    {
+     "item": "flower_03_2",
+     "quantity": 1,
+     "weight": 2
+    }
+   ],
+   "subject": "草坪上折回来的野花",
+   "body": "今天在公园长椅写生，画完小橘猫打盹，风吹过来一朵没压坏的小花朵，我没忍心踩着它！\n\n妈妈说摘回去养在水杯里好看。我分你一枝送去农场屋里摆着，看见了心情会像天晴一样亮亮的。",
+   "signoff": "野村桃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_momo.gift_close",
+   "npc": "npc.nomura_momo",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "fruit_01_2",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "擦干眼泪挑好的果子",
+   "body": "刚才画不好小狗耳朵眼泪先到啦，不过眨眨眼我又笑出来重新画完啦！\n\n妈妈赏我几颗梅子，还有两张写生剩的干净厚白纸。我挑最圆润没碰伤的分进信箱，你一定要收下呀！",
+   "signoff": "小桃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_momo.story_04_invite",
+   "npc": "npc.nomura_momo",
+   "kind": "story_invite",
+   "event": "npc.nomura_momo.heart_04",
+   "subject": "刮风的放学后，去小祠门口帮麻雀搭树叶屋",
+   "body": "风把树叶吹得乱转的放学以后，趁爸爸下班前天还没全黑的工夫，我蹲在风铃巷地藏小祠石阶下边找阔树叶搭防风小棚子！\n\n小麻雀的羽毛老被风刮乱，要不你经过巷子时过来帮我一起把叶顶压稳在墙角呀？",
+   "signoff": "桃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_momo.story_08_followup",
+   "npc": "npc.nomura_momo",
+   "kind": "story_followup",
+   "event": "npc.nomura_momo.heart_08",
+   "subject": "铃把画折进纸镇啦",
+   "body": "昨天我在公园画的那张“笑着哭”画片，铃看了一眼就挑走，折成两张立着的小牌子摆进纸镇广场中心了！\n\n连爸爸看完都悄悄竖大拇指呢。你哪天进镇千万记得去柏木家看一眼呀。",
+   "signoff": "小桃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.nomura_momo.news_spring_sun",
+   "npc": "npc.nomura_momo",
+   "kind": "news",
+   "season": "spring",
+   "weather": "sun",
+   "match": "all",
+   "hearts": 1,
+   "subject": "公园长椅的晒太阳猫猫",
+   "body": "春日晴天真暖和，樱坂公园长椅底下蹲着三只晒太阳的圆滚滚猫咪，连胡须一颤一颤的都看得一清二楚！\n\n我掏出蜡笔蹲在旁边描了一整页，手背沾满黄颜料也舍不得擦。你也记得趁太阳好出来透透气哦。",
+   "signoff": "野村桃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.gift_early",
+   "npc": "npc.kuno_saku",
+   "kind": "random_gift",
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "processed_01_4",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "charcoal",
+     "quantity": 2,
+     "weight": 2
+    }
+   ],
+   "subject": "多余的纸和炭条",
+   "body": "清点工具箱，多出些裁剪过剩的薄纸和软炭块。\n\n进山画路时用得上，平时在屋里包种子、记账也耐揉。顺手放进你信箱，省得专程去买。",
+   "signoff": "久野朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.gift_close",
+   "npc": "npc.kuno_saku",
+   "kind": "random_gift",
+   "hearts": 6,
+   "pool": [
+    {
+     "item": "rope",
+     "quantity": 2,
+     "weight": 3
+    },
+    {
+     "item": "birch_bark",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "stone",
+     "quantity": 5,
+     "weight": 1
+    }
+   ],
+   "subject": "山道边拾来的东西",
+   "body": "早起巡视九曲山道，见路边倒枝底下压着几块平整石料和干净桦皮，绳也是备用的新麻搓。\n\n你农场修围栏、扎柴捆正合适。东西留门前箱里，用完再说。",
+   "signoff": "朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.story_02_invite",
+   "npc": "npc.kuno_saku",
+   "kind": "story_invite",
+   "event": "npc.kuno_saku.heart_02",
+   "subject": "白日山道风口雾散时，去观景台拓那块旧界碑",
+   "body": "今晨风从西南起，白日里山谷雾气全散净那阵，九曲山道观景台最清亮。\n\n我得带着拓纸上去印那块风蚀青石界碑，顺手把多备的一副结实鞋带交给你。进山走过风口的话，过来站一会儿就行。",
+   "signoff": "久野朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.story_06_followup",
+   "npc": "npc.kuno_saku",
+   "kind": "story_followup",
+   "event": "npc.kuno_saku.heart_06",
+   "subject": "那叠烘干的拓纸",
+   "body": "昨天拿来的干柴很顶用，屋里潮气退了，那叠记着水线和虫孔的旧纸页总算彻底干透。\n\n你祖父当年在纸边留下的几行高程，我现在还照着认山路。往后雨季多加留心。",
+   "signoff": "朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.dating",
+   "npc": "npc.kuno_saku",
+   "kind": "dating",
+   "rel_days": 3,
+   "subject": "傍晚看海",
+   "body": "下午要把月影竹林西坡那段线核完，大概五点收工。\n\n你农活忙完的话，不如去潮风坂那张长椅碰头。不用带什么，风凉，记着添件外套。",
+   "signoff": "久野朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.spouse_away",
+   "npc": "npc.kuno_saku",
+   "kind": "spouse_away",
+   "rel_days": 5,
+   "subject": "去高处复测线位",
+   "body": "青叶峡和九曲背阴那几块标石入季后有些沉降，今天得带卷尺和炭条重走一遍。\n\n饭团已放橱柜上层。傍晚风硬，天黑前我定赶回院子，门灯别忘了留。",
+   "signoff": "你的朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.anniversary",
+   "npc": "npc.kuno_saku",
+   "kind": "anniversary",
+   "subject": "又一年",
+   "body": "早起核旧本，才觉察你在门口鞋柜添的那块挡风木板，已经陪咱们过完一整轮四季。\n\n从前量遍二十二处山湾，总不知落脚该标在哪里。如今画到头，线尾都在同一扇屋门前。今晚早些歇息。",
+   "signoff": "朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.kuno_saku.news_autumn_wind",
+   "npc": "npc.kuno_saku",
+   "kind": "news",
+   "season": "autumn",
+   "weather": "wind",
+   "match": "any",
+   "hearts": 2,
+   "subject": "落叶盖住了石阶",
+   "body": "起风以后，九曲山道和路边地藏那段青石阶铺满了红叶，走起来踩不实底面。\n\n今天绕山记风向时，专门拣了根直树枝把背阴几格台阶扫开。山风虽紧，站在观景台往海边望倒是清亮得很。",
+   "signoff": "久野朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.seed_bag",
+   "npc": "npc.fujino_sohei",
+   "kind": "unlock",
+   "trigger": "seed_bag",
+   "subject": "屋角那个旧布种子袋还等着开呢",
+   "body": "昨儿送你进农舍的时候光顾着嘱咐早些安顿，倒忘了催一句：进屋先瞧瞧你祖父书桌旁放着的那只旧布种子袋！\n\n里面收着初春头一批种子，锄头、水壶、斧头、镐子和镰刀全在行囊里备齐了。先打开袋子取了种籽，直接到院外菜地划开泥土试试手气吧，有不明白的尽管上村务所找我老头子！",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ahu_intro",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "trigger": "ahu_intro",
+   "subject": "斗虫用品店周一公休，明日再来",
+   "body": "新搬进农场那位，你好。\n\n商店街斗虫用品店每周一闭门歇业清点饲料。打明天起至周日，每日早上十点到傍晚六点开门，直接来柜台找我就行，空手过来，我另留了一份给新手的见面小礼。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ahu_net",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "trigger": "ahu_net",
+   "subject": "门给你留条缝，来领捕虫网",
+   "body": "今日商店照常开了。\n\n趁早晨十点到晚上六点之间到斗虫用品店柜台来一趟，空手就行。柜台边备好了新手用的捕虫网、一只红瓢虫和随身虫包，拿着就能去林子或草坡抓虫子了。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hamano_rod",
+   "npc": "npc.hamano_shokichi",
+   "kind": "unlock",
+   "trigger": "hamano_rod",
+   "subject": "汐见港摆摊留了根钓鱼竹竿给你",
+   "body": "听说新农庄这几天要忙着开荒啦？往坏处猜啊，光啃干粮总要发腻。你爷爷当年寄放在我汐见港鱼具摊的一根顺手竹竿跟五条活蚯蚓还给你收得好好的！\n\n除周日休息外，遇到天晴、薄雾或大风的日子早上六点到傍晚六点都会出摊，人空手跑一趟港边码头找我领走便是。记着竹竿可挂不上鱼饵，先拿去溪海边试试手感。",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.mayor_welcome",
+   "npc": "office",
+   "kind": "shop_notice",
+   "trigger": "mayor_welcome",
+   "subject": "欢迎落户流萤村！信箱与春耕头一份礼",
+   "body": "诸位乡亲都在等着认识你呢！农舍门前这只木信箱天天一早会收拢村里乡亲寄来的讯息与随信包裹；遇上店庆通知、工具消息或街坊托付，也会直接投在这里。\n\n村务所周一到周六早晨九点开门，这回先奉上一小袋早春芜菁种子下地开张。流萤村虽小，大伙儿遇事都能搭把手，别把自己关在院门里硬扛！",
+   "signoff": "村务所 · 藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.pet_adopt",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "unlock",
+   "trigger": "pet_adopt",
+   "subject": "牧场里小猫小狗等着挑个新家呗",
+   "body": "刚在村外住下来总觉着夜里院子静悄悄的吧？田所牧场屋檐下刚喂健壮一窝小狗和小猫，每天都在门槛边转圈等好主顾呢！\n\n除了星期五牧场店休和年节闭户之外，早上九点到下午四点都可以直接进田所牧场找我领一只带回农场作伴，记着按时顺手照料添粮哟。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.mira_hours",
+   "npc": "npc.matsubara_rio",
+   "kind": "shop_notice",
+   "trigger": "mira_hours",
+   "subject": "松原杂货店每日营业时段与休市告示",
+   "body": "同学，公事，公事。商店街松原杂货店承售四季菜种、树苗、面粉调味及各式农家日常杂货，账单价格全都明码标在架上。\n\n每日上午九点开门到傍晚五点打烊；每周三固定休店盘货，年度节日也全天停市。进店买东西记得带上足够零钱，别跑空了。",
+   "signoff": "松原莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.mail_howto",
+   "npc": "npc.tachibana_yuma",
+   "kind": "shop_notice",
+   "trigger": "mail_howto",
+   "subject": "家门前大信箱的使用秘籍交给你啦",
+   "body": "旅伴！每天清晨邮车准点掠过山脚之前，我就把全村人送你的信塞进家门口那只木信箱啦。上面要是有小封泥翘着角，就代表还有未拆的紧要信件！\n\n要是某封信里头塞了大块礼品可你刚好随身背包满格了，也别慌着扔，回屋清出空位后再重开那一封照样领得走！",
+   "signoff": "橘悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.priest_welcome",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "priest_welcome",
+   "subject": "御岳山头上那座老木牌还在等你认路",
+   "body": "小澄说近来山下农场终于重又点起灶烟，老头子这倒值得想想。有闲顺着风铃巷石阶往上走一趟御岳吧，东边树林掩着的老惊蛰宫虽多半倾颓，山门前尚立着块修复木牌。\n\n头一回来看山景不必携带任何木石银钱，只消踏进山门认认路数便算结个善缘。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.old_mine",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "trigger": "old_mine",
+   "subject": "顺手拿着铁镐去九曲旧矿摸几块矿石",
+   "body": "后生！新农具真使顺了么？想打好家伙光靠木头可不成，铁匠铺每日都缺生铜和铁块。\n\n带上你的铁镐沿日向坡往上绕进九曲山道，洞口朝南敞开那处便是九曲旧矿。从头一层往下仔细凿起，敲出来的铜铁矿石自用或者拿来换钱升工具都顶好使，下矿小心别忘看着体力！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.matsubara_cooking",
+   "npc": "npc.matsubara_rio",
+   "kind": "unlock",
+   "trigger": "matsubara_cooking",
+   "subject": "恭喜初收！顺便塞张可乐饼菜谱给你",
+   "body": "听说你农场已经顺顺当当起出一批收成了？算盘上进项刚翻红，总该自己开一次热灶犒劳下肚子。\n\n这回先领后头这张可乐饼食谱纸，学会了以后备齐两个土豆、一颗鸡蛋、一份面粉回农舍灶台边拌炸就行。公事，公事——可别光顾着卖货把身子饿瘦了。",
+   "signoff": "松原莉央",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.kitchen_tip",
+   "npc": "npc.hanai_shogo",
+   "kind": "unlock",
+   "trigger": "kitchen_tip",
+   "subject": "收到菜谱纸就回家试试热锅开火吧",
+   "body": "老饭友！听邮差小子念叨你信箱里终于躺进第一张做饭方子了，这是开庄立灶的好兆头哇！\n\n领走菜谱纸并读熟记下以后，先按方子上列明的菜蔬蛋奶跟所需厨具备妥当，回自家灶台边直接就能起锅开炒。真卡着缺哪样家当，记得先找木工坊扩厨位，保准香气飘出半里地！",
+   "signoff": "花井庄吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.insect_team",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "trigger": "insect_team",
+   "subject": "把能打的虫放进随身虫包再进塔",
+   "body": "虫网和随身虫包已经拿到手了吧。\n\n捉着能出战的好虫记得亲自编进随身出战队伍里，再带着到流萤商店街斗虫塔参加练习或者报名正式比试。千万别空着虫包进门——空手去了塔台顶多蹲边上干看别人打。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.fish_shop_weather",
+   "npc": "npc.hamano_shokichi",
+   "kind": "shop_notice",
+   "trigger": "fish_shop_weather",
+   "subject": "今儿天气不好，别白跑汐见港扑个空",
+   "body": "外头阴沉变脸啦！今儿这海口风浪水汽不对劲，我那汐见港露天鱼具摊压根没法支棚看摊。\n\n特意托人快寄一封信省得你白走这一大段斜坡路！等到下回遇着非周日而且放晴、薄雾或正常起风的好日子，清晨六点到傍晚六点我照老例开摊等你。",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.museum_visit",
+   "npc": "npc.saeki_shiro",
+   "kind": "shop_notice",
+   "trigger": "museum_visit",
+   "subject": "流萤村博物馆开馆欢迎携实物前来归档",
+   "body": "流萤商店街广场西南侧的博物馆每周二至周日早上十点到下午五点敞开大门迎客（逢周一与年度节日闭馆整修）！\n\n您挖出的新奇古矿、钓起的鲜鱼、田间山野奇珍以及收进捕虫笼里的珍贵虫种，只要还没捐过同款，随时都能拿到馆内一楼服务台或各色展柜捐献登记，每一件都会记录进《风物志》呢！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.tool_upgrade",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "trigger": "tool_upgrade",
+   "subject": "开炉锻好的工具当场拎走直接使",
+   "body": "那把刚敲透的新工具手感应手不？自打今日开了炉升级，往后记住黑川铁匠铺规矩：锄头、水壶、斧头、铁镐连同捕虫网，都能逐档升到铜、铁、金、铂四个档口。\n\n带齐银钱和矿料进铺子就能当场加锤锻完直接提走，用不着隔日白等跑二趟。至于好钓竿嘛，找港边庄吉那老头单买去！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.tool_discount",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "shop_notice",
+   "trigger": "tool_discount",
+   "subject": "铁匠铺往后打磨升级给你老脸八折价",
+   "body": "后生！上次那事我这张老脸认下了——你这股认真劲算没看错人。\n\n打下一趟开始，来黑川铁匠铺升级改造农具，工钱全按原价打个八折给你算清；至于打铁该用的真材实料，矿石照老数一块不能少。下回来不用跟我客气讲虚话，摆上柜台直接算账就是！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.gold_tools",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "trigger": "gold_tools",
+   "subject": "铁货使钝了可以来铺里试打黄金农具",
+   "body": "瞧你铁级手艺活已经挥出了准头，铁匠铺这头备齐金炉火候，眼下够格替你开打金档好工具了！\n\n手边带好五块成色够足的金矿石，再按基础工钱一万二千两备银钱（若有老主顾折扣照实另扣）。记住星期日铁匠铺熄炉歇息，周一至周六九点至四点拎着旧工具上门。",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.platinum_tools",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "trigger": "platinum_tools",
+   "subject": "去到试炼六十层啦？铺里已能开锻铂金家伙",
+   "body": "居然真啃着硬骨头一路下到了试炼之窟六十层深处！我这张老脸认下了——你算有真本事！你那金档家伙是时候换顶尖铂金了！\n\n下次周一到周六早上九点至四点带齐五颗稀罕钛矿石，外加基础工钱两万两（有折算折）进铺找我，打一套使一辈子不卷刃的家当给你！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.bait_rod",
+   "npc": "npc.hamano_shokichi",
+   "kind": "unlock",
+   "trigger": "bait_rod",
+   "subject": "买了好钓竿记着上鱼钩装好活饵",
+   "body": "这回总算肯舍下银钱换根正经挂饵新竿子啦！买竿时滩边顺手塞进你袋里的十条肥蚯蚓别忘了使唤。\n\n下水甩竿之前记着在随身行囊装备栏把鱼饵先挂上竿钩再丢水里，否则再好的竹竿和竿绳也只够傻等半天。水口大鱼正等着咬钩呢！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.old_barn",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "old_barn",
+   "subject": "院角那座旧木牧棚得先修稳架子才敢关牛羊",
+   "body": "东家！昨儿经过你院子看见东侧那座老旧牧棚顶椽已经松歪了。要是往后打算养鸡养牛，可不能在破棚里将就。\n\n非周四店休、非年节时早上八点到下午五点带着两千两工钱、一百份整木材、五十块石头来森田木工坊找我。只要材料银钱摆平，我当场替你换柱上梁一次加固到位！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.barn_repaired",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "shop_notice",
+   "trigger": "barn_repaired",
+   "subject": "修稳新牧棚啦！牧场随时能领小鸡小牛回家呗",
+   "body": "刚听哲夫大哥说你农场的木头牧棚已经当场打理齐整，屋瓦稳当当的啦！\n\n这下就能进田所牧场挑几只壮实鸡仔或温顺乳牛牵回农场了。每周五歇业之外上午九点到四点尽管带钱并留好空畜栏位上门挑选，至于绵羊还得另先供足鲜奶才开卖哟。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.first_animal",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "unlock",
+   "trigger": "first_animal",
+   "subject": "小动物刚搬进农场，早起记得顺手摸摸它们",
+   "body": "看你小心翼翼牵着第一头新家畜走出牧场门框的样子可真精神呀！动物初换地方头几天心里慌，最认每天按时添满的软干草料。\n\n每天早上进牧棚顺手拍拍脊背、留意栏舍状态牌子再收获鸡蛋或挤牛奶，熟络了产出来的东西又大又沉实呢。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.sheep",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "shop_notice",
+   "trigger": "sheep",
+   "subject": "田所牧场已经备好蓬松白绵羊等你牵回啦",
+   "body": "仁这老头刚才盯着你送到牧场来的五瓶醇香普通鲜奶直乐得拍膝盖呢！信誉立在这儿，牧场主屋栏位里的圆滚滚绵羊正式对你开放领养啦。\n\n非周五上午九点到下午四点，点好农场剩余栏位、带上买羊银钱过来直接挑最精神的一头牵回家呗！",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.barn_expanded",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "barn_expanded",
+   "subject": "牧棚已加建至十二栏位，回院子查收吧",
+   "body": "东家！你要扩建的大木牧棚刚才已如数装完收尾了——这回连一根楔子都没错差零点一寸，新栏位足足扩到十二只容量。\n\n四千两、一百根木材和八十块石头已在柜台一并结算清白，一文不必另缴，自个儿回院里拉门查看便是。",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.house_1",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "house_1",
+   "subject": "农舍一级扩建完工，厨台位置挪宽了",
+   "body": "农舍一级拓宽工活已经照着图纸当场完工啦！五千两和一百五十份好木材在柜台全盘点算清楚，用不着另算余尾账。\n\n屋里厨间角落留出了稳当位置，平底锅跟大蒸笼往后都可以购置安置，自己推开门进屋看看吧！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.house_lv2",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "house_lv2",
+   "subject": "手头宽裕的话可以加修二级农舍厨厅了",
+   "body": "东家上回帮完木工坊那趟老忙我心里一直认着呢。若是觉得屋里一间平底锅不够翻花样，木工坊眼下已备妥替农舍翻新二级宽大起居厨厅的样图！\n\n非周四来铺里备好一万五千两、木材三百、石头一百五十再添铁矿石二十，完工便能再安进烤箱和大砂锅！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.house_lv3",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "house_lv3",
+   "subject": "想再添最高三层宽宅和甜点台么？",
+   "body": "见你家农庄收成日渐丰厚，木工坊如今敢拍胸脯接最高三档扩建顶梁工程了！\n\n要是下定主意翻修到顶配，非周四找我带四万两工费、五百根木材、三百块石头、金矿石二十份，修完连花井结衣做点心用的甜点台都摆得下！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.house_2",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "house_2",
+   "subject": "二级宽屋建毕，可添置烤箱和大砂锅",
+   "body": "农舍二级改建刚合上最后一根门框木楔，空间比先头大出好几步啦！工费木材石头全已在工坊结清，回屋可直接进厨厅瞧新局面。\n\n往后添买大烤箱或慢火砂锅回来安置，花样吃食都能一锅一盘照单顺顺当当做全。",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.house_3",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "house_3",
+   "subject": "三级大农舍圆满落架，可设甜点台",
+   "body": "东家这趟三级扩建算是咱森田木工坊今年打得最扎实的一栋大木宅！横梁立柱全按最严实尺寸压稳，工钱木石早已柜台两讫。\n\n进屋能腾出宽敞亮堂的甜点专属工作台位，余下只管另去购入甜点台，大显手艺的时候到了！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.greenhouse_key",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "greenhouse_key",
+   "subject": "领着山野章钥匙？过来修稳农田旧温室",
+   "body": "听说风物志山野之章那把护园老铜钥匙已经交到你手心里啦！田边那座闲置玻璃温室架子虽歪了几根，主体老木骨还硬朗着呢。\n\n挑非周四木工坊开市时过来，带八千两、木材一百、石头一百、铁矿十份，咱们当场替你重装透亮顶窗。",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.greenhouse_repaired",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "greenhouse_repaired",
+   "subject": "自家温室今儿起随时推门就能播四时种子",
+   "body": "玻璃温室最后一道防风压条已嵌严实了，风霜寒露全挡在屋外！\n\n眼下推开温室玻璃门便能下锄耕作，再不受换季寒风限制。带上打算培育的应季反季好种子直接搬进温室试试吧！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.winter_seeds",
+   "npc": "npc.matsubara_noriko",
+   "kind": "shop_notice",
+   "trigger": "winter_seeds",
+   "subject": "杂货店已经正式上架抗冻冬季好菜种",
+   "body": "秋风物志大礼算收妥啦！赶着刚到货，我已经抢着——慢着，手快了！其实是整整齐齐把今年冬季专售耐冻菜蔬种子一并拆袋摆上松原杂货店当街货架啦。\n\n记得避开每周三歇业和节日，早九点至晚五点带钱按需采买吧！",
+   "signoff": "松原纪子",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.saturday_market",
+   "npc": "npc.nomura_miho",
+   "kind": "shop_notice",
+   "trigger": "saturday_market",
+   "subject": "周六清晨八点到两点广场早市要开张啦",
+   "body": "今天听宗平村长满脸喜气地宣布说天时篇已全部填齐！从下一个赶上的好星期六起，早晨八点到下午两点商店街广场上就会摆开热闹早市摊啦。\n\n若逢节日早市才另行调休，平时记得备好采购铜钱来逛逛好货哟。",
+   "signoff": "野村美穗",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.village_discount",
+   "npc": "npc.fujino_sohei",
+   "kind": "shop_notice",
+   "trigger": "village_discount",
+   "subject": "全村商铺一致议定给你按老邻里折扣价算钱",
+   "body": "流萤村全村五十六位乡亲全都记住你的名字跟笑脸啦！昨天村务所和街面各家店主坐一块喝茶时拍定：打今儿起你在全村店头消费全按邻里优待报价结账。\n\n不必另领纸质折扣券，柜台结账自动会算好，这得算大家一份真诚心意！",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.mayor_chronicle",
+   "npc": "npc.fujino_sohei",
+   "kind": "unlock",
+   "trigger": "mayor_chronicle",
+   "subject": "这册《流萤风物志》便托你一并填满它",
+   "body": "见你在农场和乡亲间跑得这样热络实在，老朽替大伙把村头传承下来的《流萤风物志》名录向你敞开了！\n\n在手账册页里能查到足迹、天时、乡情各篇的达成章法，各自有实在嘉奖。顺手附了三颗虫用果冻给你的虫伙计加加劲！",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.catalog_cafe",
+   "npc": "npc.hanai_kano",
+   "kind": "shop_notice",
+   "trigger": "catalog_cafe",
+   "subject": "想要餐馆那种暖灯布帘家当？木工坊进货啦",
+   "body": "邻桌！上回听你夸咱们花井前堂几张弯木餐椅和复古台灯看着有烟火味，这回正好告诉给你听——森田木工坊新挂出了一批餐馆风格家居样品啦。\n\n要是有心给农舍换换暖洋洋色调，记得非周四带上现钱上木工坊挑两件摆回家呗！",
+   "signoff": "花井佳乃",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.catalog_iron",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "shop_notice",
+   "trigger": "catalog_iron",
+   "subject": "铁木硬朗桌椅森田木工坊柜上新添样本",
+   "body": "后生！总看惯你家屋里素面软木头，前阵子我顺手搭了铁架让哲夫那老木匠拼进一批沉实铁木桌椅与搪瓷灯架，拿去森田木工坊代摆着。\n\n喜欢耐磕耐用、看着硬朗气派的家当，非周四带钱去木工坊翻货架，包管摔不坏！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.catalog_retro",
+   "npc": "npc.sakaki_reiji",
+   "kind": "shop_notice",
+   "trigger": "catalog_retro",
+   "subject": "合租屋样式的旧唱片矮柜和壳椅上新了",
+   "body": "屋里摆件有时能决定晚上睡得安不安稳。\n\n我们合租屋同款的那批圆壳椅、唱片矮柜还有弧形落地灯，哲夫刚打出一套交给森田木工坊代售。要挑几件回农场，非周四营业时段带钱去木工坊看看就行。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.craft_recipe",
+   "npc": "npc.morita_tetsuo",
+   "kind": "unlock",
+   "trigger": "craft_recipe",
+   "subject": "脑瓜里多悟出一门新制作手艺啦",
+   "body": "干活日积月累的手感最骗不了人！看样子你手底下攒够经验，心里新琢磨透了做物件的门道：{detail}。\n\n图纸方子和所需木材铁料全收进手账制作页里了，回家走到制作台旁对照清单备妥材料就能敲出来。越做手越稳！",
+   "signoff": "森田哲夫",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_farming",
+   "npc": "npc.tadokoro_jin",
+   "kind": "unlock",
+   "skill": "farming",
+   "trigger": "talent_5",
+   "subject": "耕田满五级啦！挑一项拿手耕作本事吧",
+   "body": "庄稼把式！来，让我瞧瞧——你这双手把菜地泥土伺候得翻新油亮，耕作本领已稳步跨上五级大门啦！\n\n快打开生活技能页选一道看家绝活：是要让锄水壶省气的“勤快”，还是收菜多蹦一颗出来的“丰收”？不花一文钱，挑准自己顺手的点下就好。",
+   "signoff": "田所仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_foraging",
+   "npc": "npc.saegusa_toshi",
+   "kind": "unlock",
+   "skill": "foraging",
+   "trigger": "talent_5",
+   "subject": "采集长进了五级，挑个眼力或脚力本事吧",
+   "body": "识货的，老身一眼瞧出你现在上山钻林的脚步稳实多了——采集手艺已经足足迈进第五级啦！\n\n快翻到生活技能册，在翻石块易寻虫的“眼尖”与野外每日多生野货的“采药人”当中择其一。不用交任何学费，往后满山好物都由着你挑。",
+   "signoff": "三枝登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_ranching",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "unlock",
+   "skill": "ranching",
+   "trigger": "talent_5",
+   "subject": "畜牧迈上五级啦！挑选照料小动物的偏方呗",
+   "body": "牧棚里小家伙们见着你就往栏杆边贴，看得出你照料畜牧早已经跃上五级娴熟台阶啦！\n\n翻开生活技能页看看：是要选让爱抚加倍升温的“温柔”，还是早早出产大号乳蛋毛货的“牧场主”？选好直接生效不用花钱哟。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_catching",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "skill": "catching",
+   "trigger": "talent_5",
+   "subject": "捕虫手艺上了五级，挑条自己的路子",
+   "body": "风声里听得出来，你挥捕虫网越来越沉得住气了。捕虫已达五级。\n\n去生活技能页挑一条趁手的吧：“轻手”让你挥网再不耗体力；“诱虫师”则能让诱虫蜜引出更多虫。不用材料，自己定好便行。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_raising",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "skill": "raising",
+   "trigger": "talent_5",
+   "subject": "太惊喜啦！养虫心得终于练至五级境界",
+   "body": "目击者！从虫箱里的温湿度记录看来，您的育虫培育水准已实实在在升至五级！我少讲一句，请立刻翻开生活技能页！\n\n“好饲主”能叫每次投喂好感多涨半截；“催产”让繁殖只用两日就能出新代。快按研究方向敲定一项吧！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_fishing",
+   "npc": "npc.hamano_shokichi",
+   "kind": "unlock",
+   "skill": "fishing",
+   "trigger": "talent_5",
+   "subject": "甩竿居然练到了五级？挑一项水边绝活吧",
+   "body": "往坏处猜啊……我还当新手三天两头断线甩飞浮漂呢，没想你钓鱼手艺倒是踏踏实实爬到五级门槛了！\n\n趁早打开生活技能页：是选省吃俭用的“省饵”，还是专捞沉箱宝贝的“寻宝”？别问老渔民替你定，自个儿敲板！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_5_mining",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "skill": "mining",
+   "trigger": "talent_5",
+   "subject": "抡镐练到了第五级，选门挖矿硬手艺",
+   "body": "后生！九曲洞窟底下的石头怕是都快认得你这柄铁镐啦——采矿一栏居然稳稳跃过五级！\n\n翻开生活技能页挑一道真功夫：是要碎矿石固定多蹦一颗出来的“探矿”，还是逢宝石必有一半机会翻双份的“宝石猎人”？免费挑定，下矿更有准头！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_farming",
+   "npc": "npc.tadokoro_jin",
+   "kind": "unlock",
+   "skill": "farming",
+   "trigger": "talent_10",
+   "subject": "耕作满十级封顶了！收下压箱底的田间决断",
+   "body": "满村老庄稼把式都要朝你竖大拇指喽！耕作一门你竟练至十级登顶，泥土里的脾气摸了个门清。\n\n进生活技能页最后选出真门道：抓金星紫星高品果蔬的“良种”，还是让地里三倍概率长出稀奇变异种的“异种”？任挑一项，往后满田金光！",
+   "signoff": "田所仁",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_foraging",
+   "npc": "npc.saegusa_toshi",
+   "kind": "unlock",
+   "skill": "foraging",
+   "trigger": "talent_10",
+   "subject": "采山野之术满十级，两项奇法任挑其一",
+   "body": "难怪连老身篮底最好的草叶都险些比不过你眼力——采集技艺竟然通透到第十级圆满啦！\n\n翻至生活技能页择定最后一步：叫野外采得全部自动化作金星上品的“植物学家”，或者轻晃树干就容易震落珍虫的“摇树高手”。全山林风物任你品藏。",
+   "signoff": "三枝登志",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_ranching",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "unlock",
+   "skill": "ranching",
+   "trigger": "talent_10",
+   "subject": "畜牧登顶十级啦，挑好往后照管全牧群的绝技",
+   "body": "牛羊成群、鸡雏满棚，你的畜牧功夫已圆圆满满踏上第十级台阶啦！\n\n打开生活技能页从最后两项里点选一项：让收鸡蛋鲜奶有四分之一几率多产出的“丰产”，或是让训练宠物快马加鞭的“驯兽师”。全凭你自个儿的心意定呗。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_catching",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "skill": "catching",
+   "trigger": "talent_10",
+   "subject": "捕虫十级圆满，定好高阶方向",
+   "body": "草丛叶尖微微一动你都能看准落点，捕虫已经达到满级。\n\n生活技能页里剩下两条：“老手”让捉到的虫直接提高两级基础等级；“行家”令平日难见一面的稀罕虫类更频频现身。按你想养的虫阵挑一项就行。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_raising",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "skill": "raising",
+   "trigger": "talent_10",
+   "subject": "育虫十级登峰造极！快来选定终极育法",
+   "body": "从卵壳孵化到强壮成年体，您的培育笔记简直足可作为流萤村馆藏教材了——育虫已荣登满十级！\n\n生活技能页两条最高专长待选：“名师”把斗虫经验生生涨半截；“育种家”令繁殖出的后代每一项素质都额外抬高两点！真令人赞叹不已！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_fishing",
+   "npc": "npc.hamano_shokichi",
+   "kind": "unlock",
+   "skill": "fishing",
+   "trigger": "talent_10",
+   "subject": "十级老钓手了！定下最趁手的绝技吧",
+   "body": "哼，汐见港风口浪头最刁的石斑鱼都被你拽上岸过啦，这钓鱼手艺也算正式迈进十级行家门槛！\n\n到生活技能页把最末一道招式定实了：专钓肥硕沉手鱼王的“大鱼”，还是咬钩扯线时令张力慢涨一成五的“稳手”？自个儿挑趁手的去！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.talent_10_mining",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "skill": "mining",
+   "trigger": "talent_10",
+   "subject": "采矿满十级啦，择一门锤石头的顶格功夫",
+   "body": "地底深石窟里的硬岩壁算是彻彻底底叫你锤服软啦——采矿已经迈满十级大门！\n\n翻至生活技能页定夺顶格真技：“考古”叫埋在岩缝的古老遗物和琥珀翻倍现身；“铁臂”省下挥镐落锤一点消耗。老夫看好你往后挖出来的稀奇货色！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.cedar_log",
+   "npc": "npc.hayase_seiichi",
+   "kind": "unlock",
+   "trigger": "cedar_log",
+   "subject": "有铜斧就能砍通前往天镜湖的倒木路啦",
+   "body": "护林员早濑诚一报告一项林道通行实况：照字面讲，既然你的斧头已经升至铜级或更高档，便足以劈开阻拦在林东口的枯倒大木。\n\n顺着蝉时雨森林东口一路穿过千年杉林和芦花栈道，就能直通清冽开阔的天镜湖畔。记得带稳斧头再进深林。",
+   "signoff": "早濑诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.crater_rocks",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "unlock",
+   "trigger": "crater_rocks",
+   "subject": "铜镐够硬了，上九曲山道敲开落星山落石吧",
+   "body": "手里拎着新敲好的铜级以上铁镐，总算能把堵路老石块掀翻喽！\n\n沿日向坡一路登上九曲山道，敲碎阻塞在北坡道上的巨型塌方落石，背后便通向地势开阔高远的落星山·星见湖。山高风凉，挖矿探路千万掂量好体力水袋！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.boat_needed",
+   "npc": "npc.urata_iwao",
+   "kind": "unlock",
+   "trigger": "boat_needed",
+   "subject": "要渡去天镜湖湖心岛？先上修船屋找老夫一趟",
+   "body": "街坊，听说你把千年杉林挡路的大木砍通、见着天镜湖水啦？湖中心那座小岛风景奇清，可靠游可过不去，得把湖栈旁拴着的那条破木渡船大修一番。\n\n来汐见港修船屋找我老头子匀一只手的活：带齐三十块木板、二十枚钉子、两罐生漆再带一千五百两工钱，当场替你修牢实！",
+   "signoff": "浦田岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.boat_repaired",
+   "npc": "npc.urata_iwao",
+   "kind": "unlock",
+   "trigger": "boat_repaired",
+   "subject": "天镜湖渡船木板铆牢啦，随时能摇桨登岛",
+   "body": "船骨已全部重新上漆铆实，搁在水里稳当得像踩在石头栈桥上！\n\n这下子再不用捎什么木板铁钉上山啦。直接去天镜湖木栈道尽头登船摇桨，往返那座清幽湖心岛采珍探幽，想何时划去都由着你便。",
+   "signoff": "浦田岩男",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.aoba_bridge",
+   "npc": "npc.fujino_sohei",
+   "kind": "unlock",
+   "trigger": "aoba_bridge",
+   "subject": "御岳西头那座青叶峡断桥全线铺通啦",
+   "body": "好消息！修桥用的五千两银钱、一百五十根木材、一百块石头跟十份铁矿早已如数交清到位，森田家父女带人抢完最后一道栏杆，御岳西侧那座断桥终于全盘修通啦！\n\n往后徒步就能穿过松林直抵青叶峡深处，别忘留意山风与崖边石阶安全。",
+   "signoff": "藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_01",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "ruin_01",
+   "subject": "山门重立起来了，下处该查那截断阶参道",
+   "body": "今晨见惊蛰宫山门新木柱立正的时候，心里沉了几十年的石头悄然松开了一寸。山门已安，如今御岳这头的五座古老祭坛与试炼之窟也都能探一探门道，顺道还够着了商店街斗虫塔四层修复的条件（前层仍要循序过关）。\n\n下一处断阶参道须备木廿八、石廿、纤维七与工钱二百五，不急，一步步来。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.kuze_quartz",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "kuze_quartz",
+   "subject": "断阶参道铺平整了，两颗山里水晶先交给你",
+   "body": "断阶参道昨晚收整妥当，这倒值得想想——踩上新阶那瞬，惊蛰宫仿佛真喘过一口老气来。参道已可邀约街坊上来斗虫过招，斗虫塔六层的修复前置亦随之解开。\n\n再往后修拜殿需要木三十六、石廿五、纤维九、工钱四百并凑足三颗水晶。我匣里留着两颗旧水晶搁信封先托与你，差的一颗上九曲旧矿凿一遭吧。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_03",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "ruin_03",
+   "subject": "拜殿落成后，可以查看那只古朴养蛊瓮了",
+   "body": "拜殿新瓦上梁一清早，原本暗哑多时的殿角居然隐约起了虫声回音，想来老祖宗留下的养蛊瓮这下也能派上用场啦。\n\n再下一处要动工修大本殿，除却木四十四、石三十、纤维十一、工钱五百五与琥珀两块以外，还得下试炼之窟第十层取出木雕虫神像，并把草虫之坛先供奉齐备。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_04",
+   "npc": "npc.kuze_kozumi",
+   "kind": "unlock",
+   "trigger": "ruin_04",
+   "subject": "本殿重立起来时，山中传过一阵细微震响",
+   "body": "今晨推开神官住处木门前去查看刚建好的本殿，脚底居然觉出一丝极为轻缓又齐整的虫鸣群震……随这股气息松动，如今在宫里也能试行旧书记载的融合仪式了。\n\n下一处西回廊须备木五十二、石三十五、纤维十三、七百两以及十份冰洲石，别忘了顺路读齐山门旧碑、神木石碑和泉眼木牌三通记录。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_05",
+   "npc": "npc.kuze_kozumi",
+   "kind": "unlock",
+   "trigger": "ruin_05",
+   "subject": "西回廊木栏铺好，该请鸣虫替东回廊添点生音",
+   "body": "西回廊落成，遮风挡雨的长走廊重新连通了半边屋檐。我留着当年古碑字句在心，眼下修完西廊可以着手预备东回廊啦。\n\n除了木六十、石四十、纤维十五与八百五十两以外，这回要先去试炼之窟历练到第廿层，顺便挑三只会鸣叫的秋虫或夏虫带来庭院让我亲眼听一声——放心，那些小虫不会收走，看罢还是全数留予你。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_06",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "ruin_06",
+   "subject": "东回廊连贯东西，接下来轮到山腰钟楼了",
+   "body": "听着东回廊风过林梢穿堂而过的声音，老头子这心里总算踏实几分。两廊齐整，下一座紧要高建筑便是用来报节候的钟楼。\n\n修钟楼需木六十八、石四十五、纤维十七、工钱一千与十颗亮闪闪的黄铁矿；另还得带着得力虫队下试炼第廿层打赢守层考验，取回昔年掉落的虫纹铜铃。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_07",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "ruin_07",
+   "subject": "钟声再起之后，宝物殿的修缮也该提上日程",
+   "body": "昨夜微风晃过新架好的钟楼横木，连小澄在廊下都听得扬起嘴角。钟楼落定，剩下的旧藏古物总得靠宝物殿好好护起来才稳。\n\n预备宝物殿除备齐木七十六、石五十、纤维十九与一千一百五十两外，还要下一趟试炼之窟第卅层击退考验拿回古祭器，另再寻一颗月光石回来镇石座。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_08",
+   "npc": "npc.kuze_kozumi",
+   "kind": "unlock",
+   "trigger": "ruin_08",
+   "subject": "宝物殿安放妥当，那只古虫复苏箱也能启用了",
+   "body": "宝物殿落锁前把旧木箱清点进库时，深藏其中的古虫复苏箱重又敞开盖子能用起来啦！斗虫塔那边第八层的修复门槛也跟着一并松开了。\n\n下一处轮到宫前大庭院，材料需要木八十四、石五十五、纤维廿一、工钱一千三，另要在村里胜过三场街坊斗虫对局。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.stream_door",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "stream_door",
+   "subject": "宝物殿里那枚水纹石钥匙正好配青叶峡大石门",
+   "body": "老伙计，方才小澄点检宝物殿旧台格，见那块刻着水波纹路的古石钥匙竟然隐隐泛潮光！\n\n这倒值得想想——如今青叶峡断桥已通，宝物殿亦经修固。何不把那石钥匙带去，顺御岳过桥走去青叶峡石门前亲自试上一试？不必再费修桥木石材料，若能开通地下老水脉，定也是了不得的善因缘。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_09",
+   "npc": "npc.kuze_kozumi",
+   "kind": "unlock",
+   "trigger": "ruin_09",
+   "subject": "庭院平地扫平后，往后石灯笼列就该亮起",
+   "body": "庭院草石理顺以后，风路一下清豁出来，爷爷蹲在场边盯着残缺石座发了许久呆。这回只余石灯笼列跟后山小祠两步了。\n\n动工之前请先仔细查一查石灯底座铭刻的名字，再顺着日常行程去问松原家、田所家与片山家打听早年合捐石灯的旧话。材料准备木九十二、石六十、纤维廿三及一千四百五十两。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_10",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "ruin_10",
+   "subject": "石灯笼整排重明，只差顶坡后山小祠收尾啦",
+   "body": "十盏石灯齐整立正那夜，连山下几家捐灯老街坊都上台阶瞻望了一回。惊蛰宫如今只剩下高处最后一处后山小祠便算圆满！\n\n这一处最费周折：备齐木百份、石六十五、纤维廿五、五琥珀与两颗月光石、工钱一千六；更要拿破试炼之窟第五十层的碑文拓片，且将五座古老祭坛先供满三座才够诚意。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ruin_11",
+   "npc": "npc.kuze_moriichi",
+   "kind": "unlock",
+   "trigger": "ruin_11",
+   "subject": "十一处尽数修全！御岳准备迎候两社联祭",
+   "body": "十一处破殿长廊石灯竟然当真在你手里完完整整重新立回山腰！连斗虫塔第十层的修筑门槛也因着这股气象尽数放开了。\n\n御岳旧记里添了这一笔实在好消息；等避过普通年度节日、赶上个良辰吉日，清源神社与惊蛰宫将头一回并肩合办那场联合大祭典！别忘了按时上山来看这桩百年盛事。",
+   "signoff": "久世守一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.dojo_challenge",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "trigger": "dojo_challenge",
+   "subject": "斗虫塔段位升进三阶，挑战梯开放",
+   "body": "你的虫队段位已经到了三阶，塔里的挑战梯对准你敞开大门了。\n\n挑几只能耐摔抗咬的虫编妥队伍上商店街斗虫塔试水。想再继续往上面更高几层爬梯，既要看过当前层数战绩，也得看御岳惊蛰宫的修复进展跟没跟上。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.dojo_arena",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "trigger": "dojo_arena",
+   "subject": "周六晚上六点斗虫塔开擂台",
+   "body": "随身虫包里已有能出阵的虫了，正好赶上这星期周六斗虫塔擂台要开打。\n\n每周六傍晚六点到晚上九点之间，带齐出战虫队到斗虫塔柜台报名登台（碰上年节闭馆顺延下周）。不想错过的，踩准钟点直接来。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_10",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_10",
+   "subject": "博物馆馆藏已达十件！现场领到第一笔鼓励金吧",
+   "body": "目击者！多亏您的慧眼与勤勉，流萤村博物馆藏品总数正式突破十件大关！我少讲一句，这实在是个极好的开端！\n\n按照开馆名录记账，五百两鼓励奖金您应该已在捐献现场直接收进怀里了。开馆时间内随时回馆看看它们亮晶晶地躺在展柜里吧！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_30",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_30",
+   "subject": "捐满三十件珍宝！那幅风景挂画装进新屋最提气",
+   "body": "三十件啦，三十件啦！流萤村博物馆的玻璃柜架都快因为您的勤快变得热热闹闹起来啦！\n\n当场颁给您作谢礼的那幅“风景挂画”带回农场挂进客厅白墙正正合适，开馆时欢迎常来展厅里对着前几排展品重温自己的发现足迹！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_60",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_60",
+   "subject": "累计六十件馆藏！那十袋奇特好种可千万试种起来",
+   "body": "馆藏条目堂堂登到整整六十件！真想请全村人都来博物馆一楼听我逐个讲解一遍——不行，我少讲一句！\n\n现场交到您手中的山葵种子五包与甜瓜种子五包，皆是馆友寄来的珍奇优种！耕播之后若是长得特棒，请一定要带两颗成品给咱们展示！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_100",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_100",
+   "subject": "百件里程碑达成！二千两科研津贴请好好收用",
+   "body": "破百啦，破百件啦！连南条律都感叹您的记录箱容量简直像座随身小型档案库，居然凑齐了足足一百件馆藏！\n\n那两千两捐赠特别奖金已经在服务台如数交给您了吧？趁天气好随时回博物馆二层与水族馆回味自己的收获！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_200",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_200",
+   "subject": "整整两百件藏品！那方昆虫标本框最懂您心思",
+   "body": "二百件！律和我昨晚点着煤油灯在馆藏账册足足核了三遍数字，您的无私捐赠居然已突破两百大关啦！\n\n馆内特意当面致赠的那枚“昆虫标本框”请您摆回农场客厅显眼墙面！每回进出看到它，都别忘了流萤村博物馆永远替您留了一把椅子！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_300",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_300",
+   "subject": "馆藏三百件大功告成！三千两嘉奖致意",
+   "body": "惊人的三百件实证！原本空荡荡的二楼矿石区与古物台如今被您填得熠熠生辉，连来逛馆的孩子们都不肯早回家呢。\n\n三千两馆藏酬谢金想来已经在柜台入账。往后开馆时间进商店街千万顺脚进来逛逛。",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_400",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_400",
+   "subject": "四百件里程碑！捧回地球仪看遍天下大风物",
+   "body": "天哪——整整四百件馆藏记录落进了咱们这方乡下小镇博物馆！真是做梦也要笑醒的大丰收！\n\n当面交予您的“地球仪”不仅是个精细摆设，更是致敬一位了不起的自然记录者！开馆时段欢迎随时上来二楼坐着聊天饮茶。",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.museum_570",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "museum_570",
+   "subject": "五百七十件满堂大圆满了！四千两至高嘉谢",
+   "body": "……我激动得反倒半晌说不出长话了——整整五百七十件馆藏竟然悉数凑全！这本《风物志》下属的整座自然档案馆因您而彻底活过来啦！\n\n四千两最高致谢银钱已经现场奉上。只要流萤村博物馆还开着门，您永远是我们这儿最受敬重的一等头号目击者！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_fish",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_fish",
+   "subject": "水族馆全鱼种居然彻底集齐了！",
+   "body": "不可思议！流萤村博物馆地下水族馆大水箱里竟然一条不漏游进了山溪、天镜湖与潮音海沿岸的全部水生鱼类！连庄吉那老渔夫前儿来参观都站水玻璃前直愣神！\n\n摆在一楼侧廊水族馆里的全套亮景随您开馆时随时欣赏，现场赠送的主题鱼拓挂画可好生挂好呀！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_insect",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_insect",
+   "subject": "一楼昆虫展厅标本居然凑全无缺了！",
+   "body": "天呐——从最寻常的小瓢虫到潜伏古林深处的珍稀名甲，博物馆一楼昆虫展厅的百格标本架如今竟然彻底满档毫无缺憾！\n\n现场奉上的那幅木框标本画就是特意致谢您的眼力和网功！非周一和节日开馆时段随时回来走走，欣赏这满架振翅生风！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_crop",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_crop",
+   "subject": "一楼农作物与鲜花展厅圆满填满啦！",
+   "body": "真美啊！一楼东侧的农作物与百花展台今儿清晨最后一枚样品落座后，整季四季耕作与百花芬芳的图谱正式齐备！\n\n那尊当场交于您的“双拼色陶花瓶”放在农舍最趁光鲜花旁再合适不过啦。欢迎随时回一楼展区走看！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_forage",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_forage",
+   "subject": "山野采集展区集齐！林海岸边鲜货全入册",
+   "body": "从早春竹笋、深秋松茸到退潮海螺海菜，咱们一楼山野采集展厅的每格陈列牌今天全都圆满填清！登志婆婆来转了一圈都忍不住连连点头呢。\n\n现场交给您的“藤篮吊盆”摆在檐廊正透着野趣！周二至周日随时回馆里一楼重温这满满收获吧！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_mineral",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_mineral",
+   "subject": "二楼矿石宝石展厅灯火璀璨全齐啦！",
+   "body": "站在博物馆二楼矿石宝石展柜前几乎要被闪烁斑斓的天然晶体晃花了眼！每一份矿石宝石都被您一镐一镐带出黑暗地底！\n\n现场送您的“玻璃书挡”透亮精致得紧，刚好把您的桌面书卷稳稳夹起来！记得开馆时常回二楼转转。",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_relic",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_relic",
+   "subject": "二楼化石古物展厅全档收齐，太珍贵了！",
+   "body": "那些沉睡在地下不知几百几千年的古老石斧、土偶跟珍稀化石，如今总算重现天日、整整齐齐并列在咱们博物馆二楼古物化石区里啦！\n\n现场奉上的那架“拱顶书柜”正好留给农舍里收藏旧记杂笔！开馆时段随时回二楼细看历代往迹吧。",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.hall_food",
+   "npc": "npc.saeki_shiro",
+   "kind": "unlock",
+   "trigger": "hall_food",
+   "subject": "二楼料理与加工品展台竟也满格归位啦！",
+   "body": "闻起来简直让人垂涎欲滴！博物馆二楼料理与手工加工品展区在今天最后一份精制模型落盘之后，全面收集圆满达成了！\n\n连花井主厨听说都啧啧称奇呢！现场致谢的小件主题摆设“杯碟柜”请妥当放置屋中，开馆时欢迎常上二楼走动！",
+   "signoff": "佐伯史郎",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.spring_stock",
+   "npc": "npc.matsubara_kosuke",
+   "kind": "shop_notice",
+   "trigger": "spring_stock",
+   "subject": "开年好春景！杂货店新一年度春种上市喽",
+   "body": "老主顾，新年春风一吹起来，咱们家农场的生意也跟着翻开新页账啰！松原杂货店新一季度的早春优良种子已经全数整箱入库摆齐。\n\n记着周一、周二以及周四到周日早上九点至五点正常开铺（星期三固定歇店理货，年度节假日也闭门休息），挑个开门好日带上预算上门来采购春种吧！",
+   "signoff": "松原恒介",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.ahu_summer",
+   "npc": "npc.sakaki_reiji",
+   "kind": "unlock",
+   "trigger": "ahu_summer",
+   "subject": "入夏了，林子里换了一批夏虫",
+   "body": "蝉声闹起来了。\n\n入夏虫池换了季，很多爱藏树皮或夜光的甲虫只有夏天才出没。出门前先翻一遍手账昆虫图鉴查准时辰和地点，拿好捕虫网再动身。顺带小心夜里深林湿滑。",
+   "signoff": "榊怜司",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.suhe_autumn",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "unlock",
+   "trigger": "suhe_autumn",
+   "subject": "入秋啦，快清查下牧棚过冬干草够不够呗",
+   "body": "早晚风里都带着凉意了，秋风一起最紧要的就是盘点冬天牲口越冬用的口粮啦！\n\n趁这几天田间牧草还青，抓紧跑去牧棚看一看筒仓干草余量，照着家里现有鸡鸭牛羊的头数多囤出几十捆备足，省得冬天雪封路时手忙脚乱呗。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.unlock.laozhou_winter",
+   "npc": "npc.hamano_shokichi",
+   "kind": "unlock",
+   "trigger": "laozhou_winter",
+   "subject": "入冬换鱼汛，下竿前先翻遍鱼图鉴选钓点",
+   "body": "寒潮压过海口，冬季深水冷鱼群已经替掉夏日浅水鱼汛啦！莫傻傻蹲老石墩子干等夏天鱼口，出门前先看紧手中鱼图鉴翻明白冬鱼窝点。\n\n真需要添换钓竿或补饵，先抬头瞄两眼今日天象——周日不开门，雨雪天老头子也不出摊啊！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.birthday",
+   "npc": "office",
+   "kind": "shop_notice",
+   "trigger": "birthday",
+   "subject": "明日村务备忘：{name}生辰",
+   "body": "诸位乡亲里头明天正赶上{name}过生辰呢！平时大家都忙田里店里的活，借张纸条提前给你提个醒，省得赶在事后拍脑门后悔。\n\n想当面说句贺话或者送上一份称心好小礼的话，记着按平时的日常去向去寻人便是，礼轻情意重，全凭一份心意。",
+   "signoff": "村务所 · 藤野宗平",
+   "attachments": {}
+  },
+  {
+   "id": "v2.family.milestone_01",
+   "npc": "mother",
+   "kind": "family",
+   "milestone": 1,
+   "subject": "安顿好了吗？第一份米饼寄到啦",
+   "body": "听说你在村里起早贪黑开荒，攒下了头一笔一千来两贴补家用的余钱，妈妈和爸爸晚上高兴得连饭都多添了半碗！\n\n从城里挑了三包你小时候总爱拿来当零嘴的脆米饼托巴士寄去。乡下虽离大城远，遇事别光顾着憋在心里硬撑，记得按顿好好吃热饭。",
+   "signoff": "爱你的妈妈",
+   "attachments": {
+    "food_18_2": 3
+   }
+  },
+  {
+   "id": "v2.family.milestone_02",
+   "npc": "father",
+   "kind": "family",
+   "milestone": 2,
+   "subject": "农庄站稳些脚跟了吧，捎两块耐磨细布",
+   "body": "信箱听说你接连卖出几车菜蔬、攒到三千两活钱啦？头一回离开城里独自守这么一座大农庄，能把开头的关口扛过去真不赖！\n\n家里衣柜多出两匹结实吸汗的好棉布料，爸挑着塞进邮袋里捎去，擦汗缝褂或做抹布全顶使，收好别舍不得用。",
+   "signoff": "爸爸",
+   "attachments": {
+    "yarn": 2
+   }
+  },
+  {
+   "id": "v2.family.milestone_03",
+   "npc": "mother",
+   "kind": "family",
+   "milestone": 3,
+   "subject": "存够五千两了！记得偶尔歇工吃块甜铜锣烧",
+   "body": "听到存钱罐不知不觉滚到了五千两，连爸爸都笑着直说以前在城里找不着合适去处真是瞎操心啦，你在泥巴地里倒长出了好精神！\n\n随信附了两份刚买出炉的红豆铜锣烧解乏。买副顺手农具、修块破门板该花就花，别对自个儿太抠门呀。",
+   "signoff": "妈妈",
+   "attachments": {
+    "food_16_4": 2
+   }
+  },
+  {
+   "id": "v2.family.milestone_04",
+   "npc": "father",
+   "kind": "family",
+   "milestone": 4,
+   "subject": "万两进账！替你多挑了几包春耕种子",
+   "body": "账簿越记越宽裕啦，攒过一万两对农家可算是一个实实在在的小台阶！爸上街逛早市瞧见几包成色顶精神的早春芜菁籽，一顺手就捎来五份包进信里。\n\n不过话摆前面：钱越挣越多固然好，晚上别老熬夜踩着点进屋，村里山冷，睡足觉最要紧。",
+   "signoff": "爱你的爸爸",
+   "attachments": {
+    "turnip_seed": 5
+   }
+  },
+  {
+   "id": "v2.family.milestone_05",
+   "npc": "mother",
+   "kind": "family",
+   "milestone": 5,
+   "subject": "两万两收成好光景，送罐山花蜜润润嗓",
+   "body": "听说家里旧木房跟牧棚都在慢慢整饬出来、攒下两万两踏实积蓄，妈妈昨天把老邻居送的两罐纯天然野蜂蜜直接封进盒子里寄给你。\n\n当年奶奶偶尔也会来信提起山风和野花，如今倒换成你在那边晒太阳耕种，妈妈心里可真安稳极啦。",
+   "signoff": "妈妈",
+   "attachments": {
+    "product_04_2": 2
+   }
+  },
+  {
+   "id": "v2.family.milestone_06",
+   "npc": "father",
+   "kind": "family",
+   "milestone": 6,
+   "subject": "四万两的家业规模，带两坛家里酱腌菜尝尝",
+   "body": "没想到毕业后独自跑去那偏僻山村打理老屋，居然把一座荒废农场做到了四万两的体面光景！爸跟街坊聊起你都觉得脸上添光。\n\n你妈装好两小坛家乡常吃的开胃爽脆腌菜让我带去村邮点。菜虽简单不值几个钱，下早粥记得夹两筷子，就像从前在家里一样。",
+   "signoff": "爸爸",
+   "attachments": {
+    "pickles": 2
+   }
+  },
+  {
+   "id": "v2.family.milestone_07",
+   "npc": "mother",
+   "kind": "family",
+   "milestone": 7,
+   "subject": "八万两啦！寄两罐陈年香焙茶替你缓神",
+   "body": "八万两真叫人吓一跳！那块传自祖父母的空旷地头，竟然真让你一锄一锹经营得这般兴旺富足了！\n\n这回挑了家里最好的一对陈年香焙茶托快车寄进村里。活多地大时候别硬抢时间，学会倒一盏温茶歇在院里晒会儿太阳也是正经本事。",
+   "signoff": "永远惦记你的妈妈",
+   "attachments": {
+    "food_19_2": 2
+   }
+  },
+  {
+   "id": "v2.family.milestone_08",
+   "npc": "parent",
+   "kind": "family",
+   "milestone": 8,
+   "subject": "十五万两！远方的父母替你骄傲无比",
+   "body": "清晨看着这笔整整十五万两的里程数字，爸爸妈妈相视坐着半天笑得合不拢嘴。原只盼你在乡下安稳吃饱穿暖便好，谁料竟把农庄做得全村称赞、声势这样大！\n\n随信送上两块上好红豆羊羹祝贺你。只要过得称心快活，爸爸妈妈永远是你身后最踏实的家！",
+   "signoff": "爸爸和妈妈",
+   "attachments": {
+    "food_16_3": 2
+   }
+  },
+  {
+   "id": "v2.rescue.farm_ranch",
+   "npc": "npc.tadokoro_sumie",
+   "kind": "rescue",
+   "reason": "any",
+   "areas": [
+    "farm",
+    "tadokoro_ranch"
+   ],
+   "finder": "npc.tadokoro_sumie",
+   "subject": "昨晚是在田埂旁找到你送回农舍的呗",
+   "body": "昨晚天沉透时我在{place}外边收栏木，差点踩着趴在草堆边人事不知的你！忙叫上老仁拿木板车把人平稳抬进农舍歇息，今早起炕好歹缓过气了吧？\n\n诊所开具的出诊费用计 {fee}（{losses}）。别硬逞强熬到极限啦，身子才是顶要紧的家当。",
+   "signoff": "田所澄江",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.harbor_beach",
+   "npc": "npc.hamano_shokichi",
+   "kind": "rescue",
+   "reason": "any",
+   "areas": [
+    "shiomi_harbor",
+    "shionone_beach"
+   ],
+   "finder": "npc.hamano_shokichi",
+   "subject": "半夜海边凉气重！老头子刚把你扛回农舍",
+   "body": "往坏处猜啊，昨天夜里涨潮那会海风刮得像刀子一样，老渔夫我提灯一照差点吓掉烟袋——你在{place}冷石板边撑不住倒下啦！好在我顺手搭车把你一路送回农舍床上。\n\n算完诊所出诊费 {fee}，掉落杂物情况：{losses}。这回丢落的东西海口浪冲得杂，可没法在码头原样替你找回啊！",
+   "signoff": "滨野庄吉",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.forest",
+   "npc": "npc.hayase_seiichi",
+   "kind": "rescue",
+   "reason": "any",
+   "areas": [
+    "cicada_forest",
+    "cedar_forest"
+   ],
+   "finder": "npc.hayase_seiichi",
+   "subject": "林间夜巡把你从树荫道边背回来了",
+   "body": "照字面讲，昨夜巡林经行{place}时我在灌木道旁发现了失力倒卧的你，幸而山风尚稳未受猛兽惊扰，立即背扶下山安顿回家中床上休息。\n\n诊所按例记单：诊费 {fee}，掉落记录为 {losses}。既已妥当归屋，次日无须再跑去护林员小屋办理手续或取物，先安心养足精神。",
+   "signoff": "早濑诚一",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.misake",
+   "npc": "npc.kuze_kozumi",
+   "kind": "rescue",
+   "reason": "any",
+   "areas": [
+    "misake"
+   ],
+   "finder": "npc.kuze_kozumi",
+   "subject": "昨夜在御岳石阶寻见你并已平安送返农舍",
+   "body": "夜深巡灯检查御岳山路时，在{place}一侧发现了筋疲力尽昏倒的你。我先取了些温茶替你擦额顺气，随后同下山将人稳妥扶进你农舍屋中休养。\n\n诊治费用合计 {fee}（另清点随身掉落：{losses}）。清源与惊蛰宫山道夜里风露偏凉，下次入山务必先算清时辰再启步。",
+   "signoff": "久世小澄",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.old_mine",
+   "npc": "npc.kurokawa_genzo",
+   "kind": "rescue",
+   "reason": "any",
+   "areas": [
+    "old_mine"
+   ],
+   "finder": "npc.kurokawa_genzo",
+   "subject": "老夫顺矿道把你从九曲旧矿背出来啦",
+   "body": "后生！九曲旧矿底下那几层阴冷石气可不是开玩笑的——昨晚我进去拾煤料时在{place}（第 {floor} 层）看见你一头栽进碎石堆里，硬着身子把你背出山洞直接拖回家里躺好了！\n\n这趟诊费花销 {fee}，身上松落： {losses}。下回再从九曲旧矿进洞记好算着体力和时间，得从最前面重走，千万别仗着身壮硬撑！",
+   "signoff": "黑川源藏",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.trial_mine",
+   "npc": "npc.mizusawa_shugo",
+   "kind": "rescue",
+   "reason": "faint",
+   "areas": [
+    "mine"
+   ],
+   "subject": "听众朋友，从试炼之窟把你抢抬回家啦",
+   "body": "今天不讲冷笑话，只正经念医嘱！昨夜你在{place}第 {floor} 层撑到体力耗空、生命见底昏迷，亏得山道发现及时并通知诊所出诊把人安全运回农舍卧床。\n\n本次结算诊费 {fee}，掉落遗落：{losses}。这回先专心睡饱把精神养回来，下回再下洞记住得照旧重头层层谨慎往里探，可不能直接空降回原先那层啊！",
+   "signoff": "水泽修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.street_town",
+   "npc": "npc.tachibana_yuma",
+   "kind": "rescue",
+   "reason": "timeout",
+   "areas": [
+    "shop_street",
+    "sakurazaka",
+    "furinkoji"
+   ],
+   "finder": "npc.tachibana_yuma",
+   "subject": "凌晨两点还晃在巷口，本邮差护送回府啦",
+   "body": "旅伴，可太让人揪心了！昨夜奔完末班急件，两点钟刚转过{place}街口就瞧见你困得东倒西歪险些栽倒在路沿石上，我三两步架稳送你进农场家门歇着啦！\n\n按例由村诊所出面结算诊费 {fee}，路上随身脱落：{losses}。夜间赶街办活虽有干劲，可凌晨两点再怎么拼命也得赶回屋里睡觉哦！",
+   "signoff": "橘悠真",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.mountain_lake",
+   "npc": "npc.kuno_saku",
+   "kind": "rescue",
+   "reason": "any",
+   "areas": [
+    "kyokyoku_trail",
+    "aoba_gorge",
+    "mirror_lake",
+    "bamboo_grove",
+    "star_crater"
+   ],
+   "finder": "npc.kuno_saku",
+   "subject": "高坡野道走迷了？先扶回农舍养神",
+   "body": "夜里收尾巡线时，在{place}石坎旁撞见你扛不住晕躺着。地势陡、风又凉，没敢耽搁，顺便把人照原路稳稳搀送回了农舍门里。\n\n诊所记录本记着出诊费 {fee}（遗落物件：{losses}）。远山大湖景虽然好，没留够下山时间也照样险。先卧床恢复妥当再出发。",
+   "signoff": "久野朔",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.clinic_faint",
+   "npc": "clinic",
+   "kind": "rescue",
+   "reason": "faint",
+   "areas": [],
+   "subject": "诊所急诊通报：体力见底晕倒护送返家",
+   "body": "体力耗尽只是疲惫，真正危险是血气见底后的突然晕倒。昨夜你在{place}晕倒后幸蒙发现人 {finder_name} 及时呼援并一路护送回农舍休养。\n\n经过清理伤创，目前体力与精神已初步恢复半数；当日结单扣除诊费 {fee}，掉落损失为：{losses}。全部结算已在隔晨过日完成，不必再跑来诊所额外补缴现金。",
+   "signoff": "流萤村诊所 · 水泽修吾",
+   "attachments": {}
+  },
+  {
+   "id": "v2.rescue.clinic_timeout",
+   "npc": "clinic",
+   "kind": "rescue",
+   "reason": "timeout",
+   "areas": [],
+   "subject": "深夜过时滞留送返农舍通知",
+   "body": "昨夜凌晨两点已过，仍见你在{place}一带强撑未返宅休息，现已妥善护送回自家卧室床上躺卧休养，精神体力亦稳住恢复半数。\n\n本次夜诊及护送结算费用共计 {fee}（掉落记录：{losses}），全部明细已并在今晨日常结算内核销，请先在屋里安心歇息，无需再亲自来诊所领物。",
+   "signoff": "流萤村诊所 · 水泽奈绪",
+   "attachments": {}
+  },
+  {
+   "id": "v2.notice.wish_tip",
+   "npc": "npc.takahashi_yuki",
+   "kind": "unlock",
+   "trigger": "wish_tip",
+   "subject": "心愿这事按哪条排——当面说清最省事",
+   "body": "刚才记下你接了村里的第一桩心愿。这回按什么排？按当面接下的顺序，不用去翻什么回信单子。\n\n记住一句就行：心愿都是当面接、当面办、当面收谢礼，办妥直接找本人交付最利落。\n\n往后交情再添一层，到相应心数再找对方聊聊，新的托付自会递到手里。先去忙吧，我这儿还要喊下一位呢。",
+   "signoff": "高桥由纪",
+   "attachments": {}
+  }
+ ]
+}

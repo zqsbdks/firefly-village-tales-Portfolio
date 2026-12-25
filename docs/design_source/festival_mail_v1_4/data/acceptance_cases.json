@@ -1,0 +1,527 @@
+{
+  "nature": "engine_acceptance_contract_not_test_results",
+  "cases": [
+    {
+      "id": "FEST-001",
+      "scope": "common",
+      "title": "全员出席",
+      "given": "56源ID含未认识/低心/宅居角色",
+      "when": "打开任一节日",
+      "expected": "56人有真实可达站位，SOCIAL可找全",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-002",
+      "scope": "common",
+      "title": "核心子集",
+      "given": "56人已到场",
+      "when": "春山跑图/舟宴登船",
+      "expected": "仅子集参加，其他人在观众/岸宴区",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-003",
+      "scope": "common",
+      "title": "部分修复",
+      "given": "repair_complete=false，已交部分材料",
+      "when": "创建实例",
+      "expected": "完全沿用荒废版，无第三态",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-004",
+      "scope": "common",
+      "title": "修好未看结局",
+      "given": "repair=true, normal_ending=false",
+      "when": "进入岁末",
+      "expected": "双社开放，但无往年复兴祭回顾，不写结局seen",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-005",
+      "scope": "common",
+      "title": "跳过",
+      "given": "玩家全日经营农场",
+      "when": "日结",
+      "expected": "SKIPPED无处罚，下年可参加",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-006",
+      "scope": "common",
+      "title": "截止",
+      "given": "time=cutoff",
+      "when": "报名",
+      "expected": "拒绝正式报名，可观赏；已开局不中断",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-007",
+      "scope": "common",
+      "title": "重复领奖",
+      "given": "账本已提交",
+      "when": "重复结算命令",
+      "expected": "不重扣、不重奖",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-008",
+      "scope": "common",
+      "title": "满包",
+      "given": "展品已锁，背包满",
+      "when": "散场",
+      "expected": "原物pending_return，跨年保留且只领一次",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-009",
+      "scope": "common",
+      "title": "三次聊天",
+      "given": "普通已3次",
+      "when": "节日互动后再普通聊",
+      "expected": "仍复读第三段，节日未占槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-010",
+      "scope": "common",
+      "title": "高心未恋爱",
+      "given": "10心未确认关系",
+      "when": "同行",
+      "expected": "中性分支，无dating",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-011",
+      "scope": "common",
+      "title": "他人配偶",
+      "given": "配偶ID非说话者",
+      "when": "请求婚后句",
+      "expected": "拒绝并中性兜底",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-012",
+      "scope": "common",
+      "title": "拒绝牵手",
+      "given": "恋人提出邀请",
+      "when": "拒绝/跳片",
+      "expected": "无接触记录、不扣好感",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-013",
+      "scope": "common",
+      "title": "跨年",
+      "given": "已领收藏、有pending",
+      "when": "次年参加",
+      "expected": "新实例，收藏不重复，待领保留",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-014",
+      "scope": "common",
+      "title": "保存时机",
+      "given": "仅日结存档",
+      "when": "中途退出应用",
+      "expected": "恢复最后实际存档，不声称中场恢复",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-015",
+      "scope": "common",
+      "title": "未知条件",
+      "given": "未映射硬条件",
+      "when": "选句",
+      "expected": "拒绝并记录，不放宽条件",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-016",
+      "scope": "common",
+      "title": "空锚点",
+      "given": "坐标null",
+      "when": "发布",
+      "expected": "阻断，不用0,0",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-017",
+      "scope": "common",
+      "title": "关系变化",
+      "given": "同行关系已变",
+      "when": "下一句",
+      "expected": "重筛，不用旧配偶句，NPC仍出席",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-018",
+      "scope": "common",
+      "title": "天气备选",
+      "given": "不适合船/烟花",
+      "when": "切备选",
+      "expected": "56人到安全公共场地，同账本",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-019",
+      "scope": "common",
+      "title": "读档重抽",
+      "given": "已保存签表/seed",
+      "when": "恢复",
+      "expected": "不重抽NPC成绩、年签",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-020",
+      "scope": "common",
+      "title": "认知边界",
+      "given": "普通节日",
+      "when": "审阅对白",
+      "expected": "不揭泉眼真相、不造宗派敌对",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-021",
+      "scope": "spring_circus",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-022",
+      "scope": "spring_circus",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-023",
+      "scope": "spring_circus",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-024",
+      "scope": "summer_insect_tournament",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-025",
+      "scope": "summer_insect_tournament",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-026",
+      "scope": "summer_insect_tournament",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-027",
+      "scope": "spring_water_fireworks",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-028",
+      "scope": "spring_water_fireworks",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-029",
+      "scope": "spring_water_fireworks",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-030",
+      "scope": "sea_boat_banquet",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-031",
+      "scope": "sea_boat_banquet",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-032",
+      "scope": "sea_boat_banquet",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-033",
+      "scope": "autumn_harvest",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-034",
+      "scope": "autumn_harvest",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-035",
+      "scope": "autumn_harvest",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-036",
+      "scope": "autumn_fishing",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-037",
+      "scope": "autumn_fishing",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-038",
+      "scope": "autumn_fishing",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-039",
+      "scope": "autumn_night_parade",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-040",
+      "scope": "autumn_night_parade",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-041",
+      "scope": "autumn_night_parade",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-042",
+      "scope": "winter_craft_exhibition",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-043",
+      "scope": "winter_craft_exhibition",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-044",
+      "scope": "winter_craft_exhibition",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-045",
+      "scope": "year_end_prayer",
+      "title": "两态和全员",
+      "given": "56人分别绑定两态",
+      "when": "开放至散场",
+      "expected": "始终56人；仅三场按规则迁移或扩展",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-046",
+      "scope": "year_end_prayer",
+      "title": "退出恢复",
+      "given": "有阶段与占用",
+      "when": "离图再入后明确结束",
+      "expected": "不重建实例，归还/释放/结果正确",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-047",
+      "scope": "year_end_prayer",
+      "title": "逐节点文本",
+      "given": "主持、参加者、观众、关系样本",
+      "when": "执行各步骤",
+      "expected": "触发与结果匹配，无空模板，不占日常槽",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-048",
+      "scope": "spring_circus",
+      "title": "临界分数",
+      "given": "39/40/69/70/90分",
+      "when": "结算",
+      "expected": "参与/熟练/熟练/精彩/精彩",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-049",
+      "scope": "summer_insect_tournament",
+      "title": "平局",
+      "given": "重赛仍同血量",
+      "when": "结算",
+      "expected": "固定公开抽签序号破平，半决赛负者并列三",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-050",
+      "scope": "spring_water_fireworks",
+      "title": "同一花火",
+      "given": "片段1结束",
+      "when": "切区",
+      "expected": "继续片段2，不重播重奖",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-051",
+      "scope": "sea_boat_banquet",
+      "title": "不登船",
+      "given": "实已到岸宴",
+      "when": "邀请登船",
+      "expected": "拒绝但不缺席，无惩罚",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-052",
+      "scope": "sea_boat_banquet",
+      "title": "独行",
+      "given": "无同行",
+      "when": "登船返岸",
+      "expected": "完整体验同纪念",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-053",
+      "scope": "autumn_harvest",
+      "title": "无来源",
+      "given": "旧作物未记录自种",
+      "when": "报名",
+      "expected": "可展示不可参评，不伪造来源",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-054",
+      "scope": "autumn_fishing",
+      "title": "收鱼边界",
+      "given": "479.999秒/480秒入网",
+      "when": "提交",
+      "expected": "前计后不计",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-055",
+      "scope": "autumn_fishing",
+      "title": "尺寸错误",
+      "given": "max<=min",
+      "when": "开局",
+      "expected": "拒绝，防除零，不扣正式次数",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-056",
+      "scope": "autumn_night_parade",
+      "title": "重复与错选",
+      "given": "已得灯A，B选错",
+      "when": "重试",
+      "expected": "A不重复计，B可重试无惩罚",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-057",
+      "scope": "winter_craft_exhibition",
+      "title": "赛道",
+      "given": "不同赛道同分",
+      "when": "排名",
+      "expected": "赛道分开，不比售价",
+      "engine_test_status": "not_run"
+    },
+    {
+      "id": "FEST-058",
+      "scope": "year_end_prayer",
+      "title": "重复双拜",
+      "given": "全修复",
+      "when": "双拜后重抽",
+      "expected": "纪念只一份，年签固定，不自动跨年",
+      "engine_test_status": "not_run"
+    }
+  ]
+}

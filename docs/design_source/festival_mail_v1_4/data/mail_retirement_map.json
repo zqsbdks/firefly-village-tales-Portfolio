@@ -1,0 +1,53 @@
+{
+  "package_version": "1.4.0",
+  "reason": "user_selected_notify_existing_wishes_only_no_new_commissions",
+  "retired_letter_ids": [
+    "mail.daily.quest.fujino_sohei.offer",
+    "mail.daily.quest.fujino_sohei.thanks",
+    "mail.daily.quest.tadokoro_jin.offer",
+    "mail.daily.quest.tadokoro_jin.thanks",
+    "mail.daily.quest.tadokoro_sumie.offer",
+    "mail.daily.quest.tadokoro_sumie.thanks",
+    "mail.daily.quest.hanai_shogo.offer",
+    "mail.daily.quest.hanai_shogo.thanks",
+    "mail.daily.quest.hanai_yui.offer",
+    "mail.daily.quest.hanai_yui.thanks",
+    "mail.daily.quest.morita_tetsuo.offer",
+    "mail.daily.quest.morita_tetsuo.thanks",
+    "mail.daily.quest.morita_maho.offer",
+    "mail.daily.quest.morita_maho.thanks",
+    "mail.daily.quest.kurokawa_genzo.offer",
+    "mail.daily.quest.kurokawa_genzo.thanks",
+    "mail.daily.quest.hamano_shokichi.offer",
+    "mail.daily.quest.hamano_shokichi.thanks",
+    "mail.daily.quest.hayase_azusa.offer",
+    "mail.daily.quest.hayase_azusa.thanks",
+    "mail.daily.quest.urata_iwao.offer",
+    "mail.daily.quest.urata_iwao.thanks",
+    "mail.daily.quest.nanjo_ritsu.offer",
+    "mail.daily.quest.nanjo_ritsu.thanks",
+    "mail.daily.notice.commission_tip"
+  ],
+  "retired_commission_ids": [
+    "mailquest.daily.fujino_sohei.01",
+    "mailquest.daily.tadokoro_jin.01",
+    "mailquest.daily.tadokoro_sumie.01",
+    "mailquest.daily.hanai_shogo.01",
+    "mailquest.daily.hanai_yui.01",
+    "mailquest.daily.morita_tetsuo.01",
+    "mailquest.daily.morita_maho.01",
+    "mailquest.daily.kurokawa_genzo.01",
+    "mailquest.daily.hamano_shokichi.01",
+    "mailquest.daily.hayase_azusa.01",
+    "mailquest.daily.urata_iwao.01",
+    "mailquest.daily.nanjo_ritsu.01"
+  ],
+  "replacement_notice": {
+    "old_id": "mail.daily.notice.commission_tip",
+    "new_id": "mail.daily.notice.wish_tip"
+  },
+  "new_commissions": [],
+  "policy": "do_not_load_retired_definitions; never_alias_a_retired_commission_to_an_original_wish",
+  "legacy_integration": "if_host_previously_imported_unreleased_v1_3_commissions_require_explicit_host_migration; no_silent_gold_reversal_or_original_wish_completion",
+  "historical_file": "sources/历史邮件方案_V1.3/撤回的新增委托与邮件.json"
+}

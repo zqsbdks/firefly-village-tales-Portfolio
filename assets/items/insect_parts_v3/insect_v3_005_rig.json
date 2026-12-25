@@ -1,0 +1,212 @@
+{
+ "note": "熔岩甲（第三版名单 005）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 191,191）。前胸背板按背板下沿的弧形轮廓手工裁掉下面的中胸（另存 insect_005_rig_pronotum.png，原件不动；11-11 大图复查时发现原来用矩形取图框裁成一道直边）。鞘翅部件画的是左侧那片（合缝直边在右），右侧镜像。整只图的触角弯成向外再向里勾的弧，部件是直的，只能按根到弧外侧的方向摆。鞘翅部件内缘下半段是弧形，往里转 3 度（大图复查时发现转 6 度下半截两片互相叠压），合缝对齐，尾端两片之间留一点缝。",
+ "motion": "beetle",
+ "whole_origin": [
+  191,
+  191
+ ],
+ "body": 341,
+ "front": 123,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -26,
+  28,
+  50
+ ],
+ "belly_joints": [
+  [
+   46,
+   -50
+  ],
+  [
+   53,
+   -6
+  ],
+  [
+   44,
+   34
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_005_rig_pronotum.png",
+   "pivot": [
+    94,
+    106
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_005_rig_head.png",
+   "pivot": [
+    65,
+    85
+   ],
+   "scale": 0.89,
+   "at": [
+    0,
+    -60
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_005_rig_antenna.png",
+   "pivot": [
+    10,
+    28
+   ],
+   "tip": [
+    172,
+    14
+   ],
+   "scale": 0.58,
+   "rot": -67,
+   "at": [
+    45,
+    -42
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_005_rig_abdomen.png",
+   "pivot": [
+    76,
+    5
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_005_rig_elytron.png",
+   "pivot": [
+    116,
+    10
+   ],
+   "scale": 0.8,
+   "flip": true,
+   "rot": 3,
+   "at": [
+    2,
+    6
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_005_rig_hindwing.png",
+   "pivot": [
+    16,
+    12
+   ],
+   "scale": 0.72,
+   "rot": 12,
+   "at": [
+    8,
+    12
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_005_rig_leg_front.png",
+   "pivot": [
+    12,
+    46
+   ],
+   "knee": [
+    122,
+    12
+   ],
+   "tip": [
+    222,
+    124
+   ],
+   "scale": 0.48,
+   "flip_y": true,
+   "at": [
+    55,
+    -35
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_005_rig_leg_mid.png",
+   "pivot": [
+    13,
+    55
+   ],
+   "knee": [
+    132,
+    12
+   ],
+   "tip": [
+    268,
+    138
+   ],
+   "scale": 0.58,
+   "at": [
+    65,
+    15
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_005_rig_leg_hind.png",
+   "pivot": [
+    13,
+    60
+   ],
+   "knee": [
+    146,
+    12
+   ],
+   "tip": [
+    322,
+    150
+   ],
+   "scale": 0.6,
+   "at": [
+    60,
+    60
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_005_rig_head_belly.png",
+   "pivot": [
+    73,
+    130
+   ],
+   "scale": 0.8
+  },
+  "thorax_belly": {
+   "file": "insect_v3_005_rig_thorax_belly.png",
+   "pivot": [
+    117,
+    5
+   ],
+   "scale": 0.56,
+   "at": [
+    0,
+    -82
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_005_rig_abdomen_belly.png",
+   "pivot": [
+    90,
+    5
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    80
+   ]
+  }
+ },
+ "v3_name": "熔岩甲"
+}

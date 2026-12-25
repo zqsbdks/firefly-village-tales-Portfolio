@@ -1,0 +1,222 @@
+{
+ "motion": "spider",
+ "whole_origin": [
+  172,
+  206
+ ],
+ "body": 227,
+ "front": 198,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_4"
+ ],
+ "leg_base": [
+  -17,
+  5,
+  27,
+  50
+ ],
+ "belly_joints": [
+  [
+   31,
+   -61
+  ],
+  [
+   33,
+   -44
+  ],
+  [
+   33,
+   -27
+  ],
+  [
+   29,
+   -13
+  ]
+ ],
+ "note": "可爱版的斗虫骨架初稿（2026-11-12）：从写实版 087 的手工骨架迁移（from_real.py：接点按件里的相对位置换算，位置和缩放按两张整只图的比例换算），再看预览手调。可爱版去掉的件：无。单位是整只可爱版图的像素。 看预览后手调：mandible 缩放 ×0.65；abdomen_2 横着画的尾巴转 90 度朝后；abdomen_2_belly 横着画的尾巴转 90 度朝后。",
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_087_rig_thorax.png",
+   "pivot": [
+    94,
+    180
+   ],
+   "scale": 0.456,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "at": [
+    0,
+    -58
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_087_rig_abdomen.png",
+   "pivot": [
+    108,
+    6
+   ],
+   "tip": [
+    108,
+    310
+   ],
+   "scale": 0.521,
+   "at": [
+    0,
+    -4
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_087_rig_abdomen_2.png",
+   "pivot": [
+    8,
+    49
+   ],
+   "tip": [
+    386,
+    49
+   ],
+   "scale": 0.341,
+   "rot": 90
+  },
+  "mandible": {
+   "file": "insect_v3_087_rig_mandible.png",
+   "pivot": [
+    8,
+    55
+   ],
+   "tip": [
+    289,
+    62
+   ],
+   "scale": 0.41,
+   "rot": -52,
+   "flip_y": true,
+   "at": [
+    21,
+    31
+   ],
+   "open": 25
+  },
+  "leg_1": {
+   "file": "insect_v3_087_rig_leg_1.png",
+   "pivot": [
+    7,
+    42
+   ],
+   "knee": [
+    105,
+    9
+   ],
+   "tip": [
+    174,
+    113
+   ],
+   "scale": 0.791,
+   "at": [
+    14,
+    -19
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_087_rig_leg_2.png",
+   "pivot": [
+    7,
+    47
+   ],
+   "knee": [
+    97,
+    8
+   ],
+   "tip": [
+    163,
+    116
+   ],
+   "scale": 0.875,
+   "at": [
+    15,
+    0
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_087_rig_leg_3.png",
+   "pivot": [
+    6,
+    43
+   ],
+   "knee": [
+    102,
+    8
+   ],
+   "tip": [
+    153,
+    110
+   ],
+   "scale": 0.937,
+   "at": [
+    14,
+    21
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_087_rig_leg_4.png",
+   "pivot": [
+    5,
+    44
+   ],
+   "knee": [
+    95,
+    6
+   ],
+   "tip": [
+    150,
+    112
+   ],
+   "scale": 1.102,
+   "at": [
+    12,
+    41
+   ]
+  },
+  "thorax_belly": {
+   "file": "insect_v3_087_rig_thorax_belly.png",
+   "pivot": [
+    102,
+    240
+   ],
+   "scale": 0.367,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_087_rig_abdomen_belly.png",
+   "pivot": [
+    109,
+    5
+   ],
+   "scale": 0.515,
+   "at": [
+    0,
+    -4
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_087_rig_abdomen_2_belly.png",
+   "pivot": [
+    8,
+    54
+   ],
+   "scale": 0.355,
+   "rot": 90
+  }
+ },
+ "v3_name": "晶石蝎"
+}

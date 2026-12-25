@@ -1,0 +1,20 @@
+{
+  "package_version": "1.4.0",
+  "validator": "JSON Schema Draft 2020-12",
+  "status": "passed",
+  "engine_executed": false,
+  "catalogs": [
+    {
+      "file": "daily_mail_catalog.json",
+      "schema": "daily_mail.schema.json",
+      "passed": true,
+      "data_sha256": "3866aa78d50a04cc2821d0c2cca4a08a83d1d300c298333daee7cc5e437fdc8d"
+    },
+    {
+      "file": "mail_expansion_catalog.json",
+      "schema": "mail_expansion.schema.json",
+      "passed": true,
+      "data_sha256": "96ad6f694e318dccf7ff8bbcdd0d95730a35383ca5204a8fb01dd843374b2c6b"
+    }
+  ]
+}

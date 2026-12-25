@@ -1,0 +1,25 @@
+**/.godot/
+/build/
+tools/godot/
+.test_runs/
+**/__pycache__/
+*.tmp
+*.bak
+user_data/
+# 独立美术实验工程（含引擎与导出包），只留磁盘不入库
+farm_natural_terrain_*/
+farm_tile_density_comparison_*/
+reports/*.log
+
+# 录像体积大，不入库（由 Movie Maker 本地生成）
+reports/sample_art_20261030/video/
+
+# Godot 运行项目时给截图、美术草稿自动生成的导入记录，游戏不用，不入库（已入库的旧记录保留）
+reports/**/*.import
+art_work/**/*.import
+
+# 存图脚本 .test_runs/save_clip.ps1 记上一张哈希用的临时文件
+art_work/**/.last_hash
+
+# Godot 把 reports 里的 CSV 当翻译导入生成的副产物
+reports/**/*.translation

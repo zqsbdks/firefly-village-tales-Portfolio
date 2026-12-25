@@ -1,0 +1,2473 @@
+{
+ "format": 1,
+ "domain": "errors",
+ "entries": {
+  "err.fusion_no_plan": {
+   "zh": "这一对暂时凑不出新虫，换两只再试试。",
+   "en": "No compatible arrangement. Choose the parents again.",
+   "ja": "この組み合わせを作れません。親を選び直してください。",
+   "context": "惊蛰宫本殿融合",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.fusion_no_parents": {
+   "zh": "这只虫没留下融合前的亲本记录，拆不开。",
+   "en": "The original parents were not saved.",
+   "ja": "融合前の親が記録されていないため、分離できません。",
+   "context": "惊蛰宫本殿融合",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.insufficient_stamina": {
+   "zh": "力气耗空了。拿着食物按 {use_tool} 吃一口能缓过来，回家睡一宿也能回满。",
+   "en": "Not enough stamina. Hold some food and press {use_tool} to eat it, or sleep at home to refill it.",
+   "ja": "体力が足りません。食べ物を持って {use_tool} を押すと食べられます。家で寝ると全快します。",
+   "context": "命令失败时的提示（错误码 insufficient_stamina）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_tilled": {
+   "zh": "得先拿锄头把地翻开。",
+   "en": "Till it with the hoe first.",
+   "ja": "先にクワで耕しましょう。",
+   "context": "命令失败时的提示（错误码 not_tilled）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.already_tilled": {
+   "zh": "这块地早翻好了；空着想还原，拿镐子刨平或按 {key:restore} 复原。",
+   "en": "Already tilled. Restore empty soil with the pickaxe or {key:restore}.",
+   "ja": "もう耕してあります。空いた畑はツルハシか {key:restore} で戻せます。",
+   "context": "命令失败时的提示（错误码 already_tilled）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_cultivable": {
+   "zh": "这片地面翻不开。",
+   "en": "This ground can't be tilled.",
+   "ja": "ここは耕せません。",
+   "context": "命令失败时的提示（错误码 not_cultivable）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.already_watered": {
+   "zh": "今儿这格地已经浇过水了。",
+   "en": "Already watered today.",
+   "ja": "今日はもう水をやりました。",
+   "context": "命令失败时的提示（错误码 already_watered）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.water_full": {
+   "zh": "水壶早就装得满满当当。",
+   "en": "The watering can is full.",
+   "ja": "じょうろは満タンです。",
+   "context": "命令失败时的提示（错误码 water_full）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.insufficient_items": {
+   "zh": "眼下缺材料，瞅瞅种子或水壶够不够。",
+   "en": "Not enough materials. Check your seeds or water.",
+   "ja": "材料が足りません。種か水を確かめましょう。",
+   "context": "命令失败时的提示（错误码 insufficient_items）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.inventory_full": {
+   "zh": "背包塞不下了，腾出个空位再来拿。",
+   "en": "Your bag is full. Make some room and try again.",
+   "ja": "持ち物がいっぱいです。空きを作ってからもう一度。",
+   "context": "命令失败时的提示（错误码 inventory_full）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.out_of_reach": {
+   "zh": "站得太远够不着，往前挪几步。",
+   "en": "Move closer first.",
+   "ja": "もっと近づいてください。",
+   "context": "命令失败时的提示（错误码 out_of_reach）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.plot_out_of_reach": {
+   "zh": "走近些再碰这块地。",
+   "en": "Move closer to this plot.",
+   "ja": "この土地に近づいてください。",
+   "context": "命令失败时的提示（错误码 plot_out_of_reach）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.wrong_tool": {
+   "zh": "工具不对。",
+   "en": "Wrong tool.",
+   "ja": "道具が違います。",
+   "context": "命令失败时的提示（错误码 wrong_tool）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.no_obstacle": {
+   "zh": "这一片干干净净的，没东西要清。",
+   "en": "There's nothing to clear here.",
+   "ja": "ここに片付けるものはありません。",
+   "context": "命令失败时的提示（错误码 no_obstacle）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_ready": {
+   "zh": "庄稼火候还没到，再等等。",
+   "en": "The crop isn't ripe yet.",
+   "ja": "作物はまだ実っていません。",
+   "context": "命令失败时的提示（错误码 not_ready）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.wrong_season": {
+   "zh": "这个季节种不了这种作物。",
+   "en": "This crop doesn't grow this season.",
+   "ja": "この作物は今の季節に合いません。",
+   "context": "命令失败时的提示（错误码 wrong_season）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.activity_busy": {
+   "zh": "手里这摊活还没腾开，忙完再说。",
+   "en": "You're busy with something else.",
+   "ja": "いまは別のことで手がふさがっています。",
+   "context": "命令失败时的提示（错误码 activity_busy）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.already_fed": {
+   "zh": "这只虫今儿已经吃过一顿了。",
+   "en": "This insect has already been fed today.",
+   "ja": "この虫には今日もうエサをあげました。",
+   "context": "命令失败时的提示（错误码 already_fed）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.already_marked": {
+   "zh": "这里头早画好记号啦。",
+   "en": "It already has this mark.",
+   "ja": "この印はもうつけてあります。",
+   "context": "命令失败时的提示（错误码 already_marked）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.already_resolved": {
+   "zh": "这桩事早先已经办妥了。",
+   "en": "This has already been taken care of.",
+   "ja": "これはもう済んでいます。",
+   "context": "命令失败时的提示（错误码 already_resolved）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.already_switched": {
+   "zh": "这一场刚才已经换过打法了。",
+   "en": "You've already switched tactics once this match.",
+   "ja": "この試合ではもう一度作戦を変えました。",
+   "context": "命令失败时的提示（错误码 already_switched）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.burnt_tree": {
+   "zh": "这棵树被雷打焦了，动不了。",
+   "en": "Lightning has scorched this tree.",
+   "ja": "この木は雷で焦げています。",
+   "context": "命令失败时的提示（错误码 burnt_tree）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.clock_stamina": {
+   "zh": "干不动啦。拿着吃的按 {use_tool} 补点体力，或者干脆回家睡觉回满。",
+   "en": "Not enough stamina. Hold some food and press {use_tool} to eat it, or sleep at home to refill it.",
+   "ja": "体力が足りません。食べ物を持って {use_tool} を押すと食べられます。家で寝ると全快します。",
+   "context": "命令失败时的提示（错误码 clock_stamina）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.conditions": {
+   "zh": "这会儿四周静悄悄的，没见着虫影。",
+   "en": "There are no insects here right now.",
+   "ja": "いまここに虫はいません。",
+   "context": "命令失败时的提示（错误码 conditions）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.conditions_not_met": {
+   "zh": "这件委托的条件还没凑齐，翻开流萤手记的委托页瞧瞧差了啥。",
+   "en": "You haven't met this request's conditions yet. Check the requests page in your notebook.",
+   "ja": "この依頼の条件をまだ満たしていません。手帳の依頼ページで確かめましょう。",
+   "context": "命令失败时的提示（错误码 conditions_not_met）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.content_unavailable": {
+   "zh": "眼下这里还用不上。",
+   "en": "This isn't available right now.",
+   "ja": "ここはいま使えません。",
+   "context": "命令失败时的提示（错误码 content_unavailable）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.daily_already_rolled_or_closed": {
+   "zh": "今日份的每日委托已经翻过牌了。",
+   "en": "Today's daily request has already been drawn.",
+   "ja": "今日の日替わり依頼はもう引きました。",
+   "context": "命令失败时的提示（错误码 daily_already_rolled_or_closed）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.day_end_pending": {
+   "zh": "夜深该歇息了，先回屋睡觉吧。",
+   "en": "It's too late. Go home and sleep first.",
+   "ja": "もう遅い時間です。先に家で寝ましょう。",
+   "context": "命令失败时的提示（错误码 day_end_pending）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.diary_already_closed": {
+   "zh": "今天的手记已经合上收笔了。",
+   "en": "Today's record is already closed.",
+   "ja": "今日の記録はもう閉じました。",
+   "context": "命令失败时的提示（错误码 diary_already_closed）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.exit_out_of_reach": {
+   "zh": "出口还离着远呢，凑近些再走。",
+   "en": "You're too far from the exit. Move closer.",
+   "ja": "出口から遠すぎます。もう少し近づきましょう。",
+   "context": "命令失败时的提示（错误码 exit_out_of_reach）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.finish_match_before_save": {
+   "zh": "这场斗虫正打到半截，分出胜负再存档。",
+   "en": "Finish the insect battle before saving.",
+   "ja": "虫バトルが終わってからセーブしましょう。",
+   "context": "命令失败时的提示（错误码 finish_match_before_save）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.finish_session_before_save": {
+   "zh": "手头钓鱼或斗虫还没完局，收尾了再存。",
+   "en": "Finish fishing or the insect battle before saving.",
+   "ja": "釣りや虫バトルが終わってからセーブしましょう。",
+   "context": "命令失败时的提示（错误码 finish_session_before_save）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.fish_recovery_not_needed": {
+   "zh": "没有落下的鱼需要找回。",
+   "en": "There's no fish to recover.",
+   "ja": "取り戻す魚はありません。",
+   "context": "命令失败时的提示（错误码 fish_recovery_not_needed）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.fish_reward_unavailable": {
+   "zh": "这道鱼谱奖励眼下还领不到。",
+   "en": "This fish log reward can't be claimed right now.",
+   "ja": "この魚図鑑のごほうびはいま受け取れません。",
+   "context": "命令失败时的提示（错误码 fish_reward_unavailable）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.hidden_locked": {
+   "zh": "暗藏结局的条件还没齐备。",
+   "en": "The hidden ending's conditions aren't met yet.",
+   "ja": "隠しエンディングの条件をまだ満たしていません。",
+   "context": "命令失败时的提示（错误码 hidden_locked）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.incomplete_delivery": {
+   "zh": "要上交的东西还没点数齐整。",
+   "en": "You haven't handed over everything yet.",
+   "ja": "渡すものがまだそろっていません。",
+   "context": "命令失败时的提示（错误码 incomplete_delivery）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.insect_fallen": {
+   "zh": "这只虫已经力竭倒下，本场顶不上去了。",
+   "en": "This insect is down and can't fight again this match.",
+   "ja": "この虫は倒れました。この試合ではもう出せません。",
+   "context": "命令失败时的提示（错误码 insect_fallen）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insect_unavailable": {
+   "zh": "它眼下状态不对，这回派不上场。",
+   "en": "This insect can't enter right now.",
+   "ja": "この虫はいま出せません。",
+   "context": "命令失败时的提示（错误码 insect_unavailable）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.job_not_ready": {
+   "zh": "这件活还没完工，过阵子再来取。",
+   "en": "It isn't ready yet. Come back in a while.",
+   "ja": "まだできていません。少ししてからまた来ましょう。",
+   "context": "命令失败时的提示（错误码 job_not_ready）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.join_by_battle": {
+   "zh": "斗虫大会靠直接上台比试入场，不用交展品。",
+   "en": "You join the insect tournament by battling, not by entering an exhibit.",
+   "ja": "虫バトル大会は試合で参加します。出品はいりません。",
+   "context": "命令失败时的提示（错误码 join_by_battle）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.lantern_wrong": {
+   "zh": "挑岔了，再仔仔细细端详灯笼上的纹样。",
+   "en": "That's not the one. Look at the lantern's pattern again.",
+   "ja": "違います。ちょうちんの模様をもう一度見てみましょう。",
+   "context": "命令失败时的提示（错误码 lantern_wrong）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.match_over": {
+   "zh": "这一局斗虫已经分出高下了。",
+   "en": "This insect battle is already over.",
+   "ja": "この虫バトルはもう終わりました。",
+   "context": "命令失败时的提示（错误码 match_over）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.no_battle": {
+   "zh": "眼下并没有在斗虫啊。",
+   "en": "You're not in an insect battle right now.",
+   "ja": "いまは虫バトル中ではありません。",
+   "context": "命令失败时的提示（错误码 no_battle）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.no_match": {
+   "zh": "此刻没开斗虫赛局。",
+   "en": "You're not in an insect battle right now.",
+   "ja": "いまは虫バトル中ではありません。",
+   "context": "命令失败时的提示（错误码 no_match）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.no_burnt_tree": {
+   "zh": "这一带找不着雷击焦木。",
+   "en": "There's no scorched tree here.",
+   "ja": "ここに焦げた木はありません。",
+   "context": "命令失败时的提示（错误码 no_burnt_tree）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.no_grass_left": {
+   "zh": "手里的引草已经用光了。",
+   "en": "You're out of lure grass.",
+   "ja": "誘い草がなくなりました。",
+   "context": "命令失败时的提示（错误码 no_grass_left）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.no_treasure": {
+   "zh": "这底下空空如也，挖不出什么。",
+   "en": "There's nothing to dig up here.",
+   "ja": "ここには掘り出すものがありません。",
+   "context": "命令失败时的提示（错误码 no_treasure）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.no_wild_tree": {
+   "zh": "这儿没有能挥斧砍伐的树。",
+   "en": "There's no tree to chop here.",
+   "ja": "ここには切れる木がありません。",
+   "context": "命令失败时的提示（错误码 no_wild_tree）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_active": {
+   "zh": "斗虫场要么还没开锣，要么已经散场了。",
+   "en": "The insect battle hasn't started, or it's already over.",
+   "ja": "虫バトルはまだ始まっていないか、もう終わっています。",
+   "context": "命令失败时的提示（错误码 not_active）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_an_incubator": {
+   "zh": "眼前这台并不是孵化器。",
+   "en": "This isn't an incubator.",
+   "ja": "これはふ化器ではありません。",
+   "context": "命令失败时的提示（错误码 not_an_incubator）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_dispatching": {
+   "zh": "现在还不到点将派虫的工夫。",
+   "en": "It isn't time to send out an insect.",
+   "ja": "いまは虫を出すときではありません。",
+   "context": "命令失败时的提示（错误码 not_dispatching）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_fighting": {
+   "zh": "眼下双方并没有在对垒交锋。",
+   "en": "You're not in a fight right now.",
+   "ja": "いまは対戦中ではありません。",
+   "context": "命令失败时的提示（错误码 not_fighting）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_flipped": {
+   "zh": "你的虫稳稳站着呢，没翻过身去。",
+   "en": "Your insect isn't flipped over.",
+   "ja": "あなたの虫はひっくり返っていません。",
+   "context": "命令失败时的提示（错误码 not_flipped）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_injured": {
+   "zh": "这只虫生龙活虎的，一点没受伤。",
+   "en": "This insect isn't hurt.",
+   "ja": "この虫はケガをしていません。",
+   "context": "命令失败时的提示（错误码 not_injured）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_offered": {
+   "zh": "这家铺子柜台上不摆这个卖。",
+   "en": "This shop doesn't sell that.",
+   "ja": "このお店では売っていません。",
+   "context": "命令失败时的提示（错误码 not_offered）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_shippable": {
+   "zh": "这件玩意儿没法丢进出货箱卖。",
+   "en": "This can't be shipped.",
+   "ja": "これは出荷できません。",
+   "context": "命令失败时的提示（错误码 not_shippable）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_tired": {
+   "zh": "虫儿精神头还足，不用让它歇脚。",
+   "en": "The insect isn't tired and doesn't need a rest.",
+   "ja": "虫はまだ疲れていません。休ませなくて大丈夫です。",
+   "context": "命令失败时的提示（错误码 not_tired）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_withered": {
+   "zh": "这株庄稼好好长着，没枯掉。",
+   "en": "This crop hasn't withered.",
+   "ja": "この作物は枯れていません。",
+   "context": "命令失败时的提示（错误码 not_withered）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_your_turn": {
+   "zh": "还没轮到你这边出招呢。",
+   "en": "It isn't your turn yet.",
+   "ja": "まだあなたの番ではありません。",
+   "context": "命令失败时的提示（错误码 not_your_turn）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.occupied_plot": {
+   "zh": "这块地头已经栽上树苗了。",
+   "en": "There's already a tree planted here.",
+   "ja": "ここにはもう木が植えてあります。",
+   "context": "命令失败时的提示（错误码 occupied_plot）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.out_of_range": {
+   "zh": "手伸不了那么长，走近两步试试。",
+   "en": "You're too far away. Move closer.",
+   "ja": "遠すぎます。もう少し近づきましょう。",
+   "context": "命令失败时的提示（错误码 out_of_range）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.out_of_stock": {
+   "zh": "这一批货已经卖空啦。",
+   "en": "This is sold out.",
+   "ja": "これは売り切れです。",
+   "context": "命令失败时的提示（错误码 out_of_stock）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.pair_not_finished": {
+   "zh": "配对还没出结果，先耐心候着。",
+   "en": "It isn't finished yet. Wait a little longer.",
+   "ja": "まだ終わっていません。もう少し待ちましょう。",
+   "context": "命令失败时的提示（错误码 pair_not_finished）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.practice_unavailable": {
+   "zh": "附近草丛里没有能搭把手练兵的野虫。",
+   "en": "There are no wild insects nearby to practice on.",
+   "ja": "近くに練習相手になる野生の虫がいません。",
+   "context": "命令失败时的提示（错误码 practice_unavailable）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.premature_completion": {
+   "zh": "日子还没到头呢，隔两天再来看。",
+   "en": "It isn't time yet. Come back in a couple of days.",
+   "ja": "まだその日ではありません。二、三日してからまた来ましょう。",
+   "context": "命令失败时的提示（错误码 premature_completion）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.process_requires_queue": {
+   "zh": "得把这东西塞进机器里加工才行。",
+   "en": "This has to be processed in a machine.",
+   "ja": "これは機械に入れて加工します。",
+   "context": "命令失败时的提示（错误码 process_requires_queue）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.protected_discard_item": {
+   "zh": "这件东西要紧，随手扔不得。",
+   "en": "This item can't be thrown away.",
+   "ja": "これは捨てられません。",
+   "context": "命令失败时的提示（错误码 protected_discard_item）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.quest_closed": {
+   "zh": "这单委托已经到期收摊了。",
+   "en": "This request has already ended.",
+   "ja": "この依頼はもう終わりました。",
+   "context": "命令失败时的提示（错误码 quest_closed）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.queue_full_or_wrong_device": {
+   "zh": "机器排满了空位，或者加工不了这东西。",
+   "en": "This machine is full, or it can't make that.",
+   "ja": "この機械はいっぱいか、これは作れません。",
+   "context": "命令失败时的提示（错误码 queue_full_or_wrong_device）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.rally_before_start": {
+   "zh": "锣都敲响开打了，不能再鼓劲。",
+   "en": "The fight has started, so you can't cheer it on now.",
+   "ja": "もう始まっているので、応援はできません。",
+   "context": "命令失败时的提示（错误码 rally_before_start）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.collection_already_accepted": {
+   "zh": "这份收集委托前头已经应下了。",
+   "en": "You've already accepted this collection request.",
+   "ja": "この収集依頼はもう受けています。",
+   "context": "命令失败时的提示（错误码 collection_already_accepted）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.sheep_unlocked": {
+   "zh": "牧棚早就开放能养羊啦。",
+   "en": "You can already keep sheep.",
+   "ja": "もう羊を飼えます。",
+   "context": "命令失败时的提示（错误码 sheep_unlocked）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.session_not_finished": {
+   "zh": "这一局还没彻底了结呢。",
+   "en": "This round isn't over yet.",
+   "ja": "この回はまだ終わっていません。",
+   "context": "命令失败时的提示（错误码 session_not_finished）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.stale_discard_slot": {
+   "zh": "包里格位刚变动过，重挑要扔的东西。",
+   "en": "Your bag has changed. Choose what to throw away again.",
+   "ja": "持ち物が変わりました。捨てるものを選び直してください。",
+   "context": "命令失败时的提示（错误码 stale_discard_slot）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.stamina_full": {
+   "zh": "精力正充沛着呢，不用进食。",
+   "en": "Your stamina is full. You don't need to eat.",
+   "ja": "体力は満タンです。食べなくて大丈夫です。",
+   "context": "命令失败时的提示（错误码 stamina_full）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.tool_level": {
+   "zh": "手里这把斧头等级太低。",
+   "en": "Your axe's level is too low.",
+   "ja": "斧のレベルが足りません。",
+   "context": "命令失败时的提示（错误码 tool_level）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.tool_level_too_low": {
+   "zh": "现在的工具等级还不够。",
+   "en": "Your tool's level is too low.",
+   "ja": "道具のレベルが足りません。",
+   "context": "命令失败时的提示（错误码 tool_level_too_low）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.tool_not_owned": {
+   "zh": "包里还没备下这件工具。",
+   "en": "You don't have this tool yet.",
+   "ja": "この道具はまだ持っていません。",
+   "context": "命令失败时的提示（错误码 tool_not_owned）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.unavailable_map_or_site": {
+   "zh": "这片水面前下不了钓竿。",
+   "en": "You can't fish here.",
+   "ja": "ここでは釣りができません。",
+   "context": "命令失败时的提示（错误码 unavailable_map_or_site）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.uncultivable_tilled": {
+   "zh": "这块土质没法开荒耕种。",
+   "en": "This ground can't be farmed.",
+   "ja": "この土地は耕せません。",
+   "context": "命令失败时的提示（错误码 uncultivable_tilled）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.wrong_area": {
+   "zh": "这桩事只管在农场里动手。",
+   "en": "This can only be done on the farm.",
+   "ja": "これは農場でしかできません。",
+   "context": "命令失败时的提示（错误码 wrong_area）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.wrong_device": {
+   "zh": "这台机器吃不下这种材料。",
+   "en": "This machine can't make that.",
+   "ja": "この機械では作れません。",
+   "context": "命令失败时的提示（错误码 wrong_device）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.wrong_tool_kind": {
+   "zh": "工具不对。",
+   "en": "Wrong tool.",
+   "ja": "道具が違います。",
+   "context": "命令失败时的提示（错误码 wrong_tool_kind）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.tile_map_changed": {
+   "zh": "地图格局更新了，这份存档对不上号。",
+   "en": "The map has been updated, and this save no longer matches it.",
+   "ja": "マップが更新されたため、このセーブデータは合いません。",
+   "context": "命令失败时的提示（错误码 tile_map_changed）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_not_found": {
+   "zh": "没寻着这份存档的踪影。",
+   "en": "Save not found.",
+   "ja": "セーブデータが見つかりません。",
+   "context": "命令失败时的提示（错误码 save_not_found）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_unreadable": {
+   "zh": "这份存档读不出里头的数据。",
+   "en": "The save can't be read.",
+   "ja": "セーブデータを読み込めません。",
+   "context": "命令失败时的提示（错误码 save_unreadable）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_damaged": {
+   "zh": "存档坏了。",
+   "en": "The save is damaged.",
+   "ja": "セーブデータが壊れています。",
+   "context": "命令失败时的提示（错误码 save_damaged）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_checksum": {
+   "zh": "存档校验没过，文件八成损毁了。",
+   "en": "The save didn't pass its check and may be damaged.",
+   "ja": "セーブデータの照合に失敗しました。壊れているかもしれません。",
+   "context": "命令失败时的提示（错误码 save_checksum）。简中只写在这张表里，farm.gd 里没有（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.save_open_failed": {
+   "zh": "存档没成：存档文件压根打不开。",
+   "en": "Save failed: the save file couldn't be opened.",
+   "ja": "セーブ失敗：セーブファイルを開けません。",
+   "context": "命令失败时的提示（错误码 save_open_failed）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_replace_failed": {
+   "zh": "存档没成：替下旧存档那步出了岔子。",
+   "en": "Save failed: something went wrong while replacing the old save.",
+   "ja": "セーブ失敗：古いセーブの置き換えでエラーが起きました。",
+   "context": "命令失败时的提示（错误码 save_replace_failed）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_verify_failed": {
+   "zh": "存档没成：写进去后核对对不上。",
+   "en": "Save failed: the written file didn't match when checked.",
+   "ja": "セーブ失敗：書き込み後の確認で一致しませんでした。",
+   "context": "命令失败时的提示（错误码 save_verify_failed）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.save_write_failed": {
+   "zh": "日结写入半路失手，今天还没落账，检查磁盘空间后重试。",
+   "en": "The save could not be written. The day has not ended. Check available disk space and try again.",
+   "ja": "セーブを書き込めませんでした。まだ一日は終わっていません。空き容量を確認して、もう一度お試しください。",
+   "context": "日结写入失败并回滚时的提示（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.migration_backup_failed": {
+   "zh": "升级前备个底稿没写进去，原档还好好的，查查存档目录和磁盘余量再重来。",
+   "en": "The pre-upgrade backup could not be saved. Your save is still there. Check the save folder and available disk space, then try again.",
+   "ja": "更新前のバックアップを保存できませんでした。元のセーブデータは残っています。保存先と空き容量を確認して、もう一度お試しください。",
+   "context": "读档迁移前备份失败时的提示（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.save_too_large": {
+   "zh": "这份存档分量太沉，存不下。",
+   "en": "The save is too large to store.",
+   "ja": "セーブデータが大きすぎて保存できません。",
+   "context": "命令失败时的提示（错误码 save_too_large）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.backup_damaged": {
+   "zh": "备份坏了。",
+   "en": "The backup is damaged.",
+   "ja": "バックアップが壊れています。",
+   "context": "命令失败时的提示（错误码 backup_damaged）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.backup_failed": {
+   "zh": "备份底稿没能存住。",
+   "en": "The backup couldn't be saved.",
+   "ja": "バックアップを保存できませんでした。",
+   "context": "命令失败时的提示（错误码 backup_failed）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.backup_not_for_save": {
+   "zh": "这张备份底稿跟眼前存档对不上主。",
+   "en": "This backup doesn't belong to this save.",
+   "ja": "このバックアップはこのセーブのものではありません。",
+   "context": "命令失败时的提示（错误码 backup_not_for_save）。简中只写在这张表里，farm.gd 里没有",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.arena_single_use": {
+   "zh": "这一场斗虫前头已经打过，得重起一局。",
+   "en": "This insect battle has already been set up. Start a new one.",
+   "ja": "この虫バトルはもう始まっています。新しく始めてください。",
+   "context": "内部核对没通过时的提示（错误码 arena_single_use），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.match_single_use": {
+   "zh": "这回比赛早就开过一轮，请重开新局。",
+   "en": "This match has already been set up. Start a new one.",
+   "ja": "この試合はもう始まっています。新しく始めてください。",
+   "context": "内部核对没通过时的提示（错误码 match_single_use），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.bracket_entrant": {
+   "zh": "上场名单里有岔头，比赛敲不成。",
+   "en": "There's a problem with the entry list, so the tournament can't start.",
+   "ja": "出場者の名簿に問題があり、大会を始められません。",
+   "context": "内部核对没通过时的提示（错误码 bracket_entrant），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.bracket_size": {
+   "zh": "凑不到合数的人数，这场比试开不起来。",
+   "en": "The number of entrants is wrong, so the tournament can't start.",
+   "ja": "出場者の人数が合わず、大会を始められません。",
+   "context": "内部核对没通过时的提示（错误码 bracket_size），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_pending": {
+   "zh": "这场不是打完了，就是还没轮到。",
+   "en": "That match is already over, or it isn't up yet.",
+   "ja": "その試合はもう終わったか、まだ順番が来ていません。",
+   "context": "内部核对没通过时的提示（错误码 not_pending），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.gu_battle": {
+   "zh": "养蛊瓮里几只虫没撕扯起来，这一轮作罢。",
+   "en": "The insects in the gu jar couldn't fight, so the jar wasn't opened.",
+   "ja": "養蠱の甕の虫が戦えず、甕を開けられませんでした。",
+   "context": "内部核对没通过时的提示（错误码 gu_battle），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.nonsequential_day": {
+   "zh": "日子先后乱了套，这步没留成，读档再走。",
+   "en": "The date doesn't line up, so this didn't go through. Try loading your save again.",
+   "ja": "日付が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 nonsequential_day），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.host_day_rollback": {
+   "zh": "主账上的天数对不上茬，操作落空，读档重试。",
+   "en": "The date doesn't line up, so this didn't go through. Try loading your save again.",
+   "ja": "日付が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 host_day_rollback），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.time_rollback": {
+   "zh": "钟点往回倒了，这下操作作废，读档来过。",
+   "en": "The time doesn't line up, so this didn't go through. Try loading your save again.",
+   "ja": "時刻が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 time_rollback），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.time_rollback_or_skipped_day": {
+   "zh": "时段顺序有错漏，这步没算数，读档重来。",
+   "en": "The time doesn't line up, so this didn't go through. Try loading your save again.",
+   "ja": "時刻が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 time_rollback_or_skipped_day），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.rollback": {
+   "zh": "行囊记录倒了茬，这下没办成，读档再试。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 rollback），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.command_window_gap": {
+   "zh": "指令窗口接不上茬，这步卡住了，读档试看。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 command_window_gap），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.inconsistent_revision": {
+   "zh": "记录版本号前后拌了嘴，没做成，读档再来。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 inconsistent_revision），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.ledger_domain_missing": {
+   "zh": "那一块底账没着落，落不了笔，读档重来。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 ledger_domain_missing），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.restore_requires_fresh_instance": {
+   "zh": "旧状态没清净，这步办不成，读档再试。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 restore_requires_fresh_instance），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tail_gap": {
+   "zh": "日志尾巴缺了一截，动作接不上，读档重试。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 tail_gap），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.unexpected_domain_replay": {
+   "zh": "记录多跑了一遍对不上，这步没成，读档再来。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 unexpected_domain_replay），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.unregistered_facts": {
+   "zh": "账本外冒出未登记条数，做不成，读档再试。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 unregistered_facts），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.unbound_slot_losses": {
+   "zh": "格位耗损没挂上号，这步作罢，读档重走。",
+   "en": "The game's records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 unbound_slot_losses），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.parent_request_already_applied": {
+   "zh": "前头这桩手续已经办过了。",
+   "en": "This has already been processed.",
+   "ja": "これはもう処理済みです。",
+   "context": "内部核对没通过时的提示（错误码 parent_request_already_applied），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.request_retired": {
+   "zh": "这道请求早先就撤下了。",
+   "en": "This has already been processed.",
+   "ja": "これはもう処理済みです。",
+   "context": "内部核对没通过时的提示（错误码 request_retired），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.wrong_accept_path": {
+   "zh": "这桩委托不是走这个门路接的。",
+   "en": "This request can't be accepted this way.",
+   "ja": "この依頼はこの方法では受けられません。",
+   "context": "内部核对没通过时的提示（错误码 wrong_accept_path），正常玩碰不到。简中只写在这张表里",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.unbound_discard_slot": {
+   "zh": "要扔的物件格位没挂准，重挑一次。",
+   "en": "The item to throw away doesn't match. Choose again.",
+   "ja": "捨てるものが合いません。もう一度選んでください。",
+   "context": "内部核对没通过时的提示（错误码 unbound_discard_slot），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.unexpected_livestock_settlement_cost": {
+   "zh": "牧棚草料账算岔了，这回没结成，读档重来。",
+   "en": "The barn's hay count doesn't line up, so this didn't go through. Try loading your save again.",
+   "ja": "家畜小屋の干し草の計算が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 unexpected_livestock_settlement_cost），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.unexpected_plot_fields": {
+   "zh": "那块田的底账字段不对头，没办成，读档再试。",
+   "en": "The field records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "畑の記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 unexpected_plot_fields），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.sparse_untilled_record": {
+   "zh": "未翻土的田地记录漏了空，落不了笔，读档试看。",
+   "en": "The field records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "畑の記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 sparse_untilled_record），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.growth_out_of_range": {
+   "zh": "作物长势记超了界，这步算空，读档再来。",
+   "en": "The field records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "畑の記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 growth_out_of_range），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.stable_id_collision": {
+   "zh": "虫子的编号撞了车，这回没办妥，读档重来。",
+   "en": "The insect records don't line up, so this didn't go through. Try loading your save again.",
+   "ja": "虫の記録が合わず、うまくいきませんでした。ロードし直してみてください。",
+   "context": "内部核对没通过时的提示（错误码 stable_id_collision），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.unowned_pair": {
+   "zh": "这两只虫眼下并没配着繁殖。",
+   "en": "This pair isn't breeding.",
+   "ja": "このペアは繁殖中ではありません。",
+   "context": "内部核对没通过时的提示（错误码 unowned_pair），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.interaction_outside_prepared_scope": {
+   "zh": "眼前这物事还没轮到开放采摘。",
+   "en": "You can't gather this yet.",
+   "ja": "これはまだ採れません。",
+   "context": "内部核对没通过时的提示（错误码 interaction_outside_prepared_scope），正常玩碰不到。简中只写在这张表里",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.map_already_started": {
+   "zh": "这局早开跑了，途中换不了地图。",
+   "en": "The game has already started, so the map can't be changed.",
+   "ja": "ゲームはもう始まっているので、マップを変えられません。",
+   "context": "内部核对没通过时的提示（错误码 map_already_started），正常玩碰不到。简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "errors.fallback": {
+   "zh": "这会儿做不了。",
+   "en": "You can't do that right now.",
+   "ja": "いまはできません。",
+   "context": "命令失败、这个错误码又没配文字时给玩家看的中性句；错误码只写进日志，不给玩家看",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.near": {
+   "zh": "走到{name}跟前再开口。",
+   "en": "Walk up to {name} first.",
+   "ja": "{name}のそばまで行きましょう。",
+   "context": "失败提示（带上下文）：走近村民：人在这张图上但离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.away": {
+   "zh": "{name}眼下在{place}，去那儿找人吧。",
+   "en": "{name} is at {place} right now. Go there to find them.",
+   "ja": "{name}はいま{place}にいます。そこまで行きましょう。",
+   "context": "失败提示（带上下文）：走近村民：人不在这张图上，{place} 是所在地名（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name",
+    "place"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.npc_out_of_reach.talk": {
+   "zh": "凑到{name}身前再搭话。",
+   "en": "Walk up to {name} to talk.",
+   "ja": "{name}のそばまで行って話しかけましょう。",
+   "context": "失败提示（带上下文）：和村民说话时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.gift": {
+   "zh": "站到{name}跟前再把礼递过去。",
+   "en": "Walk up to {name} to give a gift.",
+   "ja": "{name}のそばまで行って贈り物をしましょう。",
+   "context": "失败提示（带上下文）：送礼时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.battle_start": {
+   "zh": "走到{name}面前才能下帖邀斗虫。",
+   "en": "Walk up to {name} to ask for an insect battle.",
+   "ja": "{name}のそばまで行けば虫バトルを申し込めます。",
+   "context": "失败提示（带上下文）：邀村民斗虫时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.match_start": {
+   "zh": "得走到{name}跟前才能邀打整场斗虫。",
+   "en": "Walk up to {name} to ask for an insect battle.",
+   "ja": "{name}のそばまで行けば虫バトルを申し込めます。",
+   "context": "失败提示（带上下文）：邀村民打整场斗虫时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.wish_accept": {
+   "zh": "靠近{name}再把心愿应下来。",
+   "en": "Walk up to {name} to take on their wish.",
+   "ja": "{name}のそばまで行って願いごとを聞きましょう。",
+   "context": "失败提示（带上下文）：接村民心愿时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.wish_complete": {
+   "zh": "站到{name}眼前再交回心愿。",
+   "en": "Walk up to {name} to fulfill their wish.",
+   "ja": "{name}のそばまで行って願いごとをかなえましょう。",
+   "context": "失败提示（带上下文）：交村民心愿时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.insect_trade": {
+   "zh": "得走到{name}跟前一手交一手换虫。",
+   "en": "Walk up to {name} to trade insects.",
+   "ja": "{name}のそばまで行って虫を交換しましょう。",
+   "context": "失败提示（带上下文）：和村民换虫时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.dating_start": {
+   "zh": "站近{name}再开口相约。",
+   "en": "Walk up to {name} to ask them out.",
+   "ja": "{name}のそばまで行って誘いましょう。",
+   "context": "失败提示（带上下文）：约会时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.propose": {
+   "zh": "站到{name}正对面再提这句要紧话。",
+   "en": "Walk up to {name} before you ask.",
+   "ja": "{name}のそばまで行ってから切り出しましょう。",
+   "context": "失败提示（带上下文）：求婚时离得远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.ruin_task": {
+   "zh": "修缮的托付得当面谈，走到{name}跟前再议。",
+   "en": "Walk up to {name} to bring this up.",
+   "ja": "{name}のそばまで行ってこの話をしましょう。",
+   "context": "失败提示（带上下文）：惊蛰宫修复的托付要找村民时离得远（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.npc_out_of_reach.boat_repair": {
+   "zh": "修船的事得找着船主当面讲，站近{name}再说。",
+   "en": "Walk up to {name} to repair the boat.",
+   "ja": "{name}のそばまで行けば船を直せます。",
+   "context": "失败提示（带上下文）：修船时离船主远",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.npc_out_of_reach.chronicle_claim": {
+   "zh": "到{name}眼前领这份流萤风物志的谢礼。",
+   "en": "Walk up to {name} to collect the chronicle reward.",
+   "ja": "{name}のそばまで行って風物誌のお礼を受け取りましょう。",
+   "context": "失败提示（带上下文）：领风物志谢礼时离村长远（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.shop_closed.shop": {
+   "zh": "{shop}开门时间是 {open}～{close}，逢节歇业，眼下关着门。",
+   "en": "{shop} is open {open}–{close} (closed on festival days). It's closed right now.",
+   "ja": "{shop}の営業時間は {open}～{close}（お祭りの日は休み）。いまは閉まっています。",
+   "context": "失败提示（带上下文）：商店没开门：店名和营业时间（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "close",
+    "open",
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.shop_location_required.shop": {
+   "zh": "站到{shop}柜台跟前再挑东西。",
+   "en": "Go to the counter at {shop} first.",
+   "ja": "{shop}のカウンターまで行きましょう。",
+   "context": "失败提示（带上下文）：离商店柜台远（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.shop_keeper_away.shop": {
+   "zh": "{shop}掌柜这会儿不在柜台，稍晚些再来。",
+   "en": "The shopkeeper at {shop} isn't at the counter. Come back a little later.",
+   "ja": "{shop}の店主はいまカウンターにいません。少ししてからまた来ましょう。",
+   "context": "失败提示（带上下文）：营业时间里店主不在柜台（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tool_not_owned.net": {
+   "zh": "还没捕虫网呢，去{shop}找榊怜司领一把吧，开门时间 {open}～{close}。",
+   "en": "You don't have a bug net yet. Ask Sakaki Reiji at {shop} for one (open {open}–{close}).",
+   "ja": "まだ虫取り網がありません。{shop}の榊怜司にもらいましょう（営業 {open}～{close}）。",
+   "context": "失败提示（带上下文）：没有捕虫网：去哪家店找谁（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "close",
+    "open",
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tool_not_owned.rod": {
+   "zh": "还没钓竿呢，第 2 天起去{shop}找滨野庄吉拿一根，开门时间 {open}～{close}。",
+   "en": "You don't have a fishing rod yet. From day 2, ask Hamano Shokichi at {shop} for one (open {open}–{close}).",
+   "ja": "まだ釣り竿がありません。2日目から{shop}の浜野庄吉にもらえます（営業 {open}～{close}）。",
+   "context": "失败提示（带上下文）：没有钓竿：去哪家店找谁（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [
+    "close",
+    "open",
+    "shop"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insufficient_items.sow": {
+   "zh": "包里已经没这路种子了，去松原杂货店买些吧。",
+   "en": "You're out of these seeds. Matsubara General Store sells them.",
+   "ja": "この種はもうありません。松原雑貨店で買えます。",
+   "context": "失败提示（带上下文）：播种时种子不够",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.insufficient_items.water": {
+   "zh": "水壶早就空了，去门口水井或河边打满水。",
+   "en": "Your watering can is empty. Refill it at the well by your door or at the water's edge.",
+   "ja": "じょうろが空です。家の前の井戸か水辺で汲んできましょう。",
+   "context": "失败提示（带上下文）：浇水时水壶没水（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insufficient_items.cook": {
+   "zh": "灶台边材料不齐，照菜谱看还少哪样。",
+   "en": "You don't have enough ingredients. Check the recipe for what's missing.",
+   "ja": "材料が足りません。レシピで足りないものを確かめましょう。",
+   "context": "失败提示（带上下文）：做菜时材料不够（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insufficient_items.craft": {
+   "zh": "做这个手头缺料，查配方还差几样。",
+   "en": "You don't have enough materials. Check the recipe for what's missing.",
+   "ja": "材料が足りません。レシピで足りないものを確かめましょう。",
+   "context": "失败提示（带上下文）：制作时材料不够（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insufficient_items.gift": {
+   "zh": "翻遍背包也没见着要送的那件礼物。",
+   "en": "That gift isn't in your bag anymore.",
+   "ja": "その贈り物はもう持っていません。",
+   "context": "失败提示（带上下文）：送礼时东西不在背包里",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.dig_done": {
+   "zh": "这处早翻挖过了。",
+   "en": "You've already dug here.",
+   "ja": "ここはもう掘りました。",
+   "context": "命令失败时的提示（错误码 dig_done）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.dig_out_of_reach": {
+   "zh": "走到笔记标出的脚底下再挖。",
+   "en": "Go to the spot drawn in the notes before digging.",
+   "ja": "ノートに描かれた場所まで行ってから掘りましょう。",
+   "context": "命令失败时的提示（错误码 dig_out_of_reach）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.dig_unknown_spot": {
+   "zh": "还不晓得埋在哪儿，先翻出写着地点的那页笔记。",
+   "en": "You don't know where to dig yet. Find the page of notes that marks the spot.",
+   "ja": "どこを掘ればいいかまだわかりません。場所が書かれたノートのページを探しましょう。",
+   "context": "命令失败时的提示（错误码 dig_unknown_spot）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insect_box_area": {
+   "zh": "虫箱只准搁在自家农场里。",
+   "en": "Insect boxes can only be placed on the farm.",
+   "ja": "虫かごは農場にしか置けません。",
+   "context": "命令失败时的提示（错误码 insect_box_area）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.insect_box_here": {
+   "zh": "这一格已经摆了一座虫箱。",
+   "en": "There's already an insect box here.",
+   "ja": "ここにはもう虫かごがあります。",
+   "context": "命令失败时的提示（错误码 insect_box_here）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.keepsake_not_found": {
+   "zh": "有关这件旧物的去向还没摸到线索。",
+   "en": "You haven't found any clue to this keepsake yet.",
+   "ja": "この形見の手がかりはまだ見つかっていません。",
+   "context": "命令失败时的提示（错误码 keepsake_not_found）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.keepsake_taken": {
+   "zh": "这件旧物已经稳当收起来了。",
+   "en": "You've already put this away.",
+   "ja": "これはもうしまってあります。",
+   "context": "命令失败时的提示（错误码 keepsake_taken）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.no_debris": {
+   "zh": "地面光洁着呢，没杂物待清。",
+   "en": "There's nothing to clear here.",
+   "ja": "ここには片付けるものがありません。",
+   "context": "命令失败时的提示（错误码 no_debris）。原来没有提示，2026-11-13 补",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.not_a_tree_seed": {
+   "zh": "这颗不是树种，点种不到野地里。",
+   "en": "That's not a tree seed, so it can't be planted in the wild.",
+   "ja": "これは木の種ではないので、野に植えられません。",
+   "context": "命令失败时的提示（错误码 not_a_tree_seed）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.recipe_known": {
+   "zh": "这道拿手菜早会做了。",
+   "en": "You already know this recipe.",
+   "ja": "この料理はもう作れます。",
+   "context": "命令失败时的提示（错误码 recipe_known）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.recipe_not_found": {
+   "zh": "手里头还没攒下这道菜谱。",
+   "en": "You don't have this recipe yet.",
+   "ja": "このレシピはまだ持っていません。",
+   "context": "命令失败时的提示（错误码 recipe_not_found）。原来没有提示，2026-11-13 补",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.relic_placed": {
+   "zh": "这件古物早就摆上宝物殿了。",
+   "en": "This relic is already on display in the treasure hall.",
+   "ja": "この古物はもう宝物殿に飾ってあります。",
+   "context": "命令失败时的提示（错误码 relic_placed）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.rod_gift_not_yet": {
+   "zh": "钓竿要打第 2 天起才领得到。",
+   "en": "The fishing rod can be picked up from day 2.",
+   "ja": "釣り竿は2日目からもらえます。",
+   "context": "命令失败时的提示（错误码 rod_gift_not_yet）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.rod_gift_received": {
+   "zh": "钓竿前头已经领过一回了。",
+   "en": "You've already received the fishing rod.",
+   "ja": "釣り竿はもうもらいました。",
+   "context": "命令失败时的提示（错误码 rod_gift_received）。原来没有提示，2026-11-13 补",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.seed_bag_opened": {
+   "zh": "这只种子袋早就解开拿过了。",
+   "en": "The seed bag has already been opened.",
+   "ja": "種袋はもう開けました。",
+   "context": "命令失败时的提示（错误码 seed_bag_opened）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.seed_bag_out_of_reach": {
+   "zh": "迈步凑到屋里种子袋跟前再解开。",
+   "en": "Walk up to the seed bag at home to open it.",
+   "ja": "家の種袋のそばまで行って開けましょう。",
+   "context": "命令失败时的提示（错误码 seed_bag_out_of_reach）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.task_done": {
+   "zh": "这单差事已经办妥。",
+   "en": "This has already been taken care of.",
+   "ja": "これはもう済んでいます。",
+   "context": "命令失败时的提示（错误码 task_done）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.task_locked": {
+   "zh": "还摸不准该找谁打听，先看地图上的石灯笼底座。",
+   "en": "You don't know who to ask yet. Take a look at the stone lantern base on the map first.",
+   "ja": "誰に聞けばいいかまだわかりません。まず地図で石灯籠の台座を見てみましょう。",
+   "context": "命令失败时的提示（错误码 task_locked）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.task_not_ready": {
+   "zh": "会叫唤的虫还不够数，集齐三种拿给久世小澄瞧瞧。",
+   "en": "You don't have enough singing insects yet. Bring three kinds to show Kuze Kozumi.",
+   "ja": "鳴く虫がまだ足りません。3種類連れて行って久世小澄に見せましょう。",
+   "context": "命令失败时的提示（错误码 task_not_ready）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tool_required": {
+   "zh": "背囊里没带着干这活非用不可的工具。",
+   "en": "You don't have the tool this needs.",
+   "ja": "これに使う道具を持っていません。",
+   "context": "命令失败时的提示（错误码 tool_required）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.treasury_out_of_reach": {
+   "zh": "走到惊蛰宫宝物殿台座跟前再摆。",
+   "en": "Go to the pedestal in the treasure hall to place it.",
+   "ja": "啓蟄宮宝物殿の台座の前まで行って置きましょう。",
+   "context": "命令失败时的提示（错误码 treasury_out_of_reach）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.wild_spot_taken": {
+   "zh": "这窝土早长着树，往砍净的空地上种吧。",
+   "en": "There's already a tree here. Plant it where a tree was cleared.",
+   "ja": "ここにはもう木があります。切り払った空き地に植えましょう。",
+   "context": "命令失败时的提示（错误码 wild_spot_taken）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.ruin_need_missing": {
+   "zh": "修这处用的物什还没备齐，瞧修复牌缺哪样。",
+   "en": "You don't have everything this repair needs yet. Check the repair sign for what's missing.",
+   "ja": "この修復に必要なものがまだそろっていません。修復札で足りないものを確かめましょう。",
+   "context": "命令失败时的提示（错误码 ruin_need_missing）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.carp_catalog_required": {
+   "zh": "先把鲤鱼钓上钩，再回来交这份委托。",
+   "en": "Catch a carp first, then come back to finish this request.",
+   "ja": "まずコイを1匹釣ってから、この依頼を報告しましょう。",
+   "context": "命令失败时的提示（错误码 carp_catalog_required）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_rod_bait": {
+   "zh": "这玩意儿不是鱼饵，挂不上饵位。",
+   "en": "That's not bait, so it can't go in the bait slot.",
+   "ja": "これはエサではないので、エサの枠には付けられません。",
+   "context": "命令失败时的提示（错误码 not_rod_bait）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_rod_tackle": {
+   "zh": "这个并非浮漂钓具，放不进钓具位。",
+   "en": "That's not float tackle, so it can't go in the tackle slot.",
+   "ja": "これはウキ仕掛けではないので、仕掛けの枠には付けられません。",
+   "context": "命令失败时的提示（错误码 not_rod_tackle）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.not_rod_charm": {
+   "zh": "这东西不是竿饰，系不上竿饰位。",
+   "en": "That's not a rod charm, so it can't go in the charm slot.",
+   "ja": "これは竿飾りではないので、竿飾りの枠には付けられません。",
+   "context": "命令失败时的提示（错误码 not_rod_charm）。原来没有提示，2026-11-13 补（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.fishing_rod_required": {
+   "zh": "空手甩不出线，趁 6:00～18:00 上汐见港滨野渔具摊找滨野庄吉，头回会送一根钓竿。",
+   "en": "You need a fishing rod. Visit Hamano's tackle stall at the harbor (6:00–18:00); you'll get one on your first visit.",
+   "ja": "釣り竿が必要です。港の浜野釣具店（6:00～18:00）で浜野庄吉に会いましょう。初めて行くと一本もらえます。",
+   "context": "钓鱼时身上没有钓竿（2026-11-13 试玩：钓竿去哪拿没人说）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/game_session.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.capture_net_required": {
+   "zh": "没网可不好捉虫，白天去斗虫用品店找榊怜司，头一回去会赠你一张捕虫网。",
+   "en": "You need a bug net. Visit Sakaki at the insect shop (open in the daytime); you'll get one on your first visit.",
+   "ja": "虫取り網が必要です。昼間に虫用品店の榊怜司を訪ねましょう。初めて行くと一枚もらえます。",
+   "context": "捉虫时身上没有捕虫网（2026-11-13 试玩：网去哪拿没人说）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/game_session.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.net_required": {
+   "zh": "水洼里捞东西得带捕虫网，斗虫用品店的榊怜司头回见面会送一张。",
+   "en": "You need a bug net to scoop here. Sakaki at the insect shop will give you one on your first visit.",
+   "ja": "すくうには虫取り網が必要です。虫用品店の榊怜司を初めて訪ねると一枚もらえます。",
+   "context": "在水洼等处捞东西时没有捕虫网（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/game_session.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tree_spot_taken": {
+   "zh": "这格占着物件呢，树苗得种进空地里。",
+   "en": "Something is already on this tile. Plant trees on clear ground.",
+   "ja": "このマスには物（雑草・石・耕地・設備・他の木）があるため、空き地に植えてください。",
+   "context": "命令失败时的提示（错误码 tree_spot_taken）。2026-11-15 种树照星露谷新加，简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tree_too_close": {
+   "zh": "挨得太挤啦，果树跟别的树之间得隔开两格。",
+   "en": "Too close to another tree. Fruit trees need two clear tiles between them and any other tree.",
+   "ja": "他の木に近すぎます。果樹は周囲2マス以内に他の木がない場所に植えてください。",
+   "context": "命令失败时的提示（错误码 tree_too_close）。2026-11-15 种树照星露谷新加，简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tree_needs_space": {
+   "zh": "果树要占地方，周围八格全空着才能下种。",
+   "en": "A fruit tree needs all eight tiles around it clear (no weeds, stones, crops, machines or trees).",
+   "ja": "果樹の周囲8マスをすべて空けてください（雑草・石・作物・設備・他の木は不可）。",
+   "context": "命令失败时的提示（错误码 tree_needs_space）。2026-11-15 种树照星露谷新加，简中只写在这张表里（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.tree_here": {
+   "zh": "这一格里早就种着一棵树。",
+   "en": "A tree is growing on this tile.",
+   "ja": "ここに木があります。",
+   "context": "命令失败时的提示（错误码 tree_here）。2026-11-15 种树照星露谷新加，简中只写在这张表里",
+   "source": "ui/clear_farm/farm.gd:_error_text",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.placement_denied.machine_place": {
+   "zh": "设备摆不了这儿：出入口、畜栏、果树位、水里和耕地全不行，找块能走的空地放。",
+   "en": "You can't place that here. Machines go on open ground, not doorways, the pen, orchard spots, water or tilled soil.",
+   "ja": "ここには設備を置けません（出入口・動物小屋・果樹スペース・水辺・耕地は不可。歩ける空き地へ）。",
+   "context": "命令失败时的提示（错误码 placement_denied，摆设备时）。2026-11-15 通用那句改成说种树以后补的，2026-12-01 温室放开摆放后同步改文案",
+   "source": "ui/clear_farm/farm.gd:_error_text_for",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "err.stamp_register_required": {
+   "zh": "得先向藤野宗平报上名并确认出发。",
+   "en": "Register with Sohei Fujino and start the rally first.",
+   "ja": "藤野宗平に参加を申し込み、出発してください。",
+   "context": "Q15",
+   "source": "docs/gameplay",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.stamp_no_fast_travel": {
+   "zh": "盖章半路上用不了快速移动。",
+   "en": "Fast travel is unavailable during the rally.",
+   "ja": "スタンプラリー中はファストトラベルできません。",
+   "context": "Q15",
+   "source": "docs/gameplay",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.invalid_plot": {
+   "zh": "请选定一块可用的农田。",
+   "en": "Select an available farm plot.",
+   "ja": "使える畑を選んでください。",
+   "context": "操作目标无效时的提示",
+   "placeholders": [],
+   "source": "ui/clear_farm/farm.gd",
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.invalid_pet": {
+   "zh": "请先去牧场领养一只，再点选自家宠物。",
+   "en": "Adopt a pet at the ranch, then select your pet.",
+   "ja": "牧場でペットを迎えてから、自分のペットを選んでください。",
+   "context": "操作目标无效时的提示",
+   "placeholders": [],
+   "source": "ui/clear_farm/farm.gd",
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.unknown_insect": {
+   "zh": "请重开虫箱或虫包，从里头挑一只现有虫。",
+   "en": "Reopen the insect box or bug bag and select an insect you own.",
+   "ja": "虫箱か虫ポーチを開き直して、今いる虫を選んでください。",
+   "context": "操作目标无效时的提示",
+   "placeholders": [],
+   "source": "ui/clear_farm/farm.gd",
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.shop_location_required": {
+   "zh": "再往前走几步，站到店门前。",
+   "en": "Walk up to the shop counter.",
+   "ja": "",
+   "context": "玩家操作反馈",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft"
+   }
+  },
+  "err.session_active": {
+   "zh": "正在钓鱼。",
+   "en": "You are already fishing.",
+   "ja": "",
+   "context": "玩家操作反馈",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft"
+   }
+  },
+  "err.trader_offer_unavailable": {
+   "zh": "这趟船没有带着这件货。",
+   "en": "That item is not in this voyage's stock.",
+   "ja": "今回の積荷にその品はありません。",
+   "context": "船商买货或订货时商品不在本趟清单",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.trader_out_of_stock": {
+   "zh": "这件货这一趟已经卖完了。",
+   "en": "This item is sold out for this voyage.",
+   "ja": "この品は今回の分が売り切れました。",
+   "context": "船商买货超出本趟库存",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.trader_order_exists": {
+   "zh": "一次只能挂 1 张订货单，取完或取消后再订。",
+   "en": "You already have an active boat order. Collect or cancel it first.",
+   "ja": "注文は同時に1件までです。受取か取消のあとにどうぞ。",
+   "context": "船商重复下单提示",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.trader_order_unavailable": {
+   "zh": "这件稀罕货只能碰上了当场买，不能预订。",
+   "en": "This rare item cannot be ordered.",
+   "ja": "この珍しい品は注文できません。",
+   "context": "船商不可订货物品提示",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.trader_order_limit": {
+   "zh": "一次订货数量不能超过这趟货摊的限购数。",
+   "en": "Order quantity exceeds the per-voyage limit.",
+   "ja": "注文数量が1回の入荷上限を超えています。",
+   "context": "船商订货超限提示",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.trader_no_order": {
+   "zh": "现在没有挂着的订货单。",
+   "en": "You have no active boat order.",
+   "ja": "現在、船商への注文はありません。",
+   "context": "船商无订单提示",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "err.trader_order_not_ready": {
+   "zh": "订的货还在海上，等下一趟船靠岸再来取。",
+   "en": "Your order is still in transit—collect it on the next voyage.",
+   "ja": "注文品はまだ輸送中です。次回の寄港をお待ちください。",
+   "context": "船商未到港取货提示",
+   "source": "core/boat_trader_domain.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  }
+ }
+}

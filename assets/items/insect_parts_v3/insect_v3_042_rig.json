@@ -1,0 +1,209 @@
+{
+ "note": "角蝉（第三版名单 042）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 147,278）。部件图把带小球的柄和前胸背板画成一件（thorax），整只图里柄比背板大得多，一个缩放对不上，所以拆成两张：原来用取图框一刀切开，体长 600 像素的大图里接缝是两条直边（11-11 复查）；改用 split_thorax.py 按看图定的行号拆成 thorax_plate（背板，柄根在 150～166 行渐隐进背板顶的圆包）和 horn（柄和小球，0～160 行，底端渐隐），horn 当头上一根角（mandible，horn single）压在背板下面，各自按整只图定缩放。柄在部件图里比整只图短，小球比整只图低约 20 个单位。触角画在头图上。",
+ "motion": "cicada",
+ "horn": "single",
+ "whole_origin": [
+  147,
+  278
+ ],
+ "body": 280,
+ "front": 138,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  5,
+  30,
+  42
+ ],
+ "belly_joints": [
+  [
+   31,
+   -86
+  ],
+  [
+   33,
+   -59
+  ],
+  [
+   31,
+   -32
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_042_rig_thorax_plate.png",
+   "pivot": [
+    116,
+    315
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_042_rig_head.png",
+   "pivot": [
+    80,
+    115
+   ],
+   "scale": 0.83,
+   "at": [
+    0,
+    -66
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_042_rig_horn.png",
+   "pivot": [
+    116,
+    153
+   ],
+   "tip": [
+    116,
+    2
+   ],
+   "scale": 1.0,
+   "at": [
+    0,
+    -31
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_042_rig_abdomen.png",
+   "pivot": [
+    74,
+    5
+   ],
+   "scale": 0.78,
+   "at": [
+    0,
+    -4
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_042_rig_elytron.png",
+   "pivot": [
+    17,
+    17
+   ],
+   "scale": 0.6,
+   "rot": 53,
+   "at": [
+    40,
+    -60
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_042_rig_hindwing.png",
+   "pivot": [
+    16,
+    16
+   ],
+   "scale": 0.58,
+   "rot": 64,
+   "at": [
+    38,
+    -54
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_042_rig_leg_front.png",
+   "pivot": [
+    12,
+    75
+   ],
+   "knee": [
+    190,
+    15
+   ],
+   "tip": [
+    318,
+    152
+   ],
+   "scale": 0.37,
+   "at": [
+    33,
+    -68
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_042_rig_leg_mid.png",
+   "pivot": [
+    14,
+    55
+   ],
+   "knee": [
+    182,
+    10
+   ],
+   "tip": [
+    358,
+    132
+   ],
+   "scale": 0.39,
+   "at": [
+    33,
+    -28
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_042_rig_leg_hind.png",
+   "pivot": [
+    14,
+    60
+   ],
+   "knee": [
+    175,
+    8
+   ],
+   "tip": [
+    375,
+    143
+   ],
+   "scale": 0.41,
+   "at": [
+    28,
+    12
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_042_rig_head_belly.png",
+   "pivot": [
+    90,
+    92
+   ],
+   "scale": 0.74
+  },
+  "thorax_belly": {
+   "file": "insect_v3_042_rig_thorax_belly.png",
+   "pivot": [
+    95,
+    3
+   ],
+   "scale": 0.45,
+   "at": [
+    0,
+    -100
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_042_rig_abdomen_belly.png",
+   "pivot": [
+    87,
+    5
+   ],
+   "scale": 0.52,
+   "at": [
+    0,
+    18
+   ]
+  }
+ },
+ "v3_name": "角蝉"
+}

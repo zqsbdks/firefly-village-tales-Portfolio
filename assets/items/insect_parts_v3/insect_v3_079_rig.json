@@ -1,0 +1,214 @@
+{
+ "note": "衣鱼（第三版名单 079）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 139.5,232）。切件用手工分排（cut_v3 分不出排）。三根尾丝是 abdomen_2，挂在腹末；body 不算尾丝。没有翅、没有大颚件。腹部图有十节、比整只图（露出五节）长得多，前面用取图框裁掉、接点藏在胸后缘底下；腹面腹部图同样裁掉前段。三根尾丝图张开约 ±15 度，整只图外侧两根张开约 ±40 度。前足图膝往前弯，用 flip_y 翻成膝朝外；部件图足膝弯得比整只图大，静止时膝往外撑。2026-11-11 大图复查：头下缘是向上凹的弧，和前胸之间透出一道月牙缝，头往后压 5。",
+ "motion": "ant",
+ "whole_origin": [
+  139.5,
+  232
+ ],
+ "body": 282,
+ "front": 155,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -6,
+  14.6,
+  43
+ ],
+ "belly_joints": [
+  [
+   35.6,
+   -81
+  ],
+  [
+   37.4,
+   -46.5
+  ],
+  [
+   35.6,
+   -13.5
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_079_rig_thorax.png",
+   "pivot": [
+    82,
+    172
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_079_rig_head.png",
+   "pivot": [
+    71,
+    90
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -100.5
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_079_rig_abdomen.png",
+   "region": [
+    0,
+    140,
+    133,
+    200
+   ],
+   "pivot": [
+    67,
+    0
+   ],
+   "tip": [
+    67,
+    186
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    -7
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_079_rig_abdomen_2.png",
+   "pivot": [
+    12,
+    70
+   ],
+   "tip": [
+    281,
+    54
+   ],
+   "scale": 0.48,
+   "rot": 93
+  },
+  "antenna": {
+   "file": "insect_v3_079_rig_antenna.png",
+   "pivot": [
+    6,
+    72
+   ],
+   "tip": [
+    334,
+    3
+   ],
+   "scale": 0.414,
+   "rot": -22,
+   "at": [
+    20,
+    -47
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_079_rig_leg_front.png",
+   "pivot": [
+    4,
+    42
+   ],
+   "knee": [
+    89,
+    9
+   ],
+   "tip": [
+    177,
+    82
+   ],
+   "scale": 0.444,
+   "flip_y": true,
+   "at": [
+    35.5,
+    -94
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_079_rig_leg_mid.png",
+   "pivot": [
+    4,
+    47
+   ],
+   "knee": [
+    101,
+    8
+   ],
+   "tip": [
+    176,
+    89
+   ],
+   "scale": 0.557,
+   "at": [
+    40.5,
+    -52
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_079_rig_leg_hind.png",
+   "pivot": [
+    4,
+    55
+   ],
+   "knee": [
+    113,
+    7
+   ],
+   "tip": [
+    231,
+    112
+   ],
+   "scale": 0.467,
+   "at": [
+    38.5,
+    -17
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_079_rig_head_belly.png",
+   "pivot": [
+    69,
+    5
+   ],
+   "scale": 0.57,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_079_rig_thorax_belly.png",
+   "pivot": [
+    92,
+    5
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -113
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_079_rig_abdomen_belly.png",
+   "region": [
+    0,
+    120,
+    142,
+    189
+   ],
+   "pivot": [
+    71,
+    0
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -4
+   ]
+  }
+ },
+ "v3_name": "衣鱼"
+}

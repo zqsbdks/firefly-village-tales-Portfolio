@@ -1,0 +1,529 @@
+{
+ "id": "room_vacant_puppet",
+ "title": "汐见港空屋（木偶艺人）",
+ "size": [
+  23,
+  19
+ ],
+ "farm": false,
+ "start": [
+  11,
+  17
+ ],
+ "rows": [
+  "#######################",
+  "#######################",
+  "#######################",
+  "#LLLL_LL_L_#LL__LL__LL#",
+  "#__________#__________#",
+  "#__________#__________#",
+  "#__LL______#L____LL___#",
+  "#L_________#_________L#",
+  "########_#####_########",
+  "########_#####_########",
+  "########_#####_########",
+  "#LLLL_______L__L#LLLLL#",
+  "#___L___________#_____#",
+  "#_______________#_____#",
+  "#LL___LL______________#",
+  "#_______________#_____#",
+  "#LLL_________LLL#___L_#",
+  "#_______________#_____#",
+  "###########o###########"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    11,
+    18
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "shiomi_harbor",
+   "text": "出门",
+   "arrive": [
+    11.5,
+    17.5
+   ],
+   "point": "空屋门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_A",
+   "name": "前厅木工角",
+   "rect": [
+    1,
+    11,
+    15,
+    7
+   ],
+   "wall": "wall_coastal",
+   "floor": "floor_oldplank",
+   "beam": 8
+  },
+  {
+   "key": "0_B",
+   "name": "海港旧厨房",
+   "rect": [
+    1,
+    3,
+    10,
+    5
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_wood_light",
+   "beam": 0
+  },
+  {
+   "key": "0_C",
+   "name": "空寝室",
+   "rect": [
+    12,
+    3,
+    10,
+    5
+   ],
+   "wall": "wall_boards",
+   "floor": "floor_tatami_old",
+   "beam": 0
+  },
+  {
+   "key": "0_D",
+   "name": "洗手间",
+   "rect": [
+    17,
+    11,
+    5,
+    7
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_tile_white",
+   "beam": 8
+  }
+ ],
+ "gaps": [
+  [
+   8,
+   8
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   14,
+   8
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   14,
+   10
+  ],
+  [
+   16,
+   14
+  ]
+ ],
+ "furniture": [
+  [
+   "r",
+   "f_rug_rect",
+   7.0,
+   14.5
+  ],
+  [
+   "f",
+   "iv/sawhorse_lumber",
+   1,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   3,
+   11,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/ventriloquist_doll",
+   "extra/furniture/display_table",
+   4.0,
+   12,
+   24.0
+  ],
+  [
+   "f",
+   "iv/work_stool_tall",
+   4,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/kamishibai_stage_box",
+   6,
+   14,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   1,
+   14,
+   2,
+   1
+  ],
+  [
+   "f",
+   "parts_crate_stack",
+   1,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/rope_coil",
+   3,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_wood_bucket",
+   12,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/lamp_andon",
+   15,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   13,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/broom_dustpan",
+   15,
+   16,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/tool_board_saws",
+   2.5,
+   10.2
+  ],
+  [
+   "w",
+   "iv/puppet_hanging_rack",
+   6.2,
+   10.2
+  ],
+  [
+   "w",
+   "iv/lamp_wall_ship",
+   9.8,
+   10.2
+  ],
+  [
+   "w",
+   "window_tall",
+   11.5,
+   10.6
+  ],
+  [
+   "f",
+   "iv/gas_stove_two",
+   1,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/sink_stone",
+   3,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_cupboard",
+   6,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/water_jar_doma",
+   9,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/dining_table_round",
+   3,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   1,
+   7,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/knife_strip_ladles",
+   1.8,
+   2.0
+  ],
+  [
+   "w",
+   "iv/shell_hanging",
+   3.5,
+   2.0
+  ],
+  [
+   "w",
+   "window_shoji",
+   5.0,
+   2.2
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   9.5,
+   2.1
+  ],
+  [
+   "r",
+   "f_rug_round",
+   17.5,
+   6.2
+  ],
+  [
+   "f",
+   "f_wardrobe",
+   12,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   16,
+   3,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/radio",
+   "extra/furniture/wide_lowcab_sliding",
+   17.0,
+   4,
+   25.06
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   20,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_table_square",
+   17,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/folding_chairs_stack",
+   12,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rattan_trunk",
+   21,
+   7,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   15.0,
+   2.2
+  ],
+  [
+   "w",
+   "window_big",
+   17.2,
+   2.4
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   19.3,
+   2.0
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   20.8,
+   1.9
+  ],
+  [
+   "f",
+   "iv/washstand_wood_mirror",
+   17,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_bucket_wood",
+   18,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_tub_wood",
+   19,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/towel_basket",
+   21,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_stool_wood",
+   20,
+   16,
+   1,
+   1
+  ],
+  [
+   "w",
+   "towel_rack",
+   18.0,
+   10.1
+  ],
+  [
+   "w",
+   "window_narrow",
+   19.2,
+   10.4
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   20.8,
+   10.1
+  ]
+ ]
+}

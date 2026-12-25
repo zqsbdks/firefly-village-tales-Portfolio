@@ -1,0 +1,2704 @@
+{
+  "status": "withdrawn_not_loadable",
+  "runtime_enabled": false,
+  "letters": [
+    {
+      "id": "mail.daily.quest.fujino_sohei.offer",
+      "npc_id": "npc.fujino_sohei",
+      "kind": "commission_offer",
+      "subject": "给简单午饭添一道",
+      "body": [
+        "我原本把标题写成了“乡村物产交流”，春枝看了一眼，我就改了。其实只是想要一颗萝卜，给一顿简单午饭添点东西。",
+        "你愿意接的话，再在信上答应；等方便时交给我就行，不赶今天。报酬一百金币，我把数目写实在些，省得标题又跑在事情前面。"
+      ],
+      "signoff": "藤野宗平",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.fujino_sohei.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.fujino_sohei.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.fujino_sohei"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.fujino_sohei",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.fujino_sohei.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.fujino_sohei.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.fujino_sohei.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.fujino_sohei.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.fujino_sohei.thanks",
+      "npc_id": "npc.fujino_sohei",
+      "kind": "commission_thanks",
+      "subject": "收到啦：给简单午饭添一道",
+      "body": [
+        "萝卜收到，谢谢你。这回没有什么隆重总结，就是午饭的安排多了一样踏实东西。报酬已经按委托结清，不再夹第二份。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "藤野宗平",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.fujino_sohei.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.fujino_sohei.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.fujino_sohei"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.fujino_sohei",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.fujino_sohei.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.fujino_sohei.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.tadokoro_jin.offer",
+      "npc_id": "npc.tadokoro_jin",
+      "kind": "commission_offer",
+      "subject": "换个土豆做法",
+      "body": [
+        "我想试试土豆的另一种吃法，需要两颗土豆。听起来比比较亩产小得多，不过我现在想的就是这一顿。",
+        "愿意帮忙就接下，没空也没关系。两百五十金币，交齐时结算，不设截止日；手头别的事先做好。"
+      ],
+      "signoff": "田所仁",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.tadokoro_jin.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.tadokoro_jin.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.tadokoro_jin"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.tadokoro_jin",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.tadokoro_jin.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.tadokoro_jin.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.tadokoro_jin.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.tadokoro_jin.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.tadokoro_jin.thanks",
+      "npc_id": "npc.tadokoro_jin",
+      "kind": "commission_thanks",
+      "subject": "收到啦：换个土豆做法",
+      "body": [
+        "两颗土豆都收到了。想一个新吃法也挺有意思，这回我先不把话题拐到谁家的收成上。谢谢，报酬已结清。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "田所仁",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.tadokoro_jin.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.tadokoro_jin.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.tadokoro_jin"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.tadokoro_jin",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.tadokoro_jin.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.tadokoro_jin.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.tadokoro_sumie.offer",
+      "npc_id": "npc.tadokoro_sumie",
+      "kind": "commission_offer",
+      "subject": "饭桌换点颜色",
+      "body": [
+        "最近看见成筐的东西就想开始分拣，我得给自己换个话题了。想收两颗番茄，留作家里的吃食，不是要你来替我做活。",
+        "你有余量再接，报酬两百金币。没有赶时限这回事，交齐就结；看见这封信，也不算你已经答应。"
+      ],
+      "signoff": "田所澄江",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.tadokoro_sumie.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.tadokoro_sumie.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.tadokoro_sumie"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.tadokoro_sumie",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.tadokoro_sumie.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.tadokoro_sumie.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.tadokoro_sumie.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.tadokoro_sumie.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.tadokoro_sumie.thanks",
+      "npc_id": "npc.tadokoro_sumie",
+      "kind": "commission_thanks",
+      "subject": "收到啦：饭桌换点颜色",
+      "body": [
+        "番茄收到啦，两颗都数过了。这封就不谈该放哪个筐，我想给自己的饭桌留点心思。谢谢帮忙，钱在交付时已经结清。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "田所澄江",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.tadokoro_sumie.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.tadokoro_sumie.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.tadokoro_sumie"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.tadokoro_sumie",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.tadokoro_sumie.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.tadokoro_sumie.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hanai_shogo.offer",
+      "npc_id": "npc.hanai_shogo",
+      "kind": "commission_offer",
+      "subject": "后厨的普通补货",
+      "body": [
+        "这回是个小采购：两个普通鸡蛋。我想留作备餐，用量写清楚，免得一句“来点鸡蛋”让你不知道究竟带多少。",
+        "愿意接就回一下，等方便时交给我，两百二十金币。没有当天必须送到的要求，也不是哪道考验手艺的大菜。"
+      ],
+      "signoff": "花井庄吾",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.hanai_shogo.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hanai_shogo.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hanai_shogo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hanai_shogo",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hanai_shogo.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.hanai_shogo.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.hanai_shogo.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.hanai_shogo.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hanai_shogo.thanks",
+      "npc_id": "npc.hanai_shogo",
+      "kind": "commission_thanks",
+      "subject": "收到啦：后厨的普通补货",
+      "body": [
+        "鸡蛋已经收好，后厨多这一份就好安排了。谢谢你，报酬交货时结了；这张纸只是再说声感谢，不附带下一张采购单。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "花井庄吾",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.hanai_shogo.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hanai_shogo.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hanai_shogo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hanai_shogo",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hanai_shogo.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.hanai_shogo.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hanai_yui.offer",
+      "npc_id": "npc.hanai_yui",
+      "kind": "commission_offer",
+      "subject": "给点心备一份牛奶",
+      "body": [
+        "我想给试做的点心备一份普通牛奶。写“给点心加点柔软”是不是很奇怪？还是写材料清楚：牛奶一份。",
+        "报酬两百金币。你愿意就接下，等方便的时候送来，不限今天。点心的念头可以等，别为它把你的安排全卷进来。"
+      ],
+      "signoff": "花井结衣",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.hanai_yui.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hanai_yui.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hanai_yui"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hanai_yui",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hanai_yui.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.hanai_yui.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.hanai_yui.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.hanai_yui.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hanai_yui.thanks",
+      "npc_id": "npc.hanai_yui",
+      "kind": "commission_thanks",
+      "subject": "收到啦：给点心备一份牛奶",
+      "body": [
+        "牛奶收好了，谢谢你。材料到手以后，脑子里的点心好像也跟着近了一点。报酬已经结清，这封不要求你再来试吃或打分。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "花井结衣",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.hanai_yui.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hanai_yui.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hanai_yui"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hanai_yui",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hanai_yui.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.hanai_yui.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.morita_tetsuo.offer",
+      "npc_id": "npc.morita_tetsuo",
+      "kind": "commission_offer",
+      "subject": "补一小份木料",
+      "body": [
+        "要五份木材，作普通小修补的备料。不用加工成别的形状，数量够就行。",
+        "报酬一百五十金币，愿意接再答应。交齐时结算，不催日子，也不要求你专门停下农场的事去找。"
+      ],
+      "signoff": "森田哲夫",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.morita_tetsuo.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.morita_tetsuo.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.morita_tetsuo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.morita_tetsuo",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.morita_tetsuo.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.morita_tetsuo.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.morita_tetsuo.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.morita_tetsuo.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.morita_tetsuo.thanks",
+      "npc_id": "npc.morita_tetsuo",
+      "kind": "commission_thanks",
+      "subject": "收到啦：补一小份木料",
+      "body": [
+        "五份木材已收。用途我会自己安排，报酬也结清了。谢谢你把数目交得明白，后面的修补不用跟着操心。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "森田哲夫",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.morita_tetsuo.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.morita_tetsuo.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.morita_tetsuo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.morita_tetsuo",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.morita_tetsuo.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.morita_tetsuo.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.morita_maho.offer",
+      "npc_id": "npc.morita_maho",
+      "kind": "commission_offer",
+      "subject": "先备好纤维",
+      "body": [
+        "想补五份纤维，放进日常修理的材料里。这回不拉你临时一起动手，委托就做到交材料这里。",
+        "愿意的话接下，报酬一百五十金币，交齐就结。什么时候方便什么时候来；我想马上开工是我的性子，不是你的截止日期。"
+      ],
+      "signoff": "森田真帆",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.morita_maho.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.morita_maho.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.morita_maho"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.morita_maho",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.morita_maho.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.morita_maho.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.morita_maho.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.morita_maho.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.morita_maho.thanks",
+      "npc_id": "npc.morita_maho",
+      "kind": "commission_thanks",
+      "subject": "收到啦：先备好纤维",
+      "body": [
+        "纤维收到，五份正好。谢谢你！报酬已经结了，后面的事情由我来。要是我又顺口说“一起试试”，你照自己的安排回答就行。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "森田真帆",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.morita_maho.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.morita_maho.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.morita_maho"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.morita_maho",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.morita_maho.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.morita_maho.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.kurokawa_genzo.offer",
+      "npc_id": "npc.kurokawa_genzo",
+      "kind": "commission_offer",
+      "subject": "三份普通石头",
+      "body": [
+        "要三份普通石头，作工作台旁的日常备料。不挑稀有东西，也不要你拿矿石来替。",
+        "愿意接就答应，交齐给一百二十金币，没有限期。数目和报酬先说在前头，省得等你来了才发现想的不一样。"
+      ],
+      "signoff": "黑川源藏",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.kurokawa_genzo.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.kurokawa_genzo.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.kurokawa_genzo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.kurokawa_genzo",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.kurokawa_genzo.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.kurokawa_genzo.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.kurokawa_genzo.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.kurokawa_genzo.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.kurokawa_genzo.thanks",
+      "npc_id": "npc.kurokawa_genzo",
+      "kind": "commission_thanks",
+      "subject": "收到啦：三份普通石头",
+      "body": [
+        "石头收齐了。答应你的报酬在交付时已经给清，这封不再另算。谢谢你；普通材料的约定，也该像贵东西一样讲明白。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "黑川源藏",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.kurokawa_genzo.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.kurokawa_genzo.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.kurokawa_genzo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.kurokawa_genzo",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.kurokawa_genzo.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.kurokawa_genzo.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hamano_shokichi.offer",
+      "npc_id": "npc.hamano_shokichi",
+      "kind": "commission_offer",
+      "subject": "三份鱼饵的正事",
+      "body": [
+        "我想补三份鱼饵。别急着往下找惊险故事，这次真是普通备料，写得再热闹也还是三份。",
+        "你愿意就接，报酬一百五十金币。等方便时带来，不限哪一天；我可不把自己的故事当成催你出门的号角。"
+      ],
+      "signoff": "滨野庄吉",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.hamano_shokichi.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hamano_shokichi.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hamano_shokichi"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hamano_shokichi",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hamano_shokichi.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.hamano_shokichi.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.hamano_shokichi.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.hamano_shokichi.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hamano_shokichi.thanks",
+      "npc_id": "npc.hamano_shokichi",
+      "kind": "commission_thanks",
+      "subject": "收到啦：三份鱼饵的正事",
+      "body": [
+        "三份鱼饵已经收下，谢啦。报酬结清了，这回我也没把普通补货讲成什么壮举。等有空闲聊，咱们再把故事慢慢说开。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "滨野庄吉",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.hamano_shokichi.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hamano_shokichi.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hamano_shokichi"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hamano_shokichi",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hamano_shokichi.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.hamano_shokichi.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hayase_azusa.offer",
+      "npc_id": "npc.hayase_azusa",
+      "kind": "commission_offer",
+      "subject": "留一个蘑菇看外形",
+      "body": [
+        "想请你带一份普通蘑菇，看看轮廓，给我手边的观察记录找点新鲜角度。只要平常见到的普通蘑菇，不需要找稀奇品种。",
+        "愿意帮忙就接，报酬一百二十金币，没有交付期限。我很容易一想到就想试一次，可你不用跟着我的速度走。"
+      ],
+      "signoff": "早濑梓",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.hayase_azusa.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hayase_azusa.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hayase_azusa"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hayase_azusa",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hayase_azusa.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.hayase_azusa.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.hayase_azusa.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.hayase_azusa.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.hayase_azusa.thanks",
+      "npc_id": "npc.hayase_azusa",
+      "kind": "commission_thanks",
+      "subject": "收到啦：留一个蘑菇看外形",
+      "body": [
+        "蘑菇收到了，谢谢。轮廓这种小事也能看得有趣，我会自己慢慢记。报酬已在交付时结清，不会因为我又想到点子，就把委托加长。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "早濑梓",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.hayase_azusa.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.hayase_azusa.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hayase_azusa"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hayase_azusa",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.hayase_azusa.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.hayase_azusa.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.urata_iwao.offer",
+      "npc_id": "npc.urata_iwao",
+      "kind": "commission_offer",
+      "subject": "补上日常木料",
+      "body": [
+        "想补五份木材，放作手边的日常备用。只是补材料，不涉及谁家的船或共同物件，也不用你替别人作主。",
+        "报酬一百五十金币，愿意接再答应。没有截止日，交齐时结清；来之前不需要先答应陪我一起修。"
+      ],
+      "signoff": "浦田岩男",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.urata_iwao.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.urata_iwao.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.urata_iwao"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.urata_iwao",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.urata_iwao.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.urata_iwao.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.urata_iwao.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.urata_iwao.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.urata_iwao.thanks",
+      "npc_id": "npc.urata_iwao",
+      "kind": "commission_thanks",
+      "subject": "收到啦：补上日常木料",
+      "body": [
+        "木材已经收好，五份齐全。报酬交付时结清了，谢谢。这点日常备料由我安排，不会顺着一封感谢信再给你添下一桩事。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "浦田岩男",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.urata_iwao.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.urata_iwao.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.urata_iwao"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.urata_iwao",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.urata_iwao.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.urata_iwao.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.nanjo_ritsu.offer",
+      "npc_id": "npc.nanjo_ritsu",
+      "kind": "commission_offer",
+      "subject": "两份普通虫果冻",
+      "body": [
+        "先写清条件：普通虫果冻，两份，用来补日常照料的存量。不是力量或其他种类的果冻，也不是让你参加一项额外试验。",
+        "愿意接下的话，报酬两百金币，交齐时结算，不限日期。这样写应该足够简明……后面的说明我先不附了。"
+      ],
+      "signoff": "南条律",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 2,
+      "linked_commission_id": "mailquest.daily.nanjo_ritsu.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.nanjo_ritsu.offer",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.nanjo_ritsu"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.nanjo_ritsu",
+            "value": 2
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.nanjo_ritsu.offer"
+          },
+          {
+            "op": "adapter_ready",
+            "capability": "mail.ordinary_commission"
+          },
+          {
+            "op": "commission_offerable",
+            "commission_id": "mailquest.daily.nanjo_ritsu.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        },
+        {
+          "id": "accept",
+          "type": "accept_commission",
+          "commission_id": "mailquest.daily.nanjo_ritsu.01"
+        },
+        {
+          "id": "later",
+          "type": "defer_action"
+        },
+        {
+          "id": "decline",
+          "type": "decline_commission",
+          "commission_id": "mailquest.daily.nanjo_ritsu.01"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 50,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.quest.nanjo_ritsu.thanks",
+      "npc_id": "npc.nanjo_ritsu",
+      "kind": "commission_thanks",
+      "subject": "收到啦：两份普通虫果冻",
+      "body": [
+        "两份普通虫果冻已经收到，数量和种类都符合约定。谢谢你。报酬交付时结清；这封只是确认收到，不会再追加一页观察要求。",
+        "这封信留作一声问候就好，不需要回寄东西。"
+      ],
+      "signoff": "南条律",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "linked_commission_id": "mailquest.daily.nanjo_ritsu.01",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.quest.nanjo_ritsu.thanks",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.nanjo_ritsu"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.nanjo_ritsu",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.quest.nanjo_ritsu.thanks"
+          },
+          {
+            "op": "commission_reward_settled",
+            "commission_id": "mailquest.daily.nanjo_ritsu.01"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 80,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    },
+    {
+      "id": "mail.daily.notice.commission_tip",
+      "npc_id": "npc.takahashi_yuki",
+      "kind": "service_notice",
+      "subject": "托事前，把话说清",
+      "body": [
+        "普通委托会把所需东西、数量和报酬写清楚。愿意接再答应，没答应之前，只是一项询问；读过、收好，都不等于承诺。",
+        "这里说的是日常小委托，不是大家的个人心愿。交付时核对一次，报酬结清一次；感谢信只是感谢，不会再请你交第二份。"
+      ],
+      "signoff": "高桥由纪",
+      "meeting_topic": null,
+      "arrival_line": null,
+      "finish_line": null,
+      "minimum_hearts": 0,
+      "service_trigger": "commission_tip",
+      "attachments": [],
+      "content_status": "written_reviewable",
+      "runtime_enabled": false,
+      "locale": "zh-CN",
+      "definition_version": 1,
+      "repeat": "once_per_save",
+      "dedupe_key": "mail.daily.notice.commission_tip",
+      "channel_policy": "current_spouse_home_note_if_supported_else_mailbox",
+      "dating_or_marriage_required": false,
+      "on_read_effects": [],
+      "on_delivery_effects": [],
+      "linked_wish_id": null,
+      "linked_event_id": null,
+      "conditions": {
+        "all": [
+          {
+            "op": "adapter_ready",
+            "capability": "mail.full_body_and_receipts"
+          },
+          {
+            "op": "npc_met",
+            "npc_id": "npc.takahashi_yuki"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.takahashi_yuki",
+            "value": 0
+          },
+          {
+            "op": "mail_not_delivered",
+            "mail_id": "mail.daily.notice.commission_tip"
+          },
+          {
+            "op": "service_trigger",
+            "trigger": "commission_tip"
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "archive",
+          "type": "archive_mail"
+        }
+      ],
+      "schedule": {
+        "delay_after_eligible_days": 1,
+        "priority": 90,
+        "qualification": "current_state_recheck_at_queue_and_delivery",
+        "delivery_clock": "game_day_start",
+        "rng": null
+      },
+      "authorship": "original_clear_farm_text_not_copied_from_reference_game"
+    }
+  ],
+  "commissions": [
+    {
+      "id": "mailquest.daily.fujino_sohei.01",
+      "npc_id": "npc.fujino_sohei",
+      "title": "给简单午饭添一道",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.fujino_sohei.offer",
+      "thanks_mail_id": "mail.daily.quest.fujino_sohei.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "turnip",
+        "quantity": 1,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 100,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "一颗萝卜，收到了。说好的报酬给你。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.fujino_sohei",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.fujino_sohei"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.fujino_sohei",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.fujino_sohei"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "turnip"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.fujino_sohei.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.fujino_sohei.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.tadokoro_jin.01",
+      "npc_id": "npc.tadokoro_jin",
+      "title": "换个土豆做法",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.tadokoro_jin.offer",
+      "thanks_mail_id": "mail.daily.quest.tadokoro_jin.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "potato",
+        "quantity": 2,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 250,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "两颗，正好。报酬在这儿，谢谢！",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.tadokoro_jin",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.tadokoro_jin"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.tadokoro_jin",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.tadokoro_jin"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "potato"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.tadokoro_jin.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.tadokoro_jin.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.tadokoro_sumie.01",
+      "npc_id": "npc.tadokoro_sumie",
+      "title": "饭桌换点颜色",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.tadokoro_sumie.offer",
+      "thanks_mail_id": "mail.daily.quest.tadokoro_sumie.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "tomato",
+        "quantity": 2,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 200,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "两颗番茄，好，我收好了。报酬给你，别替我另外忙一圈。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.tadokoro_sumie",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.tadokoro_sumie"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.tadokoro_sumie",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.tadokoro_sumie"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "tomato"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.tadokoro_sumie.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.tadokoro_sumie.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.hanai_shogo.01",
+      "npc_id": "npc.hanai_shogo",
+      "title": "后厨的普通补货",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.hanai_shogo.offer",
+      "thanks_mail_id": "mail.daily.quest.hanai_shogo.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "egg",
+        "quantity": 2,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 220,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "两个鸡蛋，收到！这份报酬拿好。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.hanai_shogo",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hanai_shogo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hanai_shogo",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.hanai_shogo"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "egg"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.hanai_shogo.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.hanai_shogo.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.hanai_yui.01",
+      "npc_id": "npc.hanai_yui",
+      "title": "给点心备一份牛奶",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.hanai_yui.offer",
+      "thanks_mail_id": "mail.daily.quest.hanai_yui.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "milk",
+        "quantity": 1,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 200,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "一份牛奶，正好！报酬给你，我继续琢磨点心。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.hanai_yui",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hanai_yui"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hanai_yui",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.hanai_yui"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "milk"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.hanai_yui.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.hanai_yui.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.morita_tetsuo.01",
+      "npc_id": "npc.morita_tetsuo",
+      "title": "补一小份木料",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.morita_tetsuo.offer",
+      "thanks_mail_id": "mail.daily.quest.morita_tetsuo.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "wood",
+        "quantity": 5,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 150,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "五份，齐了。这是报酬。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.morita_tetsuo",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.morita_tetsuo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.morita_tetsuo",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.morita_tetsuo"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "wood"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.morita_tetsuo.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.morita_tetsuo.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.morita_maho.01",
+      "npc_id": "npc.morita_maho",
+      "title": "先备好纤维",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.morita_maho.offer",
+      "thanks_mail_id": "mail.daily.quest.morita_maho.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "fiber",
+        "quantity": 5,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 150,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "来，材料收好了！说好的一百五十金币给你。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.morita_maho",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.morita_maho"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.morita_maho",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.morita_maho"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "fiber"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.morita_maho.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.morita_maho.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.kurokawa_genzo.01",
+      "npc_id": "npc.kurokawa_genzo",
+      "title": "三份普通石头",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.kurokawa_genzo.offer",
+      "thanks_mail_id": "mail.daily.quest.kurokawa_genzo.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "stone",
+        "quantity": 3,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 120,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "三份普通石头，齐了。报酬拿好。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.kurokawa_genzo",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.kurokawa_genzo"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.kurokawa_genzo",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.kurokawa_genzo"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "stone"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.kurokawa_genzo.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.kurokawa_genzo.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.hamano_shokichi.01",
+      "npc_id": "npc.hamano_shokichi",
+      "title": "三份鱼饵的正事",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.hamano_shokichi.offer",
+      "thanks_mail_id": "mail.daily.quest.hamano_shokichi.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "bait",
+        "quantity": 3,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 150,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "三份鱼饵，没错。这是报酬，故事另找空再讲！",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.hamano_shokichi",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hamano_shokichi"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hamano_shokichi",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.hamano_shokichi"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "bait"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.hamano_shokichi.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.hamano_shokichi.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.hayase_azusa.01",
+      "npc_id": "npc.hayase_azusa",
+      "title": "留一个蘑菇看外形",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.hayase_azusa.offer",
+      "thanks_mail_id": "mail.daily.quest.hayase_azusa.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "mushroom",
+        "quantity": 1,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 120,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "收到！这一份就够了，报酬给你，后面我自己慢慢看。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.hayase_azusa",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.hayase_azusa"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.hayase_azusa",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.hayase_azusa"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "mushroom"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.hayase_azusa.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.hayase_azusa.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.urata_iwao.01",
+      "npc_id": "npc.urata_iwao",
+      "title": "补上日常木料",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.urata_iwao.offer",
+      "thanks_mail_id": "mail.daily.quest.urata_iwao.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "wood",
+        "quantity": 5,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 150,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "五份木材，收下了。这是说好的报酬。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.urata_iwao",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.urata_iwao"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.urata_iwao",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.urata_iwao"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "wood"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.urata_iwao.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.urata_iwao.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    },
+    {
+      "id": "mailquest.daily.nanjo_ritsu.01",
+      "npc_id": "npc.nanjo_ritsu",
+      "title": "两份普通虫果冻",
+      "origin": "new_ordinary_commission_not_odd_heart_wish",
+      "offer_mail_id": "mail.daily.quest.nanjo_ritsu.offer",
+      "thanks_mail_id": "mail.daily.quest.nanjo_ritsu.thanks",
+      "objective": {
+        "type": "deliver_item",
+        "item_id": "insect_jelly",
+        "quantity": 2,
+        "quality_policy": "normal_only",
+        "consume": true,
+        "partial_delivery": false,
+        "substitutions": []
+      },
+      "reward": {
+        "gold": 200,
+        "friendship_points": 0,
+        "items": [],
+        "balance_status": "candidate_requires_playtest"
+      },
+      "deadline": null,
+      "repeat": "once_per_save",
+      "heart_gate_effect": null,
+      "event_effect": null,
+      "allow_cancel": true,
+      "reaccept_same_id": true,
+      "delivery_line": "普通虫果冻，两份。确认无误，这是报酬，谢谢。",
+      "runtime_enabled": false,
+      "implementation_status": "requires_new_mail_commission_adapter",
+      "delivery_location_binding_id": "mail_location.nanjo_ritsu",
+      "eligibility": {
+        "all": [
+          {
+            "op": "npc_met",
+            "npc_id": "npc.nanjo_ritsu"
+          },
+          {
+            "op": "hearts_at_least",
+            "npc_id": "npc.nanjo_ritsu",
+            "value": 2
+          },
+          {
+            "op": "location_ready",
+            "binding_id": "mail_location.nanjo_ritsu"
+          },
+          {
+            "op": "normal_item_has_reachable_source",
+            "item_id": "insect_jelly"
+          },
+          {
+            "op": "commission_not_completed",
+            "commission_id": "mailquest.daily.nanjo_ritsu.01"
+          }
+        ]
+      },
+      "max_active_policy": "shared_ordinary_commission_cap_3_requires_host_adapter",
+      "settlement": "atomic_exact_item_consumption_plus_gold_plus_completed_receipt",
+      "reward_key": "commission_reward/mailquest.daily.nanjo_ritsu.01",
+      "accepted_source": "explicit_button_only",
+      "delivery_while_sender_busy": "disable_and_offer_reschedule_no_deadline",
+      "item_ownership": "player_selected_inventory_only_no_auto_chest_withdrawal",
+      "quality_ui_warning": "只交普通品质；更高品质、大型畜产品和变异品种均不替代。"
+    }
+  ]
+}

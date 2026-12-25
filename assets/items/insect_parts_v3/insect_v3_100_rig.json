@@ -1,0 +1,101 @@
+{
+ "note": "奇虾（第三版名单 100）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在躯干前半截（thorax）和后半截（abdomen）交界的中线上（整只图的 150,352）。约定里没有奇虾的写法，这里定为：头 head（连一对柄眼，一件不拆）＋躯干前半截 thorax（4 节，两侧游泳叶片画在一起）＋后半截 abdomen（几小节加尾扇，一件）；头前一对带刺弯钳是 mandible（前附肢），根在头前缘、朝前上方伸、钳尖往外勾，开合就是前附肢往外张、往里收抓。奇虾没有步足，legs 写空列表；游泳叶片和身体画在一起，不单独摆动。体形按 waterbug 动（游泳类）。切件：原图第一排整只图的尾扇伸到第二排上沿，切件脚本分不出排，手工在临时副本里把第二、三排整体下移 60 像素（尾扇末端留原处）再用 cut_v3.py 切，部件本身没动。部件图问题：头部图的柄眼比整只图更朝上外伸，按头宽对时两眼比整只图高、靠里；整只图的游泳叶片比部件大一圈。 11-11 大图复查：游泳叶片缝里透出品红底的紫色，重切时头、躯干、腹面整件去紫边；头在威吓、胜利抬起时和躯干之间露白缝，头往下压 8 和躯干多叠。",
+ "motion": "waterbug",
+ "whole_origin": [
+  150,
+  352
+ ],
+ "body": 420,
+ "front": 330,
+ "legs": [],
+ "belly_joints": [],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_100_rig_thorax.png",
+   "pivot": [
+    186,
+    300
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_100_rig_head.png",
+   "pivot": [
+    140,
+    205
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -188
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_100_rig_abdomen.png",
+   "pivot": [
+    126,
+    5
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    -14
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_100_rig_mandible.png",
+   "pivot": [
+    20,
+    115
+   ],
+   "tip": [
+    295,
+    145
+   ],
+   "scale": 0.5,
+   "rot": -58,
+   "at": [
+    16,
+    -34
+   ],
+   "open": 30
+  },
+  "head_belly": {
+   "file": "insect_v3_100_rig_head_belly.png",
+   "pivot": [
+    145,
+    270
+   ],
+   "scale": 0.5
+  },
+  "thorax_belly": {
+   "file": "insect_v3_100_rig_thorax_belly.png",
+   "pivot": [
+    198,
+    305
+   ],
+   "scale": 0.64,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_100_rig_abdomen_belly.png",
+   "pivot": [
+    130,
+    5
+   ],
+   "scale": 0.47,
+   "at": [
+    0,
+    -14
+   ]
+  }
+ },
+ "v3_name": "奇虾"
+}

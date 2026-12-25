@@ -1,0 +1,1076 @@
+{
+ "id": "room_restaurant",
+ "title": "花井餐馆",
+ "size": [
+  31,
+  25
+ ],
+ "farm": false,
+ "start": [
+  12,
+  23
+ ],
+ "rows": [
+  "###############################",
+  "###############################",
+  "###LLL_LLLL#LL__LL#LLLLL#L__###",
+  "#__________#__oo__#_____#____L#",
+  "#___LLL_LL_#______#__L__#_____#",
+  "#L_________#L_____#____L#L___L#",
+  "#####_##########_###_######_###",
+  "#####_##########_###_######_###",
+  "#####_##########_###_######_###",
+  "#_________LL___________LLLL___#",
+  "#_LLL_LLLL____________________#",
+  "#____LLL_L__LL___LL___________#",
+  "#___________________________LL#",
+  "#_________L___________LL____LL#",
+  "#___LLLL______________________#",
+  "#____________________________L#",
+  "#___________LL___LL___________#",
+  "#____LLLL_____________________#",
+  "#_____________________LL__LL__#",
+  "#_LL__________________________#",
+  "#__________________________LL_#",
+  "#_L___________________________#",
+  "#######_L__________________####",
+  "#######L___________________####",
+  "############o##################"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    12,
+    24
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "shop_street",
+   "text": "出门",
+   "arrive": [
+    12.5,
+    23.5
+   ],
+   "point": "餐馆门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    14,
+    3
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_restaurant_2f",
+   "text": "上楼",
+   "arrive": [
+    15.0,
+    4.5
+   ],
+   "point": "楼梯上",
+   "arrive_name": "楼梯下"
+  }
+ ],
+ "spots": {
+  "灶台前": [
+   2.5,
+   3.5
+  ],
+  "灶台后": [
+   3.5,
+   9.5
+  ],
+  "柜台后": [
+   8.5,
+   9.5
+  ],
+  "柜台前": [
+   8.5,
+   11.5
+  ],
+  "餐桌": [
+   13.5,
+   12.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_K",
+   "name": "后厨",
+   "rect": [
+    3,
+    2,
+    8,
+    1
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_redbrick",
+   "beam": -1
+  },
+  {
+   "key": "0_K",
+   "name": "后厨",
+   "rect": [
+    1,
+    3,
+    2,
+    3
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_redbrick",
+   "beam": 0
+  },
+  {
+   "key": "0_K",
+   "name": "后厨",
+   "rect": [
+    3,
+    3,
+    8,
+    3
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_redbrick",
+   "beam": 3
+  },
+  {
+   "key": "0_H",
+   "name": "楼梯间",
+   "rect": [
+    12,
+    2,
+    6,
+    4
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_wide_darkplank",
+   "beam": -1
+  },
+  {
+   "key": "0_Z",
+   "name": "储藏",
+   "rect": [
+    19,
+    2,
+    5,
+    4
+   ],
+   "wall": "wall_tsuchi_dark_ws",
+   "floor": "floor_concrete",
+   "beam": -1
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    25,
+    2,
+    3,
+    1
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_tile_white",
+   "beam": -1
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    25,
+    3,
+    3,
+    3
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_tile_white",
+   "beam": 3
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    28,
+    3,
+    2,
+    3
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_tile_white",
+   "beam": 0
+  },
+  {
+   "key": "0_A",
+   "name": "餐厅",
+   "rect": [
+    1,
+    9,
+    29,
+    13
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 6
+  },
+  {
+   "key": "0_A",
+   "name": "餐厅",
+   "rect": [
+    7,
+    22,
+    20,
+    2
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 22
+  }
+ ],
+ "gaps": [
+  [
+   5,
+   6
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   8
+  ],
+  [
+   16,
+   6
+  ],
+  [
+   16,
+   7
+  ],
+  [
+   16,
+   8
+  ],
+  [
+   20,
+   6
+  ],
+  [
+   20,
+   7
+  ],
+  [
+   20,
+   8
+  ],
+  [
+   27,
+   6
+  ],
+  [
+   27,
+   7
+  ],
+  [
+   27,
+   8
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "上楼",
+   14,
+   3,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   4.5,
+   0.65
+  ],
+  [
+   "w",
+   "iv/pot_rack_copper",
+   6.5,
+   0.9
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   8.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   10.5,
+   0.65
+  ],
+  [
+   "w",
+   "iv/knife_strip_ladles",
+   2.0,
+   2.0
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_4",
+   3,
+   2,
+   3,
+   1
+  ],
+  [
+   "f",
+   "iv/stockpot_stove",
+   7,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/cupboard_tall_glass",
+   9,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/stove_commercial_four",
+   4,
+   4,
+   3,
+   1
+  ],
+  [
+   "f",
+   "iv/sink_copper",
+   8,
+   4,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/pickle_jars_three",
+   1,
+   5,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   13.0,
+   0.65
+  ],
+  [
+   "w",
+   "window_shoji",
+   15.0,
+   1.2
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   17.0,
+   0.65
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_stripe",
+   16.5,
+   4.5
+  ],
+  [
+   "f",
+   "iv/shoe_cabinet_tall",
+   12,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_teacab",
+   16,
+   2,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/alarm_clock",
+   "f_teacab",
+   17.0,
+   3,
+   25.06
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   12,
+   5,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   20.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_grid",
+   22.5,
+   0.65
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_5",
+   19,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/rice_bags_oil_cans",
+   20,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   22,
+   2,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/candy_jar",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   23.0,
+   3,
+   25.06
+  ],
+  [
+   "f",
+   "f_ricejar",
+   21,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab_drawers",
+   23,
+   5,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   26.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   28.5,
+   1.65
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   25,
+   2,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/stand_mirror",
+   "bath_washbasin",
+   25.5,
+   3,
+   22.46
+  ],
+  [
+   "f",
+   "bath_toilet",
+   29,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "towel_rack",
+   29,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   25,
+   5,
+   1,
+   1
+  ],
+  [
+   "w",
+   "window_big",
+   3.5,
+   7.65
+  ],
+  [
+   "w",
+   "npc/ni_f05_restaurant_2_3",
+   11.5,
+   7.65
+  ],
+  [
+   "w",
+   "iv/menu_board_pictures",
+   14.0,
+   7.7
+  ],
+  [
+   "w",
+   "iv/noren_shop",
+   16.5,
+   7.9
+  ],
+  [
+   "w",
+   "npc/ni_f05_restaurant_2_4",
+   26.5,
+   7.65
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug11",
+   15.5,
+   18.5
+  ],
+  [
+   "f",
+   "f_charcoal",
+   2,
+   10,
+   3,
+   1
+  ],
+  [
+   "f",
+   "restaurant_counter",
+   6,
+   10,
+   4,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/abacus",
+   "restaurant_counter",
+   7.2,
+   11,
+   24.96
+  ],
+  [
+   "on",
+   "iv/condiment_set",
+   "restaurant_counter",
+   8.2,
+   11,
+   24.96
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "restaurant_counter",
+   9.1,
+   11,
+   24.96
+  ],
+  [
+   "f",
+   "seating/restaurant_bar_stool",
+   5,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/restaurant_bar_stool",
+   6,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/restaurant_bar_stool",
+   7,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/restaurant_bar_stool",
+   9,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/bottle_rack",
+   10,
+   9,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab_open",
+   10,
+   13,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/special/hanai_menu_stand",
+   "extra/furniture/narrow_lowcab_open",
+   10.5,
+   14,
+   25.06
+  ],
+  [
+   "f",
+   "iv/dish_cart",
+   23,
+   9,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   25,
+   9,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_iron",
+   "extra/furniture/wide_lowcab_drawers",
+   26.0,
+   10,
+   22.46
+  ],
+  [
+   "f",
+   "iv/bar_counter",
+   4,
+   14,
+   4,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/square_table",
+   6,
+   17,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "extra/furniture/square_table",
+   7.0,
+   18,
+   23.04
+  ],
+  [
+   "f",
+   "sv:f07_01_right",
+   5,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "sv:f07_01_left",
+   8,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   2,
+   19,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/candy_jar",
+   "extra/furniture/display_table",
+   2.667,
+   20,
+   17.28
+  ],
+  [
+   "on",
+   "extra/desk/snack_box",
+   "extra/furniture/display_table",
+   3.333,
+   20,
+   17.28
+  ],
+  [
+   "f",
+   "seating/restaurant_table",
+   12,
+   11,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/soup_bowl",
+   "seating/restaurant_table",
+   12.667,
+   12,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_iron",
+   "seating/restaurant_table",
+   13.333,
+   12,
+   23.04
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   12.51,
+   12
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   13.49,
+   12
+  ],
+  [
+   "f",
+   "seating/restaurant_table",
+   17,
+   11,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bento_box",
+   "seating/restaurant_table",
+   17.667,
+   12,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "seating/restaurant_table",
+   18.333,
+   12,
+   23.04
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   17.51,
+   12
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   18.49,
+   12
+  ],
+  [
+   "f",
+   "seating/restaurant_table",
+   22,
+   13,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bento_box",
+   "seating/restaurant_table",
+   22.667,
+   14,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "seating/restaurant_table",
+   23.333,
+   14,
+   23.04
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   22.51,
+   14
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   23.49,
+   14
+  ],
+  [
+   "f",
+   "seating/restaurant_table",
+   12,
+   16,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/soup_bowl",
+   "seating/restaurant_table",
+   12.667,
+   17,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_iron",
+   "seating/restaurant_table",
+   13.333,
+   17,
+   23.04
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   12.51,
+   17
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   13.49,
+   17
+  ],
+  [
+   "f",
+   "seating/restaurant_table",
+   17,
+   16,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bowl_chopsticks",
+   "seating/restaurant_table",
+   17.667,
+   17,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "seating/restaurant_table",
+   18.333,
+   17,
+   23.04
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   17.51,
+   17
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   18.49,
+   17
+  ],
+  [
+   "f",
+   "seating/restaurant_table",
+   22,
+   18,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bowl_chopsticks",
+   "seating/restaurant_table",
+   22.667,
+   19,
+   23.04
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "seating/restaurant_table",
+   23.333,
+   19,
+   23.04
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   22.51,
+   19
+  ],
+  [
+   "p",
+   "seating/restaurant_stool",
+   23.49,
+   19
+  ],
+  [
+   "f",
+   "iv/booth_sofa_side_right",
+   28,
+   12,
+   2,
+   2
+  ],
+  [
+   "f",
+   "iv/coat_stand_western",
+   29,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/table_two_small",
+   26,
+   18,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/plant_big_palm",
+   27,
+   20,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/plant_tall_restaurant",
+   2,
+   21,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/paper_lantern_new",
+   8,
+   22,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   7,
+   23,
+   1,
+   1
+  ]
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "note": "蜈蚣（第三版名单 088）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在躯干前半截（thorax，5 节）和后半截（abdomen，5 节）交界的中线上（整只图的 124,258）。头部背面图连着画了两根触角和一对毒颚，11-11 大图复查：原来用矩形取图框取头壳，下沿在口器牙齿处切了一刀直边、抬头时露出来，改成沿头壳轮廓手描多边形另存 insect_088_rig_headcap.png，头往后压 6 和第一节背板多叠一些；触角、毒颚用单独件；后半截图连着画了尾足，用取图框裁到 y=265，尾足改用 abdomen_2 件（它是成对的尾足，不是尾节，所以放进 legs 列表当最后一对足 leg_tail 左右镜像）。每节一对足：前 3 对用 leg_front、中 3 对用 leg_mid、后 3 对用 leg_hind，足根挂在各节侧缘下面（y 按各节中点量）。整只图共 9 对步足＋1 对尾足，和部件节数对得上。体形按 roller 动（逐节波浪步、触角不停点地），蜈蚣不会卷，只借这套步法。毒颚静止时从头壳下面朝前内弯，尖露在头前。",
+ "motion": "roller",
+ "whole_origin": [
+  124,
+  258
+ ],
+ "body": 345,
+ "front": 208,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_4",
+  "leg_5",
+  "leg_6",
+  "leg_7",
+  "leg_8",
+  "leg_9",
+  "leg_tail"
+ ],
+ "leg_base": [
+  -2,
+  -2,
+  -2,
+  -2,
+  2,
+  2,
+  5,
+  12,
+  18,
+  57
+ ],
+ "belly_joints": [
+  [
+   38,
+   -139
+  ],
+  [
+   38,
+   -108
+  ],
+  [
+   38,
+   -77
+  ],
+  [
+   38,
+   -47
+  ],
+  [
+   38,
+   -16
+  ],
+  [
+   38,
+   9
+  ],
+  [
+   38,
+   40
+  ],
+  [
+   36,
+   70
+  ],
+  [
+   32,
+   98
+  ],
+  [
+   20,
+   138
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_088_rig_thorax.png",
+   "pivot": [
+    82,
+    286
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_088_rig_headcap.png",
+   "pivot": [
+    205,
+    185
+   ],
+   "scale": 0.66,
+   "at": [
+    0,
+    -144
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_088_rig_abdomen.png",
+   "region": [
+    0,
+    0,
+    175,
+    265
+   ],
+   "pivot": [
+    87,
+    3
+   ],
+   "scale": 0.56,
+   "at": [
+    0,
+    -6
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_088_rig_mandible.png",
+   "pivot": [
+    22,
+    8
+   ],
+   "tip": [
+    15,
+    122
+   ],
+   "scale": 0.33,
+   "rot": -7,
+   "flip_y": true,
+   "at": [
+    18,
+    -30
+   ],
+   "open": 30
+  },
+  "antenna": {
+   "file": "insect_v3_088_rig_antenna.png",
+   "pivot": [
+    10,
+    52
+   ],
+   "tip": [
+    266,
+    2
+   ],
+   "scale": 0.48,
+   "rot": -20,
+   "at": [
+    18,
+    -50
+   ]
+  },
+  "leg_1": {
+   "file": "insect_v3_088_rig_leg_front.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    70,
+    8
+   ],
+   "tip": [
+    140,
+    92
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    -139
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_088_rig_leg_front.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    70,
+    8
+   ],
+   "tip": [
+    140,
+    92
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    -108
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_088_rig_leg_front.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    70,
+    8
+   ],
+   "tip": [
+    140,
+    92
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    -77
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_088_rig_leg_mid.png",
+   "pivot": [
+    8,
+    48
+   ],
+   "knee": [
+    70,
+    10
+   ],
+   "tip": [
+    172,
+    110
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    -47
+   ]
+  },
+  "leg_5": {
+   "file": "insect_v3_088_rig_leg_mid.png",
+   "pivot": [
+    8,
+    48
+   ],
+   "knee": [
+    70,
+    10
+   ],
+   "tip": [
+    172,
+    110
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    -16
+   ]
+  },
+  "leg_6": {
+   "file": "insect_v3_088_rig_leg_mid.png",
+   "pivot": [
+    8,
+    48
+   ],
+   "knee": [
+    70,
+    10
+   ],
+   "tip": [
+    172,
+    110
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    9
+   ]
+  },
+  "leg_7": {
+   "file": "insect_v3_088_rig_leg_hind.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    65,
+    8
+   ],
+   "tip": [
+    185,
+    108
+   ],
+   "scale": 0.46,
+   "at": [
+    38,
+    40
+   ]
+  },
+  "leg_8": {
+   "file": "insect_v3_088_rig_leg_hind.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    65,
+    8
+   ],
+   "tip": [
+    185,
+    108
+   ],
+   "scale": 0.44,
+   "at": [
+    36,
+    70
+   ]
+  },
+  "leg_9": {
+   "file": "insect_v3_088_rig_leg_hind.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    65,
+    8
+   ],
+   "tip": [
+    185,
+    108
+   ],
+   "scale": 0.42,
+   "at": [
+    32,
+    98
+   ]
+  },
+  "leg_tail": {
+   "file": "insect_v3_088_rig_abdomen_2.png",
+   "pivot": [
+    10,
+    40
+   ],
+   "knee": [
+    78,
+    15
+   ],
+   "tip": [
+    270,
+    110
+   ],
+   "scale": 0.32,
+   "at": [
+    20,
+    138
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_088_rig_head_belly.png",
+   "pivot": [
+    77,
+    150
+   ],
+   "scale": 0.55
+  },
+  "thorax_belly": {
+   "file": "insect_v3_088_rig_thorax_belly.png",
+   "pivot": [
+    85,
+    258
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_088_rig_abdomen_belly.png",
+   "region": [
+    0,
+    0,
+    167,
+    215
+   ],
+   "pivot": [
+    83,
+    3
+   ],
+   "scale": 0.56,
+   "at": [
+    0,
+    -6
+   ]
+  }
+ },
+ "v3_name": "蜈蚣"
+}

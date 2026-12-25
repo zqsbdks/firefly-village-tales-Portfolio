@@ -1,0 +1,219 @@
+{
+ "note": "豆娘（第三版名单 037）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 208,135）。整只图画的是翅膀平展，按整只图写 wings_spread。前后翅图就是右侧的样子，切件时做成半透明烟灰；整只图只去紫边（不做烟灰，免得蓝尾尖和复眼变灰）。前足、中足图的膝往上弯、整只图里往外弯，写 flip_y。腹部两截画得比整只图粗约一倍，按长度对上整只图。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  208,
+  135
+ ],
+ "body": 418,
+ "front": 107,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -14,
+  -6,
+  56
+ ],
+ "belly_joints": [
+  [
+   17,
+   -56
+  ],
+  [
+   17,
+   -32
+  ],
+  [
+   13,
+   -13
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_037_rig_thorax.png",
+   "pivot": [
+    42,
+    158
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_037_rig_head.png",
+   "pivot": [
+    68,
+    80
+   ],
+   "scale": 0.575,
+   "at": [
+    0,
+    -83
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_037_rig_abdomen.png",
+   "pivot": [
+    23,
+    2
+   ],
+   "tip": [
+    23,
+    214
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_037_rig_abdomen_2.png",
+   "pivot": [
+    19,
+    2
+   ],
+   "tip": [
+    19,
+    268
+   ],
+   "scale": 0.66
+  },
+  "elytron": {
+   "file": "insect_v3_037_rig_elytron.png",
+   "pivot": [
+    8,
+    45
+   ],
+   "scale": 0.583,
+   "rot": -3.5,
+   "at": [
+    17,
+    -15
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_037_rig_hindwing.png",
+   "pivot": [
+    6,
+    30
+   ],
+   "scale": 0.57,
+   "rot": 14.7,
+   "at": [
+    16,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_037_rig_leg_front.png",
+   "pivot": [
+    5,
+    40
+   ],
+   "knee": [
+    143,
+    7
+   ],
+   "tip": [
+    247,
+    110
+   ],
+   "scale": 0.276,
+   "flip_y": true,
+   "at": [
+    10,
+    -50
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_037_rig_leg_mid.png",
+   "pivot": [
+    10,
+    62
+   ],
+   "knee": [
+    148,
+    4
+   ],
+   "tip": [
+    287,
+    129
+   ],
+   "scale": 0.24,
+   "flip_y": true,
+   "at": [
+    18,
+    -31
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_037_rig_leg_hind.png",
+   "pivot": [
+    10,
+    65
+   ],
+   "knee": [
+    167,
+    5
+   ],
+   "tip": [
+    390,
+    125
+   ],
+   "scale": 0.286,
+   "at": [
+    14,
+    10
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_037_rig_head_belly.png",
+   "pivot": [
+    71,
+    90
+   ],
+   "scale": 0.55
+  },
+  "thorax_belly": {
+   "file": "insect_v3_037_rig_thorax_belly.png",
+   "pivot": [
+    57,
+    216
+   ],
+   "scale": 0.39,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_037_rig_abdomen_belly.png",
+   "pivot": [
+    27,
+    2
+   ],
+   "scale": 0.544,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_037_rig_abdomen_2_belly.png",
+   "pivot": [
+    22,
+    2
+   ],
+   "scale": 0.61
+  }
+ },
+ "v3_name": "豆娘"
+}

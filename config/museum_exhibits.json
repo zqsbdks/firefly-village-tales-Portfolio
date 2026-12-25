@@ -1,0 +1,582 @@
+{
+ "schema": "museum_exhibits.v1",
+ "date": "2026-11-16",
+ "note": "博物馆参观式展区（docs/gameplay/博物馆展区.md）。cell 是展柜在房间里的格子 [dx, dy, 宽, 高]（相对房间左上，房间见 maps_interiors.py）；items 每件 [物品编号, 动法, 深度 0 顶 1 底]。动法：swim 游、bottom 贴底、crawl 爬、hover 悬停、eel 扭动、still 不动（以后虫、作物用）。",
+ "kinds": {
+  "wall": {
+   "art": "",
+   "water": [
+    0.03,
+    0.22,
+    0.97,
+    0.82
+   ]
+  },
+  "large": {
+   "art": "",
+   "water": [
+    0.04,
+    0.22,
+    0.96,
+    0.82
+   ]
+  },
+  "medium": {
+   "art": "",
+   "water": [
+    0.05,
+    0.24,
+    0.95,
+    0.8
+   ]
+  },
+  "small": {
+   "art": "",
+   "water": [
+    0.1,
+    0.2,
+    0.9,
+    0.62
+   ]
+  }
+ },
+ "themes": {
+  "ocean": {
+   "map": "res://assets/map_interior/museum/aquarium/ocean.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_ocean.png",
+   "water": "2f6f93",
+   "deep": "143c5c",
+   "water_box": [
+    0.012,
+    0.181,
+    0.988,
+    0.8017
+   ]
+  },
+  "reef": {
+   "map": "res://assets/map_interior/museum/aquarium/reef.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_reef.png",
+   "water": "3a8ea0",
+   "deep": "1d5470",
+   "water_box": [
+    0.0344,
+    0.2009,
+    0.9656,
+    0.7671
+   ]
+  },
+  "seabed": {
+   "map": "res://assets/map_interior/museum/aquarium/seabed.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_seabed.png",
+   "water": "3f7f8c",
+   "deep": "24485a",
+   "water_box": [
+    0.0391,
+    0.1818,
+    0.9609,
+    0.7697
+   ]
+  },
+  "river": {
+   "map": "res://assets/map_interior/museum/aquarium/river.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_river.png",
+   "water": "5a9a8a",
+   "deep": "2f5e5a",
+   "water_box": [
+    0.0359,
+    0.2523,
+    0.9641,
+    0.8303
+   ]
+  },
+  "stream": {
+   "map": "res://assets/map_interior/museum/aquarium/stream.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_stream.png",
+   "water": "6fb3a6",
+   "deep": "3a7468",
+   "water_box": [
+    0.0443,
+    0.2048,
+    0.9557,
+    0.8373
+   ]
+  },
+  "lake": {
+   "map": "res://assets/map_interior/museum/aquarium/lake.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_lake.png",
+   "water": "5c9278",
+   "deep": "2e5446",
+   "water_box": [
+    0.0391,
+    0.1847,
+    0.9609,
+    0.7643
+   ]
+  },
+  "pond": {
+   "map": "res://assets/map_interior/museum/aquarium/pond.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_pond.png",
+   "water": "6a9a6a",
+   "deep": "3a5a3c",
+   "water_box": [
+    0.0443,
+    0.2278,
+    0.9557,
+    0.8038
+   ]
+  },
+  "hotspring": {
+   "map": "res://assets/map_interior/museum/aquarium/hotspring.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_hotspring.png",
+   "water": "8fa88c",
+   "deep": "6a5a44",
+   "water_box": [
+    0.0547,
+    0.226,
+    0.9453,
+    0.7671
+   ]
+  },
+  "cave": {
+   "map": "res://assets/map_interior/museum/aquarium/cave.png",
+   "closeup": "res://assets/map_interior/museum/aquarium/closeup_cave.png",
+   "water": "2a3a4a",
+   "deep": "0e161e",
+   "water_box": [
+    0.0547,
+    0.1862,
+    0.9453,
+    0.7724
+   ]
+  }
+ },
+ "halls": [
+  {
+   "id": "fish",
+   "area": "museum_aquarium",
+   "room": "A",
+   "cases": [
+    {
+     "id": "ocean",
+     "kind": "wall",
+     "cell": [
+      0,
+      0,
+      30,
+      3
+     ],
+     "theme": "ocean",
+     "items": [
+      [
+       "fish_33_1",
+       "swim",
+       0.5
+      ],
+      [
+       "fish_34_1",
+       "swim",
+       0.5
+      ],
+      [
+       "fish_35_1",
+       "swim",
+       0.45
+      ],
+      [
+       "fish_29_1",
+       "swim",
+       0.4
+      ],
+      [
+       "fish_30_1",
+       "swim",
+       0.4
+      ],
+      [
+       "fish_31_1",
+       "swim",
+       0.3
+      ],
+      [
+       "fish_32_1",
+       "swim",
+       0.3
+      ],
+      [
+       "fish_43_1",
+       "swim",
+       0.2
+      ],
+      [
+       "fish_53_1",
+       "swim",
+       0.35
+      ],
+      [
+       "fish_42_1",
+       "eel",
+       0.55
+      ],
+      [
+       "fish_45_1",
+       "swim",
+       0.6
+      ],
+      [
+       "fish_40_1",
+       "hover",
+       0.45
+      ]
+     ],
+     "closeup_width": 4516
+    },
+    {
+     "id": "reef",
+     "kind": "large",
+     "cell": [
+      1,
+      5,
+      10,
+      3
+     ],
+     "theme": "reef",
+     "items": [
+      [
+       "fish_26_1",
+       "swim",
+       0.5
+      ],
+      [
+       "fish_27_1",
+       "swim",
+       0.55
+      ],
+      [
+       "content:fish:43f10f589664589548e9",
+       "swim",
+       0.45
+      ],
+      [
+       "content:fish:83797510dfd8eca52e3d",
+       "hover",
+       0.5
+      ],
+      [
+       "fish_47_1",
+       "swim",
+       0.85
+      ],
+      [
+       "fish_48_1",
+       "swim",
+       0.75
+      ],
+      [
+       "fish_49_1",
+       "hover",
+       0.55
+      ],
+      [
+       "fish_52_1",
+       "swim",
+       0.7
+      ],
+      [
+       "fish_54_1",
+       "bottom",
+       0.5
+      ],
+      [
+       "fish_50_1",
+       "swim",
+       0.35
+      ],
+      [
+       "fish_60_1",
+       "swim",
+       0.4
+      ]
+     ],
+     "closeup_width": 2358
+    },
+    {
+     "id": "seabed",
+     "kind": "medium",
+     "cell": [
+      13,
+      6,
+      6,
+      2
+     ],
+     "theme": "seabed",
+     "items": [
+      [
+       "fish_36_1",
+       "bottom",
+       0.5
+      ],
+      [
+       "fish_37_1",
+       "bottom",
+       0.5
+      ],
+      [
+       "fish_39_1",
+       "crawl",
+       0.5
+      ],
+      [
+       "fish_41_1",
+       "bottom",
+       0.5
+      ],
+      [
+       "fish_44_1",
+       "eel",
+       0.5
+      ],
+      [
+       "fish_46_1",
+       "swim",
+       0.5
+      ],
+      [
+       "fish_51_1",
+       "eel",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "river",
+     "kind": "large",
+     "cell": [
+      20,
+      5,
+      10,
+      3
+     ],
+     "theme": "river",
+     "items": [
+      [
+       "fish_05_1",
+       "swim",
+       0.45
+      ],
+      [
+       "fish_07_1",
+       "swim",
+       0.45
+      ],
+      [
+       "fish_08_1",
+       "swim",
+       0.5
+      ],
+      [
+       "content:fish:d2268f9aceeb4a81343d",
+       "swim",
+       0.8
+      ],
+      [
+       "content:fish:5daff47f0fcc0e5e4c98",
+       "eel",
+       0.5
+      ],
+      [
+       "content:fish:46a819e35d7738cb8743",
+       "swim",
+       0.5
+      ],
+      [
+       "content:fish:960e592f8e1212aedf55",
+       "swim",
+       0.4
+      ],
+      [
+       "fish_25_1",
+       "swim",
+       0.5
+      ],
+      [
+       "fish_59_1",
+       "swim",
+       0.45
+      ]
+     ],
+     "closeup_width": 2358
+    },
+    {
+     "id": "stream",
+     "kind": "medium",
+     "cell": [
+      2,
+      10,
+      6,
+      2
+     ],
+     "theme": "stream",
+     "items": [
+      [
+       "content:fish:2189cf63a6ad2ba78bdf",
+       "swim",
+       0.4
+      ],
+      [
+       "content:fish:974ea0c09216b830768c",
+       "swim",
+       0.45
+      ],
+      [
+       "content:fish:f88312bd42df276b67a2",
+       "swim",
+       0.6
+      ],
+      [
+       "fish_04_1",
+       "swim",
+       0.55
+      ],
+      [
+       "content:fish:d37fe079c77d74f9f1d1",
+       "swim",
+       0.45
+      ],
+      [
+       "content:fish:17221624c0bf012b24f1",
+       "bottom",
+       0.5
+      ],
+      [
+       "fish_55_1",
+       "swim",
+       0.4
+      ]
+     ]
+    },
+    {
+     "id": "lake",
+     "kind": "medium",
+     "cell": [
+      10,
+      10,
+      6,
+      2
+     ],
+     "theme": "lake",
+     "items": [
+      [
+       "content:fish:4e20cc49a961737d0717",
+       "swim",
+       0.35
+      ],
+      [
+       "fish_22_1",
+       "swim",
+       0.5
+      ],
+      [
+       "fish_23_1",
+       "swim",
+       0.55
+      ],
+      [
+       "content:fish:da86784e79921327596c",
+       "swim",
+       0.6
+      ],
+      [
+       "fish_57_1",
+       "swim",
+       0.45
+      ]
+     ]
+    },
+    {
+     "id": "pond",
+     "kind": "medium",
+     "cell": [
+      18,
+      10,
+      6,
+      2
+     ],
+     "theme": "pond",
+     "items": [
+      [
+       "content:fish:42a31707aaa1de031643",
+       "bottom",
+       0.5
+      ],
+      [
+       "fish",
+       "swim",
+       0.6
+      ],
+      [
+       "content:fish:a557bf0a7f69cba8207e",
+       "swim",
+       0.55
+      ],
+      [
+       "content:fish:6d0f489ad522388e41b4",
+       "swim",
+       0.6
+      ],
+      [
+       "content:fish:f021adcada1068cc72ba",
+       "swim",
+       0.2
+      ],
+      [
+       "content:fish:459f3c75079def1f9480",
+       "swim",
+       0.4
+      ],
+      [
+       "content:fish:505bf7ae20e812ebe25d",
+       "swim",
+       0.45
+      ]
+     ]
+    },
+    {
+     "id": "hotspring",
+     "kind": "small",
+     "cell": [
+      25,
+      10,
+      2,
+      2
+     ],
+     "theme": "hotspring",
+     "items": [
+      [
+       "fish_56_1",
+       "swim",
+       0.5
+      ]
+     ]
+    },
+    {
+     "id": "cave",
+     "kind": "small",
+     "cell": [
+      28,
+      10,
+      2,
+      2
+     ],
+     "theme": "cave",
+     "items": [
+      [
+       "fish_58_1",
+       "swim",
+       0.6
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.1.0",
+  "status": "acceptance_contract_not_runtime_implementation",
+  "tests": [
+    {
+      "case_id": "wish_gate_and_event_sequence_are_independent",
+      "npc_type": "ordinary_or_marriage_candidate_unpartnered",
+      "initial": {
+        "heart": 2,
+        "completed_even_heart_events": [],
+        "completed_odd_heart_wishes": [1]
+      },
+      "actions_and_expected": [
+        {"action": "gain_affection_until_heart_3", "expected_heart": 3, "must_watch_heart_02_event": false},
+        {"action": "gain_affection_while_wish_03_pending", "expected_heart": 3, "block_reason": "wish_03_incomplete"},
+        {"action": "complete_wish_03", "wish_03_status": "completed", "event_02_status": "unwatched"},
+        {"action": "gain_affection_until_heart_4", "expected_heart": 4, "event_02_status": "unwatched"},
+        {"action": "gain_affection_until_heart_5", "expected_heart": 5, "event_02_status": "unwatched", "event_04_status": "unwatched"},
+        {"action": "attempt_to_trigger_heart_04_event", "allowed_next_event": "heart_02", "heart_04_available_directly": false},
+        {"action": "complete_heart_02_event", "allowed_next_event": "heart_04", "heart": 5},
+        {"action": "attempt_heart_6_without_completed_wish_05", "expected_heart": 5, "block_reason": "wish_05_incomplete"},
+        {"action": "complete_wish_05_then_gain_affection", "expected_heart": 6, "heart_04_event_required_for_affection": false}
+      ]
+    },
+    {
+      "case_id": "separate_heart_and_event_checks",
+      "rules": [
+        "For an increase from odd N to N+1, require completed wish_N; do not require even events.",
+        "For an even-heart narrative event, require its prior even-heart events, plus its own ordinary eligibility; completed wishes do not count as watched events.",
+        "Relationship ceilings (unpartnered max10, dating max14, married max20) remain independent checks."
+      ]
+    }
+  ]
+}

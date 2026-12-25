@@ -1,0 +1,7349 @@
+{
+ "format": 1,
+ "domain": "battle",
+ "entries": {
+  "battle.demo.pair": {"zh": "{a} × {b}", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": ["a", "b"], "status": {"en": "draft", "ja": "draft"}, "en": "{a} × {b}", "ja": "{a} × {b}"},
+  "battle.demo.info": {"zh": "{name}　·　{elements}系　·　{flight}　·　习性「{passive}」", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": ["name", "elements", "flight", "passive"], "status": {"en": "draft", "ja": "draft"}, "en": "{name} · {elements} · {flight} · Ability: {passive}", "ja": "{name}　·　{elements}系　·　{flight}　·　習性「{passive}」"},
+  "battle.demo.fly": {"zh": "可飞", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": [], "status": {"en": "draft", "ja": "draft"}, "en": "Flight capable", "ja": "飛行可"},
+  "battle.demo.ground": {"zh": "地面", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": [], "status": {"en": "draft", "ja": "draft"}, "en": "Grounded", "ja": "地上"},
+  "battle.demo.no_move": {"zh": "少了{organ}，亲本那招「{move}」没法带进招池", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": ["organ", "move"], "status": {"en": "draft", "ja": "draft"}, "en": "Missing {organ} · Cannot inherit {move}", "ja": "{organ}がないため「{move}」は継承不可"},
+  "battle.demo.borrowed_wings": {"zh": "背上借了双翅根　·　身子还留着 {pairs} 对足", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": ["pairs"], "status": {"en": "draft", "ja": "draft"}, "en": "Borrowed dorsal wing roots · {pairs} leg pairs", "ja": "背面の借用翅根 · 脚は{pairs}対"},
+  "battle.demo.moves": {"zh": "刚才使出的继承招　{moves}", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": ["moves"], "status": {"en": "draft", "ja": "draft"}, "en": "Inherited moves used · {moves}", "ja": "使用した継承技　{moves}"},
+  "battle.demo.wait": {"zh": "等待出招", "context": "融合虫实战演示", "source": "tools/art/insect_fusion/demo_battle.gd", "placeholders": [], "status": {"en": "draft", "ja": "draft"}, "en": "Waiting for first move", "ja": "初手を待機中"},
+  "battle.badge.ancient.name": {
+   "zh": "远古虫",
+   "en": "Ancient",
+   "ja": "古代虫",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.ancient.text": {
+   "zh": "从古老琥珀里苏醒的远古虫儿",
+   "en": "An ancient insect revived from amber",
+   "ja": "琥珀からよみがえった古代の虫",
+   "context": "标记图标的鼠标提示：说明",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.fused.name": {
+   "zh": "融合虫",
+   "en": "Fused",
+   "ja": "融合虫",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.fused.text": {
+   "zh": "由两只虫合体融出的新虫",
+   "en": "Born from fusing two insects",
+   "ja": "2匹の虫を融合して生まれた",
+   "context": "标记图标的鼠标提示：说明",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.gu_king.name": {
+   "zh": "蛊王",
+   "en": "Gu King",
+   "ja": "蠱王",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.gu_king.text": {
+   "zh": "养蛊瓮里一路拼到最后的胜者",
+   "en": "The last one standing in the gu jar",
+   "ja": "養蠱の甕で最後まで勝ち残った1匹",
+   "context": "标记图标的鼠标提示：说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.badge.legendary.name": {
+   "zh": "传说虫",
+   "en": "Legendary",
+   "ja": "伝説の虫",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.legendary.text": {
+   "zh": "传闻中才会遇上的稀罕虫",
+   "en": "An insect of legend, extremely rare",
+   "ja": "伝説に出てくる虫。めったにいない",
+   "context": "标记图标的鼠标提示：说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.badge.pedigree.name": {
+   "zh": "名门",
+   "en": "Pedigree",
+   "ja": "名門",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.pedigree.text": {
+   "zh": "传代培养到第五代往上的好血统",
+   "en": "A bloodline bred to the fifth generation or beyond",
+   "ja": "5代目まで代々掛け合わせた血統",
+   "context": "标记图标的鼠标提示：说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.badge.shiny.name": {
+   "zh": "异色",
+   "en": "Rare Color",
+   "ja": "色違い",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.shiny.text": {
+   "zh": "体色跟平常同类不一样的异色虫",
+   "en": "A rare individual colored unlike others of its kind",
+   "ja": "同じ種類と色が違う、めずらしい個体",
+   "context": "标记图标的鼠标提示：说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.badge.well_fed.name": {
+   "zh": "精养",
+   "en": "Well-Raised",
+   "ja": "手塩育ち",
+   "context": "标记图标的鼠标提示：名字",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.badge.well_fed.text": {
+   "zh": "六项底子全吃得饱饱满满",
+   "en": "Fed to the max in all six stats",
+   "ja": "6項目すべて育て切った",
+   "context": "标记图标的鼠标提示：说明",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.callout.ambush": {
+   "zh": "{a}「伏击」抢先偷袭得手",
+   "en": "{a}'s Ambush: the first strike lands from behind!",
+   "ja": "{a}の「伏撃」：最初の一撃が背後から命中！",
+   "context": "提示条：伏击被动（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "a"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.back": {
+   "zh": "{a}溜到身后打了个正着",
+   "en": "{a} circles behind and lands a hit!",
+   "ja": "{a}が背後に回りこんで命中！",
+   "context": "提示条：背击（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "a"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.counter": {
+   "zh": "{b}「弹跳」闪开顺势还了一记",
+   "en": "{b}'s Spring: dodges and strikes back",
+   "ja": "{b}の「跳ね返し」：かわして反撃",
+   "context": "提示条：弹跳被动（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.critical": {
+   "zh": "{a}暴击！",
+   "en": "{a} lands a critical hit!",
+   "ja": "{a}の会心の一撃！",
+   "context": "提示条：暴击",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "a"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.callout.evade": {
+   "zh": "{b}凭「{name}」避开了这一招",
+   "en": "{b} dodges ({name})",
+   "ja": "{b}は「{name}」でかわした",
+   "context": "提示条：靠被动闪开，{name} 被动名（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b",
+    "name"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.flight": {
+   "zh": "{b}发动「飞行」振翅拉开",
+   "en": "{b}'s Flight: takes off and breaks away",
+   "ja": "{b}の「飛行」：飛び立って離脱",
+   "context": "提示条：飞行被动脱离（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.flip": {
+   "zh": "{b}摔了个四脚朝天，挨打多掉三成血",
+   "en": "{b} is flipped over and takes 30% more damage",
+   "ja": "{b}がひっくり返された。受けるダメージ3割増し",
+   "context": "提示条：掀翻（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.flip_overpower": {
+   "zh": "块头压着打！{b}被一把掀翻，受击加三成伤",
+   "en": "Size advantage! {b} is flipped over and takes 30% more damage",
+   "ja": "体格差で圧倒！{b}がひっくり返された。受けるダメージ3割増し",
+   "context": "提示条：大一档以上的虫把对手掀翻",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.callout.jaw": {
+   "zh": "{a}「大颚」死死钳住{b}",
+   "en": "{a}'s Mandibles clamp onto {b}",
+   "ja": "{a}の「大あご」が{b}をはさんだ",
+   "context": "提示条：大颚被动夹住对方（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "a",
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.last_stand": {
+   "zh": "{who}「不死」硬撑着保住 1 点体力",
+   "en": "{who}'s Undying: hangs on with 1 HP!",
+   "ja": "{who}の「不死身」：体力1で踏みとどまった！",
+   "context": "提示条：原蜚蠊的不死（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "who"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.passive": {
+   "zh": "{who}「{name}」：{what}",
+   "en": "{who}'s {name}: {what}",
+   "ja": "{who}の「{name}」：{what}",
+   "context": "提示条：习性被动起作用，{name} 被动名，{what} 效果",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "name",
+    "what",
+    "who"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.callout.passive_flash": {
+   "zh": "{other}眼睛一花，这下容易打偏",
+   "en": "{other}'s attacks are more likely to miss",
+   "ja": "{other}の攻撃が外れやすくなった",
+   "context": "提示条：荧光、炫光被动的效果（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "other"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.passive_frenzy": {
+   "zh": "体力掉过半，出招倒更快了",
+   "en": "Below half HP: attacks faster",
+   "ja": "体力が半分を切って、攻撃が速くなった",
+   "context": "提示条：狂暴被动的效果（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.passive_golden_molt": {
+   "zh": "眼看倒了下去，转眼又挣起身！",
+   "en": "Fell, then rose again!",
+   "ja": "倒れたのに復活した！",
+   "context": "提示条：金蝉脱壳的效果",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.callout.passive_grit": {
+   "zh": "体力剩不到三成，甲壳愈发吃硬",
+   "en": "Below 30% HP: Defense up",
+   "ja": "体力が3割を切って、防御アップ",
+   "context": "提示条：坚忍被动的效果（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.passive_play_dead": {
+   "zh": "吃下重击躺倒装死，险险留住 1 点体力",
+   "en": "Took a fatal blow but played dead and kept 1 HP!",
+   "ja": "とどめの一撃を死んだふりでしのぎ、体力1で残った！",
+   "context": "提示条：装死被动的效果（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.passive_song": {
+   "zh": "{other}气势被压下去，攻击降了一档",
+   "en": "{other}'s Attack drops a level",
+   "ja": "{other}の攻撃が1段階下がった",
+   "context": "提示条：鸣唱被动的效果，{other} 是受影响的一方（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "other"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.rested": {
+   "zh": "{who}把气喘匀了",
+   "en": "{who} has caught its breath",
+   "ja": "{who}が息を整えた",
+   "context": "提示条：从疲劳里缓过来（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "who"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.scythe": {
+   "zh": "{a}「镰刀」抄后挥出狠狠一暴击",
+   "en": "{a}'s Scythe: a critical slash from behind!",
+   "ja": "{a}の「鎌」：背後からの一撃が会心！",
+   "context": "提示条：镰刀被动（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "a"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.sever_jaws": {
+   "zh": "{b}磕断一边颚，撕咬使不上劲",
+   "en": "{b} loses a mandible (weaker)!",
+   "ja": "{b}の大あごが片方折れた（力が落ちる）！",
+   "context": "提示条：断颚（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.sever_legs": {
+   "zh": "{b}折了一条腿，步子拖慢不少",
+   "en": "{b} loses a leg (slower)!",
+   "ja": "{b}の脚が1本折れた（遅くなる）！",
+   "context": "提示条：断足（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.sever_other": {
+   "zh": "{b}身上折损了一处部位",
+   "en": "{b} loses a limb!",
+   "ja": "{b}の体の一部が折れた！",
+   "context": "提示条：断了别的部位（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.sever_wings": {
+   "zh": "{b}伤了一只翅，扑腾起来发飘",
+   "en": "{b} loses a wing (less agile)!",
+   "ja": "{b}の翅が1枚折れた（動きが鈍る）！",
+   "context": "提示条：断翅（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.tired": {
+   "zh": "{who}跑岔了气，出手慢、力道也轻",
+   "en": "{who} is tired: slower attacks, less damage",
+   "ja": "{who}が疲れた：攻撃が遅く、ダメージも下がる",
+   "context": "提示条：进入疲劳（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "who"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.callout.venom": {
+   "zh": "{a}「毒腺」渗毒，{b}中了毒",
+   "en": "{a}'s Venom Gland: {b} is poisoned",
+   "ja": "{a}の「毒腺」：{b}が毒を受けた",
+   "context": "提示条：毒刺被动让对方中毒（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [
+    "a",
+    "b"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.insect.ue4b889e58fb6e899ab": {
+   "zh": "三叶虫",
+   "en": "Trilobite",
+   "ja": "三葉虫",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue4b89ce4ba9ae9a39ee89d97": {
+   "zh": "东亚飞蝗",
+   "en": "Migratory Locust",
+   "ja": "トノサマバッタ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue4bbb0e6b3b3e89dbd": {
+   "zh": "仰泳蝽",
+   "en": "Backswimmer",
+   "ja": "マツモムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue585b0e88ab1e89eb3e89e82": {
+   "zh": "兰花螳螂",
+   "en": "Orchid Mantis",
+   "ja": "ハナカマキリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue586ace5b0bae89bbe": {
+   "zh": "冬尺蛾",
+   "en": "Winter Moth",
+   "ja": "フユシャク",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue587a4e89db6": {
+   "zh": "凤蝶",
+   "en": "Swallowtail",
+   "ja": "アゲハチョウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue588bae99381e794b2": {
+   "zh": "刺铁甲",
+   "en": "Spiny Leaf Beetle",
+   "ja": "トゲハムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue58e9fe89c9ae8a08a": {
+   "zh": "原蜚蠊",
+   "en": "Proto-Roach",
+   "ja": "原始ゴキブリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue58fa4e9a9ace99986": {
+   "zh": "古马陆",
+   "en": "Ancient Millipede",
+   "ja": "古代ヤスデ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue58fa9e5a4b4e899ab": {
+   "zh": "叩头虫",
+   "en": "Click Beetle",
+   "ja": "コメツキムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue58fb6e4979b": {
+   "zh": "叶䗛",
+   "en": "Leaf Insect",
+   "ja": "コノハムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue59ca3e794b2e899ab": {
+   "zh": "圣甲虫",
+   "en": "Scarab",
+   "ja": "スカラベ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue59f8be891ace899ab": {
+   "zh": "埋葬虫",
+   "en": "Burying Beetle",
+   "ja": "シデムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5a4a7e89a8a": {
+   "zh": "大蚊",
+   "en": "Crane Fly",
+   "ja": "ガガンボ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5a4a9e7899b": {
+   "zh": "天牛",
+   "en": "Longhorn Beetle",
+   "ja": "カミキリムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5a587e899be": {
+   "zh": "奇虾",
+   "en": "Anomalocaris",
+   "ja": "アノマロカリス",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5b7a8e59e8be58fa4e8b7b3e89aa4": {
+   "zh": "巨型古跳蚤",
+   "en": "Giant Ancient Flea",
+   "ja": "巨大古代ノミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5b7a8e88489e89cbbe89c93": {
+   "zh": "巨脉蜻蜓",
+   "en": "Meganeura",
+   "ja": "メガネウラ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5b7a8e9bdbfe89b89": {
+   "zh": "巨齿蛉",
+   "en": "Giant Dobsonfly",
+   "ja": "ヘビトンボ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue5bda9e899b9e59089e4b881e899ab": {
+   "zh": "彩虹吉丁虫",
+   "en": "Rainbow Jewel Beetle",
+   "ja": "ニジタマムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue68b9fe6ada5e794b2": {
+   "zh": "拟步甲",
+   "en": "Darkling Beetle",
+   "ja": "ゴミムシダマシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue68f90e781afe899ab": {
+   "zh": "提灯虫",
+   "en": "Lanternfly",
+   "ja": "ビワハゴロモ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue68f90e790b4e794b2": {
+   "zh": "提琴甲",
+   "en": "Violin Beetle",
+   "ja": "バイオリンムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue697a5e69cace889b2e89f8c": {
+   "zh": "日本色蟌",
+   "en": "Japanese Jewelwing",
+   "ja": "ニホンカワトンボ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue699b6e79fb3e89d8e": {
+   "zh": "晶石蝎",
+   "en": "Crystal Scorpion",
+   "ja": "水晶サソリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue69c88e58589e5a4a9e89a95e89bbe": {
+   "zh": "月光天蚕蛾",
+   "en": "Moonlight Silkmoth",
+   "ja": "月光ヤママユ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue69dbfe8b6b3e9b28e": {
+   "zh": "板足鲎",
+   "en": "Sea Scorpion",
+   "ja": "ウミサソリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue69eafe58fb6e89db6": {
+   "zh": "枯叶蝶",
+   "en": "Dead Leaf Butterfly",
+   "ja": "コノハチョウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue6a4bfe8b1a1": {
+   "zh": "椿象",
+   "en": "Stink Bug",
+   "ja": "カメムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue6b0b4e9bbbe": {
+   "zh": "水黾",
+   "en": "Water Strider",
+   "ja": "アメンボ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue6b2b3e7aba5e6b0b4e899ab": {
+   "zh": "河童水虫",
+   "en": "Kappa Water Bug",
+   "ja": "カッパミズムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue6b49ee7a9b4e890a4": {
+   "zh": "洞穴萤",
+   "en": "Cave Glowworm",
+   "ja": "ドウクツボタル",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue781afe7acbce89bbe": {
+   "zh": "灯笼蛾",
+   "en": "Lantern Moth",
+   "ja": "チョウチンガ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue781b6e9a9ac": {
+   "zh": "灶马",
+   "en": "Camel Cricket",
+   "ja": "カマドウマ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7868ae89c82": {
+   "zh": "熊蜂",
+   "en": "Bumblebee",
+   "ja": "マルハナバチ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue78694e5b2a9e794b2": {
+   "zh": "熔岩甲",
+   "en": "Lava Beetle",
+   "ja": "溶岩甲虫",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue78b90e781abe794b2": {
+   "zh": "狐火甲",
+   "en": "Foxfire Beetle",
+   "ja": "狐火甲虫",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue78bace8a792e4bb99": {
+   "zh": "独角仙",
+   "en": "Rhinoceros Beetle",
+   "ja": "カブトムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue790a5e78f80e89a81": {
+   "zh": "琥珀蚁",
+   "en": "Amber Ant",
+   "ja": "琥珀アリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue793a2e899ab": {
+   "zh": "瓢虫",
+   "en": "Ladybug",
+   "ja": "テントウムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue794b0e9b396": {
+   "zh": "田鳖",
+   "en": "Giant Water Bug",
+   "ja": "タガメ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue799bde89a81": {
+   "zh": "白蚁",
+   "en": "Termite",
+   "ja": "シロアリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue79bb2e79cbce794b2e899ab": {
+   "zh": "盲眼甲虫",
+   "en": "Blind Cave Beetle",
+   "ja": "ドウクツゴミムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue79bb2e89b9b": {
+   "zh": "盲蛛",
+   "en": "Harvestman",
+   "ja": "ザトウムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue79fb3e89bbe": {
+   "zh": "石蛾",
+   "en": "Caddisfly",
+   "ja": "トビケラ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7a9b4e5b185e9a9ace99986": {
+   "zh": "穴居马陆",
+   "en": "Cave Millipede",
+   "ja": "ドウクツヤスデ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7aa81e79cbce89d87": {
+   "zh": "突眼蝇",
+   "en": "Stalk-eyed Fly",
+   "ja": "シュモクバエ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7abb9e88a82e899ab": {
+   "zh": "竹节虫",
+   "en": "Stick Insect",
+   "ja": "ナナフシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7baa2e5a898e58d8e": {
+   "zh": "红娘华",
+   "en": "Water Scorpion",
+   "ja": "タイコウチ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7baa2e89cbbe89c93": {
+   "zh": "红蜻蜓",
+   "en": "Red Dragonfly",
+   "ja": "アカトンボ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7babae7bb87e5a898": {
+   "zh": "纺织娘",
+   "en": "Weaver Katydid",
+   "ja": "クツワムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue7bb9ce696b0e5a687": {
+   "zh": "络新妇",
+   "en": "Golden Orb-weaver",
+   "ja": "ジョロウグモ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue883a1e89c82": {
+   "zh": "胡蜂",
+   "en": "Hornet",
+   "ja": "スズメバチ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue88d89e89b89": {
+   "zh": "草蛉",
+   "en": "Lacewing",
+   "ja": "クサカゲロウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue890a4e781abe899ab": {
+   "zh": "萤火虫",
+   "en": "Firefly",
+   "ja": "ホタル",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8998ee794b2": {
+   "zh": "虎甲",
+   "en": "Tiger Beetle",
+   "ja": "ハンミョウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89a82e89a81": {
+   "zh": "蚂蚁",
+   "en": "Ant",
+   "ja": "アリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89ab0e89c92": {
+   "zh": "蚰蜒",
+   "en": "House Centipede",
+   "ja": "ゲジ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89ab1e89ca2": {
+   "zh": "蚱蜢",
+   "en": "Grasshopper",
+   "ja": "バッタ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89b87e89b89": {
+   "zh": "蛇蛉",
+   "en": "Snakefly",
+   "ja": "ラクダムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89ba9e8a08a": {
+   "zh": "蛩蠊",
+   "en": "Ice Crawler",
+   "ja": "ガロアムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89c88e89aa3": {
+   "zh": "蜈蚣",
+   "en": "Centipede",
+   "ja": "ムカデ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89c89e89da3": {
+   "zh": "蜉蝣",
+   "en": "Mayfly",
+   "ja": "カゲロウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89c9ce89c82": {
+   "zh": "蜜蜂",
+   "en": "Honeybee",
+   "ja": "ミツバチ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89d88e89d88": {
+   "zh": "蝈蝈",
+   "en": "Bush Cricket",
+   "ja": "キリギリス",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89d89": {
+   "zh": "蝉",
+   "en": "Cicada",
+   "ja": "セミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89d8ee89b89": {
+   "zh": "蝎蛉",
+   "en": "Scorpionfly",
+   "ja": "シリアゲムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89dbce89b84": {
+   "zh": "蝼蛄",
+   "en": "Mole Cricket",
+   "ja": "ケラ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89eb3e89b89": {
+   "zh": "螳蛉",
+   "en": "Mantidfly",
+   "ja": "カマキリモドキ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89eb3e89e82": {
+   "zh": "螳螂",
+   "en": "Mantis",
+   "ja": "カマキリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue89f8be89f80": {
+   "zh": "蟋蟀",
+   "en": "Cricket",
+   "ja": "コオロギ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8a0bce89e8b": {
+   "zh": "蠼螋",
+   "en": "Earwig",
+   "ja": "ハサミムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8a1a3e9b1bc": {
+   "zh": "衣鱼",
+   "en": "Silverfish",
+   "ja": "シミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8a792e89d89": {
+   "zh": "角蝉",
+   "en": "Treehopper",
+   "ja": "ツノゼミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8b186e5a898": {
+   "zh": "豆娘",
+   "en": "Damselfly",
+   "ja": "イトトンボ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8b189e794b2": {
+   "zh": "豉甲",
+   "en": "Whirligig Beetle",
+   "ja": "ミズスマシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8b1a1e9bcbbe899ab": {
+   "zh": "象鼻虫",
+   "en": "Weevil",
+   "ja": "ゾウムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8b7b3e89b9b": {
+   "zh": "跳蛛",
+   "en": "Jumping Spider",
+   "ja": "ハエトリグモ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue8bdaee8838ce78c8ee89dbd": {
+   "zh": "轮背猎蝽",
+   "en": "Wheel Bug",
+   "ja": "ヨコヅナサシガメ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9808fe7bf85e5a4a9e89bbe": {
+   "zh": "透翅天蛾",
+   "en": "Clearwing Hawkmoth",
+   "ja": "オオスカシバ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue98791e89d89": {
+   "zh": "金蝉",
+   "en": "Golden Cicada",
+   "ja": "キンゼミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue98791e9929fe584bf": {
+   "zh": "金钟儿",
+   "en": "Bell Cricket",
+   "ja": "スズムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue98791e9be9fe5ad90": {
+   "zh": "金龟子",
+   "en": "Chafer",
+   "ja": "コガネムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue994b9e5bda2e899ab": {
+   "zh": "锹形虫",
+   "en": "Stag Beetle",
+   "ja": "クワガタムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue995bfe5b0bee5a7ace89c82": {
+   "zh": "长尾姬蜂",
+   "en": "Long-tailed Ichneumon",
+   "ja": "オナガバチ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue995bfe6889fe5a4a7e5859ce899ab": {
+   "zh": "长戟大兜虫",
+   "en": "Hercules Beetle",
+   "ja": "ヘラクレスオオカブト",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue995bfe88782e5a4a9e7899b": {
+   "zh": "长臂天牛",
+   "en": "Harlequin Beetle",
+   "ja": "テナガカミキリ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue995bfe9a288e8b1a1e9bcbbe899ab": {
+   "zh": "长颈象鼻虫",
+   "en": "Giraffe Weevil",
+   "ja": "キリンクビナガオトシブミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue99a90e7bf85e899ab": {
+   "zh": "隐翅虫",
+   "en": "Rove Beetle",
+   "ja": "ハネカクシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue99baae89aa4": {
+   "zh": "雪蚤",
+   "en": "Snow Flea",
+   "ja": "ユキノミ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue99baae89d8ee89b89": {
+   "zh": "雪蝎蛉",
+   "en": "Snow Scorpionfly",
+   "ja": "ユキシリアゲ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue99bb7e585bde89f8b": {
+   "zh": "雷兽蟋",
+   "en": "Thunderbeast Cricket",
+   "ja": "雷獣コオロギ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue99c9ce89db6": {
+   "zh": "霜蝶",
+   "en": "Frost Butterfly",
+   "ja": "シモチョウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue99eade89b9b": {
+   "zh": "鞭蛛",
+   "en": "Whip Spider",
+   "ja": "ウデムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9aa86e9a9bce89c98e89b9b": {
+   "zh": "骆驼蜘蛛",
+   "en": "Camel Spider",
+   "ja": "ヒヨケムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9b28e": {
+   "zh": "鲎",
+   "en": "Horseshoe Crab",
+   "ja": "カブトガニ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9b9bfe8a792e994b9e794b2": {
+   "zh": "鹿角锹甲",
+   "en": "Antlered Stag Beetle",
+   "ja": "シカクワガタ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9bca0e5a687": {
+   "zh": "鼠妇",
+   "en": "Pill Bug",
+   "ja": "ダンゴムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9be99e899b1": {
+   "zh": "龙虱",
+   "en": "Diving Beetle",
+   "ja": "ゲンゴロウ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.insect.ue9be9fe794b2e899ab": {
+   "zh": "龟甲虫",
+   "en": "Tortoise Beetle",
+   "ja": "カメノコハムシ",
+   "context": "虫名（斗虫画面的名牌、胜利画面）",
+   "source": "config/items_v2.json",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.ambush.name": {
+   "zh": "伏击",
+   "en": "Ambush",
+   "ja": "伏撃",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.ancient_power.name": {
+   "zh": "远古之力",
+   "en": "Ancient Power",
+   "ja": "太古の力",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.bounce.name": {
+   "zh": "弹跳",
+   "en": "Spring",
+   "ja": "跳ね返し",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.cold_resist.name": {
+   "zh": "耐寒",
+   "en": "Cold-Hardy",
+   "ja": "耐寒",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.colony.name": {
+   "zh": "群居",
+   "en": "Colony",
+   "ja": "群れ暮らし",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.crystal_armor.name": {
+   "zh": "晶甲",
+   "en": "Crystal Armor",
+   "ja": "水晶の甲",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.flash.name": {
+   "zh": "炫光",
+   "en": "Dazzle",
+   "ja": "目くらまし",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.flight.name": {
+   "zh": "飞行",
+   "en": "Flight",
+   "ja": "飛行",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.frenzy.name": {
+   "zh": "狂暴",
+   "en": "Frenzy",
+   "ja": "狂暴",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.golden_molt.name": {
+   "zh": "金蝉脱壳",
+   "en": "Golden Molt",
+   "ja": "金蝉脱殻",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.grass_flip.name": {
+   "zh": "引草·翻身",
+   "en": "Lure grass · Flip Back",
+   "ja": "誘い草・起き上がり",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.grass_rally.name": {
+   "zh": "引草·斗志",
+   "en": "Lure grass · Rally",
+   "ja": "誘い草・闘志",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.grass_rest.name": {
+   "zh": "引草·回气",
+   "en": "Lure grass · Recover",
+   "ja": "誘い草・息つぎ",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.grit.name": {
+   "zh": "坚忍",
+   "en": "Grit",
+   "ja": "粘り強さ",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.hard_shell.name": {
+   "zh": "硬壳",
+   "en": "Hard Shell",
+   "ja": "硬い殻",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.horn_toss.name": {
+   "zh": "角挑",
+   "en": "Horn Toss",
+   "ja": "角投げ",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.jaw_lock.name": {
+   "zh": "大颚",
+   "en": "Mandibles",
+   "ja": "大あご",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.last_stand.name": {
+   "zh": "不死",
+   "en": "Undying",
+   "ja": "不死身",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.play_dead.name": {
+   "zh": "装死",
+   "en": "Play Dead",
+   "ja": "死んだふり",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.scales.name": {
+   "zh": "鳞粉",
+   "en": "Scales",
+   "ja": "りん粉",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.scythe.name": {
+   "zh": "镰刀",
+   "en": "Scythe",
+   "ja": "鎌",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.song.name": {
+   "zh": "鸣唱",
+   "en": "Song",
+   "ja": "鳴き歌",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.spines.name": {
+   "zh": "刺毛",
+   "en": "Spiny Hairs",
+   "ja": "刺し毛",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.venom.name": {
+   "zh": "毒刺",
+   "en": "Venom Spine",
+   "ja": "毒トゲ",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.passive.vigor.name": {
+   "zh": "耐力",
+   "en": "Vigor",
+   "ja": "持久力",
+   "context": "习性被动的名字（斗虫提示条、虫的被动说明）",
+   "source": "ui/battle/battle_text.gd:passive_name（简中在 core/battle_insight.gd 的 PASSIVES）",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.playstyle.assault": {
+   "zh": "猛攻",
+   "en": "Assault",
+   "ja": "猛攻",
+   "context": "打法的叫法（对决画面名牌、提示条）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.playstyle.grapple": {
+   "zh": "缠斗",
+   "en": "Grapple",
+   "ja": "組み討ち",
+   "context": "打法的叫法（对决画面名牌、提示条）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.playstyle.guard": {
+   "zh": "稳守",
+   "en": "Guard",
+   "ja": "守り固め",
+   "context": "打法的叫法（对决画面名牌、提示条）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.playstyle.skirmish": {
+   "zh": "游击",
+   "en": "Skirmish",
+   "ja": "遊撃",
+   "context": "打法的叫法（对决画面名牌、提示条）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.side.mine": {
+   "zh": "我方",
+   "en": "Ally",
+   "ja": "味方",
+   "context": "提示条里指玩家这边的虫",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.side.theirs": {
+   "zh": "对手",
+   "en": "Foe",
+   "ja": "相手",
+   "context": "提示条里指对方的虫",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.size.1": {
+   "zh": "特小",
+   "en": "Tiny",
+   "ja": "極小",
+   "context": "体型第 1 档（鼠标提示、说明里用，画面上是图标）",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.size.2": {
+   "zh": "小",
+   "en": "Small",
+   "ja": "小",
+   "context": "体型第 2 档",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.size.3": {
+   "zh": "中",
+   "en": "Medium",
+   "ja": "中",
+   "context": "体型第 3 档",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.size.4": {
+   "zh": "大",
+   "en": "Large",
+   "ja": "大",
+   "context": "体型第 4 档",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.size.5": {
+   "zh": "特大",
+   "en": "Huge",
+   "ja": "特大",
+   "context": "体型第 5 档",
+   "source": "ui/components/insect_badges.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue4b88de6adbb": {
+   "zh": "不死",
+   "en": "Undying",
+   "ja": "不死身",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue4b8bee9878d": {
+   "zh": "举重",
+   "en": "Heavy Lift",
+   "ja": "持ち上げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue4b998e9a38e": {
+   "zh": "乘风",
+   "en": "Ride the Wind",
+   "ja": "風乗り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue4baa7e58db5e7aea1e992bbe588ba": {
+   "zh": "产卵管钻刺",
+   "en": "Ovipositor Drill",
+   "ja": "産卵管突き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue4bbb0e6b3b3e7aa81e588ba": {
+   "zh": "仰泳突刺",
+   "en": "Backstroke Stab",
+   "ja": "背泳ぎ突き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue4bc91e681af": {
+   "zh": "休息",
+   "en": "Rest",
+   "ja": "ひと休み",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58092e7ab8be596b7e99bbe": {
+   "zh": "倒立喷雾",
+   "en": "Headstand Spray",
+   "ja": "逆立ち噴霧",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5809fe58a9b": {
+   "zh": "借力",
+   "en": "Borrowed Force",
+   "ja": "力借り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58187e79cbce7bab9": {
+   "zh": "假眼纹",
+   "en": "Eyespots",
+   "ja": "目玉模様",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5819ce69e9de7aa81e8a2ad": {
+   "zh": "停枝突袭",
+   "en": "Perch Ambush",
+   "ja": "止まり枝の奇襲",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue586b0e99a99e4bc8fe592ac": {
+   "zh": "冰隙伏咬",
+   "en": "Ice-Crack Bite",
+   "ja": "氷の割れ目噛み",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5879de8a786e9a39ee68991": {
+   "zh": "凝视飞扑",
+   "en": "Stare and Pounce",
+   "ja": "にらみ飛びかかり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58883e9a38e": {
+   "zh": "刃风",
+   "en": "Blade Wind",
+   "ja": "刃風",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58892e6b0b4e586b2": {
+   "zh": "划水冲",
+   "en": "Paddle Dash",
+   "ja": "水かき突進",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue588a8e59c9fe689ace6b299": {
+   "zh": "刨土扬沙",
+   "en": "Kick Up Dirt",
+   "ja": "砂かけ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue588bae590b8": {
+   "zh": "刺吸",
+   "en": "Pierce and Sip",
+   "ja": "刺し吸い",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue588bae59699e6b3a8e6af92": {
+   "zh": "刺喙注毒",
+   "en": "Venom Beak",
+   "ja": "毒くちばし",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue589a7e6af92e99288": {
+   "zh": "剧毒针",
+   "en": "Deadly Sting",
+   "ja": "猛毒針",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue589aae9bdbf": {
+   "zh": "剪齿",
+   "en": "Shear Bite",
+   "ja": "はさみ歯",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58c96e69e9d": {
+   "zh": "化枝",
+   "en": "Twig Disguise",
+   "ja": "枝化け",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58d83e5b9b4e9b8a3": {
+   "zh": "千年鸣",
+   "en": "Millennial Song",
+   "ja": "千年の鳴き声",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58d83e8b6b3e7a2be": {
+   "zh": "千足碾",
+   "en": "Thousand-Leg Crush",
+   "ja": "千足ひき",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58d83e9878ce8bf81e9a39e": {
+   "zh": "千里迁飞",
+   "en": "Long Migration",
+   "ja": "千里の渡り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58d83e992a7e8a792": {
+   "zh": "千钧角",
+   "en": "Mighty Horn",
+   "ja": "千鈞の角",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58db7e79083": {
+   "zh": "卷球",
+   "en": "Roll Up",
+   "ja": "丸まる",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58db7e79083e6bb9ae6929e": {
+   "zh": "卷球滚撞",
+   "en": "Rolling Ram",
+   "ja": "丸まり体当たり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58db7e794b2": {
+   "zh": "卷甲",
+   "en": "Shell Curl",
+   "ja": "甲羅巻き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58f89e8a792e68c91e9a39e": {
+   "zh": "叉角挑飞",
+   "en": "Fork Horn Toss",
+   "ja": "叉角はね上げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58f8ce6889fe992b3e4b8be": {
+   "zh": "双戟钳举",
+   "en": "Twin Pincer Lift",
+   "ja": "双角持ち上げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58f8ce995b0e99481": {
+   "zh": "双镰锁",
+   "en": "Double Scythe Lock",
+   "ja": "双鎌固め",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58f91e58589": {
+   "zh": "发光",
+   "en": "Glow",
+   "ja": "発光",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58fa9e5bcb9": {
+   "zh": "叩弹",
+   "en": "Click Jump",
+   "ja": "パッチン跳ね",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue58fb6e78987e69187e69bb3": {
+   "zh": "叶片摇曳",
+   "en": "Leaf Sway",
+   "ja": "木の葉揺らし",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue59088e7bf85e99a90e8baab": {
+   "zh": "合翅隐身",
+   "en": "Folded-Wing Hide",
+   "ja": "羽たたみ隠れ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5908ee885bfe8b9ac": {
+   "zh": "后腿蹬",
+   "en": "Hind Kick",
+   "ja": "後ろ足蹴り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue59090e4b89d": {
+   "zh": "吐丝",
+   "en": "Spin Silk",
+   "ja": "糸吐き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue591bce590b8e7aea1e588ba": {
+   "zh": "呼吸管刺",
+   "en": "Snorkel Stab",
+   "ja": "呼吸管突き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue592ace4ba86e5b0b1e8b791": {
+   "zh": "咬了就跑",
+   "en": "Bite and Run",
+   "ja": "かみ逃げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue59583e592ac": {
+   "zh": "啃咬",
+   "en": "Gnaw",
+   "ja": "かじる",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue596b7e4b89d": {
+   "zh": "喷丝",
+   "en": "Silk Spray",
+   "ja": "糸噴き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue596b7e783ade6b6b2": {
+   "zh": "喷热液",
+   "en": "Hot Spray",
+   "ja": "熱液噴射",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue596b7e887ade6b6b2": {
+   "zh": "喷臭液",
+   "en": "Stink Spray",
+   "ja": "臭液噴射",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue596b7e89a81e985b8": {
+   "zh": "喷蚁酸",
+   "en": "Formic Spray",
+   "ja": "蟻酸噴射",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue597a1e99c87": {
+   "zh": "嗡震",
+   "en": "Buzz",
+   "ja": "ブンブン震え",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue59b9ee9a9ace69eaa": {
+   "zh": "回马枪",
+   "en": "Turnabout Strike",
+   "ja": "振り返り突き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5a4a7e9a29ae59b9ee592ac": {
+   "zh": "大颚回咬",
+   "en": "Jaw Counter",
+   "ja": "大あご返し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5a4b9e69194": {
+   "zh": "夹摔",
+   "en": "Pinch Throw",
+   "ja": "はさみ投げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5a99ae9a39ee4b9b1e8889e": {
+   "zh": "婚飞乱舞",
+   "en": "Nuptial Swarm Dance",
+   "ja": "婚姻飛行の乱舞",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5af92e5a49ce68cafe7bf85": {
+   "zh": "寒夜振翅",
+   "en": "Frost-Night Flutter",
+   "ja": "寒夜の羽ばたき",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5b08fe995b0e7aa81e588ba": {
+   "zh": "小镰突刺",
+   "en": "Small Scythe Jab",
+   "ja": "小鎌突き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5b0bee58991e69291e7bfbb": {
+   "zh": "尾剑撑翻",
+   "en": "Tail Sword Flip",
+   "ja": "尾剣返し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5b0bee99397e5a4b9": {
+   "zh": "尾铗夹",
+   "en": "Tail Pincer",
+   "ja": "尾ばさみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5b7a8e788aae694abe9a39f": {
+   "zh": "巨爪攫食",
+   "en": "Giant Claw Grab",
+   "ja": "大爪つかみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5b7a8e89eafe4b9b1e589aa": {
+   "zh": "巨螯乱剪",
+   "en": "Giant Claw Frenzy",
+   "ja": "大ばさみ乱れ切り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue5bcb9e5b0be": {
+   "zh": "弹尾",
+   "en": "Tail Spring",
+   "ja": "尾ばね",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue682ace5819c": {
+   "zh": "悬停",
+   "en": "Hover",
+   "ja": "ホバリング",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue682ace5819ce588bae590b8": {
+   "zh": "悬停刺吸",
+   "en": "Hover Pierce",
+   "ja": "ホバリング刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6868be6b094": {
+   "zh": "憋气",
+   "en": "Hold Breath",
+   "ja": "息止め",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68981e8baabe6bd9ce8a18c": {
+   "zh": "扁身潜行",
+   "en": "Flat Creep",
+   "ja": "ぺったり忍び",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68987e7bf85e8b5b7e9a38e": {
+   "zh": "扇翅起风",
+   "en": "Wing Gust",
+   "ja": "羽ばたき風",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68a96e8b6b3e8bfb7e68391": {
+   "zh": "抖足迷惑",
+   "en": "Leg Feint",
+   "ja": "足ふりまどわし",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68aa4e882a2": {
+   "zh": "护肢",
+   "en": "Guard Limbs",
+   "ja": "肢守り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68ab1e4bd8fe588bae590b8": {
+   "zh": "抱住刺吸",
+   "en": "Clutch and Pierce",
+   "ja": "抱きつき刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68ab1e587bb": {
+   "zh": "抱击",
+   "en": "Clutch Strike",
+   "ja": "抱きつき",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68b8de7bf85": {
+   "zh": "拍翅",
+   "en": "Wing Slap",
+   "ja": "羽打ち",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68c91e8a792": {
+   "zh": "挑角",
+   "en": "Horn Flick",
+   "ja": "角すくい",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68cafe7bf85e586b2": {
+   "zh": "振翅冲",
+   "en": "Wing Dash",
+   "ja": "羽ばたき突進",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68cafe7bf85e6929e": {
+   "zh": "振翅撞",
+   "en": "Wing Ram",
+   "ja": "羽ばたき体当たり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68cafe7bf85e9b8a3": {
+   "zh": "振翅鸣",
+   "en": "Wing Chirp",
+   "ja": "羽鳴らし",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68e80e7bfbb": {
+   "zh": "掀翻",
+   "en": "Overturn",
+   "ja": "ひっくり返し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue68ea8e7b2aae79083": {
+   "zh": "推粪球",
+   "en": "Dung Ball Push",
+   "ja": "ふん玉押し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue69292e6af92e6af9b": {
+   "zh": "撒毒毛",
+   "en": "Toxic Hairs",
+   "ja": "毒毛まき",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue69292e9b39ee7b289": {
+   "zh": "撒鳞粉",
+   "en": "Scale Dust",
+   "ja": "りん粉まき",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6929ee587bb": {
+   "zh": "撞击",
+   "en": "Ram",
+   "ja": "体当たり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue69697e9b8a3": {
+   "zh": "斗鸣",
+   "en": "Battle Chirp",
+   "ja": "闘い鳴き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue696ade69e9de592ac": {
+   "zh": "断枝咬",
+   "en": "Branch-Snap Bite",
+   "ja": "枝折りかみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue696ade882a2e98083e7949f": {
+   "zh": "断肢逃生",
+   "en": "Limb Drop Escape",
+   "ja": "自切逃げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue697a0e5bdb1e696a9": {
+   "zh": "无影斩",
+   "en": "Shadowless Slash",
+   "ja": "無影斬り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6988ee781ad": {
+   "zh": "明灭",
+   "en": "Flicker",
+   "ja": "明滅",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue699b6e5b0bee588ba": {
+   "zh": "晶尾刺",
+   "en": "Crystal Tail Sting",
+   "ja": "水晶尾刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue69ab4e9a38ee7bfbc": {
+   "zh": "暴风翼",
+   "en": "Storm Wings",
+   "ja": "暴風の翼",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue69c88e58d8e": {
+   "zh": "月华",
+   "en": "Moonglow",
+   "ja": "月華",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6a091e88482e5b081e995b0": {
+   "zh": "树脂封镰",
+   "en": "Resin Seal",
+   "ja": "樹脂封じ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e5b0bee588ba": {
+   "zh": "毒尾刺",
+   "en": "Venom Tail",
+   "ja": "毒尾刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e6b6b2e781bc": {
+   "zh": "毒液灼",
+   "en": "Venom Burn",
+   "ja": "毒液焼け",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e885bae58886e6b38c": {
+   "zh": "毒腺分泌",
+   "en": "Venom Gland",
+   "ja": "毒腺分泌",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e89eab": {
+   "zh": "毒螫",
+   "en": "Venom Sting",
+   "ja": "毒刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e8a180": {
+   "zh": "毒血",
+   "en": "Toxic Blood",
+   "ja": "毒血",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e99288": {
+   "zh": "毒针",
+   "en": "Poison Needle",
+   "ja": "毒針",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e99bbe": {
+   "zh": "毒雾",
+   "en": "Poison Mist",
+   "ja": "毒霧",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6af92e9a29ae7bca0e8baab": {
+   "zh": "毒颚缠身",
+   "en": "Venom Fang Wrap",
+   "ja": "毒あご絡み",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6b0b0e6b094": {
+   "zh": "氰气",
+   "en": "Cyanide Gas",
+   "ja": "青酸ガス",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6b0b4e5ba95e4bc8fe588ba": {
+   "zh": "水底伏刺",
+   "en": "Riverbed Ambush Stab",
+   "ja": "水底の待ち伏せ刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6b0b4e99da2e68993e8bdac": {
+   "zh": "水面打转",
+   "en": "Surface Spin",
+   "ja": "水面くるくる",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6b3a8e6b6b2": {
+   "zh": "注液",
+   "en": "Inject",
+   "ja": "注入",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6b581e58589": {
+   "zh": "流光",
+   "en": "Streaming Light",
+   "ja": "流光",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue6bb9ae79083e6929e": {
+   "zh": "滚球撞",
+   "en": "Ball Ram",
+   "ja": "玉転がし体当たり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue781afe7acbce58589": {
+   "zh": "灯笼光",
+   "en": "Lantern Light",
+   "ja": "ちょうちんの光",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue781b6e8beb9e5bcb9e8b783": {
+   "zh": "灶边弹跃",
+   "en": "Hearth Spring",
+   "ja": "かまど跳ね",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue782b9e6b0b4e59b9ee6978b": {
+   "zh": "点水回旋",
+   "en": "Skim and Turn",
+   "ja": "水切り旋回",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue78694e5a3b3": {
+   "zh": "熔壳",
+   "en": "Molten Shell",
+   "ja": "溶岩殻",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue78b90e781ab": {
+   "zh": "狐火",
+   "en": "Foxfire",
+   "ja": "狐火",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue78e8be88085e4b98be590bc": {
+   "zh": "王者之吼",
+   "en": "King's Roar",
+   "ja": "王者の咆哮",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue790a5e78f80e985b8": {
+   "zh": "琥珀酸",
+   "en": "Amber Acid",
+   "ja": "琥珀酸",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue794a9e9a288": {
+   "zh": "甩颈",
+   "en": "Neck Swing",
+   "ja": "首振り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue794b2e5a3b3e586b2e6929e": {
+   "zh": "甲壳冲撞",
+   "en": "Shell Charge",
+   "ja": "甲羅突進",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue796bee9a38e": {
+   "zh": "疾风",
+   "en": "Gale",
+   "ja": "疾風",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue796bee9a9b0e592ac": {
+   "zh": "疾驰咬",
+   "en": "Rush Bite",
+   "ja": "疾走かみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue796bee9a9b0e8bf9ee592ac": {
+   "zh": "疾驰连咬",
+   "en": "Rush Bites",
+   "ja": "疾走連続かみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue79cbce69f84e6af94e8af95": {
+   "zh": "眼柄比试",
+   "en": "Eyestalk Duel",
+   "ja": "目柄くらべ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7a0b4e794b2e59583": {
+   "zh": "破甲啃",
+   "en": "Armor-Breaking Gnaw",
+   "ja": "甲羅割りかじり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7a1ace58c96": {
+   "zh": "硬化",
+   "en": "Harden",
+   "ja": "硬化",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7a9bae4b8ade68991e587bb": {
+   "zh": "空中扑击",
+   "en": "Air Pounce",
+   "ja": "空中飛びかかり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7ab96e588bae6929e": {
+   "zh": "竖刺撞",
+   "en": "Bristle Ram",
+   "ja": "逆立ち棘当て",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7ad92e5b7a2": {
+   "zh": "筒巢",
+   "en": "Tube Nest",
+   "ja": "筒巣",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bb87e69cbae5a3b0": {
+   "zh": "织机声",
+   "en": "Loom Song",
+   "ja": "はた織りの音",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bb87e7bd91": {
+   "zh": "织网",
+   "en": "Weave Web",
+   "ja": "巣張り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bb9de59cb0e58f8de587bb": {
+   "zh": "绝地反击",
+   "en": "Last-Ditch Counter",
+   "ja": "起死回生",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bca0e4b89de592ac": {
+   "zh": "缠丝咬",
+   "en": "Silk-Wrap Bite",
+   "ja": "糸巻きかみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bca9e5a3b3": {
+   "zh": "缩壳",
+   "en": "Shell Up",
+   "ja": "殻こもり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bca9e5a3b3e58f8de6929e": {
+   "zh": "缩壳反撞",
+   "en": "Shell Counter",
+   "ja": "殻こもり返し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bea4e592ac": {
+   "zh": "群咬",
+   "en": "Swarm Bite",
+   "ja": "群れかみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bea4e8819a": {
+   "zh": "群聚",
+   "en": "Gather",
+   "ja": "群れ集い",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bf85e587bb": {
+   "zh": "翅击",
+   "en": "Wing Strike",
+   "ja": "羽撃ち",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue7bf98e5b0bee681abe59093": {
+   "zh": "翘尾恫吓",
+   "en": "Tail-Up Threat",
+   "ja": "尾上げ威嚇",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue88192e599aa": {
+   "zh": "聒噪",
+   "en": "Racket",
+   "ja": "やかまし鳴き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue88590e6b094": {
+   "zh": "腐气",
+   "en": "Rot Gas",
+   "ja": "腐臭",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue887ade6b094e5bcb9": {
+   "zh": "臭气弹",
+   "en": "Stink Bomb",
+   "ja": "臭気弾",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue887ade8a792": {
+   "zh": "臭角",
+   "en": "Stink Horns",
+   "ja": "臭角",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8888de8baabe89eab": {
+   "zh": "舍身螫",
+   "en": "All-Out Sting",
+   "ja": "捨て身刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue88ab1e4bcaae8a385": {
+   "zh": "花伪装",
+   "en": "Flower Disguise",
+   "ja": "花の擬態",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue88ba6e6b181": {
+   "zh": "苦汁",
+   "en": "Bitter Juice",
+   "ja": "苦汁",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8939de4b89de5b898": {
+   "zh": "蓝丝帘",
+   "en": "Blue Silk Curtain",
+   "ja": "青糸の帳",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89684e7bf85e887ade99bbe": {
+   "zh": "薄翅臭雾",
+   "en": "Lacewing Stink",
+   "ja": "薄翅の臭い霧",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue899b9e58589e5a3b3": {
+   "zh": "虹光壳",
+   "en": "Rainbow Shell",
+   "ja": "虹色の殻",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89a81e58dabe89c9ce99cb2": {
+   "zh": "蚁卫蜜露",
+   "en": "Ant-Guard Honeydew",
+   "ja": "蟻番の甘露",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89b80e4b9a6e592ac": {
+   "zh": "蛀书咬",
+   "en": "Bookworm Nibble",
+   "ja": "紙食いかみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89b80e89a80": {
+   "zh": "蛀蚀",
+   "en": "Bore Through",
+   "ja": "食い穴",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89b87e9a288e7aa81e592ac": {
+   "zh": "蛇颈突咬",
+   "en": "Snake-Neck Strike",
+   "ja": "蛇首かみつき",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89c82e588bae8bf9ee587bb": {
+   "zh": "蜂刺连击",
+   "en": "Sting Barrage",
+   "ja": "連続針刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89d89e599aa": {
+   "zh": "蝉噪",
+   "en": "Cicada Din",
+   "ja": "せみしぐれ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue89eb3e88782e5a881e59093": {
+   "zh": "螳臂威吓",
+   "en": "Mantis Threat",
+   "ja": "鎌上げ威嚇",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8a385e6adbbe581b7e8a2ad": {
+   "zh": "装死偷袭",
+   "en": "Playdead Ambush",
+   "ja": "死んだふり奇襲",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8a792e68ea8": {
+   "zh": "角推",
+   "en": "Horn Push",
+   "ja": "角押し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8a792e9a1b6": {
+   "zh": "角顶",
+   "en": "Horn Butt",
+   "ja": "角突き",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8a7a6e9a1bbe68ea2e8b7af": {
+   "zh": "触须探路",
+   "en": "Feeler Scout",
+   "ja": "触角さぐり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8ada6e68aa5e7b4a0": {
+   "zh": "警报素",
+   "en": "Alarm Scent",
+   "ja": "警報フェロモン",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b4b4e59cb0e79bbe": {
+   "zh": "贴地盾",
+   "en": "Ground Shield",
+   "ja": "地べた盾",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b783e587bb": {
+   "zh": "跃击",
+   "en": "Leap Strike",
+   "ja": "跳び打ち",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b783e590b8": {
+   "zh": "跃吸",
+   "en": "Leap and Sip",
+   "ja": "跳び吸い",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b7b3e68991": {
+   "zh": "跳扑",
+   "en": "Pounce",
+   "ja": "飛びかかり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b88fe6b3a2e69392e68ab1": {
+   "zh": "踏波擒抱",
+   "en": "Ripple Grab",
+   "ja": "波乗り抱え込み",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b9ace885bfe5bcb9e5bc80": {
+   "zh": "蹬腿弹开",
+   "en": "Kick Away",
+   "ja": "蹴り飛ばし",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8b9ace885bfe8b783e587bb": {
+   "zh": "蹬腿跃击",
+   "en": "Kick Leap",
+   "ja": "蹴り跳び打ち",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8bf9ce58fa4e4bfafe586b2": {
+   "zh": "远古俯冲",
+   "en": "Ancient Dive",
+   "ja": "太古の急降下",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8bf9ce58fa4e9b8a3e594b1": {
+   "zh": "远古鸣唱",
+   "en": "Ancient Song",
+   "ja": "太古の歌",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8bf9ee89eab": {
+   "zh": "连螫",
+   "en": "Double Sting",
+   "ja": "二連刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue8bfbde78c8e": {
+   "zh": "追猎",
+   "en": "Hunt Down",
+   "ja": "追い狩り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue985b8e6b6b2": {
+   "zh": "酸液",
+   "en": "Acid",
+   "ja": "酸液",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue98791e4b89de5a4a7e7bd91": {
+   "zh": "金丝大网",
+   "en": "Golden Web",
+   "ja": "金糸の大網",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue98791e5a3b0": {
+   "zh": "金声",
+   "en": "Golden Chirp",
+   "ja": "金の声",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue98791e5b19ee997aae7bf85": {
+   "zh": "金属闪翅",
+   "en": "Metallic Flash Wings",
+   "ja": "金属光の翅",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue992b3e4bd8fe5b0bee588ba": {
+   "zh": "钳住尾刺",
+   "en": "Pincer and Sting",
+   "ja": "はさみ尾刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue992b3e588b6": {
+   "zh": "钳制",
+   "en": "Pin Down",
+   "ja": "はさみ押さえ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue992b3e5b0bee8bf9ee588ba": {
+   "zh": "钳尾连刺",
+   "en": "Pincer-Tail Barrage",
+   "ja": "はさみ尾連続刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue992bbe59cb0": {
+   "zh": "钻地",
+   "en": "Burrow",
+   "ja": "地もぐり",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue992bbe5ad94": {
+   "zh": "钻孔",
+   "en": "Drill",
+   "ja": "穴あけ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99381e9a29ae5a4b9": {
+   "zh": "铁颚夹",
+   "en": "Iron Jaw",
+   "ja": "鉄あごばさみ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99383e99fb3": {
+   "zh": "铃音",
+   "en": "Bell Song",
+   "ja": "鈴の音",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99481e9a29a": {
+   "zh": "锁颚",
+   "en": "Jaw Lock",
+   "ja": "あご固め",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995b0e58880e696a9": {
+   "zh": "镰刀斩",
+   "en": "Scythe Slash",
+   "ja": "鎌斬り",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995bfe590bbe588ba": {
+   "zh": "长吻刺",
+   "en": "Long-Beak Stab",
+   "ja": "長口吻刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995bfe885bfe69187e69186": {
+   "zh": "长腿摇摆",
+   "en": "Long-Leg Bob",
+   "ja": "長脚ゆらゆら",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995bfe885bfe696ade8b6b3": {
+   "zh": "长腿断足",
+   "en": "Long-Leg Drop",
+   "ja": "長脚自切",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995bfe88782e689ab": {
+   "zh": "长臂扫",
+   "en": "Long-Arm Sweep",
+   "ja": "長腕払い",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995bfe8b6b3e5a597e7b4a2": {
+   "zh": "长足套索",
+   "en": "Long-Leg Lasso",
+   "ja": "長脚の投げ縄",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue995bfe9bcbbe781af": {
+   "zh": "长鼻灯",
+   "en": "Long-Nose Lamp",
+   "ja": "長鼻ランプ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue997aae58589": {
+   "zh": "闪光",
+   "en": "Flash",
+   "ja": "閃光",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99baae4b88ae8b7b3": {
+   "zh": "雪上跳",
+   "en": "Snow Hop",
+   "ja": "雪上跳び",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99bb7e9b8a3": {
+   "zh": "雷鸣",
+   "en": "Thunder",
+   "ja": "雷鳴",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99c9ce7b289": {
+   "zh": "霜粉",
+   "en": "Frost Dust",
+   "ja": "霜粉",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99d99e4bc8f": {
+   "zh": "静伏",
+   "en": "Lie in Wait",
+   "ja": "待ち伏せ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99d99e4bc8fe7aa81e68a93": {
+   "zh": "静伏突抓",
+   "en": "Ambush Grab",
+   "ja": "待ち伏せ捕獲",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue99eade9a1bbe68ea2e689ab": {
+   "zh": "鞭须探扫",
+   "en": "Whip Sweep",
+   "ja": "ムチ触角払い",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue9a39ee588bae8bf9ee587bb": {
+   "zh": "飞刺连击",
+   "en": "Flying Sting Barrage",
+   "ja": "飛び連続刺し",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue9b39ee7b289": {
+   "zh": "鳞粉",
+   "en": "Scales",
+   "ja": "りん粉",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue9b8a3e58fab": {
+   "zh": "鸣叫",
+   "en": "Chirp",
+   "ja": "鳴き声",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill.ue9b9bfe8a792e68c91e588ba": {
+   "zh": "鹿角挑刺",
+   "en": "Antler Thrust",
+   "ja": "鹿角突き上げ",
+   "context": "招名（斗虫画面的飘字、虫箱的招式栏）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ant.ue59583e592ac": {
+   "zh": "咬扯",
+   "en": "Bite and Tear",
+   "ja": "噛み引き",
+   "context": "按体形显示的招名：ant的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ant.ue697a0e5bdb1e696a9": {
+   "zh": "颚剪",
+   "en": "Jaw Shear",
+   "ja": "あご鋏み",
+   "context": "按体形显示的招名：ant的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ant.ue7bea4e592ac": {
+   "zh": "群咬扯",
+   "en": "Swarm Bite & Tear",
+   "ja": "群れ噛み引き",
+   "context": "按体形显示的招名：ant的「群咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue588bae590b8": {
+   "zh": "口针刺",
+   "en": "Stylet Jab",
+   "ja": "口針刺し",
+   "context": "按体形显示的招名：beetle的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue589a7e6af92e99288": {
+   "zh": "毒腹刺",
+   "en": "Venom Belly Sting",
+   "ja": "毒腹刺し",
+   "context": "按体形显示的招名：beetle的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue58d83e992a7e8a792": {
+   "zh": "千钧顶",
+   "en": "Mighty Butt",
+   "ja": "千鈞の頭突き",
+   "context": "按体形显示的招名：beetle的「千钧角」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue59583e592ac": {
+   "zh": "小颚啃",
+   "en": "Mandible Nibble",
+   "ja": "小あごかじり",
+   "context": "按体形显示的招名：beetle的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue596b7e783ade6b6b2": {
+   "zh": "尾喷热液",
+   "en": "Tail Hot Spray",
+   "ja": "尾撃ち熱液",
+   "context": "按体形显示的招名：beetle的「喷热液」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue6929ee587bb": {
+   "zh": "壳撞",
+   "en": "Shell Ram",
+   "ja": "甲羅体当たり",
+   "context": "按体形显示的招名：beetle的「撞击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue6af92e99288": {
+   "zh": "腹刺",
+   "en": "Belly Sting",
+   "ja": "腹刺し",
+   "context": "按体形显示的招名：beetle的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.beetle.ue7bf85e587bb": {
+   "zh": "翅扇",
+   "en": "Wing Fan",
+   "ja": "羽あおぎ",
+   "context": "按体形显示的招名：beetle的「翅击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.butterfly.ue588bae590b8": {
+   "zh": "伸喙吸",
+   "en": "Proboscis Sip",
+   "ja": "口吻吸い",
+   "context": "按体形显示的招名：butterfly的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.butterfly.ue589a7e6af92e99288": {
+   "zh": "毒尾针",
+   "en": "Venom Tail Needle",
+   "ja": "毒尾針",
+   "context": "按体形显示的招名：butterfly的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.butterfly.ue6af92e99288": {
+   "zh": "尾针",
+   "en": "Tail Needle",
+   "ja": "尾針",
+   "context": "按体形显示的招名：butterfly的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.butterfly.ue7bf85e587bb": {
+   "zh": "翅扑",
+   "en": "Wing Flap",
+   "ja": "羽ばたき打ち",
+   "context": "按体形显示的招名：butterfly的「翅击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.cicada.ue588bae590b8": {
+   "zh": "口针吸",
+   "en": "Stylet Sip",
+   "ja": "口針吸い",
+   "context": "按体形显示的招名：cicada的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.cicada.ue58d83e992a7e8a792": {
+   "zh": "千钧撞",
+   "en": "Mighty Ram",
+   "ja": "千鈞の体当たり",
+   "context": "按体形显示的招名：cicada的「千钧角」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.cicada.ue7bf85e587bb": {
+   "zh": "振翅撞",
+   "en": "Wing Ram",
+   "ja": "羽ばたき体当たり",
+   "context": "按体形显示的招名：cicada的「翅击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.dragonfly.ue59583e592ac": {
+   "zh": "大颚咬",
+   "en": "Mandible Bite",
+   "ja": "大あご噛み",
+   "context": "按体形显示的招名：dragonfly的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.dragonfly.ue68b8de7bf85": {
+   "zh": "翅掠",
+   "en": "Wing Skim",
+   "ja": "羽かすめ",
+   "context": "按体形显示的招名：dragonfly的「拍翅」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.dragonfly.ue7bf85e587bb": {
+   "zh": "翅掠",
+   "en": "Wing Skim",
+   "ja": "羽かすめ",
+   "context": "按体形显示的招名：dragonfly的「翅击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.hopper.ue588bae590b8": {
+   "zh": "口针刺",
+   "en": "Stylet Jab",
+   "ja": "口針刺し",
+   "context": "按体形显示的招名：hopper的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.hopper.ue59583e592ac": {
+   "zh": "大颚咬",
+   "en": "Mandible Bite",
+   "ja": "大あご噛み",
+   "context": "按体形显示的招名：hopper的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.hopper.ue697a0e5bdb1e696a9": {
+   "zh": "颚剪",
+   "en": "Jaw Shear",
+   "ja": "あご鋏み",
+   "context": "按体形显示的招名：hopper的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.hopper.ue8b783e587bb": {
+   "zh": "后腿跃击",
+   "en": "Hind-Leg Leap",
+   "ja": "後ろ足跳び打ち",
+   "context": "按体形显示的招名：hopper的「跃击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.horn.ue6929ee587bb": {
+   "zh": "角顶",
+   "en": "Horn Butt",
+   "ja": "角突き",
+   "context": "按体形显示的招名：horn的「撞击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.mantis.ue588bae590b8": {
+   "zh": "口针吸",
+   "en": "Stylet Sip",
+   "ja": "口針吸い",
+   "context": "按体形显示的招名：mantis的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.mantis.ue589a7e6af92e99288": {
+   "zh": "毒喙刺",
+   "en": "Venom Beak Stab",
+   "ja": "毒くちばし刺し",
+   "context": "按体形显示的招名：mantis的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.mantis.ue59583e592ac": {
+   "zh": "镰抓啃",
+   "en": "Scythe Grab & Gnaw",
+   "ja": "鎌つかみかじり",
+   "context": "按体形显示的招名：mantis的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.mantis.ue697a0e5bdb1e696a9": {
+   "zh": "镰斩",
+   "en": "Scythe Slash",
+   "ja": "鎌斬り",
+   "context": "按体形显示的招名：mantis的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.mantis.ue6af92e99288": {
+   "zh": "口针",
+   "en": "Stylet",
+   "ja": "口針",
+   "context": "按体形显示的招名：mantis的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.mantis.ue8b783e587bb": {
+   "zh": "扑抓",
+   "en": "Lunge Grab",
+   "ja": "飛びつかみ",
+   "context": "按体形显示的招名：mantis的「跃击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.roller.ue58d83e992a7e8a792": {
+   "zh": "千钧滚",
+   "en": "Mighty Roll",
+   "ja": "千鈞の転がり",
+   "context": "按体形显示的招名：roller的「千钧角」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.roller.ue6929ee587bb": {
+   "zh": "滚撞",
+   "en": "Roll Ram",
+   "ja": "転がり体当たり",
+   "context": "按体形显示的招名：roller的「撞击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.spider.ue589a7e6af92e99288": {
+   "zh": "毒牙咬",
+   "en": "Venom Fang Bite",
+   "ja": "毒牙噛み",
+   "context": "按体形显示的招名：spider的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.spider.ue59583e592ac": {
+   "zh": "螯咬",
+   "en": "Fang Bite",
+   "ja": "鋏角噛み",
+   "context": "按体形显示的招名：spider的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.spider.ue697a0e5bdb1e696a9": {
+   "zh": "螯剪",
+   "en": "Chelicera Shear",
+   "ja": "鋏角切り",
+   "context": "按体形显示的招名：spider的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.spider.ue6af92e89eab": {
+   "zh": "毒牙螫",
+   "en": "Venom Fang Sting",
+   "ja": "毒牙刺し",
+   "context": "按体形显示的招名：spider的「毒螫」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.spider.ue6af92e99288": {
+   "zh": "毒牙",
+   "en": "Venom Fang",
+   "ja": "毒牙",
+   "context": "按体形显示的招名：spider的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.spider.ue8b783e587bb": {
+   "zh": "弹扑",
+   "en": "Spring Pounce",
+   "ja": "跳ね飛びかかり",
+   "context": "按体形显示的招名：spider的「跃击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stag.ue58d83e992a7e8a792": {
+   "zh": "千钧颚",
+   "en": "Mighty Jaws",
+   "ja": "千鈞のあご",
+   "context": "按体形显示的招名：stag的「千钧角」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stag.ue59583e592ac": {
+   "zh": "颚咬",
+   "en": "Jaw Bite",
+   "ja": "あご噛み",
+   "context": "按体形显示的招名：stag的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stag.ue68e80e7bfbb": {
+   "zh": "钳掀",
+   "en": "Pincer Flip",
+   "ja": "はさみ返し",
+   "context": "按体形显示的招名：stag的「掀翻」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stag.ue6929ee587bb": {
+   "zh": "颚顶",
+   "en": "Jaw Butt",
+   "ja": "あご突き",
+   "context": "按体形显示的招名：stag的「撞击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stag.ue697a0e5bdb1e696a9": {
+   "zh": "颚剪",
+   "en": "Jaw Shear",
+   "ja": "あご鋏み",
+   "context": "按体形显示的招名：stag的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stick.ue59583e592ac": {
+   "zh": "啃叶咬",
+   "en": "Leaf-Chew Bite",
+   "ja": "葉かじり噛み",
+   "context": "按体形显示的招名：stick的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.stick.ue697a0e5bdb1e696a9": {
+   "zh": "长足鞭",
+   "en": "Long-Leg Lash",
+   "ja": "長脚ムチ打ち",
+   "context": "按体形显示的招名：stick的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.strider.ue588bae590b8": {
+   "zh": "口针吸",
+   "en": "Stylet Sip",
+   "ja": "口針吸い",
+   "context": "按体形显示的招名：strider的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.strider.ue59583e592ac": {
+   "zh": "抱咬",
+   "en": "Clutch Bite",
+   "ja": "抱き噛み",
+   "context": "按体形显示的招名：strider的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.strider.ue697a0e5bdb1e696a9": {
+   "zh": "前足划",
+   "en": "Foreleg Sweep",
+   "ja": "前足払い",
+   "context": "按体形显示的招名：strider的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue699b6e79fb3e89d8e.ue589a7e6af92e99288": {
+   "zh": "弓尾蛰",
+   "en": "Arched-Tail Sting",
+   "ja": "反り尾刺し",
+   "context": "按体形显示的招名：晶石蝎的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue699b6e79fb3e89d8e.ue59583e592ac": {
+   "zh": "钳夹",
+   "en": "Pincer Clamp",
+   "ja": "はさみ締め",
+   "context": "按体形显示的招名：晶石蝎的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue699b6e79fb3e89d8e.ue6af92e89eab": {
+   "zh": "尾蛰",
+   "en": "Tail Sting",
+   "ja": "尾刺し",
+   "context": "按体形显示的招名：晶石蝎的「毒螫」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue699b6e79fb3e89d8e.ue6af92e99288": {
+   "zh": "尾钩",
+   "en": "Tail Hook",
+   "ja": "尾鉤",
+   "context": "按体形显示的招名：晶石蝎的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue69dbfe8b6b3e9b28e.ue589a7e6af92e99288": {
+   "zh": "弓尾蛰",
+   "en": "Arched-Tail Sting",
+   "ja": "反り尾刺し",
+   "context": "按体形显示的招名：板足鲎的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue69dbfe8b6b3e9b28e.ue6af92e89eab": {
+   "zh": "尾蛰",
+   "en": "Tail Sting",
+   "ja": "尾刺し",
+   "context": "按体形显示的招名：板足鲎的「毒螫」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue69dbfe8b6b3e9b28e.ue6af92e99288": {
+   "zh": "尾钩",
+   "en": "Tail Hook",
+   "ja": "尾鉤",
+   "context": "按体形显示的招名：板足鲎的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue790a5e78f80e89a81.ue59583e592ac": {
+   "zh": "咬扯",
+   "en": "Bite and Tear",
+   "ja": "噛み引き",
+   "context": "按体形显示的招名：琥珀蚁的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue790a5e78f80e89a81.ue697a0e5bdb1e696a9": {
+   "zh": "颚剪",
+   "en": "Jaw Shear",
+   "ja": "あご鋏み",
+   "context": "按体形显示的招名：琥珀蚁的「无影斩」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue89ab0e89c92.ue59583e592ac": {
+   "zh": "毒颚咬",
+   "en": "Venom Jaw Bite",
+   "ja": "毒あご噛み",
+   "context": "按体形显示的招名：蚰蜒的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue89c88e89aa3.ue589a7e6af92e99288": {
+   "zh": "毒颚咬",
+   "en": "Venom Jaw Bite",
+   "ja": "毒あご噛み",
+   "context": "按体形显示的招名：蜈蚣的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue89c88e89aa3.ue6af92e89eab": {
+   "zh": "毒颚螫",
+   "en": "Venom Jaw Sting",
+   "ja": "毒あご刺し",
+   "context": "按体形显示的招名：蜈蚣的「毒螫」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue89c88e89aa3.ue6af92e99288": {
+   "zh": "毒颚",
+   "en": "Venom Jaw",
+   "ja": "毒あご",
+   "context": "按体形显示的招名：蜈蚣的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue8b7b3e89b9b.ue8b783e587bb": {
+   "zh": "弹射扑",
+   "en": "Catapult Pounce",
+   "ja": "弾き飛びかかり",
+   "context": "按体形显示的招名：跳蛛的「跃击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.ue8b7b3e89b9b.ue8b7b3e68991": {
+   "zh": "弹射扑",
+   "en": "Catapult Pounce",
+   "ja": "弾き飛びかかり",
+   "context": "按体形显示的招名：跳蛛的「跳扑」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.wasp.ue589a7e6af92e99288": {
+   "zh": "毒尾针",
+   "en": "Venom Tail Needle",
+   "ja": "毒尾針",
+   "context": "按体形显示的招名：wasp的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.wasp.ue59583e592ac": {
+   "zh": "颚咬",
+   "en": "Jaw Bite",
+   "ja": "あご噛み",
+   "context": "按体形显示的招名：wasp的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.wasp.ue6af92e89eab": {
+   "zh": "尾螫",
+   "en": "Tail Sting",
+   "ja": "尾刺し",
+   "context": "按体形显示的招名：wasp的「毒螫」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.wasp.ue6af92e99288": {
+   "zh": "尾针",
+   "en": "Tail Needle",
+   "ja": "尾針",
+   "context": "按体形显示的招名：wasp的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.wasp.ue7bf85e587bb": {
+   "zh": "翅拍",
+   "en": "Wing Beat",
+   "ja": "羽たたき",
+   "context": "按体形显示的招名：wasp的「翅击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.waterbug.ue588bae590b8": {
+   "zh": "口针吸",
+   "en": "Stylet Sip",
+   "ja": "口針吸い",
+   "context": "按体形显示的招名：waterbug的「刺吸」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.waterbug.ue589a7e6af92e99288": {
+   "zh": "毒口针",
+   "en": "Venom Stylet",
+   "ja": "毒口針",
+   "context": "按体形显示的招名：waterbug的「剧毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.waterbug.ue58d83e992a7e8a792": {
+   "zh": "千钧冲",
+   "en": "Mighty Rush",
+   "ja": "千鈞の突進",
+   "context": "按体形显示的招名：waterbug的「千钧角」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.waterbug.ue59583e592ac": {
+   "zh": "抱咬",
+   "en": "Clutch Bite",
+   "ja": "抱き噛み",
+   "context": "按体形显示的招名：waterbug的「啃咬」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.waterbug.ue6929ee587bb": {
+   "zh": "划水撞",
+   "en": "Paddle Ram",
+   "ja": "水かき体当たり",
+   "context": "按体形显示的招名：waterbug的「撞击」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.skill_body.waterbug.ue6af92e99288": {
+   "zh": "口针",
+   "en": "Stylet",
+   "ja": "口針",
+   "context": "按体形显示的招名：waterbug的「毒针」（斗虫画面的飘字、虫的详情、虫箱技能栏）",
+   "source": "ui/battle/battle_text.gd:BODY_NAMES",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.style.ambusher": {
+   "zh": "伏击",
+   "en": "Ambusher",
+   "ja": "待ち伏せ",
+   "context": "本性的叫法（对决画面名牌）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.style.brawler": {
+   "zh": "硬拼",
+   "en": "Brawler",
+   "ja": "力押し",
+   "context": "本性的叫法（对决画面名牌）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.style.pouncer": {
+   "zh": "跳扑",
+   "en": "Pouncer",
+   "ja": "飛びかかり",
+   "context": "本性的叫法（对决画面名牌）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.style.scrapper": {
+   "zh": "缠斗",
+   "en": "Scrapper",
+   "ja": "組み討ち",
+   "context": "本性的叫法（对决画面名牌）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.style.skirmisher": {
+   "zh": "游走",
+   "en": "Skirmisher",
+   "ja": "立ち回り",
+   "context": "本性的叫法（对决画面名牌）",
+   "source": "core/battle_tactics.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.feelers.name": {
+   "zh": "长须感应",
+   "en": "Long Feelers",
+   "ja": "長い触角",
+   "context": "专属特性的名字（灶马）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.feelers.text": {
+   "zh": "从背后递过来的招，有三成把握能闪开",
+   "en": "Dodges 30% of attacks from behind",
+   "ja": "背後からの攻撃を3割かわす",
+   "context": "专属特性的说明（灶马）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.glider.name": {
+   "zh": "薄翅滑翔",
+   "en": "Thin-Wing Glide",
+   "ja": "薄羽滑空",
+   "context": "专属特性的名字（草蛉）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.glider.text": {
+   "zh": "被撞退时借风飘开，照样站稳脚",
+   "en": "Glides away when knocked back, keeping its balance",
+   "ja": "はじき飛ばされても勢いに乗って飛び、体勢を崩さない",
+   "context": "专属特性的说明（草蛉）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.hardy.name": {
+   "zh": "耐寒",
+   "en": "Cold-Hardy",
+   "ja": "耐寒",
+   "context": "专属特性的名字（冬尺蛾）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.hardy.text": {
+   "zh": "开打头 8 秒跑得快出两成",
+   "en": "+20% Speed for the first 8 seconds",
+   "ja": "開始から8秒間、速さ2割アップ",
+   "context": "专属特性的说明（冬尺蛾）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.ice_relic.name": {
+   "zh": "耐寒活化石",
+   "en": "Ice-Age Relic",
+   "ja": "寒冷の生きた化石",
+   "context": "专属特性的名字（蛩蠊）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.ice_relic.text": {
+   "zh": "天凉时攻、防、耐久、速度与敏捷统统高一成",
+   "en": "In cold weather, +10% Attack, Defense, Endurance, Speed and Agility",
+   "ja": "寒い日は攻撃・防御・耐久・速さ・敏捷がそれぞれ1割アップ",
+   "context": "专属特性的说明（蛩蠊）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.leg_drop.name": {
+   "zh": "长腿断足",
+   "en": "Long-Leg Drop",
+   "ja": "長脚自切",
+   "context": "专属特性的名字（大蚊）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.leg_drop.text": {
+   "zh": "被死死抱住必能断腿溜走，每场最多使三回",
+   "en": "When caught, always sheds a leg to escape (3 times per match)",
+   "ja": "捕まると必ず脚を1本切って逃げる（1試合3回まで）",
+   "context": "专属特性的说明（大蚊）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.many_legs.name": {
+   "zh": "十五对足",
+   "en": "Fifteen Pairs of Legs",
+   "ja": "十五対の脚",
+   "context": "专属特性的名字（蚰蜒）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.many_legs.text": {
+   "zh": "急拐弯一点不掉速，多一成半闪避，断三条腿之内仍健步如飞",
+   "en": "Turns sharply without slowing, +15% dodge chance, keeps its speed with up to three legs lost",
+   "ja": "急旋回でも減速せず、回避率1割5分アップ。脚を3本失うまで速さが落ちない",
+   "context": "专属特性的说明（蚰蜒）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.mayfly.name": {
+   "zh": "朝生暮死",
+   "en": "Born at Dawn, Gone by Dusk",
+   "ja": "朝生暮死",
+   "context": "专属特性的名字（蜉蝣）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.mayfly.text": {
+   "zh": "开打前 10 秒攻速齐涨三成，过了时辰每秒消耗 1 点体力",
+   "en": "+30% Attack and Speed for the first 10 seconds, then loses 1 HP per second",
+   "ja": "開始から10秒間、攻撃と速さが3割アップ。その後は毎秒体力が1減る",
+   "context": "专属特性的说明（蜉蝣）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.skater.name": {
+   "zh": "点水",
+   "en": "Skim",
+   "ja": "水面すべり",
+   "context": "专属特性的名字（水黾）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.skater.text": {
+   "zh": "突进冲刺耗掉的精力砍半",
+   "en": "Dashing costs half the stamina",
+   "ja": "ダッシュのスタミナ消費が半分",
+   "context": "专属特性的说明（水黾）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.slender.name": {
+   "zh": "细身穿梭",
+   "en": "Slender Weave",
+   "ja": "細身のすり抜け",
+   "context": "专属特性的名字（豆娘）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.slender.text": {
+   "zh": "凭空多出一成二躲开来招的机会",
+   "en": "+12% chance to dodge attacks",
+   "ja": "攻撃をかわす確率が1割2分アップ",
+   "context": "专属特性的说明（豆娘）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.slippery.name": {
+   "zh": "滑鳞",
+   "en": "Slick Scales",
+   "ja": "すべりうろこ",
+   "context": "专属特性的名字（衣鱼）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.slippery.text": {
+   "zh": "给钳住或抱紧时，有六成可能滑溜脱身",
+   "en": "60% chance to slip free when pinched or grabbed",
+   "ja": "はさまれたり抱きつかれたりしても6割の確率ですり抜ける",
+   "context": "专属特性的说明（衣鱼）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.spiny.name": {
+   "zh": "满身刺",
+   "en": "Covered in Spines",
+   "ja": "全身トゲ",
+   "context": "专属特性的名字（刺铁甲）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.spiny.text": {
+   "zh": "贴身打它自己也要吃两成反伤；被抱紧或夹住时，对手每 0.5 秒扎痛一下",
+   "en": "Melee attackers take 20% recoil; anything grabbing or pinching it gets pricked every 0.5 seconds",
+   "ja": "近接攻撃した相手は2割の反撃ダメージ。抱きつかれたりはさまれたりすると、つかんでいる相手を0.5秒ごとに刺す",
+   "context": "专属特性的说明（刺铁甲）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.swarm_flight.name": {
+   "zh": "群飞",
+   "en": "Swarm Flight",
+   "ja": "群飛",
+   "context": "专属特性的名字（东亚飞蝗）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.swarm_flight.text": {
+   "zh": "体力剩得越少冲得越急，至多快上三成",
+   "en": "The lower its HP, the faster it runs (up to +30%)",
+   "ja": "体力が減るほど速く走る（最大3割アップ）",
+   "context": "专属特性的说明（东亚飞蝗）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.thorn_mimic.name": {
+   "zh": "拟刺",
+   "en": "Thorn Mimic",
+   "ja": "トゲ擬態",
+   "context": "专属特性的名字（角蝉）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.thorn_mimic.text": {
+   "zh": "对方头一回贴身扑打过来，先挨自己两成反震伤",
+   "en": "The first melee attacker takes 20% recoil",
+   "ja": "最初に近接攻撃してきた相手は2割の反撃ダメージを受ける",
+   "context": "专属特性的说明（角蝉）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.trait.water_dish.name": {
+   "zh": "河童水盘",
+   "en": "Kappa's Dish",
+   "ja": "河童の皿",
+   "context": "专属特性的名字（河童水虫）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.trait.water_dish.text": {
+   "zh": "体力掉到半数以下后，每秒自己回 1 点",
+   "en": "Recovers 1 HP per second while below half HP",
+   "ja": "体力が半分を切ると毎秒1回復する",
+   "context": "专属特性的说明（河童水虫）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "runtime/battle_skills.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.btn_concede": {
+   "zh": "认输",
+   "en": "Concede",
+   "ja": "降参",
+   "context": "整场认输",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_continue": {
+   "zh": "继续",
+   "en": "Continue",
+   "ja": "続ける",
+   "context": "战报看完后的按钮（不是整场比赛时）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_end": {
+   "zh": "结束",
+   "en": "Finish",
+   "ja": "終わる",
+   "context": "战报看完后的按钮（整场打完）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_fight": {
+   "zh": "开打",
+   "en": "Fight",
+   "ja": "勝負",
+   "context": "开打前画面的开打按钮",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_grass": {
+   "zh": "引草（剩 {n}）",
+   "en": "Lure grass ({n} left)",
+   "ja": "誘い草（残り{n}）",
+   "context": "斗虫画面的引草按钮，现在引不了时",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "n"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_grass_kind": {
+   "zh": "引草·{kind}（剩 {n}）",
+   "en": "Lure grass · {kind} ({n} left)",
+   "ja": "誘い草・{kind}（残り{n}）",
+   "context": "斗虫画面的引草按钮，{kind} 是能做的事（斗志、翻身、回气）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "kind",
+    "n"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_next": {
+   "zh": "派下一只",
+   "en": "Send next",
+   "ja": "次を出す",
+   "context": "战报看完后的按钮（比赛还没打完）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_recall": {
+   "zh": "收虫",
+   "en": "Recall",
+   "ja": "引っこめる",
+   "context": "把虫收回来，这一对算输",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_send": {
+   "zh": "派上场",
+   "en": "Send in",
+   "ja": "出す",
+   "context": "派虫画面的派上场按钮",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_skip": {
+   "zh": "跳过",
+   "en": "Skip",
+   "ja": "スキップ",
+   "context": "跳过按钮的鼠标提示（按钮上是跳过图标）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_speed": {
+   "zh": "倍速",
+   "en": "Speed up",
+   "ja": "倍速",
+   "context": "倍速按钮的鼠标提示（按钮上是快进图标）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_switch": {
+   "zh": "换打法",
+   "en": "Switch tactics",
+   "ja": "作戦変更",
+   "context": "斗虫画面的换打法按钮",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_switch_now": {
+   "zh": "变阵打法（眼下：{name}）",
+   "en": "Switch style (now: {name})",
+   "ja": "戦法を変える（今：{name}）",
+   "context": "斗虫画面的换打法按钮：还没换过，{name} 是现在用的打法（没另选时是“本性”）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_switched": {
+   "zh": "已换打法",
+   "en": "Tactics switched",
+   "ja": "作戦変更済み",
+   "context": "这一对已经换过打法",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.btn_switched_to": {
+   "zh": "已换成{name}",
+   "en": "Switched to {name}",
+   "ja": "{name}に変更済み",
+   "context": "斗虫画面的换打法按钮：这一对已经换过，{name} 是换成的打法",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.card": {
+   "zh": "{name} Lv{level} 体力 {percent}%{injured}",
+   "en": "{name} Lv{level}\nHP {percent}%{injured}",
+   "ja": "{name} Lv{level}\n体力 {percent}%{injured}",
+   "context": "派虫卡片：虫名、等级、体力百分数，{injured} 是带伤的标注或空（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "injured",
+    "level",
+    "name",
+    "percent"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.card_injured": {
+   "zh": "·带伤",
+   "en": " · Injured",
+   "ja": "・ケガ",
+   "context": "派虫卡片上带伤的标注",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.coach_concede": {
+   "zh": "认输：整场算输，直接退下来。若只想护着眼前这只，点收虫便好。",
+   "en": "Concede: the whole match ends here as a loss. If you only want to protect this one bug, Recall is enough.",
+   "ja": "降参：試合全体がここで終わり、負けになります。この一匹を守りたいだけなら「虫を戻す」で十分です。",
+   "context": "第一次斗虫的短教程：认输按钮旁边的便签（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.coach_grass": {
+   "zh": "引草：拿草尖撩拨自家虫。开打前能提劲，翻了能扶正，乏了能顺口气；按钮上写着这一对还能撩几回。",
+   "en": "Tease: tickle your bug with a grass stem. Before the bout it fires up its spirit, when flipped it rolls back over, when tired it gets its breath back. The button shows how many uses are left this round.",
+   "ja": "草でくすぐる：自分の虫を草でくすぐります。開始前なら気合が入り、ひっくり返ったら起き上がり、疲れたら息が戻ります。この組であと何回使えるかはボタンに書いてあります。",
+   "context": "第一次斗虫的短教程：引草按钮旁边的便签（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.coach_last": {
+   "zh": "点一下或敲确认键，正经开打",
+   "en": "Click or press Confirm to start",
+   "ja": "クリックか決定キーで始めます",
+   "context": "第一次斗虫的短教程：便签最下面一行（最后一条，看完对局接着打）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.coach_next": {
+   "zh": "点一下或敲确认键，翻下一条",
+   "en": "Click or press Confirm for the next note",
+   "ja": "クリックか決定キーで次へ",
+   "context": "第一次斗虫的短教程：便签最下面一行（还有下一条）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.coach_recall": {
+   "zh": "收虫：把这只喊回来，这一对算让了，但它不再继续挂彩；后头备着的虫仍能接替。",
+   "en": "Recall: take your bug back. This round counts as a loss, but it won't get hurt any further. Your other bugs can still fight on.",
+   "ja": "虫を戻す：虫を手元に戻します。この組は負けになりますが、これ以上けがはしません。残りの虫はそのまま戦えます。",
+   "context": "第一次斗虫的短教程：收虫按钮旁边的便签（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.coach_skip": {
+   "zh": "跳过",
+   "en": "Skip",
+   "ja": "スキップ",
+   "context": "第一次斗虫的短教程：便签右上角的小按钮，后面几条都不看了（取消键也是）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.coach_switch": {
+   "zh": "换打法：瞧清对面路数再换套学过的招法。每一对限换一回，按钮标着当下打法。",
+   "en": "Switch style: watch how the rival fights and switch to another style your bug has trained. Once per round; the button shows the current style.",
+   "ja": "戦い方を変える：相手の出方を見て、練習した別の戦い方に切り替えます。一組につき一回だけ。今の戦い方はボタンに書いてあります。",
+   "context": "第一次斗虫的短教程：换打法按钮旁边的便签（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.coach_title": {
+   "zh": "初阵指引 · {n}/{all}",
+   "en": "Your first bout · {n}/{all}",
+   "ja": "はじめての虫相撲 · {n}/{all}",
+   "context": "第一次斗虫的短教程：便签左上角的小标题，第几条 / 一共几条",
+   "source": "ui/battle/battle_coach.gd",
+   "placeholders": [
+    "all",
+    "n"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_carry": {
+   "zh": "，连战留台不补血",
+   "en": ", stays in, no healing",
+   "ja": "、居残りで回復なし",
+   "context": "派虫画面：赢了留在台上的虫体力不回满",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_hint_mine": {
+   "zh": "在下头挑一只上阵，顺带暗定打法",
+   "en": "Pick one below; tactics are chosen in secret",
+   "ja": "下から1匹選ぼう。作戦はこっそり決める",
+   "context": "派虫画面：我方还没派时的说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.dispatch_hint_theirs": {
+   "zh": "没上台前看不透对面派了谁",
+   "en": "You can't see which one until it's sent in",
+   "ja": "出てくるまでどの虫かわからない",
+   "context": "派虫画面：对方还没派时的说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.dispatch_keys": {
+   "zh": "方向键挑虫跟打法，确认键点它上台",
+   "en": "Arrows: pick an insect and a style. Confirm: send it in.",
+   "ja": "方向キーで虫と戦法を選び、決定で出す",
+   "context": "派虫画面说明卡片最下面一行：键盘、手柄怎么操作",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_left": {
+   "zh": "我方还能出 {mine} 只 · 对面余 {theirs} 只",
+   "en": "You can send {mine} more · Foe has {theirs} left",
+   "ja": "こちらはあと{mine}匹 · 相手は残り{theirs}匹",
+   "context": "派虫画面标题旁：双方还剩几只",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "mine",
+    "theirs"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_stage": {
+   "zh": "{label} · 体力 {percent}%{carry}",
+   "en": "{label} · HP {percent}%{carry}",
+   "ja": "{label} · 体力 {percent}%{carry}",
+   "context": "派虫画面：台上那只的体型和系、体力，{carry} 是留台不回血的标注或空",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "carry",
+    "label",
+    "percent"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_title": {
+   "zh": "派虫",
+   "en": "Send an Insect",
+   "ja": "虫を出す",
+   "context": "派虫画面的标题",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_wait_mine": {
+   "zh": "己方 · 尚待派虫",
+   "en": "You · Not sent yet",
+   "ja": "こちら · まだ出していない",
+   "context": "派虫画面：我方名牌位置，还没派虫",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.dispatch_wait_theirs": {
+   "zh": "对面 · 尚未落子",
+   "en": "Foe · Not sent yet",
+   "ja": "相手 · まだ出していない",
+   "context": "派虫画面：对方名牌位置，还没派虫",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.evade_cruise": {
+   "zh": "飞在空中",
+   "en": "Airborne",
+   "ja": "空中",
+   "context": "提示条里闪开的原因：飞猎类平时飞着，近身招够不着",
+   "source": "ui/battle/battle_text.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.fx_counter": {
+   "zh": "反击",
+   "en": "Counter",
+   "ja": "反撃",
+   "context": "斗虫招式特效 fx_counter 图上叠的字（图本身不带字）",
+   "source": "ui/battle/battle_fx.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.grass_flip": {
+   "zh": "翻身",
+   "en": "Flip Back",
+   "ja": "起き上がり",
+   "context": "引草：翻倒时翻身",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.grass_rally": {
+   "zh": "斗志",
+   "en": "Rally",
+   "ja": "闘志",
+   "context": "引草：开打前提斗志",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.grass_rest": {
+   "zh": "回气",
+   "en": "Recover",
+   "ja": "息つぎ",
+   "context": "引草：累了回精力",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.label_carry": {
+   "zh": "留台续战 · 体力 {percent}%",
+   "en": "Stays on · HP {percent}%",
+   "ja": "続投 · 体力 {percent}%",
+   "context": "飘字：赢的虫留在台上接着打，{percent} 是剩余体力的百分数",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "percent"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.label_last_stand": {
+   "zh": "不死！",
+   "en": "Undying!",
+   "ja": "不死身！",
+   "context": "飘字：原蜚蠊的不死起作用",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.label_webbed": {
+   "zh": "粘住了",
+   "en": "Stuck!",
+   "ja": "くっついた！",
+   "context": "飘字：踩进蛛网被粘住",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.lots_blind": {
+   "zh": "盲派",
+   "en": "Blind pick",
+   "ja": "同時出し",
+   "context": "开局抽签的签上：这场双方同时暗中派虫",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.lots_blind_tip": {
+   "zh": "这回是盲派：每轮两边各自暗挑一只，站上台才见真章。",
+   "en": "Blind pick: in each bout both sides send in secret at the same time, and only see each other once sent.",
+   "ja": "同時出し：毎回おたがい同時にこっそり虫を出し、出してから相手がわかる。",
+   "context": "开局抽签后的说明（盲派）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.lots_first": {
+   "zh": "先手",
+   "en": "First",
+   "ja": "先手",
+   "context": "开局摇签，签上写的字：玩家先派虫",
+   "source": "ui/battle/battle_lots.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.lots_me": {
+   "zh": "你先派",
+   "en": "You go first",
+   "ja": "あなたが先",
+   "context": "开局抽签的签上：玩家先派",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.lots_me_tip": {
+   "zh": "掣签结果：归你先点虫，对方瞧清你挑了谁再跟进。",
+   "en": "Draw: you send first, and the foe picks after seeing your insect.",
+   "ja": "くじ引き：あなたが先に出し、相手はそれを見てから選ぶ。",
+   "context": "开局抽签后的说明（玩家先派）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.lots_second": {
+   "zh": "后手",
+   "en": "Second",
+   "ja": "後手",
+   "context": "开局摇签，签上写的字：对方先派虫、玩家后派",
+   "source": "ui/battle/battle_lots.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.lots_them": {
+   "zh": "对方先派",
+   "en": "Foe goes first",
+   "ja": "相手が先",
+   "context": "开局抽签的签上：对方先派",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.lots_them_tip": {
+   "zh": "掣签结果：对面先点将，你看清它选了哪只再接招。",
+   "en": "Draw: the foe sends first, and you pick after seeing its insect.",
+   "ja": "くじ引き：相手が先に出し、あなたはそれを見てから選ぶ。",
+   "context": "开局抽签后的说明（对方先派）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.prefight_tip": {
+   "zh": "没开打前还能拿引草鼓鼓劲，备好了就点开战。",
+   "en": "Before the fight you can use lure grass to rally. Press “Fight” when ready.",
+   "ja": "始める前に誘い草で闘志を高められる。準備ができたら「勝負」を押そう。",
+   "context": "开打前画面底下的操作提示（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.report_head": {
+   "zh": "{result}：{headline}",
+   "en": "{result}: {headline}",
+   "ja": "{result}：{headline}",
+   "context": "战后小结第一行：胜负加一句概括",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "headline",
+    "result"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.report_lost": {
+   "zh": "负",
+   "en": "Loss",
+   "ja": "負け",
+   "context": "战报卡片统计行开头：输了",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.report_stats": {
+   "zh": "{result} 伤害 {mine} 比 {theirs} 闪身 {dodges} 回",
+   "en": "{result}  Damage {mine} vs {theirs}  Dodges {dodges}",
+   "ja": "{result}　ダメージ {mine} 対 {theirs}　回避 {dodges} 回",
+   "context": "战报卡片的统计行（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "dodges",
+    "mine",
+    "result",
+    "theirs"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.report_tip": {
+   "zh": "下次试试：{tip}",
+   "en": "Next time, try: {tip}",
+   "ja": "次はこれを試そう：{tip}",
+   "context": "战报最后一行的建议",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "tip"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.report_title": {
+   "zh": "对局记录",
+   "en": "Match Record",
+   "ja": "対戦記録",
+   "context": "战报卡片的标题（没有人写战报时）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.report_title_by": {
+   "zh": "战报 · {who}",
+   "en": "Battle Report · {who}",
+   "ja": "戦報 · {who}",
+   "context": "战报卡片的标题，{who} 是写战报的人",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "who"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.report_won": {
+   "zh": "胜",
+   "en": "Win",
+   "ja": "勝ち",
+   "context": "战报卡片统计行开头：赢了",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.result_draw": {
+   "zh": "平局",
+   "en": "Draw",
+   "ja": "引き分け",
+   "context": "战后小结开头：平局",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.result_lost": {
+   "zh": "落败",
+   "en": "Defeat",
+   "ja": "敗北",
+   "context": "战后小结开头：这一对输了",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.result_won": {
+   "zh": "胜利",
+   "en": "Victory",
+   "ja": "勝利",
+   "context": "战后小结开头：这一对赢了",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.rival_tactic": {
+   "zh": "对面暗选的打法：{name}",
+   "en": "Foe's tactics: {name}",
+   "ja": "相手の作戦：{name}",
+   "context": "开打一秒后提示条说一次对方暗中选的打法",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.roster_left": {
+   "zh": "对方还剩 {n} 只待命",
+   "en": "Foe: {n} left",
+   "ja": "相手は残り{n}匹",
+   "context": "名牌下面：对方还剩几只没上",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "n"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.skills_reset": {
+   "zh": "斗虫招式调过一遍：{n} 只虫已经照新表跟等级配齐招式，进虫箱瞅一眼吧。",
+   "en": "Battle moves have been reorganized: {n} insects got new moves to match the new move list and their level. Check your Insect box.",
+   "ja": "虫バトルの技を整理し直しました。{n}匹の虫の技を新しい技表とレベルに合わせて入れ替えたので、虫かごで確認してください。",
+   "context": "招表重配后读旧存档时的提示，{n} 是换过招的虫数（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [
+    "n"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.style": {
+   "zh": "本性",
+   "en": "Nature",
+   "ja": "性分",
+   "context": "对决画面名牌上：虫种的打法倾向",
+   "source": "ui/battle/battle_cutscene.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.style_untrained": {
+   "zh": "这只虫还没练熟这一路打法",
+   "en": "This insect has not trained this style yet.",
+   "ja": "この虫はまだこの戦法を練習していない",
+   "context": "派虫画面灰着的打法签，鼠标停上去的说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.switch_card_level": {
+   "zh": "熟练 {level}",
+   "en": "Skill {level}",
+   "ja": "熟練 {level}",
+   "context": "换打法那一排的打法卡：名字下面一行，这种打法练到多少",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [
+    "level"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.switch_card_now": {
+   "zh": "当前",
+   "en": "Now",
+   "ja": "今",
+   "context": "换打法那一排的打法卡：现在用的那张右上角的小牌（这张点不了）",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.tactic": {
+   "zh": "打法",
+   "en": "Tactics",
+   "ja": "作戦",
+   "context": "对决画面名牌上：练出来、暗中选的打法",
+   "source": "ui/battle/battle_cutscene.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "battle.ui.tactic_desc_assault": {
+   "zh": "一个劲往前压着连打，越接越痛；可一旦挨打连势就散。",
+   "en": "Keeps pressing and striking in a row; each hit in a streak lands harder, but one hit taken breaks the streak.",
+   "ja": "前に出て続けざまに攻める。当て続けるほど重くなるが、一発もらうと途切れる。",
+   "context": "换打法那一排的打法卡：猛攻是怎么打的（规则见 core/battle_tactics.gd 的 PLAYSTYLES）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.tactic_desc_grapple": {
+   "zh": "死贴近身死缠不放，拖慢对方回气，让它想跑都甩不开。",
+   "en": "Clings on up close so the rival recovers stamina slowly and can't get away.",
+   "ja": "密着して離さず、相手の体力回復を遅らせ、逃がさない。",
+   "context": "换打法那一排的打法卡：缠斗是怎么打的（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.tactic_desc_guard": {
+   "zh": "稳住下盘硬架，正面吃招掉血少，抓空档反击还不易倒。",
+   "en": "Stands firm: takes less from the front, hits right back, and is hard to flip.",
+   "ja": "どっしり構える。正面からの攻撃に強く、すぐやり返し、ひっくり返されにくい。",
+   "context": "换打法那一排的打法卡：稳守是怎么打的（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.tactic_desc_nature": {
+   "zh": "不另切套路，顺着这只虫原原本本的性子去搏。",
+   "en": "No chosen style: it fights the way it naturally does.",
+   "ja": "戦い方を選んでいない。この虫の性分のままに戦う。",
+   "context": "换打法那一排的打法卡：没另选打法时“本性”那张的说明（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.ui.tactic_desc_skirmish": {
+   "zh": "绕去侧背偷袭，冲刺还省精力，专避正面硬碰硬。",
+   "en": "Circles round to strike from behind and dashes cheaply; avoids trading blows head-on.",
+   "ja": "回り込んで背後を狙い、突進が楽になる。正面からの殴り合いは避ける。",
+   "context": "换打法那一排的打法卡：游击是怎么打的（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd:_draw_tactic_card",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.activity.miss": {
+   "zh": "落空",
+   "en": "Miss",
+   "ja": "ミス",
+   "context": "斗虫命中标签：落空",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.damage": {
+   "zh": "伤害 {val}",
+   "en": "DMG {val}",
+   "ja": "ダメージ {val}",
+   "context": "斗虫命中标签：伤害",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "val"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.heal": {
+   "zh": "回血 +{val}",
+   "en": "Heal +{val}",
+   "ja": "回復 +{val}",
+   "context": "斗虫命中标签：治疗（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "val"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.activity.evade": {
+   "zh": "「{name}」躲开",
+   "en": "Evaded ({name})",
+   "ja": "「{name}」で回避",
+   "context": "斗虫命中标记（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "name"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.activity.blind": {
+   "zh": "命中发虚打歪",
+   "en": "Blinded Miss",
+   "ja": "命中低下で外れ",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.ambush": {
+   "zh": "「伏击」计为背击",
+   "en": "Ambush (Backstab)",
+   "ja": "「奇襲」背面扱い",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.scythe": {
+   "zh": "「镰刀」偷背暴击",
+   "en": "Scythe Back-Crit",
+   "ja": "「鎌」背面クリ",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.jaw": {
+   "zh": "「大颚」夹住",
+   "en": "Jaw Clamp",
+   "ja": "「大顎」で挟み",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.flight": {
+   "zh": "「飞行」飞走",
+   "en": "Flight Dodge",
+   "ja": "「飛行」で離脱",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.counter": {
+   "zh": "闪开反击",
+   "en": "Counter",
+   "ja": "回避反撃",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.tired": {
+   "zh": "累了没劲",
+   "en": "Tired",
+   "ja": "疲労",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.crit": {
+   "zh": "暴击",
+   "en": "Crit",
+   "ja": "クリティカル",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.sever_legs": {
+   "zh": "断足",
+   "en": "Leg Severed",
+   "ja": "脚欠損",
+   "context": "斗虫断肢标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.sever_wings": {
+   "zh": "断翅",
+   "en": "Wing Severed",
+   "ja": "翅欠損",
+   "context": "斗虫断肢标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.sever_jaws": {
+   "zh": "断颚",
+   "en": "Jaw Severed",
+   "ja": "顎欠損",
+   "context": "斗虫断肢标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.sever_other": {
+   "zh": "断肢",
+   "en": "Limb Severed",
+   "ja": "部位欠損",
+   "context": "斗虫断肢标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.overpower": {
+   "zh": "体型压制",
+   "en": "Size Overpower",
+   "ja": "体格圧勝",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.flip": {
+   "zh": "掀翻",
+   "en": "Flipped",
+   "ja": "転倒",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.back": {
+   "zh": "背击",
+   "en": "Backstab",
+   "ja": "背面攻撃",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.venom": {
+   "zh": "「毒腺」中毒",
+   "en": "Venom Poisoned",
+   "ja": "「毒腺」で毒",
+   "context": "斗虫命中标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.reflect": {
+   "zh": "「熔岩」反伤 {val}",
+   "en": "Lava Reflect {val}",
+   "ja": "「溶岩」反射 {val}",
+   "context": "斗虫反伤标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "val"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.guard": {
+   "zh": "「{name}」挡 {val}",
+   "en": "{name} Blocked {val}",
+   "ja": "「{name}」軽減 {val}",
+   "context": "斗虫减伤标记",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "name",
+    "val"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.hard_shell": {
+   "zh": "硬壳 · 吃物理少伤15%",
+   "en": "Hard Shell · -15% Phys DMG",
+   "ja": "硬殻 · 物理ダメージ15%軽減",
+   "context": "斗虫减伤说明",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.mitigation": {
+   "zh": "计算减伤 {val}",
+   "en": "Mitigated {val}",
+   "ja": "軽減量 {val}",
+   "context": "斗虫减伤数值",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "val"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.phase.ko": {
+   "zh": "落败",
+   "en": "Defeated",
+   "ja": "敗北",
+   "context": "斗虫状态阶段",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.phase.attack": {
+   "zh": "出击",
+   "en": "Attacking",
+   "ja": "攻撃",
+   "context": "斗虫状态阶段",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.phase.hit": {
+   "zh": "受击",
+   "en": "Hit",
+   "ja": "被弾",
+   "context": "斗虫状态阶段",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.phase.recover": {
+   "zh": "调整",
+   "en": "Recovering",
+   "ja": "体勢整え",
+   "context": "斗虫状态阶段",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.phase.move": {
+   "zh": "接近",
+   "en": "Approaching",
+   "ja": "接近中",
+   "context": "斗虫状态阶段",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.phase.ready": {
+   "zh": "蓄势",
+   "en": "Ready",
+   "ja": "構え",
+   "context": "斗虫状态阶段",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.status.tired": {
+   "zh": "疲劳",
+   "en": "Tired",
+   "ja": "疲労",
+   "context": "斗虫状态词条",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.status.poison": {
+   "zh": "中毒",
+   "en": "Poisoned",
+   "ja": "毒",
+   "context": "斗虫状态词条",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.elapsed": {
+   "zh": "打了 {sec} 秒",
+   "en": "Battle {sec}s",
+   "ja": "経過 {sec}秒",
+   "context": "斗虫画面计时（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "sec"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.activity.hp_bar": {
+   "zh": "{side} {hp}/{max}",
+   "en": "{side} {hp}/{max}",
+   "ja": "{side} {hp}/{max}",
+   "context": "斗虫血条标题",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "hp",
+    "max",
+    "side"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.res.cancelled": {
+   "zh": "这场练习先叫停了",
+   "en": "Practice Cancelled",
+   "ja": "練習中止",
+   "context": "斗虫练习结果",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.res.draw": {
+   "zh": "平局",
+   "en": "Draw",
+   "ja": "引き分け",
+   "context": "斗虫练习结果",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.res.win": {
+   "zh": "我方获胜！",
+   "en": "Victory!",
+   "ja": "勝利！",
+   "context": "斗虫练习结果",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.res.lose": {
+   "zh": "对手获胜",
+   "en": "Defeat",
+   "ja": "敗北",
+   "context": "斗虫练习结果",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.res.end": {
+   "zh": "这回练习打完了",
+   "en": "Practice Ended",
+   "ja": "練習終了",
+   "context": "斗虫练习结果",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.activity.final_event": {
+   "zh": "最终事件 · {side} · {event}",
+   "en": "Final Event · {side} · {event}",
+   "ja": "最終イベント · {side} · {event}",
+   "context": "斗虫最终事件横幅",
+   "source": "ui/components/activity_canvas.gd",
+   "placeholders": [
+    "event",
+    "side"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.basic": {
+   "zh": "普通攻击",
+   "en": "Basic Attack",
+   "ja": "通常攻撃",
+   "context": "斗虫普通攻击名",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.skill": {
+   "zh": "技能",
+   "en": "Skill",
+   "ja": "技",
+   "context": "斗虫默认技能分类名",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.kind.physical": {
+   "zh": "物理攻击",
+   "en": "Physical Attack",
+   "ja": "物理攻撃",
+   "context": "斗虫攻击类型",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.kind.magic": {
+   "zh": "法术攻击",
+   "en": "Magic Attack",
+   "ja": "特殊攻撃",
+   "context": "斗虫攻击类型",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.kind.poison": {
+   "zh": "施加中毒",
+   "en": "Apply Poison",
+   "ja": "毒付与",
+   "context": "斗虫攻击类型",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.kind.heal": {
+   "zh": "治疗",
+   "en": "Heal",
+   "ja": "回復",
+   "context": "斗虫攻击类型",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.kind.buff": {
+   "zh": "强化",
+   "en": "Buff",
+   "ja": "強化",
+   "context": "斗虫攻击类型",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.kind.debuff": {
+   "zh": "削弱",
+   "en": "Debuff",
+   "ja": "弱体",
+   "context": "斗虫攻击类型",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.miss": {
+   "zh": " · 落空",
+   "en": " · Miss",
+   "ja": " · ミス",
+   "context": "斗虫事件描述后缀",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.crit": {
+   "zh": " · 暴击",
+   "en": " · Crit",
+   "ja": " · クリ",
+   "context": "斗虫事件描述后缀",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.back": {
+   "zh": " · 背击",
+   "en": " · Backstab",
+   "ja": " · 背面",
+   "context": "斗虫事件描述后缀",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.mitigation": {
+   "zh": " · 硬壳 · 物理减伤15% · 计算减伤{val}",
+   "en": " · Hard Shell · -15% Phys DMG · Mitigated {val}",
+   "ja": " · 硬殻 · 物理15%軽減 · 軽減{val}",
+   "context": "斗虫事件减伤后缀",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [
+    "val"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.feedback.summary": {
+   "zh": "{side}硬壳 · 物理减伤15% · 计算减伤 {val}（{hits}次）",
+   "en": "{side} Hard Shell · -15% Phys DMG · Mitigated {val} ({hits} hits)",
+   "ja": "{side}硬殻 · 物理15%軽減 · 軽減 {val}（{hits}回）",
+   "context": "斗虫硬壳减伤汇总",
+   "source": "ui/components/battle_feedback.gd",
+   "placeholders": [
+    "hits",
+    "side",
+    "val"
+   ],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  },
+  "battle.show.switch_style": {
+   "zh": "换用{style}",
+   "en": "Switch to {style}",
+   "ja": "{style}に変更",
+   "context": "斗虫切换打法提示（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/battle/battle_show.gd",
+   "placeholders": [
+    "style"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "battle.venue.floor_board": {
+   "zh": "楼层榜",
+   "en": "Floor Board",
+   "ja": "階層表",
+   "context": "斗虫台楼层榜标题",
+   "source": "ui/battle/battle_venue.gd",
+   "placeholders": [],
+   "status": {
+    "en": "machine",
+    "ja": "machine"
+   }
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "note": "透翅天蛾（第三版名单 032）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 245,256）。透明翅在品红底上透成了粉色，切件时前后翅做成半透明烟灰（--smoky 032:elytron,hindwing），翅边的红褐色保留。长口器 mouth 照整只图朝前伸直。前足照整只图朝前上方伸，用 flip_y 让膝朝外。预览工具的静止姿势取待机第 0 秒、翅膀半合；pv_032_rest.png 是待机 1.8 秒翅膀全开的对照。",
+ "motion": "butterfly",
+ "wings_spread": true,
+ "hind_under": true,
+ "whole_origin": [
+  245,
+  256
+ ],
+ "body": 285,
+ "front": 116,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -13,
+  43,
+  57
+ ],
+ "belly_joints": [
+  [
+   20,
+   -40
+  ],
+  [
+   22,
+   -23
+  ],
+  [
+   19,
+   3
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_032_rig_thorax.png",
+   "pivot": [
+    78,
+    150
+   ],
+   "scale": 0.52,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_032_rig_head.png",
+   "pivot": [
+    60,
+    100
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -64
+   ]
+  },
+  "mouth": {
+   "file": "insect_v3_032_rig_mouth.png",
+   "pivot": [
+    6,
+    20
+   ],
+   "tip": [
+    315,
+    40
+   ],
+   "scale": 0.45,
+   "rot": -90,
+   "at": [
+    0,
+    -50
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_032_rig_antenna.png",
+   "pivot": [
+    8,
+    80
+   ],
+   "tip": [
+    186,
+    40
+   ],
+   "scale": 0.62,
+   "rot": -12,
+   "at": [
+    10,
+    -52
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_032_rig_abdomen.png",
+   "pivot": [
+    64,
+    5
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_032_rig_elytron.png",
+   "pivot": [
+    8,
+    95
+   ],
+   "scale": 0.76,
+   "rot": 2,
+   "at": [
+    43,
+    -61
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_032_rig_hindwing.png",
+   "pivot": [
+    6,
+    40
+   ],
+   "scale": 0.95,
+   "rot": 14,
+   "at": [
+    43,
+    -28
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_032_rig_leg_front.png",
+   "pivot": [
+    8,
+    40
+   ],
+   "knee": [
+    93,
+    6
+   ],
+   "tip": [
+    200,
+    122
+   ],
+   "scale": 0.44,
+   "flip_y": true,
+   "at": [
+    17,
+    -56
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_032_rig_leg_mid.png",
+   "pivot": [
+    8,
+    45
+   ],
+   "knee": [
+    98,
+    5
+   ],
+   "tip": [
+    218,
+    110
+   ],
+   "scale": 0.6,
+   "at": [
+    19,
+    -24
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_032_rig_leg_hind.png",
+   "pivot": [
+    10,
+    78
+   ],
+   "knee": [
+    112,
+    5
+   ],
+   "tip": [
+    268,
+    135
+   ],
+   "scale": 0.6,
+   "at": [
+    17,
+    -6
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_032_rig_head_belly.png",
+   "pivot": [
+    70,
+    3
+   ],
+   "scale": 0.5,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_032_rig_thorax_belly.png",
+   "pivot": [
+    89,
+    3
+   ],
+   "scale": 0.36,
+   "at": [
+    0,
+    -70
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_032_rig_abdomen_belly.png",
+   "pivot": [
+    73,
+    3
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "透翅天蛾"
+}

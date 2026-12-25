@@ -1,0 +1,224 @@
+{
+ "note": "长颈象鼻虫（第三版名单 016）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 170,230）。部件图的问题：头那张把长脖子下面的梯形前胸背板也画进去了，胸那张又另画了一个圆顶前胸（形状和整只图对不上）。这里胸用头图下半截的梯形，沿前胸前缘那道亮边的弧线重切成 insect_016_rig_thorax_pn.png（取图框 0,248,120,97）；头用取图框取到亮边稍下（0,0,120,270），压在胸下面，头和胸同用 0.66 缩放，静止时脖子根对得严丝合缝；胸那张图（insect_016_rig_thorax.png）没用上。头腹面图上下两头都画了眼睛，按口器朝前翻过来用（flip_y）。body 含长脖子（头前缘到鞘翅末端），front 量到口吻尖。",
+ "motion": "beetle",
+ "whole_origin": [
+  170,
+  230
+ ],
+ "body": 386,
+ "front": 227,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -12,
+  0,
+  39
+ ],
+ "belly_joints": [
+  [
+   64,
+   -5
+  ],
+  [
+   65,
+   45
+  ],
+  [
+   47,
+   101
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_016_rig_thorax_pn.png",
+   "region": [
+    0,
+    248,
+    120,
+    97
+   ],
+   "pivot": [
+    60,
+    94
+   ],
+   "scale": 0.66,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_016_rig_head.png",
+   "region": [
+    0,
+    0,
+    120,
+    270
+   ],
+   "pivot": [
+    60,
+    258
+   ],
+   "scale": 0.66,
+   "at": [
+    0,
+    -55.4
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_016_rig_antenna.png",
+   "pivot": [
+    4,
+    48
+   ],
+   "tip": [
+    207,
+    9
+   ],
+   "scale": 0.46,
+   "rot": -20,
+   "at": [
+    8,
+    -142
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_016_rig_abdomen.png",
+   "pivot": [
+    64,
+    4
+   ],
+   "scale": 0.78,
+   "at": [
+    0,
+    -8
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_016_rig_elytron.png",
+   "pivot": [
+    96,
+    4
+   ],
+   "scale": 0.68,
+   "at": [
+    -0.5,
+    -4
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_016_rig_hindwing.png",
+   "pivot": [
+    8,
+    12
+   ],
+   "scale": 0.7,
+   "rot": 38,
+   "at": [
+    8,
+    -2
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_016_rig_leg_front.png",
+   "pivot": [
+    17,
+    61
+   ],
+   "knee": [
+    142,
+    7
+   ],
+   "tip": [
+    296,
+    125
+   ],
+   "scale": 0.45,
+   "flip_y": true,
+   "at": [
+    12,
+    -30
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_016_rig_leg_mid.png",
+   "pivot": [
+    13,
+    39
+   ],
+   "knee": [
+    146,
+    7
+   ],
+   "tip": [
+    274,
+    125
+   ],
+   "scale": 0.58,
+   "at": [
+    7,
+    20
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_016_rig_leg_hind.png",
+   "pivot": [
+    21,
+    61
+   ],
+   "knee": [
+    184,
+    10
+   ],
+   "tip": [
+    365,
+    155
+   ],
+   "scale": 0.51,
+   "at": [
+    11,
+    39
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_016_rig_head_belly.png",
+   "pivot": [
+    51,
+    5
+   ],
+   "scale": 0.58,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_016_rig_thorax_belly.png",
+   "pivot": [
+    104,
+    3
+   ],
+   "scale": 0.65,
+   "at": [
+    0,
+    -56
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_016_rig_abdomen_belly.png",
+   "pivot": [
+    87,
+    4
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "长颈象鼻虫"
+}

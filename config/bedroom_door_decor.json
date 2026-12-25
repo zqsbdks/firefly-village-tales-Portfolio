@@ -1,0 +1,659 @@
+{
+ "_说明": "村民卧室门上挂饰配置（art_work/door_deco_20261118/compose.py --write-config 生成）。按“图|房间代号”对应到挂饰贴图与挂载方式（panel 门板上半 / lintel 门楣下短暖帘）；缺图时不显示、不报错。",
+ "doors": {
+  "room_asakura_2f|1_D": {
+   "id": "asakura_nao",
+   "name": "小棋盘格木牌",
+   "area": "room_asakura_2f",
+   "room": "直央房间",
+   "owners": [
+    "朝仓直央"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/asakura_nao.png"
+  },
+  "room_asakura_2f|1_E": {
+   "id": "asakura_chinatsu",
+   "name": "折纸小青蛙与纸铃串",
+   "area": "room_asakura_2f",
+   "room": "千夏房间",
+   "owners": [
+    "朝仓千夏"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/asakura_chinatsu.png"
+  },
+  "room_asakura|0_B": {
+   "id": "asakura_masaomi",
+   "name": "神社家纹短暖帘配棋子木牌",
+   "area": "room_asakura",
+   "room": "正臣卧室",
+   "owners": [
+    "朝仓正臣"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "lintel",
+   "size": "0.85x0.5格",
+   "texture": "res://assets/map_interior/door_decor/asakura_masaomi.png"
+  },
+  "room_boat|0_C": {
+   "id": "urata_iwao",
+   "name": "小木船模型",
+   "area": "room_boat",
+   "room": "岩男卧室",
+   "owners": [
+    "浦田岩男"
+   ],
+   "face": "front",
+   "style": "plank",
+   "mount": "panel",
+   "size": "0.55x0.5格",
+   "texture": "res://assets/map_interior/door_decor/urata_iwao.png"
+  },
+  "room_boat|0_D": {
+   "id": "urata_minoru",
+   "name": "挂着的小盆菜苗",
+   "area": "room_boat",
+   "room": "实的卧室",
+   "owners": [
+    "浦田实"
+   ],
+   "face": "front",
+   "style": "plank",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/urata_minoru.png"
+  },
+  "room_carpenter|1_F": {
+   "id": "morita_couple",
+   "name": "刨花小花环",
+   "area": "room_carpenter",
+   "room": "夫妻卧室",
+   "owners": [
+    "森田哲夫",
+    "森田文枝"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.55x0.55格",
+   "texture": "res://assets/map_interior/door_decor/morita_couple.png"
+  },
+  "room_carpenter|1_G": {
+   "id": "morita_maho",
+   "name": "木头拼的小猫挂牌",
+   "area": "room_carpenter",
+   "room": "真帆房间",
+   "owners": [
+    "森田真帆"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/morita_maho.png"
+  },
+  "room_clinic_2f|1_F": {
+   "id": "mizusawa_couple",
+   "name": "小石子吊饰",
+   "area": "room_clinic_2f",
+   "room": "夫妻卧室",
+   "owners": [
+    "水泽修吾",
+    "水泽奈绪"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/mizusawa_couple.png"
+  },
+  "room_clinic_2f|1_G": {
+   "id": "mizusawa_toru",
+   "name": "旧真空管小挂件",
+   "area": "room_clinic_2f",
+   "room": "透的房间",
+   "owners": [
+    "水泽透"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/mizusawa_toru.png"
+  },
+  "room_dyework_2f|1_D": {
+   "id": "oribe_saya",
+   "name": "植物染小布条暖帘",
+   "area": "room_dyework_2f",
+   "room": "沙耶房间",
+   "owners": [
+    "织部沙耶"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "lintel",
+   "size": "0.85x0.5格",
+   "texture": "res://assets/map_interior/door_decor/oribe_saya.png"
+  },
+  "room_dyework_2f|1_E": {
+   "id": "oribe_anzu",
+   "name": "清源神社护符与小纸结",
+   "area": "room_dyework_2f",
+   "room": "杏的房间",
+   "owners": [
+    "织部杏"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/oribe_anzu.png"
+  },
+  "room_forester|0_C": {
+   "id": "hayase_couple",
+   "name": "烙树叶的木牌",
+   "area": "room_forester",
+   "room": "夫妻卧室",
+   "owners": [
+    "早濑诚一",
+    "早濑梓"
+   ],
+   "face": "front",
+   "style": "plank",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/hayase_couple.png"
+  },
+  "room_forester|1_D": {
+   "id": "hayase_itsuki",
+   "name": "甲虫图案三角小旗",
+   "area": "room_forester",
+   "room": "树的卧室",
+   "owners": [
+    "早濑树"
+   ],
+   "face": "front",
+   "style": "plank",
+   "mount": "panel",
+   "size": "0.55x0.5格",
+   "texture": "res://assets/map_interior/door_decor/hayase_itsuki.png"
+  },
+  "room_grocery_2f|D": {
+   "id": "matsubara_couple",
+   "name": "杂货店短暖帘",
+   "area": "room_grocery_2f",
+   "room": "夫妻卧室",
+   "owners": [
+    "松原恒介",
+    "松原纪子"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "lintel",
+   "size": "0.85x0.5格",
+   "texture": "res://assets/map_interior/door_decor/matsubara_couple.png"
+  },
+  "room_grocery_2f|E": {
+   "id": "matsubara_haruto",
+   "name": "小试吃竹签与布袋",
+   "area": "room_grocery_2f",
+   "room": "晴人房间",
+   "owners": [
+    "松原晴人"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/matsubara_haruto.png"
+  },
+  "room_grocery_2f|F": {
+   "id": "matsubara_rio",
+   "name": "风景明信片挂饰",
+   "area": "room_grocery_2f",
+   "room": "莉央房间",
+   "owners": [
+    "松原莉央"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/matsubara_rio.png"
+  },
+  "room_grocery_2f|G": {
+   "id": "matsubara_yota",
+   "name": "手画甲虫小牌",
+   "area": "room_grocery_2f",
+   "room": "叶太房间",
+   "owners": [
+    "松原叶太"
+   ],
+   "face": "side",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.4x0.5格",
+   "texture": "res://assets/map_interior/door_decor/matsubara_yota.png"
+  },
+  "room_hamano|D": {
+   "id": "hamano_shokichi",
+   "name": "浮子与小渔网",
+   "area": "room_hamano",
+   "room": "庄吉卧室",
+   "owners": [
+    "滨野庄吉"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.55x0.5格",
+   "texture": "res://assets/map_interior/door_decor/hamano_shokichi.png"
+  },
+  "room_hamano|E": {
+   "id": "hamano_minato",
+   "name": "卷起来的小地图",
+   "area": "room_hamano",
+   "room": "凑的房间",
+   "owners": [
+    "滨野凑"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/hamano_minato.png"
+  },
+  "room_hamano|F": {
+   "id": "hamano_konagi",
+   "name": "贝壳串",
+   "area": "room_hamano",
+   "room": "小凪房间",
+   "owners": [
+    "滨野小凪"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/hamano_konagi.png"
+  },
+  "room_kashiwagi_2f|1_D": {
+   "id": "kashiwagi_couple",
+   "name": "小黑板形挂牌",
+   "area": "room_kashiwagi_2f",
+   "room": "夫妻卧室",
+   "owners": [
+    "柏木信彦",
+    "柏木美纪"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kashiwagi_couple.png"
+  },
+  "room_kashiwagi_2f|1_E": {
+   "id": "kashiwagi_saho",
+   "name": "放大镜形挂件",
+   "area": "room_kashiwagi_2f",
+   "room": "纱穗房间",
+   "owners": [
+    "柏木纱穗"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kashiwagi_saho.png"
+  },
+  "room_kashiwagi_2f|1_F": {
+   "id": "kashiwagi_suzu",
+   "name": "手画纸片小房子",
+   "area": "room_kashiwagi_2f",
+   "room": "铃的房间",
+   "owners": [
+    "柏木铃"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kashiwagi_suzu.png"
+  },
+  "room_katayama|1_E": {
+   "id": "katayama_couple",
+   "name": "小戏纸面具与斗虫观赛徽章",
+   "area": "room_katayama",
+   "room": "夫妻卧室",
+   "owners": [
+    "片山辰夫",
+    "片山文"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.55x0.5格",
+   "texture": "res://assets/map_interior/door_decor/katayama_couple.png"
+  },
+  "room_kuno|0_B": {
+   "id": "kuno_saku",
+   "name": "黄铜指北针与小山路图",
+   "area": "room_kuno",
+   "room": "朔的卧室",
+   "owners": [
+    "久野朔"
+   ],
+   "face": "front",
+   "style": "plank",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kuno_saku.png"
+  },
+  "room_kuze|0_A": {
+   "id": "kuze_moriichi",
+   "name": "惊蛰宫护符与绳结",
+   "area": "room_kuze",
+   "room": "守一卧室",
+   "owners": [
+    "久世守一"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kuze_moriichi.png"
+  },
+  "room_kuze|0_C": {
+   "id": "kuze_kozumi",
+   "name": "折纸小鸟吊饰",
+   "area": "room_kuze",
+   "room": "小澄卧室",
+   "owners": [
+    "久世小澄"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kuze_kozumi.png"
+  },
+  "room_mayor|1_D": {
+   "id": "fujino_couple",
+   "name": "手缝布花圈",
+   "area": "room_mayor",
+   "room": "夫妻卧室",
+   "owners": [
+    "藤野宗平",
+    "藤野春枝"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.55x0.55格",
+   "texture": "res://assets/map_interior/door_decor/fujino_couple.png"
+  },
+  "room_nomura_2f|1_D": {
+   "id": "nomura_couple",
+   "name": "小公交站牌形木牌",
+   "area": "room_nomura_2f",
+   "room": "夫妻卧室",
+   "owners": [
+    "野村圭介",
+    "野村美穗"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/nomura_couple.png"
+  },
+  "room_nomura_2f|1_E": {
+   "id": "nomura_momo",
+   "name": "蜡笔画小人纸牌",
+   "area": "room_nomura_2f",
+   "room": "桃的房间",
+   "owners": [
+    "野村桃"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/nomura_momo.png"
+  },
+  "room_ranch_2f|1_E": {
+   "id": "tadokoro_couple",
+   "name": "麦穗小花环",
+   "area": "room_ranch_2f",
+   "room": "夫妻卧室",
+   "owners": [
+    "田所仁",
+    "田所澄江"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.55x0.55格",
+   "texture": "res://assets/map_interior/door_decor/tadokoro_couple.png"
+  },
+  "room_ranch_2f|1_F": {
+   "id": "tadokoro_hiyori",
+   "name": "斗虫小奖牌",
+   "area": "room_ranch_2f",
+   "room": "日和房间",
+   "owners": [
+    "田所日和"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/tadokoro_hiyori.png"
+  },
+  "room_research_2f|0_D": {
+   "id": "saeki_shiro",
+   "name": "蝴蝶小标本框",
+   "area": "room_research_2f",
+   "room": "佐伯卧室",
+   "owners": [
+    "佐伯史郎"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/saeki_shiro.png"
+  },
+  "room_research_2f|0_E": {
+   "id": "nanjo_ritsu",
+   "name": "系标签的小虫网",
+   "area": "room_research_2f",
+   "room": "律的卧室",
+   "owners": [
+    "南条律"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/nanjo_ritsu.png"
+  },
+  "room_restaurant_2f|1_D": {
+   "id": "hanai_couple",
+   "name": "餐馆短暖帘小号同款",
+   "area": "room_restaurant_2f",
+   "room": "夫妻卧室",
+   "owners": [
+    "花井庄吾",
+    "花井佳乃"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "lintel",
+   "size": "0.85x0.5格",
+   "texture": "res://assets/map_interior/door_decor/hanai_couple.png"
+  },
+  "room_restaurant_2f|1_E": {
+   "id": "hanai_yui",
+   "name": "小木勺与干辣椒串",
+   "area": "room_restaurant_2f",
+   "room": "结衣房间",
+   "owners": [
+    "花井结衣"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/hanai_yui.png"
+  },
+  "room_restaurant_2f|1_F": {
+   "id": "hanai_yu",
+   "name": "骰子形小挂件",
+   "area": "room_restaurant_2f",
+   "room": "悠的房间",
+   "owners": [
+    "花井悠"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/hanai_yu.png"
+  },
+  "room_saegusa|0_C": {
+   "id": "saegusa_toshi",
+   "name": "晒干草药小束",
+   "area": "room_saegusa",
+   "room": "登志卧室",
+   "owners": [
+    "三枝登志"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/saegusa_toshi.png"
+  },
+  "room_saegusa|0_D": {
+   "id": "saegusa_wataru",
+   "name": "叠好的小纸盒挂饰",
+   "area": "room_saegusa",
+   "room": "航的房间",
+   "owners": [
+    "三枝航"
+   ],
+   "face": "side",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.4x0.5格",
+   "texture": "res://assets/map_interior/door_decor/saegusa_wataru.png"
+  },
+  "room_shared_2f|D": {
+   "id": "tachibana_yuma",
+   "name": "小邮包形挂件",
+   "area": "room_shared_2f",
+   "room": "悠真房间",
+   "owners": [
+    "橘悠真"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/tachibana_yuma.png"
+  },
+  "room_shared_2f|E": {
+   "id": "sakaki_reiji",
+   "name": "游戏手柄形钥匙扣",
+   "area": "room_shared_2f",
+   "room": "怜司房间",
+   "owners": [
+    "榊怜司"
+   ],
+   "face": "front",
+   "style": "panel",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/sakaki_reiji.png"
+  },
+  "room_smithy_2f|1_D": {
+   "id": "kurokawa_genzo",
+   "name": "旧马蹄铁",
+   "area": "room_smithy_2f",
+   "room": "源藏卧室",
+   "owners": [
+    "黑川源藏"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/kurokawa_genzo.png"
+  },
+  "room_smithy_2f|1_E": {
+   "id": "kurokawa_suzune",
+   "name": "金属小风铃",
+   "area": "room_smithy_2f",
+   "room": "铃音房间",
+   "owners": [
+    "黑川铃音"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.55格",
+   "texture": "res://assets/map_interior/door_decor/kurokawa_suzune.png"
+  },
+  "room_smithy_2f|1_F": {
+   "id": "katagiri_gaku",
+   "name": "齿轮小挂件",
+   "area": "room_smithy_2f",
+   "room": "岳的房间",
+   "owners": [
+    "片桐岳"
+   ],
+   "face": "front",
+   "style": "fusuma",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/katagiri_gaku.png"
+  },
+  "room_takahashi_2f|1_C": {
+   "id": "takahashi_yuki",
+   "name": "夹着纸页的小夹板",
+   "area": "room_takahashi_2f",
+   "room": "由纪房间",
+   "owners": [
+    "高桥由纪"
+   ],
+   "face": "front",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.5x0.5格",
+   "texture": "res://assets/map_interior/door_decor/takahashi_yuki.png"
+  },
+  "room_takahashi_2f|1_D": {
+   "id": "takahashi_osamu",
+   "name": "垂下的拉绳与小木球",
+   "area": "room_takahashi_2f",
+   "room": "修的房间",
+   "owners": [
+    "高桥修"
+   ],
+   "face": "side",
+   "style": "shoji",
+   "mount": "panel",
+   "size": "0.4x0.5格",
+   "texture": "res://assets/map_interior/door_decor/takahashi_osamu.png"
+  }
+ }
+}

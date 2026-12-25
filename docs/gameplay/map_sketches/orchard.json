@@ -1,0 +1,3101 @@
+{
+ "id": "orchard",
+ "name": "果林与山坡",
+ "size": [
+  112,
+  80
+ ],
+ "subtitle": "第一版（2026-11-03）：山麓小径串起三户人家，路南两级石垣梯田（葡萄架、梨棚、蜜柑），北边绕山的山路；位置为候选，可调",
+ "ground": "#9db86e",
+ "editable_ground": false,
+ "water": [],
+ "bridges": [],
+ "roads": [
+  {
+   "name": "山麓小径（往村中心）",
+   "width": 3,
+   "surface": "dirt",
+   "points": [
+    [
+     112,
+     25
+    ],
+    [
+     104,
+     25
+    ],
+    [
+     96,
+     24.8
+    ],
+    [
+     88,
+     24.6
+    ],
+    [
+     80,
+     24
+    ],
+    [
+     72,
+     23.4
+    ],
+    [
+     64,
+     23.2
+    ],
+    [
+     56,
+     23.6
+    ],
+    [
+     48,
+     24.8
+    ],
+    [
+     40,
+     26.4
+    ],
+    [
+     32,
+     28
+    ],
+    [
+     24,
+     29.6
+    ],
+    [
+     16,
+     31.6
+    ],
+    [
+     8,
+     35
+    ],
+    [
+     2,
+     38.2
+    ],
+    [
+     0,
+     38.75
+    ]
+   ],
+   "label_at": [
+    70,
+    21.6
+   ]
+  },
+  {
+   "name": "果园农道",
+   "width": 2.6,
+   "surface": "dirt",
+   "points": [
+    [
+     92,
+     25.4
+    ],
+    [
+     90,
+     30
+    ],
+    [
+     88.4,
+     36
+    ],
+    [
+     87.6,
+     42
+    ],
+    [
+     86.6,
+     50
+    ],
+    [
+     86.2,
+     57
+    ],
+    [
+     86.4,
+     64
+    ],
+    [
+     87.6,
+     70
+    ],
+    [
+     89,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "海边坡道（往海岸）",
+   "width": 3,
+   "surface": "dirt",
+   "points": [
+    [
+     87.8,
+     40
+    ],
+    [
+     94,
+     39.6
+    ],
+    [
+     100,
+     39.2
+    ],
+    [
+     106,
+     38.9
+    ],
+    [
+     112,
+     38.75
+    ]
+   ]
+  },
+  {
+   "name": "登山步道（往落星山）",
+   "width": 2.4,
+   "surface": "dirt",
+   "points": [
+    [
+     23,
+     9.6
+    ],
+    [
+     24.4,
+     6
+    ],
+    [
+     24,
+     2.6
+    ],
+    [
+     24,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "果园小径",
+   "width": 2,
+   "surface": "dirt",
+   "points": [
+    [
+     48,
+     24.8
+    ],
+    [
+     48.4,
+     30
+    ],
+    [
+     48,
+     36
+    ],
+    [
+     48.2,
+     46
+    ],
+    [
+     48,
+     58
+    ],
+    [
+     47.6,
+     66
+    ],
+    [
+     48,
+     74
+    ]
+   ]
+  },
+  {
+   "name": "山路（春山巡游）",
+   "width": 2,
+   "surface": "dirt",
+   "points": [
+    [
+     92.5,
+     18.4
+    ],
+    [
+     92.6,
+     13
+    ],
+    [
+     91,
+     8
+    ],
+    [
+     86,
+     5.6
+    ],
+    [
+     78,
+     5.2
+    ],
+    [
+     70,
+     5.4
+    ],
+    [
+     62,
+     6
+    ],
+    [
+     54,
+     6.2
+    ],
+    [
+     46,
+     5.8
+    ],
+    [
+     38,
+     6.4
+    ],
+    [
+     30,
+     7.8
+    ],
+    [
+     22,
+     9.8
+    ],
+    [
+     16,
+     12.4
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     10.4,
+     21
+    ],
+    [
+     10.6,
+     27
+    ],
+    [
+     12.2,
+     32.6
+    ]
+   ],
+   "label_at": [
+    40,
+    4.2
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "tadokoro",
+   "name": "田所家",
+   "note": "仁·澄江·日和（果园）",
+   "rect": [
+    94,
+    8,
+    14,
+    10
+   ],
+   "door": [
+    101,
+    18
+   ],
+   "color": "#b08a5a"
+  },
+  {
+   "id": "fruit_shed",
+   "name": "果仓",
+   "note": "田所家的果仓与分拣棚",
+   "rect": [
+    80,
+    9,
+    11,
+    9
+   ],
+   "door": [
+    85.5,
+    18
+   ],
+   "color": "#9a7a50"
+  },
+  {
+   "id": "saegusa",
+   "name": "三枝家",
+   "note": "登志·航（采药）",
+   "rect": [
+    56,
+    10,
+    12,
+    9
+   ],
+   "door": [
+    62,
+    19
+   ],
+   "color": "#9a7448"
+  },
+  {
+   "id": "hayase",
+   "name": "早濑家",
+   "note": "诚一·梓·树（护林、苗圃）",
+   "rect": [
+    16,
+    16,
+    12,
+    9
+   ],
+   "door": [
+    22,
+    25
+   ],
+   "color": "#c99aa8"
+  }
+ ],
+ "areas": [
+  {
+   "name": "北山林",
+   "kind": "trees",
+   "rect": [
+    0,
+    0,
+    22,
+    3
+   ],
+   "species": [
+    "tree_camphor",
+    "tree_zelkova",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_camphor",
+    "tree_cedar",
+    "giant_pine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "北山林（东）",
+   "kind": "trees",
+   "rect": [
+    26,
+    0,
+    86,
+    3
+   ],
+   "species": [
+    "tree_camphor",
+    "tree_zelkova",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_camphor",
+    "tree_cedar",
+    "giant_pine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "西山林",
+   "kind": "trees",
+   "rect": [
+    0,
+    3,
+    7,
+    14
+   ],
+   "species": [
+    "tree_camphor",
+    "tree_zelkova",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_camphor",
+    "tree_cedar",
+    "giant_pine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "田所家后林",
+   "kind": "trees",
+   "rect": [
+    96,
+    3,
+    16,
+    4
+   ],
+   "species": [
+    "tree_camphor",
+    "tree_zelkova",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_camphor",
+    "tree_cedar",
+    "giant_pine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "西南林",
+   "kind": "trees",
+   "rect": [
+    0,
+    48,
+    5,
+    32
+   ],
+   "species": [
+    "tree_camphor",
+    "tree_zelkova",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_camphor",
+    "tree_cedar",
+    "giant_pine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "东南林",
+   "kind": "trees",
+   "rect": [
+    108,
+    42,
+    4,
+    38
+   ],
+   "species": [
+    "tree_camphor",
+    "tree_zelkova",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_camphor",
+    "tree_cedar",
+    "giant_pine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "竹丛",
+   "kind": "bamboo",
+   "rect": [
+    6,
+    64,
+    8,
+    10
+   ]
+  },
+  {
+   "name": "田所家院子",
+   "kind": "yard",
+   "surface": "dirt",
+   "corner": 1.5,
+   "rect": [
+    78,
+    18,
+    32,
+    5.6
+   ]
+  },
+  {
+   "name": "三枝家门前",
+   "kind": "yard",
+   "surface": "dirt",
+   "corner": 1,
+   "rect": [
+    55,
+    19,
+    14,
+    3
+   ]
+  },
+  {
+   "name": "早濑家门前",
+   "kind": "yard",
+   "surface": "dirt",
+   "corner": 1,
+   "rect": [
+    15,
+    25,
+    14,
+    3
+   ]
+  },
+  {
+   "name": "石垣",
+   "kind": "wall",
+   "rect": [
+    30,
+    34,
+    16.6,
+    2
+   ]
+  },
+  {
+   "name": "石垣",
+   "kind": "wall",
+   "rect": [
+    49.4,
+    34,
+    37.6,
+    2
+   ]
+  },
+  {
+   "name": "石垣",
+   "kind": "wall",
+   "rect": [
+    89.8,
+    34,
+    22.200000000000003,
+    2
+   ]
+  },
+  {
+   "name": "石垣",
+   "kind": "wall",
+   "rect": [
+    30,
+    56,
+    16.6,
+    2
+   ]
+  },
+  {
+   "name": "石垣",
+   "kind": "wall",
+   "rect": [
+    49.4,
+    56,
+    35.4,
+    2
+   ]
+  },
+  {
+   "name": "石垣",
+   "kind": "wall",
+   "rect": [
+    87.6,
+    56,
+    24.400000000000006,
+    2
+   ]
+  }
+ ],
+ "exits": [
+  {
+   "to": "山麓小径（往村中心）",
+   "pos": [
+    112,
+    25
+   ],
+   "label_dx": -40,
+   "label_dy": -14,
+   "arrive": [
+    109,
+    25
+   ],
+   "area": "foothill_path"
+  },
+  {
+   "to": "海岸与鱼塘",
+   "pos": [
+    112,
+    38.75
+   ],
+   "label_dx": -56,
+   "label_dy": 16,
+   "arrive": [
+    108.1,
+    38.75
+   ],
+   "area": "coast"
+  },
+  {
+   "to": "登山步道（往落星山·坑湖）",
+   "pos": [
+    24,
+    0
+   ],
+   "label_dx": 8,
+   "label_dy": 14,
+   "arrive": [
+    24,
+    2.5
+   ],
+   "area": "mountain_trail"
+  },
+  {
+   "to": "青叶溪谷（修桥后）",
+   "pos": [
+    0,
+    38.75
+   ],
+   "label_dx": 6,
+   "label_dy": -14,
+   "arrive": [
+    3.75,
+    38.75
+   ],
+   "area": "valley"
+  }
+ ],
+ "points": [
+  {
+   "kind": "errand",
+   "pos": [
+    106,
+    52
+   ],
+   "label": "小事寻找点"
+  },
+  {
+   "kind": "npc",
+   "pos": [
+    106,
+    19.6
+   ],
+   "label": "澄江喂鸡"
+  }
+ ],
+ "festival": [
+  {
+   "n": 1,
+   "pos": [
+    55,
+    8.6
+   ],
+   "label": "春山巡游盖章点（果林）"
+  }
+ ],
+ "routes": [],
+ "cells": [],
+ "hidden_paths": [],
+ "hidden_areas": [],
+ "hidden_items": [],
+ "npc_routes": [],
+ "notes": [
+  "1. 出口 3 个：东边山麓小径通村中心、东边海边坡道通海岸与鱼塘，西边山路通青叶溪谷（修桥后）",
+  "2. 住户：田所家（果园、果仓、鸡舍、路边无人贩卖所），三枝家（采药：晒药架、药草圃、屋外棋桌），早濑家（护林员与苗圃：苗床、育苗架、柴垛）",
+  "3. 路南两级石垣梯田：上层葡萄架与梨棚，下层蜜柑；石垣缺口处有石阶，果园农道与果园小径穿过",
+  "4. 北边绕山的山路是春山巡游路线，半山展望处有长椅与盖章台；装饰只用景观树种与古树，果园作物用葡萄架、梨棚、蜜柑丛，不用四种可种果树"
+ ],
+ "decor": [
+  {
+   "kind": "fruit_crates",
+   "pos": [
+    82,
+    21
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "fruit_crates",
+   "pos": [
+    88.6,
+    21.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "fruit_cart",
+   "pos": [
+    79.4,
+    22.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "well",
+   "pos": [
+    92.4,
+    21.6
+   ],
+   "block": [
+    2,
+    2
+   ]
+  },
+  {
+   "kind": "laundry",
+   "pos": [
+    104.4,
+    20.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "chicken_coop",
+   "pos": [
+    110,
+    15.6
+   ],
+   "block": [
+    3,
+    2
+   ]
+  },
+  {
+   "kind": "produce_stand",
+   "pos": [
+    106.4,
+    28.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_camellia",
+   "pos": [
+    108.6,
+    22.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "signpost",
+   "pos": [
+    94.6,
+    19.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shed",
+   "pos": [
+    77,
+    31
+   ],
+   "block": [
+    3,
+    2
+   ]
+  },
+  {
+   "kind": "barrels",
+   "pos": [
+    80.6,
+    31.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "herb_rack",
+   "pos": [
+    56.4,
+    28.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "herb_rack",
+   "pos": [
+    60.2,
+    28.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "herb_bed",
+   "pos": [
+    64.4,
+    28.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "herb_bed",
+   "pos": [
+    68,
+    28.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "herb_bed",
+   "pos": [
+    64.4,
+    31.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "herb_bed",
+   "pos": [
+    68,
+    31.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "chess_table",
+   "pos": [
+    69.6,
+    21.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    54.6,
+    20.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "potted_plants",
+   "pos": [
+    58.6,
+    20.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "jizo_shrine",
+   "pos": [
+    36.4,
+    30.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "bench",
+   "pos": [
+    40,
+    30.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    43.6,
+    32.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    33,
+    33.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    9.4,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    13.4,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    17.4,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    21.4,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    25.4,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    9.4,
+    42.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    13.4,
+    42.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    17.4,
+    42.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    21.4,
+    42.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    25.4,
+    42.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    9.4,
+    46
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    13.4,
+    46
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    17.4,
+    46
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    21.4,
+    46
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    25.4,
+    46
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    9.4,
+    49.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    13.4,
+    49.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    17.4,
+    49.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    21.4,
+    49.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_bed",
+   "pos": [
+    25.4,
+    49.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_shelf",
+   "pos": [
+    28.6,
+    31.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "seedling_shelf",
+   "pos": [
+    13.4,
+    37.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "rain_barrel",
+   "pos": [
+    27.6,
+    38.2
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "firewood_shed",
+   "pos": [
+    29.6,
+    21.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "lumber_logs",
+   "pos": [
+    31.4,
+    25.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    14.4,
+    24.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    32.6,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    35.79,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    38.98,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    42.17,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    51.4,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    54.59,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    57.78,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    60.97,
+    39.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    32.6,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    35.79,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    38.98,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    42.17,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    51.4,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    54.59,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    57.78,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    60.97,
+    43.2
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    32.6,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    35.79,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    38.98,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    42.17,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    51.4,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    54.59,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    57.78,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    60.97,
+    46.8
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    32.6,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    35.79,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    38.98,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    42.17,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    51.4,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    54.59,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    57.78,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    60.97,
+    50.4
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    32.6,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    35.79,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    38.98,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    42.17,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    51.4,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    54.59,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    57.78,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "grape_trellis",
+   "pos": [
+    60.97,
+    54
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    67,
+    42.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    71.2,
+    42.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    75.4,
+    42.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    79.6,
+    42.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    67,
+    51.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    71.2,
+    51.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    75.4,
+    51.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "pear_trellis",
+   "pos": [
+    79.6,
+    51.4
+   ],
+   "block": [
+    4,
+    2
+   ]
+  },
+  {
+   "kind": "scarecrow",
+   "pos": [
+    63.4,
+    46.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "harvest_ladder",
+   "pos": [
+    84.8,
+    47
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "fruit_cart",
+   "pos": [
+    89.8,
+    47.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "giant_camphor",
+   "pos": [
+    102,
+    52.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    97.6,
+    54.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    106.4,
+    46.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    93.6,
+    50
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    32.2,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    34.9,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    37.6,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    40.3,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    43.0,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    51.2,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    53.9,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    56.6,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    59.3,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    62.0,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    64.7,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    67.4,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    70.1,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    72.8,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    75.5,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    78.2,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    80.9,
+    61.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    32.2,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    34.9,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    37.6,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    40.3,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    43.0,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    51.2,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    53.9,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    56.6,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    59.3,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    62.0,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    64.7,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    67.4,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    70.1,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    72.8,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    75.5,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    78.2,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    80.9,
+    64.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    32.2,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    34.9,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    37.6,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    40.3,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    43.0,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    51.2,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    53.9,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    56.6,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    59.3,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    62.0,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    64.7,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    67.4,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    70.1,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    72.8,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    75.5,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    78.2,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    80.9,
+    68
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    32.2,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    34.9,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    37.6,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    40.3,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    43.0,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    51.2,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    53.9,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    56.6,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    59.3,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    62.0,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    64.7,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    67.4,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    70.1,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    72.8,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    75.5,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    78.2,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    80.9,
+    71.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    32.2,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    34.9,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    37.6,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    40.3,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    43.0,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    51.2,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    53.9,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    56.6,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    59.3,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    62.0,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    64.7,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    67.4,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    70.1,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    72.8,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    75.5,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin",
+   "pos": [
+    78.2,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "mandarin_small",
+   "pos": [
+    80.9,
+    74.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "beehive",
+   "pos": [
+    93.6,
+    64.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "beehive",
+   "pos": [
+    97.4,
+    64.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "beehive",
+   "pos": [
+    101.2,
+    64.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "beehive",
+   "pos": [
+    105,
+    64.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    92,
+    60.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_azalea",
+   "pos": [
+    106,
+    60.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    94.6,
+    69
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    101,
+    74
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "crates",
+   "pos": [
+    104.6,
+    68.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_round",
+   "pos": [
+    106.4,
+    76
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "terrace_steps",
+   "pos": [
+    48,
+    36
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "terrace_steps",
+   "pos": [
+    88.4,
+    36
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "terrace_steps",
+   "pos": [
+    48,
+    58
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "terrace_steps",
+   "pos": [
+    86.2,
+    58
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "wall_end_rocks",
+   "pos": [
+    29.4,
+    36.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "wall_end_rocks",
+   "pos": [
+    29.4,
+    58.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "giant_pine",
+   "pos": [
+    65,
+    4.8
+   ],
+   "block": [
+    2,
+    1
+   ],
+   "scale": 0.9
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    58.4,
+    4.8
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "stamp_stand",
+   "pos": [
+    55,
+    8.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    44,
+    8.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_round",
+   "pos": [
+    26,
+    12.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    84,
+    7.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    18,
+    66
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_round",
+   "pos": [
+    22,
+    76
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    12,
+    52
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_pampas",
+   "pos": [
+    26,
+    54
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_pampas",
+   "pos": [
+    16,
+    76.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    24.6,
+    64.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stones",
+   "pos": [
+    13,
+    58.8
+   ],
+   "block": [
+    1,
+    1
+   ]
+  }
+ ]
+}

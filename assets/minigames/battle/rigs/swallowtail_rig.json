@@ -1,0 +1,23 @@
+{
+  "note": "凤蝶部件拼装布局（2026-11-08，从 art_work/minigames_20261108/raw/20_凤蝶部件.png 切出，蝶蛾类体型）。原点为胸部中心，y 向下；坐标约等于整只图 whole.png 的像素，各部件的 scale 按整只图里的大小量出。翅膀平时向两侧平展（wings_spread），elytron 当前翅、hindwing 当后翅；前翅原图朝左画，切图时水平翻转成翅根在左。",
+  "source": "art_work/minigames_20261108/raw/20_凤蝶部件.png",
+  "fx_scale": 8.0,
+  "front": 125,
+  "wings_spread": true,
+  "legs": ["leg_front", "leg_mid", "leg_hind"],
+  "leg_base": [-50, 10, 45],
+  "parts": {
+    "thorax": {"file": "swallowtail_parts/thorax.png", "pivot": [79, 101], "scale": 0.47, "at": [0, 0]},
+    "head": {"file": "swallowtail_parts/head.png", "pivot": [106, 135], "scale": 0.58, "at": [0, -55]},
+    "abdomen": {"file": "swallowtail_parts/abdomen.png", "pivot": [54, 0], "scale": 0.4, "at": [0, 36]},
+    "elytron": {"file": "swallowtail_parts/elytron.png", "pivot": [16, 115], "scale": 0.91, "at": [25, -25], "rot": -5},
+    "hindwing": {"file": "swallowtail_parts/hindwing.png", "pivot": [12, 98], "scale": 0.86, "at": [15, 20], "rot": 27},
+    "leg_front": {"file": "swallowtail_parts/leg_front.png", "pivot": [12, 20], "scale": 0.6, "at": [12, -20]},
+    "leg_mid": {"file": "swallowtail_parts/leg_mid.png", "pivot": [12, 20], "scale": 0.6, "at": [14, 0]},
+    "leg_hind": {"file": "swallowtail_parts/leg_hind.png", "pivot": [12, 20], "scale": 0.6, "at": [14, 20]},
+    "head_belly": {"file": "swallowtail_parts/head_belly.png", "pivot": [82, 71], "scale": 0.45},
+    "thorax_belly": {"file": "swallowtail_parts/thorax_belly.png", "pivot": [84, 118], "scale": 0.4, "at": [0, 0]},
+    "abdomen_belly": {"file": "swallowtail_parts/abdomen_belly.png", "pivot": [51, 0], "scale": 0.41, "at": [0, 36]}
+  },
+  "belly_joints": [[12, -20], [14, 0], [14, 20]]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "bus_stop",
+ "title": "终点站",
+ "size": [
+  64,
+  32
+ ],
+ "farm": false,
+ "start": [
+  61,
+  15
+ ],
+ "rows": [
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "fffffffffffffffffffffffffggggggggggbgbgbfffffffffffffffffbgbgbgb",
+  "fbgbgffffffffffbbgbgbgbgbgggggggggggggggbgbgbgbgbgbgbgbggggggggb",
+  "ffgggbgbgbgbgbgbgggggggggggggggggggggggggggggggggggggggggggggggb",
+  "ffgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggb",
+  "ffggggggggggggggggggggggggggggggggggggggggcgggggggggggggcggggggb",
+  "ffccccgggggggggggggggPPPPPPgggggggggggggggggggggcggggggggggggggb",
+  "fggggggggssssssggggggPPPPPPggppppppgggggggggggggggccgggggggggggb",
+  "fggggggssssssssssggggPPPPPPggppppppgggggggggggggggccgggggggggggb",
+  "fgggggssssssssssssgggPPPPPPggppppppggggggggggggggggggggggggggggb",
+  "fgggggssssssssssssgggggggggggpggggpggggggggggggggggggggggggggggg",
+  "fsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssso",
+  "fsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssso",
+  "fsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssso",
+  "fsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssso",
+  "fgggggssssssssssssgggggggggggggggggggggggggggggggggggggggggggggg",
+  "fgggggssssssssssssggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmggggggggbb",
+  "fgcccggssssssssssgggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmggggggggbb",
+  "fggggggggssssssgggggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmggggggggbb",
+  "fgggggggggggggggggggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmggggggggbb",
+  "fgggggggggggggggggggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmggggggggbb",
+  "ffgccccgggggggggcccgggggggggggmmmmmmmmmmmmmmmmmmmmmmmmgggggggbbb",
+  "ffggggggcgggggggcccgggggggggggmmmmmmmmmmmmmmmmmmmmmmmmggggcggbbb",
+  "ffggggggggggggggggggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmgggggggbbb",
+  "ffggggggggggggggggggggggggggggmmmmmmmmmmmmmmmmmmmmmmmmgggggggggg",
+  "ffgbgbgbgbgbgbgbggggggggggggggggbgbgbgbgbgbgbgbgggggggggggbgbgbf",
+  "ffggffffffffffffgbgbgbgbgbgbgbgbfffffffffffffffbgbgggggggggfffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+ ],
+ "codes": {
+  "P": {
+   "name": "公共建筑",
+   "color": "c0504d",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "field",
+   "till": false
+  },
+  "m": {
+   "name": "节日、早市用地",
+   "color": "efe0b0",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "field",
+   "till": false
+  },
+  "p": {
+   "name": "设施、装饰（告示板、水井、长椅……）",
+   "color": "7a5a3a",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "field",
+   "till": false
+  },
+  "g": {
+   "name": "草地",
+   "color": "b9dc8c",
+   "ground": "grass",
+   "walk": true,
+   "place": true,
+   "fish": false,
+   "area": "field",
+   "till": false
+  },
+  "b": {
+   "name": "灌木、石头",
+   "color": "7f9a52",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "s": {
+   "name": "石板路、广场",
+   "color": "cdc6b8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "field",
+   "till": false
+  },
+  "c": {
+   "name": "能砍的树",
+   "color": "6f9e4f",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "f": {
+   "name": "林子（装饰，砍不动）",
+   "color": "4f7a46",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    63,
+    14
+   ],
+   "size": [
+    1,
+    4
+   ],
+   "to": "sakurazaka",
+   "text": "樱坂",
+   "arrive": [
+    61,
+    15
+   ]
+  }
+ ],
+ "spots": {
+  "巴士站牌": [
+   30,
+   14
+  ],
+  "回车场": [
+   12,
+   16
+  ]
+ },
+ "labels": [
+  [
+   "候车亭",
+   24.0,
+   11.3,
+   6
+  ],
+  [
+   "回车场（坐车出村是过场）",
+   12,
+   22.6,
+   5
+  ],
+  [
+   "候车亭",
+   24,
+   10.6,
+   5
+  ],
+  [
+   "村牌",
+   32,
+   11.5,
+   5
+  ],
+  [
+   "马戏团空地（春天）",
+   42,
+   23.6,
+   5
+  ],
+  [
+   "樱坂 →",
+   59,
+   19.6,
+   5
+  ]
+ ],
+ "dashed": [],
+ "wood": {
+  "42,8": "ginkgo",
+  "56,8": "persimmon",
+  "2,9": "persimmon",
+  "48,9": "persimmon",
+  "50,10": "ginkgo",
+  "2,20": "ginkgo",
+  "3,24": "persimmon",
+  "16,24": "persimmon",
+  "8,25": "persimmon",
+  "58,25": "ginkgo"
+ },
+ "debris_zones": [
+  {
+   "kind": "land",
+   "rect": [
+    27,
+    5,
+    8,
+    5
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    1,
+    21,
+    8,
+    3
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    1,
+    10,
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    49,
+    6,
+    4,
+    4
+   ]
+  },
+  {
+   "kind": "land",
+   "rect": [
+    18,
+    18,
+    4,
+    3
+   ]
+  }
+ ]
+}

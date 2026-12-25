@@ -1,0 +1,34 @@
+{
+  "source": "assignment_night_winter.json",
+  "source_people": 18,
+  "expected_letters": 460,
+  "written_letters": 460,
+  "completed_people": [
+    "npc.oribe_saya",
+    "npc.oribe_anzu",
+    "npc.tachibana_yuma",
+    "npc.sakaki_reiji",
+    "npc.katayama_tatsuo",
+    "npc.katayama_fumi",
+    "npc.saeki_shiro",
+    "npc.nanjo_ritsu",
+    "npc.urata_iwao",
+    "npc.urata_minoru",
+    "npc.takahashi_yuki",
+    "npc.takahashi_osamu",
+    "npc.saegusa_toshi",
+    "npc.saegusa_wataru",
+    "npc.nomura_keisuke",
+    "npc.nomura_miho",
+    "npc.nomura_momo",
+    "npc.kuno_saku"
+  ],
+  "rules": [
+    "逐条保留原 wish/event ID 与关系条件；文本不替代原适配器。",
+    "心愿感谢仅 completed 后；不指定玩家选项，不新增奖励或心级变化。",
+    "剧情邀请只引入开端；不保证可选动作或事件结果发生。",
+    "所有事件地点时段均为候选绑定占位；未成年人仅白天公共场合。",
+    "dating_or_married 正文兼容晚看；married 保留农场同住。"
+  ],
+  "length_issues": []
+}

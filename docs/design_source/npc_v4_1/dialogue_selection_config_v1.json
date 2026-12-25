@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "status": "recommended_initial_config_not_tuned_in_game",
+  "ordinary_talk_max_unique_slots_per_day": 3,
+  "repeat_slot3_after_third": true,
+  "choose_each_slot_on_first_display": true,
+  "persist_selected_slots_with_save": true,
+  "lock_slots_per_npc_game_day": true,
+  "recent_main_dialogue_cooldown_game_days": 3,
+  "recent_cooldown_is_soft": true,
+  "avoid_same_entry_slots_1_and_2": true,
+  "prefer_different_topic_slots_1_and_2": true,
+  "do_not_reroll_on_map_change_or_menu_reopen": true,
+  "ordinary_category_initial_weights": {
+    "base": 30,
+    "season": 25,
+    "weather": 25,
+    "relationship": 20
+  },
+  "renormalize_weights_among_eligible_categories": true,
+  "never_relax_hard_story_relationship_conditions": true,
+  "post_event_and_location_context": {
+    "eligible_only_on_verified_conditions": true,
+    "low_frequency_priority_pool": true,
+    "exact_probability": null,
+    "exact_cooldown_days": null,
+    "once_after_event_uses_explicit_flag": true
+  },
+  "special_interactions_do_not_consume_ordinary_talk_slots": true,
+  "first_meeting_consumes_first_ordinary_slot": true,
+  "daily_talk_affection_at_most_once": true,
+  "daily_talk_affection_amount": null,
+  "wish_completion_is_verified_by_external_gameplay_system": true,
+  "odd_heart_wishes_gate_next_heart": true,
+  "affection_overflow_policy_at_wish_gate": null,
+  "unknown_condition_fields_reject_entry": true,
+  "real_time_generated_dialogue": false
+}

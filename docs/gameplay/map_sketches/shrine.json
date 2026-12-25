@@ -1,0 +1,1442 @@
+{
+ "id": "shrine",
+ "name": "泉水神社",
+ "size": [
+  80,
+  80
+ ],
+ "subtitle": "第二版（2026-11-03）：本殿两侧改为杉林（镇守之森），境内只留樱树下一块苔草地，西南竹林、东南杉林、神乐殿观众长椅；位置为候选，可调",
+ "ground": "#e6dcc4",
+ "editable_ground": false,
+ "lawn_margin": 0.75,
+ "town_surface": "gravel",
+ "water": [
+  {
+   "name": "泉眼池",
+   "width": 9,
+   "points": [
+    [
+     15,
+     45.6
+    ],
+    [
+     26,
+     45.6
+    ]
+   ],
+   "painted": true
+  },
+  {
+   "name": "泉川（往白瀑潭）",
+   "width": 2.5,
+   "points": [
+    [
+     22,
+     51
+    ],
+    [
+     23.6,
+     58
+    ],
+    [
+     22.4,
+     66
+    ],
+    [
+     24,
+     74
+    ],
+    [
+     23,
+     80
+    ]
+   ],
+   "painted": true
+  }
+ ],
+ "bridges": [
+  {
+   "rect": [
+    20.5,
+    51,
+    6,
+    2.6
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "参道",
+   "width": 4,
+   "surface": "stone",
+   "points": [
+    [
+     40,
+     80
+    ],
+    [
+     40,
+     72
+    ],
+    [
+     40.2,
+     60
+    ],
+    [
+     39.8,
+     48
+    ],
+    [
+     40,
+     38
+    ],
+    [
+     40,
+     32
+    ]
+   ],
+   "label_at": [
+    41.8,
+    70
+   ]
+  },
+  {
+   "name": "东参道（往虫鸣森林）",
+   "width": 3,
+   "surface": "stone",
+   "points": [
+    [
+     42,
+     38.6
+    ],
+    [
+     50,
+     38.4
+    ],
+    [
+     58,
+     38.8
+    ],
+    [
+     66,
+     38.6
+    ],
+    [
+     72,
+     38.7
+    ]
+   ]
+  },
+  {
+   "name": "森林小路",
+   "width": 3,
+   "surface": "dirt",
+   "points": [
+    [
+     72,
+     38.7
+    ],
+    [
+     76,
+     38.8
+    ],
+    [
+     80,
+     38.75
+    ]
+   ]
+  },
+  {
+   "name": "社务所前",
+   "width": 2.5,
+   "surface": "stone",
+   "points": [
+    [
+     62,
+     34
+    ],
+    [
+     62,
+     36.6
+    ],
+    [
+     62,
+     38.6
+    ]
+   ]
+  },
+  {
+   "name": "往青叶溪谷",
+   "width": 2.5,
+   "surface": "stone",
+   "points": [
+    [
+     46.5,
+     30
+    ],
+    [
+     49,
+     22
+    ],
+    [
+     49.2,
+     12
+    ],
+    [
+     46.6,
+     6
+    ],
+    [
+     42.6,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "北林小路",
+   "width": 2.5,
+   "surface": "dirt",
+   "points": [
+    [
+     42.6,
+     3
+    ],
+    [
+     40.6,
+     1.4
+    ],
+    [
+     40,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "往两社参拜道",
+   "width": 3,
+   "surface": "stone",
+   "points": [
+    [
+     49,
+     22.5
+    ],
+    [
+     56,
+     23
+    ],
+    [
+     62,
+     22.4
+    ],
+    [
+     68,
+     21.4
+    ],
+    [
+     74,
+     19.6
+    ],
+    [
+     80,
+     18.5
+    ]
+   ]
+  },
+  {
+   "name": "往朝仓家",
+   "width": 2.2,
+   "surface": "pebble",
+   "points": [
+    [
+     38,
+     36
+    ],
+    [
+     31,
+     34.6
+    ],
+    [
+     24,
+     30
+    ],
+    [
+     16,
+     25.6
+    ],
+    [
+     12,
+     21.2
+    ]
+   ]
+  },
+  {
+   "name": "泉水小径",
+   "width": 2.2,
+   "surface": "pebble",
+   "points": [
+    [
+     38,
+     53
+    ],
+    [
+     32,
+     52.6
+    ],
+    [
+     26.8,
+     52.4
+    ],
+    [
+     20,
+     53
+    ],
+    [
+     12.6,
+     54.6
+    ],
+    [
+     8,
+     57
+    ]
+   ]
+  },
+  {
+   "name": "本殿侧小径",
+   "width": 2,
+   "surface": "pebble",
+   "points": [
+    [
+     33,
+     26
+    ],
+    [
+     32,
+     21
+    ],
+    [
+     33.4,
+     18.6
+    ]
+   ]
+  },
+  {
+   "name": "下白瀑潭的石阶",
+   "width": 2.4,
+   "surface": "stone",
+   "points": [
+    [
+     8,
+     57
+    ],
+    [
+     8.6,
+     64
+    ],
+    [
+     10,
+     72
+    ],
+    [
+     10,
+     80
+    ]
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "honden",
+   "name": "泉水神社本殿",
+   "note": "祭神（泉水）",
+   "rect": [
+    34,
+    8,
+    12,
+    10
+   ],
+   "door": [
+    40,
+    18
+   ],
+   "color": "#b0534a"
+  },
+  {
+   "id": "haiden",
+   "name": "拜殿",
+   "note": "参拜",
+   "rect": [
+    32,
+    22,
+    16,
+    10
+   ],
+   "door": [
+    40,
+    32
+   ],
+   "color": "#c06a58"
+  },
+  {
+   "id": "asakura",
+   "name": "朝仓家",
+   "note": "正臣·直央·千夏",
+   "rect": [
+    6,
+    12,
+    12,
+    9
+   ],
+   "door": [
+    12,
+    21
+   ],
+   "color": "#a08a6a"
+  },
+  {
+   "id": "shamusho",
+   "name": "神社事务所",
+   "note": "高桥由纪·授与所",
+   "rect": [
+    56,
+    26,
+    12,
+    8
+   ],
+   "door": [
+    62,
+    34
+   ],
+   "color": "#9a8a72"
+  }
+ ],
+ "areas": [
+  {
+   "name": "西林",
+   "kind": "trees",
+   "rect": [
+    0,
+    0,
+    4,
+    80
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "东北林",
+   "kind": "trees",
+   "rect": [
+    76,
+    0,
+    4,
+    16.5
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "东北林",
+   "kind": "trees",
+   "rect": [
+    76,
+    20.5,
+    4,
+    15.5
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "东南林",
+   "kind": "trees",
+   "rect": [
+    76,
+    42,
+    4,
+    38
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "北林（西）",
+   "kind": "trees",
+   "rect": [
+    4,
+    0,
+    33,
+    3
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "北林（东）",
+   "kind": "trees",
+   "rect": [
+    44,
+    0,
+    32,
+    3
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "本殿西林",
+   "kind": "trees",
+   "rect": [
+    24,
+    3,
+    7,
+    16
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "本殿东林",
+   "kind": "trees",
+   "rect": [
+    51,
+    3,
+    6,
+    17
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  },
+  {
+   "name": "西南竹林",
+   "kind": "bamboo",
+   "rect": [
+    4,
+    60,
+    3.6,
+    12
+   ]
+  },
+  {
+   "name": "西南竹林",
+   "kind": "bamboo",
+   "rect": [
+    12.4,
+    64,
+    5,
+    8
+   ]
+  },
+  {
+   "name": "东南杉林",
+   "kind": "trees",
+   "rect": [
+    68,
+    50,
+    8,
+    8
+   ],
+   "species": [
+    "tree_cedar",
+    "tree_cedar",
+    "tree_cedar",
+    "giant_pine",
+    "tree_camphor",
+    "tree_cedar",
+    "tree_blackpine",
+    "tree_zelkova"
+   ]
+  }
+ ],
+ "town": [
+  [
+   33,
+   5
+  ],
+  [
+   47,
+   5
+  ],
+  [
+   47,
+   21
+  ],
+  [
+   55,
+   21
+  ],
+  [
+   55,
+   25
+  ],
+  [
+   70,
+   25
+  ],
+  [
+   70,
+   40.6
+  ],
+  [
+   56,
+   40.6
+  ],
+  [
+   56,
+   45
+  ],
+  [
+   48,
+   48
+  ],
+  [
+   48,
+   78
+  ],
+  [
+   44,
+   78
+  ],
+  [
+   42,
+   80
+  ],
+  [
+   38,
+   80
+  ],
+  [
+   36,
+   78
+  ],
+  [
+   32,
+   78
+  ],
+  [
+   32,
+   48
+  ],
+  [
+   24,
+   45
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   33,
+   21
+  ]
+ ],
+ "lawns": [
+  {
+   "id": "m3",
+   "rect": [
+    24,
+    34,
+    8,
+    11
+   ]
+  }
+ ],
+ "exits": [
+  {
+   "to": "村中心",
+   "pos": [
+    40,
+    80
+   ],
+   "arrive": [
+    40,
+    75
+   ],
+   "area": "village"
+  },
+  {
+   "to": "虫鸣森林",
+   "pos": [
+    80,
+    38.75
+   ],
+   "label_dx": -46,
+   "label_dy": -14,
+   "arrive": [
+    75,
+    38.75
+   ],
+   "area": "forest"
+  },
+  {
+   "to": "青叶溪谷",
+   "pos": [
+    40,
+    0
+   ],
+   "arrive": [
+    40,
+    3.75
+   ],
+   "area": "valley"
+  },
+  {
+   "to": "白瀑潭",
+   "pos": [
+    10,
+    80
+   ],
+   "label_dx": 8,
+   "label_dy": -12,
+   "arrive": [
+    10,
+    77.5
+   ],
+   "area": "falls"
+  },
+  {
+   "to": "两社参拜道",
+   "pos": [
+    80,
+    18.5
+   ],
+   "label_dx": -50,
+   "label_dy": -14,
+   "arrive": [
+    76.25,
+    18.5
+   ],
+   "area": "pilgrim_road"
+  }
+ ],
+ "points": [
+  {
+   "kind": "lamp",
+   "pos": [
+    36.8,
+    66
+   ],
+   "label": "石灯笼"
+  },
+  {
+   "kind": "lamp",
+   "pos": [
+    43.2,
+    66
+   ]
+  },
+  {
+   "kind": "lamp",
+   "pos": [
+    36.8,
+    58
+   ]
+  },
+  {
+   "kind": "lamp",
+   "pos": [
+    43.2,
+    58
+   ]
+  },
+  {
+   "kind": "lamp",
+   "pos": [
+    36.8,
+    46
+   ]
+  },
+  {
+   "kind": "lamp",
+   "pos": [
+    43.2,
+    46
+   ]
+  },
+  {
+   "kind": "npc",
+   "pos": [
+    36,
+    37
+   ],
+   "label": "千夏扫地"
+  },
+  {
+   "kind": "errand",
+   "pos": [
+    70,
+    70
+   ],
+   "label": "小事寻找点"
+  }
+ ],
+ "festival": [],
+ "routes": [],
+ "cells": [],
+ "hidden_paths": [
+  {
+   "name": "本殿后的小径",
+   "points": [
+    [
+     33.4,
+     18.6
+    ],
+    [
+     32,
+     10
+    ],
+    [
+     36,
+     5
+    ],
+    [
+     40,
+     4
+    ]
+   ],
+   "label_at": [
+    26,
+    8
+   ]
+  }
+ ],
+ "hidden_areas": [
+  {
+   "name": "泉眼上方的苔石",
+   "rect": [
+    12,
+    40,
+    4,
+    3
+   ]
+  }
+ ],
+ "hidden_items": [
+  {
+   "pos": [
+    14,
+    41
+   ],
+   "label": "古铜镜碎片"
+  }
+ ],
+ "npc_routes": [
+  {
+   "name": "千夏打扫参道",
+   "points": [
+    [
+     40,
+     34
+    ],
+    [
+     40,
+     70
+    ]
+   ],
+   "label_at": [
+    42,
+    52
+   ]
+  }
+ ],
+ "notes": [
+  "1. 出口 3 个：南参道通村中心、东参道通虫鸣森林、北林小路通青叶溪谷（修桥后），位置与相邻地图对齐",
+  "2. 境内铺白砂利（town_surface），参道铺石板、两侧石灯笼与杉木并木；大鸟居、石鸟居、手水舍、狛犬、绘马挂、御神签挂、神乐殿、末社",
+  "3. 泉眼池在西边，泉川从池南流出往白瀑潭，朱红太鼓桥跨溪；池边可钓",
+  "4. 建筑：本殿、拜殿、朝仓家（宫司一家）、神社事务所（授与所）"
+ ],
+ "decor": [
+  {
+   "kind": "torii_large",
+   "pos": [
+    40,
+    73.4
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "torii_stone",
+   "pos": [
+    40,
+    51
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    34.6,
+    69
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    45.4,
+    69
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    34.6,
+    62
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    45.4,
+    62
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    34.6,
+    55
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    45.4,
+    55
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    34.4,
+    48.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_cedar",
+   "pos": [
+    45.6,
+    48.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "komainu_l",
+   "pos": [
+    37,
+    39.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "komainu_r",
+   "pos": [
+    43,
+    39.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "chozuya",
+   "pos": [
+    33.6,
+    43.6
+   ],
+   "block": [
+    3,
+    2
+   ]
+  },
+  {
+   "kind": "ema_rack",
+   "pos": [
+    29.6,
+    31.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "omikuji",
+   "pos": [
+    50.4,
+    31.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "giant_cherry",
+   "pos": [
+    28.4,
+    39.4
+   ],
+   "block": [
+    2,
+    1
+   ],
+   "scale": 0.8
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    30.6,
+    37
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stone_lantern",
+   "pos": [
+    49.4,
+    37
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "kagura",
+   "pos": [
+    52,
+    47.2
+   ],
+   "block": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "massha",
+   "pos": [
+    66.6,
+    18.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    50.4,
+    51.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    54.6,
+    51.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "taikobashi",
+   "pos": [
+    23.6,
+    53.8
+   ],
+   "block": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "spring_stone",
+   "pos": [
+    14,
+    42.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "reeds",
+   "pos": [
+    12.6,
+    47.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "reeds",
+   "pos": [
+    28.6,
+    44
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_willow",
+   "pos": [
+    30.6,
+    49.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "tree_willow",
+   "pos": [
+    11,
+    55
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_hydrangea",
+   "pos": [
+    18,
+    40
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_azalea",
+   "pos": [
+    31,
+    43.4
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "garden_rocks",
+   "pos": [
+    9.6,
+    44
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "laundry",
+   "pos": [
+    19.6,
+    18.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "veg_patch",
+   "pos": [
+    6.6,
+    25
+   ],
+   "block": [
+    3,
+    2
+   ]
+  },
+  {
+   "kind": "hedge",
+   "pos": [
+    8,
+    21.6
+   ],
+   "block": [
+    3,
+    1
+   ]
+  },
+  {
+   "kind": "well",
+   "pos": [
+    20.6,
+    13.6
+   ],
+   "block": [
+    2,
+    2
+   ]
+  },
+  {
+   "kind": "shrub_camellia",
+   "pos": [
+    22.6,
+    9
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "park_bench",
+   "pos": [
+    68.6,
+    35.4
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "planter_round",
+   "pos": [
+    55.4,
+    35.2
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "bicycle",
+   "pos": [
+    70.6,
+    33
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "giant_camphor",
+   "pos": [
+    16,
+    70.6
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "giant_zelkova",
+   "pos": [
+    64,
+    71
+   ],
+   "block": [
+    2,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_fern",
+   "pos": [
+    30,
+    66
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_camellia",
+   "pos": [
+    50,
+    64.6
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    54,
+    72
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "wildflowers",
+   "pos": [
+    8,
+    76
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_round",
+   "pos": [
+    70,
+    60
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "stump",
+   "pos": [
+    58,
+    54
+   ],
+   "block": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "shrub_pampas",
+   "pos": [
+    72,
+    46
+   ],
+   "block": [
+    1,
+    1
+   ]
+  }
+ ]
+}

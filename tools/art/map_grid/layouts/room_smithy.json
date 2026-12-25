@@ -1,0 +1,925 @@
+{
+ "id": "room_smithy",
+ "title": "黑川铁匠铺",
+ "size": [
+  30,
+  26
+ ],
+ "farm": false,
+ "start": [
+  10,
+  24
+ ],
+ "rows": [
+  "##############################",
+  "##############################",
+  "###LLLLL_###LLLLLLLL_#___LL###",
+  "#________#___________#_______#",
+  "#__LLLL__#________L__#L_oo___#",
+  "#________#LL____L___L#_______#",
+  "#________#________LL_________#",
+  "#L_______#___________#L______#",
+  "######_########_##########_###",
+  "######_########_##########_###",
+  "######_########_##########_###",
+  "#_______________LLLL_#L_____L#",
+  "#_LLLL__LL_LL________#_______#",
+  "#____________________#______L#",
+  "#____________________________#",
+  "#____________________#L_____L#",
+  "#____LL__LL__________#########",
+  "#______________LL____#########",
+  "#____________________#########",
+  "#____________________________#",
+  "#____LL__LL_LL___LL__LL___L__#",
+  "#__LL________________L_______#",
+  "####___________________#######",
+  "####___________________#######",
+  "####___________LLLL__LL#######",
+  "##########o###################"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    10,
+    25
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "shop_street",
+   "text": "出门",
+   "arrive": [
+    10.5,
+    24.5
+   ],
+   "point": "铁匠铺门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    24,
+    4
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_smithy_2f",
+   "text": "上楼",
+   "arrive": [
+    25.0,
+    5.5
+   ],
+   "point": "楼梯上",
+   "arrive_name": "楼梯下"
+  }
+ ],
+ "spots": {
+  "灶台前": [
+   1.5,
+   3.5
+  ],
+  "饭桌": [
+   5.5,
+   5.5
+  ],
+  "炉子前": [
+   13.5,
+   4.5
+  ],
+  "柜台后": [
+   2.5,
+   11.5
+  ],
+  "柜台前": [
+   3.5,
+   13.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_C",
+   "name": "厨房兼餐厅",
+   "rect": [
+    3,
+    2,
+    6,
+    1
+   ],
+   "wall": "wall_tsuchi_light_ws",
+   "floor": "floor_tile_white",
+   "beam": -1
+  },
+  {
+   "key": "0_C",
+   "name": "厨房兼餐厅",
+   "rect": [
+    1,
+    3,
+    2,
+    5
+   ],
+   "wall": "wall_tsuchi_light_ws",
+   "floor": "floor_tile_white",
+   "beam": 0
+  },
+  {
+   "key": "0_C",
+   "name": "厨房兼餐厅",
+   "rect": [
+    3,
+    3,
+    6,
+    5
+   ],
+   "wall": "wall_tsuchi_light_ws",
+   "floor": "floor_tile_white",
+   "beam": 3
+  },
+  {
+   "key": "0_B",
+   "name": "锻造间",
+   "rect": [
+    12,
+    2,
+    9,
+    1
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_concrete",
+   "beam": -1
+  },
+  {
+   "key": "0_B",
+   "name": "锻造间",
+   "rect": [
+    10,
+    3,
+    2,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_concrete",
+   "beam": 0
+  },
+  {
+   "key": "0_B",
+   "name": "锻造间",
+   "rect": [
+    12,
+    3,
+    9,
+    5
+   ],
+   "wall": "wall_redbrick",
+   "floor": "floor_concrete",
+   "beam": 3
+  },
+  {
+   "key": "0_H",
+   "name": "楼梯间",
+   "rect": [
+    22,
+    2,
+    5,
+    1
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": -1
+  },
+  {
+   "key": "0_H",
+   "name": "楼梯间",
+   "rect": [
+    22,
+    3,
+    5,
+    5
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 3
+  },
+  {
+   "key": "0_H",
+   "name": "楼梯间",
+   "rect": [
+    27,
+    3,
+    2,
+    5
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    1,
+    11,
+    20,
+    8
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_redbrick",
+   "beam": 8
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    1,
+    19,
+    20,
+    3
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_redbrick",
+   "beam": 19
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    21,
+    19,
+    8,
+    3
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_redbrick",
+   "beam": 16
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    4,
+    22,
+    19,
+    3
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_redbrick",
+   "beam": 22
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    22,
+    11,
+    7,
+    5
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_slate",
+   "beam": 8
+  }
+ ],
+ "gaps": [
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   15,
+   8
+  ],
+  [
+   15,
+   9
+  ],
+  [
+   15,
+   10
+  ],
+  [
+   21,
+   6
+  ],
+  [
+   26,
+   8
+  ],
+  [
+   26,
+   9
+  ],
+  [
+   26,
+   10
+  ],
+  [
+   21,
+   14
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "上楼",
+   24,
+   4,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   4.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_jars",
+   6.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   8.5,
+   0.65
+  ],
+  [
+   "f",
+   "iv/gas_stove_two",
+   3,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_sink",
+   5,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_fridge",
+   7,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_dtable",
+   4,
+   4,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bowl_chopsticks",
+   "f_dtable",
+   5.0,
+   5,
+   23.04
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_right",
+   3,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_left",
+   6,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   1,
+   7,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/lamp_pendant_enamel",
+   11.0,
+   1.4
+  ],
+  [
+   "w",
+   "window_shoji",
+   13.5,
+   0.65
+  ],
+  [
+   "w",
+   "npc/ni_f08_smithy_2_3",
+   15.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   19.5,
+   0.65
+  ],
+  [
+   "f",
+   "forge",
+   12,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/iron_stock_rack",
+   14,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   16,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/bellows",
+   18,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_2_5",
+   10,
+   5,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_f08_smithy_1_2",
+   16,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_2_4",
+   18,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/anvil",
+   20,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/quench_trough",
+   18,
+   6,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   23.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   25.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   27.5,
+   1.65
+  ],
+  [
+   "r",
+   "iv/rug_runner_redbrown",
+   26.5,
+   5.5
+  ],
+  [
+   "f",
+   "iv/shoe_cabinet_tall",
+   25,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/lamp_andon",
+   22,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   22,
+   7,
+   1,
+   1
+  ],
+  [
+   "w",
+   "window_big",
+   4.5,
+   9.65
+  ],
+  [
+   "w",
+   "npc/ni_f08_smithy_2_3",
+   11.5,
+   9.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_pendulum",
+   18.5,
+   9.65
+  ],
+  [
+   "w",
+   "npc/ni_f08_smithy_2_4",
+   25.5,
+   17.65
+  ],
+  [
+   "r",
+   "extra/furniture/rug_big_kilim",
+   14.5,
+   19.5
+  ],
+  [
+   "f",
+   "smith_counter",
+   2,
+   12,
+   4,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/abacus",
+   "smith_counter",
+   3.0,
+   13,
+   24.96
+  ],
+  [
+   "on",
+   "iv/cash_register",
+   "smith_counter",
+   4.2,
+   13,
+   24.96
+  ],
+  [
+   "on",
+   "extra/desk/notebook_open",
+   "smith_counter",
+   5.3,
+   13,
+   24.96
+  ],
+  [
+   "f",
+   "npc/ni_f08_smithy_1_4",
+   8,
+   12,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   11,
+   12,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/special/kurokawa_earring_stand",
+   "extra/furniture/display_table",
+   12.0,
+   13,
+   17.28
+  ],
+  [
+   "f",
+   "npc/ni_f08_smithy_1_4",
+   16,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/knife_glass_case",
+   18,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_1_1",
+   5,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_1_1",
+   9,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   15,
+   17,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/stand_mirror",
+   "extra/furniture/display_table",
+   16.0,
+   18,
+   17.28
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_down",
+   5,
+   20,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_down",
+   9,
+   20,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_1_1",
+   12,
+   20,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_2_5",
+   3,
+   21,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   17,
+   20,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/special/kurokawa_earring_stand",
+   "extra/furniture/display_table",
+   17.667,
+   21,
+   17.28
+  ],
+  [
+   "on",
+   "extra/desk/stand_mirror",
+   "extra/furniture/display_table",
+   18.333,
+   21,
+   17.28
+  ],
+  [
+   "f",
+   "npc/ni_f08_smithy_1_1",
+   21,
+   20,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/lamp_work_arm",
+   "npc/ni_f08_smithy_1_1",
+   22.0,
+   21,
+   22.46
+  ],
+  [
+   "f",
+   "extra/furniture/chair_roundback_up",
+   21,
+   21,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_work_2_1",
+   26,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/counter_glass_case",
+   15,
+   24,
+   4,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   21,
+   24,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/scroll_rolled",
+   "extra/furniture/wide_lowcab_sliding",
+   22.0,
+   25,
+   22.46
+  ],
+  [
+   "w",
+   "window_shoji",
+   23.5,
+   9.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   25.5,
+   9.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   27.5,
+   9.65
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   22,
+   11,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/stand_mirror",
+   "bath_washbasin",
+   22.5,
+   12,
+   22.46
+  ],
+  [
+   "f",
+   "bath_toilet",
+   28,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/drying_rack_small",
+   28,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "towel_rack",
+   28,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   22,
+   15,
+   1,
+   1
+  ]
+ ]
+}

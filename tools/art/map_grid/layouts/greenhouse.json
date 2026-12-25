@@ -1,0 +1,199 @@
+{
+ "id": "greenhouse",
+ "title": "温室",
+ "size": [
+  26,
+  19
+ ],
+ "farm": false,
+ "start": [
+  17,
+  18
+ ],
+ "rows": [
+  "##########################",
+  "##########################",
+  "##########################",
+  "##########################",
+  "##########################",
+  "##########################",
+  "##########################",
+  "##########################",
+  "###########LL__________LL#",
+  "###########___nnnnnnnn___#",
+  "###########___nnnnnnnn___#",
+  "###########___nnnnnnnn__L#",
+  "###########___nnnnnnnn__L#",
+  "###########___nnnnnnnn___#",
+  "###########___nnnnnnnn___#",
+  "###########______________#",
+  "###########LL_________LLL#",
+  "###########______________#",
+  "#################oo#######"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "n": {
+   "name": "别人家的菜园、花圃、稻田",
+   "color": "cfe6a0",
+   "ground": "soil",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    17,
+    18
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "farm",
+   "text": "出门",
+   "arrive": [
+    18.0,
+    17.5
+   ],
+   "point": "出温室",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "苗床前": [
+   17.5,
+   16.5
+  ],
+  "旧养虫箱": [
+   23.5,
+   11.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "a1",
+   "name": "温室",
+   "rect": [
+    11,
+    8,
+    14,
+    10
+   ],
+   "wall": "wall_greenhouse",
+   "floor": "floor_slate",
+   "beam": 5
+  },
+  {
+   "key": "a2",
+   "name": "苗床",
+   "rect": [
+    14,
+    9,
+    8,
+    6
+   ],
+   "wall": "wall_greenhouse",
+   "floor": "floor_doma",
+   "beam": 9
+  }
+ ],
+ "gaps": [
+  [
+   17,
+   18
+  ],
+  [
+   18,
+   18
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "upgrade/gh_flower_rack",
+   11,
+   8,
+   2,
+   1
+  ],
+  [
+   "f",
+   "upgrade/gh_tool_rack",
+   23,
+   8,
+   2,
+   1
+  ],
+  [
+   "f",
+   "upgrade/gh_water_jar",
+   11,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "upgrade/gh_seedling_bench",
+   22,
+   16,
+   3,
+   1
+  ],
+  [
+   "f",
+   "upgrade/gh_old_bug_box",
+   24,
+   11,
+   1,
+   2
+  ]
+ ]
+}

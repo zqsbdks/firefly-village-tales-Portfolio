@@ -1,0 +1,20 @@
+{
+  "package_version": "1.4.0",
+  "runtime_enabled": false,
+  "load_files": [
+    "data/daily_mail_catalog.json",
+    "data/mail_expansion_catalog.json"
+  ],
+  "identity_and_original_targets": "data/mail_source_links.json",
+  "retirement_file": "data/mail_retirement_map.json",
+  "base_active_letters": 141,
+  "expansion_letters": 1888,
+  "active_total": 2029,
+  "new_commissions": 0,
+  "original_wish_count": 370,
+  "original_event_count": 370,
+  "do_not_load": [
+    "sources/历史邮件方案_V1.3/**"
+  ],
+  "expected_final_active_total": 2029
+}

@@ -1,0 +1,161 @@
+{
+ "version": 2,
+ "letters": [
+  {
+   "kind": "random_gift",
+   "id": "v2.test.random_gift",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "hearts": 0,
+   "pool": [
+    {
+     "item": "wood",
+     "quantity": 2,
+     "weight": 2
+    },
+    {
+     "item": "stone",
+     "quantity": 1,
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "kind": "recipe",
+   "id": "v2.test.recipe",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {
+    "recipe_food_01_3": 1
+   },
+   "hearts": 3,
+   "rebuy": 500
+  },
+  {
+   "kind": "story_invite",
+   "id": "v2.test.story_invite",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "event": "npc.asakura_chinatsu.heart_02"
+  },
+  {
+   "kind": "story_followup",
+   "id": "v2.test.story_followup",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "event": "npc.asakura_chinatsu.heart_02"
+  },
+  {
+   "kind": "dating",
+   "id": "v2.test.dating",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {}
+  },
+  {
+   "kind": "spouse_away",
+   "id": "v2.test.spouse_away",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {}
+  },
+  {
+   "kind": "anniversary",
+   "id": "v2.test.anniversary",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {}
+  },
+  {
+   "kind": "news",
+   "id": "v2.test.news",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "weather": "rain",
+   "season": "summer",
+   "match": "any"
+  },
+  {
+   "kind": "unlock",
+   "id": "v2.test.unlock",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "trigger": "pet_adopt"
+  },
+  {
+   "kind": "family",
+   "id": "v2.test.family",
+   "npc": "parent",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "milestone": 1
+  },
+  {
+   "kind": "rescue",
+   "id": "v2.test.rescue",
+   "npc": "clinic",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "reason": "any"
+  },
+  {
+   "kind": "shop_notice",
+   "id": "v2.test.shop_notice",
+   "npc": "npc.asakura_chinatsu",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "trigger": "fish_shop_weather"
+  },
+  {
+   "kind": "rescue",
+   "id": "v2.test.rescue_mine",
+   "npc": "clinic",
+   "subject": "投递校验",
+   "body": "本条用于核对寄达条件。",
+   "signoff": "测试用",
+   "attachments": {},
+   "areas": [
+    "old_mine"
+   ]
+  },
+  {
+   "id": "v2.test.rod",
+   "npc": "npc.hamano_shokichi",
+   "kind": "unlock",
+   "trigger": "hamano_rod",
+   "subject": "固定编号校验",
+   "body": "请核对领取窗口。",
+   "signoff": "测试用",
+   "attachments": {}
+  }
+ ]
+}

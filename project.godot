@@ -1,0 +1,64 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="星野农场 · 云端开发版（测试美术）"
+run/main_scene="res://clear_farm.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[autoload]
+
+Audio="*res://ui/audio/audio_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="disabled"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.11, 0.19, 0.16, 1)
+
+[shader_globals]
+
+wind_strength={
+"type": "float",
+"value": 1.0
+}
+player_pos={
+"type": "vec2",
+"value": Vector2(-100000, -100000)
+}
+amb_now={
+"type": "float",
+"value": 0.0
+}
+touch_0={
+"type": "vec4",
+"value": Vector4(-100000, -100000, -100, 0)
+}
+touch_1={
+"type": "vec4",
+"value": Vector4(-100000, -100000, -100, 0)
+}
+touch_2={
+"type": "vec4",
+"value": Vector4(-100000, -100000, -100, 0)
+}
+touch_3={
+"type": "vec4",
+"value": Vector4(-100000, -100000, -100, 0)
+}

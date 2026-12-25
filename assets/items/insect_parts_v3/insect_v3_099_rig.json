@@ -1,0 +1,189 @@
+{
+ "note": "巨型古跳蚤（第三版名单 099）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 167,248）。切件用手工分排（cut_v3 分不出排）。针状口器和头画在一起，朝前；头图下方还挂着一根尖刺（下唇须），整只图里被胸挡住，用取图框裁掉。body 不算针状口器，front 量到口器尖。没有翅、没有大颚件。部件图胸窄腹宽、头比整只图长，对着整只图的轮廓取了折中：腹部前段压在胸底下、两侧从胸后露出来；口器尖比整只图往前多出约 10 像素。整只图的后足腿节又粗又短，部件图的后足细长，脚尖对准了、腿节不如整只图粗壮。触角图是五节粗念珠，整只图是十节细的，只对了长度。腹面胸图前、中、后三对基节窝都在。2026-11-11 大图复查：胸图原来用取图框在最后一节中间横切，压在腹部上露出一道直边；改用整张胸图，最后一节带刺的后缘完整压在腹部上。",
+ "motion": "hopper",
+ "whole_origin": [
+  167,
+  248
+ ],
+ "body": 295,
+ "front": 258,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -10,
+  13.5,
+  70.7
+ ],
+ "belly_joints": [
+  [
+   57,
+   -99
+  ],
+  [
+   57,
+   -41
+  ],
+  [
+   51.5,
+   14
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_099_rig_thorax.png",
+   "pivot": [
+    102,
+    200
+   ],
+   "scale": 0.78,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_099_rig_head.png",
+   "region": [
+    0,
+    0,
+    150,
+    205
+   ],
+   "pivot": [
+    75,
+    200
+   ],
+   "scale": 0.76,
+   "at": [
+    0,
+    -106
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_099_rig_abdomen.png",
+   "pivot": [
+    124,
+    3
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -100
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_099_rig_antenna.png",
+   "pivot": [
+    4,
+    24
+   ],
+   "tip": [
+    113,
+    10
+   ],
+   "scale": 0.6,
+   "rot": -25.4,
+   "at": [
+    38,
+    -74
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_099_rig_leg_front.png",
+   "pivot": [
+    8,
+    55
+   ],
+   "knee": [
+    80,
+    15
+   ],
+   "tip": [
+    192,
+    138
+   ],
+   "scale": 0.46,
+   "at": [
+    67,
+    -100
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_099_rig_leg_mid.png",
+   "pivot": [
+    10,
+    65
+   ],
+   "knee": [
+    120,
+    12
+   ],
+   "tip": [
+    282,
+    148
+   ],
+   "scale": 0.37,
+   "at": [
+    72,
+    -36
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_099_rig_leg_hind.png",
+   "pivot": [
+    15,
+    110
+   ],
+   "knee": [
+    185,
+    30
+   ],
+   "tip": [
+    515,
+    208
+   ],
+   "scale": 0.375,
+   "at": [
+    70,
+    7
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_099_rig_head_belly.png",
+   "pivot": [
+    75,
+    200
+   ],
+   "scale": 0.76
+  },
+  "thorax_belly": {
+   "file": "insect_v3_099_rig_thorax_belly.png",
+   "pivot": [
+    99,
+    5
+   ],
+   "scale": 0.78,
+   "at": [
+    0,
+    -150
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_099_rig_abdomen_belly.png",
+   "pivot": [
+    124,
+    5
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -100
+   ]
+  }
+ },
+ "v3_name": "巨型古跳蚤"
+}

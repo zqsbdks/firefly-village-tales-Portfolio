@@ -1,0 +1,1126 @@
+{
+ "id": "room_grocery",
+ "title": "松原杂货店",
+ "size": [
+  30,
+  29
+ ],
+ "farm": false,
+ "start": [
+  9,
+  27
+ ],
+ "rows": [
+  "##############################",
+  "##############################",
+  "##############################",
+  "###LLL__#LL____LLL#_LL_LLLLL##",
+  "##_____L#___LLL___#____L____##",
+  "##_____L#L_LLLLL__#____LL___##",
+  "##LL___L#_____________LLLL__##",
+  "##______#_________#L___LL___##",
+  "######_######_########______##",
+  "######_######_########______##",
+  "######_######_################",
+  "##_________LL____LLLLL########",
+  "##_LLLL__L____________########",
+  "##____________________#_L__L_#",
+  "##____________________#______#",
+  "##________LLLL__LLLL__#______#",
+  "##LL__________________#L____L#",
+  "##__LL________________####_###",
+  "##____________________####_###",
+  "##________LLLL__LLLL__####_###",
+  "##LLL________________L#L___LL#",
+  "##____________________#L_oo_L#",
+  "##____________________#L_____#",
+  "###__LL___LLLL__LLLL__#_____L#",
+  "###L________________________L#",
+  "###_________________LL#____L##",
+  "#####_____________############",
+  "#####_L__________L############",
+  "#########o####################"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    9,
+    28
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "shop_street",
+   "text": "出门",
+   "arrive": [
+    9.5,
+    27.5
+   ],
+   "point": "杂货店门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    25,
+    21
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_grocery_2f",
+   "text": "上楼",
+   "arrive": [
+    26.0,
+    22.5
+   ],
+   "point": "楼梯上",
+   "arrive_name": "楼梯下"
+  }
+ ],
+ "spots": {
+  "家里": [
+   14.5,
+   6.5
+  ],
+  "柜台后": [
+   4.5,
+   11.5
+  ],
+  "柜台前": [
+   4.5,
+   13.5
+  ],
+  "店里": [
+   9.5,
+   24.5
+  ],
+  "货架间": [
+   14.5,
+   18.5
+  ],
+  "门边": [
+   9.5,
+   27.5
+  ],
+  "灶台前": [
+   21.5,
+   4.5
+  ],
+  "饭桌": [
+   24.5,
+   8.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "C",
+   "name": "进货仓库",
+   "rect": [
+    3,
+    3,
+    5,
+    1
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "C",
+   "name": "进货仓库",
+   "rect": [
+    2,
+    4,
+    1,
+    4
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 1
+  },
+  {
+   "key": "C",
+   "name": "进货仓库",
+   "rect": [
+    3,
+    4,
+    5,
+    4
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_oldplank",
+   "beam": 4
+  },
+  {
+   "key": "L",
+   "name": "茶之间",
+   "rect": [
+    9,
+    3,
+    9,
+    5
+   ],
+   "wall": "wall_koshi_paper_ws",
+   "floor": "floor_tatami_new",
+   "beam": 0
+  },
+  {
+   "key": "K",
+   "name": "家庭餐厨",
+   "rect": [
+    19,
+    3,
+    9,
+    5
+   ],
+   "wall": "wall_bamboo_wainscot",
+   "floor": "floor_redbrick",
+   "beam": 0
+  },
+  {
+   "key": "K",
+   "name": "家庭餐厨",
+   "rect": [
+    22,
+    8,
+    6,
+    2
+   ],
+   "wall": "wall_bamboo_wainscot",
+   "floor": "floor_redbrick",
+   "beam": 8
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    23,
+    13,
+    6,
+    4
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_tile_grid",
+   "beam": 10
+  },
+  {
+   "key": "H",
+   "name": "家用楼梯口",
+   "rect": [
+    23,
+    20,
+    6,
+    5
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_pine",
+   "beam": 17
+  },
+  {
+   "key": "H",
+   "name": "家用楼梯口",
+   "rect": [
+    23,
+    25,
+    5,
+    1
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_pine",
+   "beam": 25
+  },
+  {
+   "key": "A",
+   "name": "店面",
+   "rect": [
+    2,
+    11,
+    20,
+    12
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 8
+  },
+  {
+   "key": "A",
+   "name": "店面",
+   "rect": [
+    3,
+    23,
+    19,
+    3
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 23
+  },
+  {
+   "key": "A",
+   "name": "店面",
+   "rect": [
+    5,
+    26,
+    13,
+    2
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 26
+  }
+ ],
+ "gaps": [
+  [
+   6,
+   8
+  ],
+  [
+   6,
+   9
+  ],
+  [
+   6,
+   10
+  ],
+  [
+   13,
+   8
+  ],
+  [
+   13,
+   9
+  ],
+  [
+   13,
+   10
+  ],
+  [
+   18,
+   6
+  ],
+  [
+   22,
+   24
+  ],
+  [
+   26,
+   17
+  ],
+  [
+   26,
+   18
+  ],
+  [
+   26,
+   19
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "上楼",
+   25,
+   21,
+   2,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_f04_grocery_3_1",
+   5.1,
+   2.2
+  ],
+  [
+   "w",
+   "npc/ni_g_walls_1_6",
+   7.1,
+   2.25
+  ],
+  [
+   "f",
+   "npc/ni_f04_grocery_1_1",
+   3,
+   3,
+   3,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_kitchen_1_6",
+   7,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rattan_trunk",
+   7,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_books_1_5",
+   7,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_f04_grocery_1_3",
+   2,
+   6,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/shop/wrap_paper",
+   "npc/ni_f04_grocery_1_3",
+   3.211,
+   7,
+   9.17
+  ],
+  [
+   "w",
+   "npc/ni_f04_grocery_3_2",
+   10.5,
+   2.0
+  ],
+  [
+   "w",
+   "window_shoji",
+   13.0,
+   2.3
+  ],
+  [
+   "w",
+   "iv/corkboard_photos",
+   15.8,
+   1.9
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug08",
+   13.0,
+   6.0
+  ],
+  [
+   "f",
+   "f_tv_bw",
+   9,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   15,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_kotatsu",
+   12,
+   4,
+   3,
+   2
+  ],
+  [
+   "on",
+   "extra/desk/cards_scattered",
+   "f_kotatsu",
+   12.964,
+   6,
+   31.45
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "f_kotatsu",
+   14.036,
+   6,
+   31.45
+  ],
+  [
+   "f",
+   "f_cushion_brown",
+   11,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_cushion_brown",
+   15,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_lamps_1_1",
+   9,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   17,
+   3,
+   1,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_g_kitchen_2_1",
+   21.0,
+   2.1
+  ],
+  [
+   "w",
+   "window_glass",
+   24.0,
+   2.0
+  ],
+  [
+   "w",
+   "npc/ni_g_kitchen_2_2",
+   26.6,
+   2.2
+  ],
+  [
+   "f",
+   "iv/gas_stove_two",
+   20,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_sink",
+   23,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_cupboard",
+   25,
+   3,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bowl_chopsticks",
+   "f_cupboard",
+   26.0,
+   4,
+   25.06
+  ],
+  [
+   "f",
+   "f_fridge",
+   27,
+   3,
+   1,
+   1
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug15",
+   24.0,
+   6.9
+  ],
+  [
+   "f",
+   "extra/furniture/square_table",
+   23,
+   5,
+   2,
+   2
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_iron",
+   "extra/furniture/square_table",
+   23.48,
+   7,
+   22.91
+  ],
+  [
+   "f",
+   "sv:f01_02_right",
+   22,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "sv:f01_02_left",
+   25,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "sv:f01_02_down",
+   23,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "sv:f01_02_up",
+   23,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "sv:f01_02_up",
+   24,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   19,
+   7,
+   1,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_g_walls_2_4",
+   24.5,
+   12.25
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   26.0,
+   12.1
+  ],
+  [
+   "w",
+   "towel_rack",
+   27.3,
+   12.1
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug04",
+   26.0,
+   15.4
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   24,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_toilet",
+   27,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_8",
+   28,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   23,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   27,
+   20,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_coatrack",
+   23,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   27,
+   25,
+   1,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_g_walls_1_1",
+   24.5,
+   19.2
+  ],
+  [
+   "w",
+   "npc/ni_g_walls_1_3",
+   28,
+   19.2
+  ],
+  [
+   "f",
+   "npc/ni_g_entry_1_4",
+   23,
+   22,
+   1,
+   1
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug06",
+   25.4,
+   24.7
+  ],
+  [
+   "on",
+   "extra/desk/photo_frame",
+   "shoe_shelf",
+   28.2,
+   21,
+   24.44
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   28,
+   24,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_bonsai",
+   28,
+   23,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_lamp",
+   23,
+   21,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_entry_1_2",
+   28,
+   21,
+   1,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_f04_grocery_2_5",
+   4.0,
+   10.05
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_pendulum",
+   8.0,
+   9.7
+  ],
+  [
+   "w",
+   "iv/lantern_string_shop",
+   10.5,
+   9.6
+  ],
+  [
+   "w",
+   "f_noren",
+   13.5,
+   10.55
+  ],
+  [
+   "w",
+   "window_big",
+   17.0,
+   10.15
+  ],
+  [
+   "f",
+   "grocery_counter",
+   3,
+   12,
+   4,
+   1
+  ],
+  [
+   "on",
+   "npc/ni_x17_g14",
+   "grocery_counter",
+   3.56,
+   13,
+   18.49
+  ],
+  [
+   "on",
+   "extra/desk/abacus",
+   "grocery_counter",
+   4.92,
+   13,
+   18.49
+  ],
+  [
+   "on",
+   "extra/shop/wrap_paper",
+   "grocery_counter",
+   5.96,
+   13,
+   18.49
+  ],
+  [
+   "f",
+   "grocery_postcards",
+   9,
+   12,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/fridge_drinks_display",
+   11,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/newspaper_rack",
+   17,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/milk_fridge",
+   18,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_shelf_wide",
+   19,
+   11,
+   3,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/fridge_showcase",
+   2,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   4,
+   17,
+   2,
+   1
+  ],
+  [
+   "on",
+   "prop_fruit_tray",
+   "extra/furniture/display_table",
+   4.6,
+   18,
+   14.36
+  ],
+  [
+   "on",
+   "extra/desk/candy_jar",
+   "extra/furniture/display_table",
+   5.28,
+   18,
+   14.36
+  ],
+  [
+   "f",
+   "f_shelf_wide",
+   2,
+   20,
+   3,
+   1
+  ],
+  [
+   "on",
+   "npc/ni_f04_grocery_3_5",
+   "f_shelf_wide",
+   3.549,
+   21,
+   56.84
+  ],
+  [
+   "f",
+   "npc/ni_f04_grocery_1_5",
+   5,
+   23,
+   2,
+   1
+  ],
+  [
+   "on",
+   "npc/ni_x17_g06",
+   "npc/ni_f04_grocery_1_5",
+   5.704,
+   24,
+   10.28
+  ],
+  [
+   "f",
+   "iv/shelf_store_side_left",
+   3,
+   24,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_down",
+   10,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "grocery_shelf_b",
+   12,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_down",
+   16,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "grocery_shelf_b",
+   18,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/endcap_down",
+   10,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "grocery_shelf_a",
+   12,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/endcap_down",
+   16,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "grocery_shelf_a",
+   18,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_down",
+   10,
+   23,
+   2,
+   1
+  ],
+  [
+   "f",
+   "grocery_shelf_b",
+   12,
+   23,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/rack_double_down",
+   16,
+   23,
+   2,
+   1
+  ],
+  [
+   "f",
+   "grocery_shelf_b",
+   18,
+   23,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/endcap_right",
+   21,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_f04_grocery_2_1",
+   20,
+   25,
+   2,
+   1
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_navy",
+   7.5,
+   14.8
+  ],
+  [
+   "r",
+   "npc/ni_g_entry_1_5",
+   9.5,
+   25.6
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_stripe",
+   14.6,
+   25.4
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   6,
+   27,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   17,
+   27,
+   1,
+   1
+  ]
+ ]
+}

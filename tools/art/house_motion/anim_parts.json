@@ -1,0 +1,60 @@
+{
+ "_说明": "房子会动的部件：主登记在 art_work/house_redo_20261116/anim_parts.json（房子重新设计那边），这里补组件要的键——同房子同 part 名的条目把这里的键合并进去，新 part 名追加。键的意思见 docs/art/房子动态细节_20261116.md“部件登记”。改完跑 tools/art/house_motion/cut_parts.py。",
+ "杂货店": [
+  {
+   "part": "打烊（店面关上）",
+   "slide": "drop"
+  }
+ ],
+ "维修铺": [
+  {
+   "part": "打烊（店面关上）",
+   "slide": "drop",
+   "door": [
+    287,
+    410
+   ]
+  }
+ ],
+ "木工坊": [
+  {
+   "part": "打烊（店面关上）",
+   "slide": "split",
+   "segments": 2,
+   "doors": [
+    525,
+    378,
+    746,
+    582
+   ]
+  }
+ ],
+ "铁匠铺": [
+  {
+   "part": "打烊（店面关上）",
+   "slide": "split",
+   "segments": 2,
+   "gap": [
+    396,
+    482,
+    405,
+    640
+   ],
+   "gap_until": 23.0
+  }
+ ],
+ "集会所": [
+  {
+   "part": "打烊（店面关上）",
+   "slide": "slide_left",
+   "segments": 4
+  }
+ ],
+ "社务所": [
+  {
+   "part": "打烊（店面关上）",
+   "slide": "slide_left",
+   "segments": 4
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "id": "room_nomura_2f",
+ "title": "野村家·二楼",
+ "size": [
+  27,
+  21
+ ],
+ "farm": false,
+ "start": [
+  14,
+  16
+ ],
+ "rows": [
+  "###########################",
+  "###########################",
+  "###########################",
+  "##____LL___LLL#__LLLL__####",
+  "##_LLL__LL____#__LL_____LL#",
+  "#L_LLL__LL____#__LL_______#",
+  "#__LLL__LL____#__LL_______#",
+  "#_____________#L____LL____#",
+  "#_____________#_____L_____#",
+  "#L_LL_________#L__________#",
+  "#_____________#___________#",
+  "#_______##_#####_##L____LL#",
+  "#_______##_#####_##_______#",
+  "#_____LL##_#####_##_______#",
+  "#_____L_#________L#L______#",
+  "#L______#_LL_oo___#L______#",
+  "####____#_________#_____L_#",
+  "####____#L______LL#______L#",
+  "####___L#_________#___#####",
+  "####____#__L____L_#LLL#####",
+  "###########################"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    13,
+    15
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_nomura",
+   "text": "下楼",
+   "arrive": [
+    14.0,
+    16.5
+   ],
+   "point": "楼梯下",
+   "arrive_name": "楼梯上"
+  }
+ ],
+ "spots": {
+  "床边·野村圭介": [
+   2.5,
+   6.5
+  ],
+  "床边·野村美穗": [
+   7.5,
+   6.5
+  ],
+  "床边·野村桃": [
+   16.5,
+   6.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "1_D",
+   "name": "夫妻卧室",
+   "rect": [
+    2,
+    3,
+    12,
+    2
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_wood_dark",
+   "beam": 0
+  },
+  {
+   "key": "1_D",
+   "name": "夫妻卧室",
+   "rect": [
+    1,
+    5,
+    1,
+    6
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_wood_dark",
+   "beam": 2
+  },
+  {
+   "key": "1_D",
+   "name": "夫妻卧室",
+   "rect": [
+    2,
+    5,
+    12,
+    6
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_wood_dark",
+   "beam": 5
+  },
+  {
+   "key": "1_D",
+   "name": "夫妻卧室",
+   "rect": [
+    1,
+    11,
+    7,
+    5
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_wood_dark",
+   "beam": 11
+  },
+  {
+   "key": "1_D",
+   "name": "夫妻卧室",
+   "rect": [
+    4,
+    16,
+    4,
+    4
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_wood_dark",
+   "beam": 16
+  },
+  {
+   "key": "1_E",
+   "name": "桃的房间",
+   "rect": [
+    15,
+    3,
+    8,
+    1
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "1_E",
+   "name": "桃的房间",
+   "rect": [
+    15,
+    4,
+    8,
+    7
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 4
+  },
+  {
+   "key": "1_E",
+   "name": "桃的房间",
+   "rect": [
+    23,
+    4,
+    3,
+    7
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 1
+  },
+  {
+   "key": "1_E",
+   "name": "桃的房间",
+   "rect": [
+    19,
+    11,
+    7,
+    7
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 11
+  },
+  {
+   "key": "1_E",
+   "name": "桃的房间",
+   "rect": [
+    19,
+    18,
+    3,
+    2
+   ],
+   "wall": "wall_sakura_paper_ws",
+   "floor": "floor_oldplank",
+   "beam": 18
+  },
+  {
+   "key": "1_H",
+   "name": "走廊",
+   "rect": [
+    9,
+    14,
+    9,
+    6
+   ],
+   "wall": "wall_bamboo_wainscot",
+   "floor": "floor_pine",
+   "beam": 11
+  }
+ ],
+ "gaps": [
+  [
+   10,
+   11
+  ],
+  [
+   10,
+   12
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   16,
+   11
+  ],
+  [
+   16,
+   12
+  ],
+  [
+   16,
+   13
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "下楼",
+   13,
+   15,
+   2,
+   1
+  ],
+  [
+   "r",
+   "f_rug_rect",
+   6.5,
+   13.75
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   2.5,
+   2.42
+  ],
+  [
+   "w",
+   "window_tall",
+   5.5,
+   2.42
+  ],
+  [
+   "w",
+   "npc/ni_x17_o01",
+   10.5,
+   2.42
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_grid",
+   13.0,
+   2.1
+  ],
+  [
+   "f",
+   "extra/home/fold_table_down",
+   6,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wardrobe_big",
+   11,
+   3,
+   3,
+   1
+  ],
+  [
+   "f",
+   "sv:f09_04",
+   3,
+   4,
+   3,
+   3
+  ],
+  [
+   "f",
+   "f_bed",
+   8,
+   4,
+   2,
+   3
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   1,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_5",
+   1,
+   9,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/lamp_kid",
+   "npc/ni_g_bedroom_1_5",
+   1.5,
+   10,
+   19.49
+  ],
+  [
+   "f",
+   "extra/furniture/writing_desk",
+   3,
+   9,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/photo_frame",
+   "extra/furniture/writing_desk",
+   3.55,
+   10,
+   22.18
+  ],
+  [
+   "on",
+   "extra/desk/scroll_rolled",
+   "extra/furniture/writing_desk",
+   4.45,
+   10,
+   22.18
+  ],
+  [
+   "f",
+   "seating/dresser",
+   6,
+   13,
+   2,
+   1
+  ],
+  [
+   "f",
+   "seating/dresser_stool",
+   6,
+   14,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/photo_frame",
+   "seating/dresser",
+   7.0,
+   14,
+   25.06
+  ],
+  [
+   "f",
+   "npc/ni_g_plants_1_1",
+   1,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   7,
+   18,
+   1,
+   1
+  ],
+  [
+   "r",
+   "f_rug_round",
+   21.0,
+   7.75
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   16.0,
+   2.42
+  ],
+  [
+   "w",
+   "window_big",
+   18.5,
+   2.68
+  ],
+  [
+   "w",
+   "iv/bunting_flags",
+   21.0,
+   1.6
+  ],
+  [
+   "w",
+   "npc/ni_x17_o05",
+   24.0,
+   3.68
+  ],
+  [
+   "w",
+   "extra/furniture/lamp_wall_wa",
+   25.5,
+   3.0
+  ],
+  [
+   "f",
+   "iv/wardrobe_stickers",
+   17,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers_white",
+   19,
+   3,
+   2,
+   1
+  ],
+  [
+   "on",
+   "iv/alarm_clock_twin",
+   "extra/furniture/wide_lowcab_drawers_white",
+   20.0,
+   4,
+   25.06
+  ],
+  [
+   "f",
+   "npc/ni_f20_nomura_1_2",
+   17,
+   4,
+   2,
+   3
+  ],
+  [
+   "f",
+   "iv/desk_study_shelf",
+   24,
+   4,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/easel_canvas",
+   15,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_f20_nomura_1_5",
+   20,
+   7,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_up",
+   20,
+   8,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/manuscript",
+   "npc/ni_f20_nomura_1_5",
+   20.55,
+   8,
+   22.18
+  ],
+  [
+   "on",
+   "extra/desk/pen_holder",
+   "npc/ni_f20_nomura_1_5",
+   21.45,
+   8,
+   22.18
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_5",
+   15,
+   9,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/table_lamp",
+   "npc/ni_g_bedroom_1_5",
+   15.5,
+   10,
+   19.49
+  ],
+  [
+   "f",
+   "iv/plush_pile",
+   19,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_bookshelf",
+   24,
+   11,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/toy_top",
+   "extra/furniture/low_bookshelf",
+   25.0,
+   12,
+   27.84
+  ],
+  [
+   "f",
+   "f_toybox",
+   19,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/beanbag",
+   19,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab",
+   24,
+   16,
+   1,
+   1
+  ],
+  [
+   "on",
+   "prop_drawings",
+   "extra/furniture/narrow_lowcab",
+   24.5,
+   17,
+   25.06
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   25,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   19,
+   19,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/book_stack",
+   "extra/furniture/wide_lowcab_drawers",
+   20.0,
+   20,
+   25.06
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   21,
+   19,
+   1,
+   1
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_stripe",
+   13.5,
+   16.55
+  ],
+  [
+   "w",
+   "extra/wall_deco/hat_rack",
+   9.5,
+   13.42
+  ],
+  [
+   "w",
+   "window_narrow",
+   12.0,
+   13.42
+  ],
+  [
+   "w",
+   "extra/wall_deco/scroll_crane",
+   13.5,
+   13.1
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   15.5,
+   13.42
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   17,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   10,
+   15,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/photo_frame",
+   "extra/furniture/wide_lowcab_drawers",
+   11.0,
+   16,
+   25.06
+  ],
+  [
+   "f",
+   "f_clutter_slippers",
+   9,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_bookshelf",
+   16,
+   17,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/vase_flowers",
+   "extra/furniture/low_bookshelf",
+   17.0,
+   18,
+   27.84
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_7",
+   11,
+   19,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   16,
+   19,
+   1,
+   1
+  ]
+ ]
+}

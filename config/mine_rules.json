@@ -1,0 +1,530 @@
+{
+ "schema": "mine_rules",
+ "note": "矿洞规则表（2026-11-15 规则表统一，从 runtime/game_config.gd 的 MINE_*、TRIAL_RELICS 和 runtime/old_mine.gd 搬来，数值没变）。读表 runtime/game_config.gd（试炼之窟）、runtime/old_mine.gd（九曲旧矿），都经 runtime/rule_tables.gd。矿点本身（名字、要几级镐子、敲几下、图）在地上物件表 config/world_objects.json（trial_、mine_ 开头的几行），这里不重复。掉落写物品编号；物品池里同一个编号写几次就是几份机会。",
+ "trial": {
+  "note": "试炼之窟：100 层，每层按存档、层数、第几次下来生成 20 个点，梯子在某块石头下；每 5 层休息点、每 10 层考验者照档案。点只有两种：青黑色带刻纹的石头（石头 1～3，偶尔古物、琥珀）和琥珀石（琥珀，十分之一是虫珀）。越深琥珀石、古物越多。考古天赋古物、琥珀几率翻倍，琥珀石一半机会多 1 个。",
+  "floors": 100,
+  "nodes_per_floor": 20,
+  "rest_every": 5,
+  "tiers": [
+   {
+    "to": 19,
+    "nodes": {
+     "stone": 88,
+     "amber_stone": 12
+    },
+    "relic": 0.04,
+    "amber": 0.01
+   },
+   {
+    "to": 39,
+    "nodes": {
+     "stone": 86,
+     "amber_stone": 14
+    },
+    "relic": 0.05,
+    "amber": 0.02
+   },
+   {
+    "to": 59,
+    "nodes": {
+     "stone": 84,
+     "amber_stone": 16
+    },
+    "relic": 0.06,
+    "amber": 0.03
+   },
+   {
+    "to": 79,
+    "nodes": {
+     "stone": 82,
+     "amber_stone": 18
+    },
+    "relic": 0.07,
+    "amber": 0.04
+   },
+   {
+    "to": 100,
+    "nodes": {
+     "stone": 80,
+     "amber_stone": 20
+    },
+    "relic": 0.08,
+    "amber": 0.05
+   }
+  ],
+  "stone": {
+   "item": "stone",
+   "min": 1,
+   "max": 3
+  },
+  "amber_stone": {
+   "item": "amber",
+   "insect_amber": "relic_08_4",
+   "insect_amber_chance": 0.1,
+   "archaeologist_extra": 0.5
+  },
+  "amber_item": "amber",
+  "archaeologist_scale": 2.0,
+  "relics_note": "试炼之窟的古物（新物品总表的古物、虫的化石，原来按中文名查、查不到用贝壳化石、古鱼骨兜底）；宝物殿每种陈列一件。",
+  "relics": [
+   "relic_01_1",
+   "relic_01_2",
+   "relic_01_3",
+   "relic_01_4",
+   "relic_01_5",
+   "relic_02_1",
+   "relic_02_3",
+   "obsidian",
+   "relic_04_3",
+   "relic_04_4",
+   "relic_04_5",
+   "relic_05_1",
+   "relic_08_1",
+   "relic_08_2",
+   "shell_fossil",
+   "fish_fossil"
+  ]
+ },
+ "old_mine": {
+  "note": "九曲旧矿（用户 2026-11-08 定：矿口在九曲山道，昭和年间停掉的矿；数值开发定，用户 2026-11-09 授权）。60 层，每 10 层一段；第 k 段开始出升到 k 级工具要的锭所用的矿石（ore1～ore6 = 铜、铁、银、金、钨、钛，见物品表 tool_upgrades），敲第 k 种矿要 k-1 级镐子；每层 20 个点、梯子藏在一块石头下；每 5 层休息点。",
+  "floors": 60,
+  "nodes_per_floor": 20,
+  "rest_every": 5,
+  "segments": [
+   {
+    "name": "world.old_mine.segment.1",
+    "look": "world.old_mine.segment.1.look",
+    "nodes": {
+     "stone": 56,
+     "ore1": 22,
+     "coal": 14,
+     "gem": 2,
+     "geode": 6
+    }
+   },
+   {
+    "name": "world.old_mine.segment.2",
+    "look": "world.old_mine.segment.2.look",
+    "nodes": {
+     "stone": 54,
+     "ore1": 10,
+     "ore2": 18,
+     "coal": 8,
+     "gem": 3,
+     "geode": 7
+    }
+   },
+   {
+    "name": "world.old_mine.segment.3",
+    "look": "world.old_mine.segment.3.look",
+    "nodes": {
+     "stone": 52,
+     "ore1": 4,
+     "ore2": 10,
+     "ore3": 18,
+     "coal": 6,
+     "gem": 3,
+     "geode": 7
+    }
+   },
+   {
+    "name": "world.old_mine.segment.4",
+    "look": "world.old_mine.segment.4.look",
+    "nodes": {
+     "stone": 50,
+     "ore2": 5,
+     "ore3": 10,
+     "ore4": 18,
+     "coal": 5,
+     "gem": 4,
+     "geode": 8
+    }
+   },
+   {
+    "name": "world.old_mine.segment.5",
+    "look": "world.old_mine.segment.5.look",
+    "nodes": {
+     "stone": 46,
+     "big_stone": 4,
+     "ore3": 5,
+     "ore4": 10,
+     "ore5": 17,
+     "coal": 4,
+     "gem": 5,
+     "geode": 9
+    }
+   },
+   {
+    "name": "world.old_mine.segment.6",
+    "look": "world.old_mine.segment.6.look",
+    "nodes": {
+     "stone": 42,
+     "big_stone": 5,
+     "ore4": 5,
+     "ore5": 10,
+     "ore6": 16,
+     "coal": 3,
+     "gem": 6,
+     "geode": 9,
+     "fossil": 4
+    }
+   }
+  ],
+  "ore_art": {
+   "copper_ore": "mine_copper",
+   "iron_ore": "mine_iron",
+   "silver_ore": "mine_silver",
+   "gold_ore": "mine_gold"
+  },
+  "ore_art_default": "mine_platinum",
+  "ore_hits_note": "第 k 种矿石点（1～6：铜、铁、银、金、钨、钛）按镐子等级 [普通, 铜, 铁, 金, 铂] 要敲几下，0 是打不动（弹回）。用户 2026-11-16 定五级、照星露谷：血量 4+k，每下伤害 = 等级+1，满级最多 2 下；镐子门槛照原来的七级按银→铁、钨→金归并。",
+  "ore_hits": {
+   "1": [5, 3, 2, 2, 1],
+   "2": [0, 3, 2, 2, 2],
+   "3": [0, 0, 3, 2, 2],
+   "4": [0, 0, 3, 2, 2],
+   "5": [0, 0, 0, 3, 2],
+   "6": [0, 0, 0, 3, 2]
+  },
+  "gems_note": "宝石：从第几段起有（from_segment，1 起）、权重；越深越多稀有的。珍珠、土佐珊瑚是海里的，不在矿里。",
+  "gems": [
+   {
+    "item": "quartz",
+    "from_segment": 1,
+    "weight": 30
+   },
+   {
+    "item": "amethyst",
+    "from_segment": 1,
+    "weight": 20
+   },
+   {
+    "item": "agate",
+    "from_segment": 1,
+    "weight": 15
+   },
+   {
+    "item": "fluorite",
+    "from_segment": 2,
+    "weight": 15
+   },
+   {
+    "item": "topaz",
+    "from_segment": 2,
+    "weight": 12
+   },
+   {
+    "item": "gem_02_5",
+    "from_segment": 2,
+    "weight": 10
+   },
+   {
+    "item": "jade",
+    "from_segment": 3,
+    "weight": 12
+   },
+   {
+    "item": "moonstone",
+    "from_segment": 3,
+    "weight": 10
+   },
+   {
+    "item": "gem_04_1",
+    "from_segment": 3,
+    "weight": 8
+   },
+   {
+    "item": "gem_04_2",
+    "from_segment": 3,
+    "weight": 8
+   },
+   {
+    "item": "ruby",
+    "from_segment": 4,
+    "weight": 8
+   },
+   {
+    "item": "sapphire",
+    "from_segment": 4,
+    "weight": 8
+   },
+   {
+    "item": "gem_03_1",
+    "from_segment": 4,
+    "weight": 8
+   },
+   {
+    "item": "gem_03_2",
+    "from_segment": 4,
+    "weight": 6
+   },
+   {
+    "item": "emerald",
+    "from_segment": 5,
+    "weight": 6
+   },
+   {
+    "item": "gem_02_4",
+    "from_segment": 5,
+    "weight": 6
+   },
+   {
+    "item": "opal",
+    "from_segment": 5,
+    "weight": 5
+   },
+   {
+    "item": "diamond",
+    "from_segment": 6,
+    "weight": 4
+   }
+  ],
+  "minerals_note": "晶洞、石头、矿石点敲出的矿物，按段（褐土层多硫化物和盐，渗水层多钟乳和铜的次生矿物，霜白层云母长石，赤热层朱砂雄黄硫磺，玄铁层钨钛锡的矿物，紫晶层晶簇和宝石级的石头），末尾几个是原件的旧矿物（惊蛰宫修复要用）。",
+  "minerals": [
+   [
+    "pyrite",
+    "mineral_01_4",
+    "mineral_01_5",
+    "mineral_02_1",
+    "mineral_08_3",
+    "mineral_09_5",
+    "mineral_10_5",
+    "calcite"
+   ],
+   [
+    "calcite",
+    "mineral_01_2",
+    "mineral_02_2",
+    "malachite",
+    "mineral_02_4",
+    "mineral_02_5",
+    "mineral_08_4",
+    "mineral_08_5",
+    "mineral_09_1",
+    "mineral_10_2",
+    "mineral_10_3",
+    "mica",
+    "pyrite",
+    "fluorite"
+   ],
+   [
+    "mineral_06_2",
+    "mica",
+    "mineral_06_5",
+    "mineral_08_2",
+    "mineral_09_2",
+    "mineral_10_1",
+    "mineral_10_4",
+    "mica",
+    "calcite"
+   ],
+   [
+    "mineral_03_1",
+    "mineral_03_2",
+    "mineral_03_3",
+    "mineral_05_1",
+    "mineral_05_2",
+    "mineral_05_3",
+    "mineral_06_1",
+    "obsidian",
+    "agate",
+    "malachite"
+   ],
+   [
+    "mineral_03_4",
+    "mineral_03_5",
+    "mineral_04_1",
+    "mineral_04_2",
+    "mineral_04_3",
+    "mineral_04_4",
+    "mineral_04_5",
+    "obsidian",
+    "pyrite",
+    "malachite"
+   ],
+   [
+    "mineral_05_4",
+    "mineral_05_5",
+    "mineral_06_3",
+    "mineral_07_1",
+    "mineral_07_2",
+    "mineral_07_3",
+    "mineral_07_4",
+    "mineral_07_5",
+    "mineral_08_1",
+    "mineral_09_3",
+    "mineral_09_4",
+    "obsidian",
+    "fluorite",
+    "mica"
+   ]
+  ],
+  "fossils_note": "化石石（最后一段）和最后一段普通石头偶尔出的化石。",
+  "fossils": [
+   "relic_05_5",
+   "fish_fossil",
+   "shell_fossil",
+   "relic_06_3",
+   "relic_06_4",
+   "relic_06_5",
+   "relic_07_1",
+   "relic_07_2",
+   "relic_07_3",
+   "relic_07_4",
+   "relic_07_5",
+   "relic_08_5"
+  ],
+  "stone_extras_note": "石头里顺带的东西（2026-11-10 补来源，开发定、数值暂定）：褐土层常带黏土、青灰层常带沙子，上两层偶尔夹琥珀；江户年间的旧物按年代埋在不同深度，这一段的石头各 1% 带出来。segments 从 0 起；salt 是随机数标签（改了同一存档敲出的东西会变）。",
+  "stone_extras": [
+   {
+    "item": "clay",
+    "segments": [
+     0
+    ],
+    "chance": 0.25,
+    "min": 1,
+    "max": 2,
+    "salt": "stone_soil"
+   },
+   {
+    "item": "material_02_5",
+    "segments": [
+     1
+    ],
+    "chance": 0.25,
+    "min": 1,
+    "max": 2,
+    "salt": "stone_soil"
+   },
+   {
+    "item": "amber",
+    "segments": [
+     0,
+     1
+    ],
+    "chance": 0.03,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_amber"
+   },
+   {
+    "item": "relic_02_2",
+    "segments": [
+     0
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_coin"
+   },
+   {
+    "item": "relic_03_1",
+    "segments": [
+     0
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_pipe"
+   },
+   {
+    "item": "relic_03_2",
+    "segments": [
+     1
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_bowl"
+   },
+   {
+    "item": "relic_03_3",
+    "segments": [
+     1
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_imari"
+   },
+   {
+    "item": "relic_03_4",
+    "segments": [
+     2
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_netsuke"
+   },
+   {
+    "item": "relic_02_5",
+    "segments": [
+     2
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_tsuba"
+   },
+   {
+    "item": "relic_02_4",
+    "segments": [
+     3
+    ],
+    "chance": 0.01,
+    "min": 1,
+    "max": 1,
+    "salt": "stone_relic_tile"
+   }
+  ],
+  "stone_item": "stone",
+  "coal_item": "coal",
+  "drops": {
+   "ore": {
+    "min": 1,
+    "max": 3,
+    "prospector_extra": 1,
+    "mining_extra_per_level": 0.03,
+    "mineral_chance": 0.08
+   },
+   "stone": {
+    "min": 1,
+    "max": 3,
+    "coal_chance_first_segment": 0.12,
+    "coal_chance": 0.05,
+    "mineral_chance": 0.1,
+    "last_segment_fossil_chance": 0.03,
+    "archaeologist_scale": 2.0
+   },
+   "big_stone": {
+    "min": 10,
+    "max": 15,
+    "ore_chance": 0.3,
+    "ore_min": 1,
+    "ore_max": 2
+   },
+   "coal": {
+    "min": 2,
+    "max": 3,
+    "prospector_extra": 1
+   },
+   "gem": {
+    "count": 1,
+    "gem_hunter_extra_chance": 0.5
+   },
+   "geode": {
+    "gem_chance": 0.15,
+    "mineral_min": 1,
+    "mineral_max": 2
+   },
+   "fossil": {
+    "count": 1,
+    "archaeologist_extra_chance": 0.5,
+    "stone_min": 0,
+    "stone_max": 1
+   }
+  }
+ }
+}

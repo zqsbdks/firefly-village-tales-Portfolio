@@ -1,0 +1,817 @@
+{
+ "id": "room_bug_shop",
+ "title": "斗虫用品店",
+ "size": [
+  29,
+  25
+ ],
+ "farm": false,
+ "start": [
+  8,
+  23
+ ],
+ "rows": [
+  "#############################",
+  "#############################",
+  "###LL_LLLLLL_LL_LL__#L____###",
+  "#LL_________________#______L#",
+  "#___________________#_______#",
+  "#_____________LLL___#_______#",
+  "#L_________________L#L_____L#",
+  "#########_###############_###",
+  "#########_###############_###",
+  "#########_###############_###",
+  "#LL_______LL_LL_LL__#_______#",
+  "#__LLLL_____________#LLL_LL_#",
+  "#___________________#_______#",
+  "#________________LL_#_______#",
+  "#______________________LL_L_#",
+  "#_LL_____LL_LL______#_______#",
+  "#_______________LL__#L_____L#",
+  "#___________________#########",
+  "#___________________#########",
+  "#________LL_LL__LL__#########",
+  "#_LL____________________L####",
+  "#__________________LLLL__####",
+  "####_________________########",
+  "####_________________########",
+  "########o####################"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    8,
+    24
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "shop_street",
+   "text": "出门",
+   "arrive": [
+    8.5,
+    23.5
+   ],
+   "point": "斗虫用品店门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "工作台前": [
+   11.5,
+   3.5
+  ],
+  "柜台后": [
+   5.5,
+   10.5
+  ],
+  "柜台前": [
+   5.5,
+   12.5
+  ],
+  "店里": [
+   9.5,
+   13.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_K",
+   "name": "饲养间",
+   "rect": [
+    3,
+    2,
+    17,
+    1
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_tile_white",
+   "beam": -1
+  },
+  {
+   "key": "0_K",
+   "name": "饲养间",
+   "rect": [
+    1,
+    3,
+    2,
+    4
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_tile_white",
+   "beam": 0
+  },
+  {
+   "key": "0_K",
+   "name": "饲养间",
+   "rect": [
+    3,
+    3,
+    17,
+    4
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_tile_white",
+   "beam": 3
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    21,
+    2,
+    5,
+    1
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_lino",
+   "beam": -1
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    21,
+    3,
+    5,
+    4
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_lino",
+   "beam": 3
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    26,
+    3,
+    2,
+    4
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_lino",
+   "beam": 0
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    1,
+    10,
+    19,
+    10
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 7
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    1,
+    20,
+    19,
+    2
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 20
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    20,
+    20,
+    5,
+    2
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 17
+  },
+  {
+   "key": "0_A",
+   "name": "店面",
+   "rect": [
+    4,
+    22,
+    17,
+    2
+   ],
+   "wall": "wall_shop_lattice",
+   "floor": "floor_oldplank",
+   "beam": 22
+  },
+  {
+   "key": "L",
+   "name": "起居间",
+   "rect": [
+    21,
+    10,
+    7,
+    7
+   ],
+   "wall": "wall_bamboo_wainscot",
+   "floor": "floor_pine",
+   "beam": 7
+  }
+ ],
+ "gaps": [
+  [
+   9,
+   7
+  ],
+  [
+   9,
+   8
+  ],
+  [
+   9,
+   9
+  ],
+  [
+   20,
+   14
+  ],
+  [
+   25,
+   7
+  ],
+  [
+   25,
+   8
+  ],
+  [
+   25,
+   9
+  ]
+ ],
+ "furniture": [
+  [
+   "w",
+   "window_shoji",
+   4.5,
+   0.65
+  ],
+  [
+   "w",
+   "f_bugframe",
+   8.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_jars",
+   12.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_grid",
+   17.5,
+   0.65
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   3,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_2",
+   6,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/feed_jar_shelf",
+   8,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "bug_rack",
+   10,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   13,
+   2,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/notebook_open",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   13.667,
+   3,
+   25.06
+  ],
+  [
+   "on",
+   "extra/desk/bug_cage_small",
+   "extra/furniture/wide_lowcab_sliding_bamboo",
+   14.333,
+   3,
+   25.06
+  ],
+  [
+   "f",
+   "extra/furniture/low_bookshelf",
+   16,
+   2,
+   2,
+   1
+  ],
+  [
+   "on",
+   "iv/radio_dial",
+   "extra/furniture/low_bookshelf",
+   17.0,
+   3,
+   27.84
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_2_1",
+   1,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_1",
+   14,
+   5,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bug_cage_small",
+   "npc/ni_x_shop_1_1",
+   15.0,
+   6,
+   22.46
+  ],
+  [
+   "f",
+   "seating/ranch_stool",
+   16,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   19,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   1,
+   6,
+   1,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   22.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   24.5,
+   0.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   26.5,
+   1.65
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   21,
+   2,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/stand_mirror",
+   "bath_washbasin",
+   21.5,
+   3,
+   22.46
+  ],
+  [
+   "f",
+   "bath_toilet",
+   27,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "towel_rack",
+   27,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   21,
+   6,
+   1,
+   1
+  ],
+  [
+   "w",
+   "window_big",
+   3.5,
+   8.65
+  ],
+  [
+   "w",
+   "f_bugframe",
+   10.5,
+   8.65
+  ],
+  [
+   "w",
+   "iv/sign_neon_bug",
+   12.5,
+   8.8
+  ],
+  [
+   "w",
+   "extra/wall_deco/poster",
+   15.5,
+   8.65
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   21.5,
+   18.65
+  ],
+  [
+   "r",
+   "extra/furniture/rug_big_floral",
+   12.0,
+   17.5
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_2",
+   1,
+   10,
+   2,
+   1
+  ],
+  [
+   "f",
+   "bug_counter",
+   3,
+   11,
+   4,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/abacus",
+   "bug_counter",
+   4.333,
+   12,
+   24.96
+  ],
+  [
+   "on",
+   "extra/desk/bug_cage_small",
+   "bug_counter",
+   5.667,
+   12,
+   24.96
+  ],
+  [
+   "f",
+   "iv/bug_arena_mini",
+   10,
+   10,
+   2,
+   1
+  ],
+  [
+   "f",
+   "bug_rack",
+   13,
+   10,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_2",
+   16,
+   10,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/special/bugshop_grip_display_down",
+   2,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/display_table",
+   2,
+   20,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bug_cage_small",
+   "extra/furniture/display_table",
+   2.667,
+   21,
+   17.28
+  ],
+  [
+   "on",
+   "extra/desk/manuscript",
+   "extra/furniture/display_table",
+   3.333,
+   21,
+   17.28
+  ],
+  [
+   "f",
+   "bug_shelf",
+   9,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "bug_shelf",
+   12,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "bug_shelf",
+   9,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "bug_shelf",
+   12,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/bug_cage_shelf",
+   17,
+   13,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_1_1",
+   16,
+   16,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bug_cage_small",
+   "npc/ni_x_shop_1_1",
+   17.0,
+   17,
+   22.46
+  ],
+  [
+   "f",
+   "npc/ni_x_shop_2_1",
+   16,
+   19,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/plant_big_fig",
+   19,
+   21,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/shop/endcap_down",
+   21,
+   21,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bug_cage_small",
+   "extra/shop/endcap_down",
+   22.0,
+   22,
+   22.46
+  ],
+  [
+   "f",
+   "extra/special/bugshop_grip_display_right",
+   24,
+   20,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/furniture/lamp_wall_wa",
+   21.5,
+   9.0
+  ],
+  [
+   "w",
+   "extra/wall_deco/poster",
+   22.5,
+   8.65
+  ],
+  [
+   "w",
+   "window_shoji",
+   24.0,
+   9.2
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   26.5,
+   8.65
+  ],
+  [
+   "r",
+   "extra/furniture/rug_big_kilim",
+   24.5,
+   14.5
+  ],
+  [
+   "f",
+   "extra/furniture/sofa3_new_down",
+   21,
+   11,
+   3,
+   1
+  ],
+  [
+   "f",
+   "f_tv_bw",
+   25,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chabudai",
+   23,
+   14,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/radio",
+   "extra/furniture/chabudai",
+   23.667,
+   15,
+   13.44
+  ],
+  [
+   "on",
+   "extra/desk/book_stack",
+   "extra/furniture/chabudai",
+   24.333,
+   15,
+   13.44
+  ],
+  [
+   "f",
+   "extra/furniture/chair_cushion_left",
+   26,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   21,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   27,
+   16,
+   1,
+   1
+  ]
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "note": "蚱蜢（第三版名单 056）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 158,165）。cut_v3.py 分不出排，用 055/cut_cc.py 切（排界 480、690）。腹部图画成了带头、胸、两侧翅的整只背面，原来用取图框 [20,100,82,267] 只取腹部那段，放大后两侧是竖直直边、还带翅膀碎块，张翅时露出来；11-11 改用 make_abdomen.py 沿两翅内缘描边线去掉翅膀，存成 abdomen_body，取图框放宽到整宽 [0,100,122,267]；部件里腹部比整只图短而宽，按长度放大。前翅部件也比整只图宽一倍，两片在中线叠成一束。头腹面图尖头朝前，不翻。",
+ "motion": "hopper",
+ "whole_origin": [
+  158,
+  165
+ ],
+ "body": 418,
+ "front": 140,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  0,
+  26,
+  72
+ ],
+ "belly_joints": [
+  [
+   23,
+   -38
+  ],
+  [
+   32,
+   -2
+  ],
+  [
+   30,
+   34
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_056_rig_thorax.png",
+   "pivot": [
+    86,
+    95
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_056_rig_head.png",
+   "pivot": [
+    50,
+    192
+   ],
+   "scale": 0.52,
+   "at": [
+    0,
+    -44
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_056_rig_antenna.png",
+   "pivot": [
+    10,
+    70
+   ],
+   "tip": [
+    345,
+    10
+   ],
+   "scale": 0.45,
+   "rot": -22,
+   "at": [
+    21,
+    -46
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_056_rig_abdomen_body.png",
+   "region": [
+    0,
+    100,
+    122,
+    267
+   ],
+   "pivot": [
+    61,
+    2
+   ],
+   "scale": 1.04,
+   "at": [
+    0,
+    -2
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_056_rig_elytron.png",
+   "pivot": [
+    48,
+    8
+   ],
+   "scale": 0.78,
+   "at": [
+    14,
+    2
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_056_rig_hindwing.png",
+   "pivot": [
+    20,
+    15
+   ],
+   "scale": 0.5,
+   "rot": 40,
+   "at": [
+    10,
+    2
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_056_rig_leg_front.png",
+   "pivot": [
+    12,
+    68
+   ],
+   "knee": [
+    110,
+    8
+   ],
+   "tip": [
+    212,
+    118
+   ],
+   "scale": 0.52,
+   "at": [
+    34,
+    -13
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_056_rig_leg_mid.png",
+   "pivot": [
+    14,
+    85
+   ],
+   "knee": [
+    150,
+    8
+   ],
+   "tip": [
+    288,
+    143
+   ],
+   "scale": 0.46,
+   "at": [
+    26,
+    30
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_056_rig_leg_hind.png",
+   "pivot": [
+    18,
+    125
+   ],
+   "knee": [
+    200,
+    10
+   ],
+   "tip": [
+    430,
+    195
+   ],
+   "scale": 0.56,
+   "at": [
+    28,
+    57
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_056_rig_head_belly.png",
+   "pivot": [
+    52,
+    170
+   ],
+   "scale": 0.52
+  },
+  "thorax_belly": {
+   "file": "insect_v3_056_rig_thorax_belly.png",
+   "pivot": [
+    93,
+    5
+   ],
+   "scale": 0.45,
+   "at": [
+    0,
+    -45
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_056_rig_abdomen_belly.png",
+   "pivot": [
+    60,
+    5
+   ],
+   "scale": 0.79,
+   "at": [
+    0,
+    65
+   ]
+  }
+ },
+ "v3_name": "蚱蜢"
+}

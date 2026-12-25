@@ -1,0 +1,489 @@
+{
+ "id": "onsen_v2_outdoor",
+ "title": "云隐温泉（重做候选）",
+ "size": [
+  80,
+  56
+ ],
+ "farm": false,
+ "start": [
+  40,
+  53
+ ],
+ "rows": [
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffbbgbgbgbgbbfffffffffffffffffffffffffffffffffff",
+  "fffffffffffffffffffffffbbgbgbgbgbgbgggggggggbgbgbgbgbgbgffffffffffffffffffffffff",
+  "fffffffffffffffffbgbgbgbggggggggggggggggggggggggggggggggbgbgbgbfffffffffffffffff",
+  "ffffffffffffffffbggggggggggggggggggGGGGGGGGGRRRRGGgggggggggggggbffffffffffffffff",
+  "fffffffffffffffbbggggggggGGGGGGGGGGGGGGGGGGGRRRRGYYYYYYGGGGGGggbbfffffffffffffff",
+  "ffffffffffffffgbgggGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGYYYYYYYYYjjjjjgbgffffffffffffff",
+  "ffffffffffffggggggGGGGGGGGRRRRGGGGGGGGGGGGGGGGGGGYYYYYYYYYjjjjjgggggffffffffffff",
+  "fffffffffffbbggggGGGGGGGGRRRRRRGssGGGGCCCCCCGGGGssYYVVYYYYjjjYYYgggbbfffffffffff",
+  "ffffffffffgbgggGGGGGGGGGGRRRRRRGssGGGCUUUUUUCGGGssYYVVYYjjjYYYYYYgggbgffffffffff",
+  "fffffffffgggggGGGGGGGGGGGGRRRRGGssGGGCUUUUUUCGGGssYYYYYjjjYYYYVVYYggggbfffffffff",
+  "ffffffffbggggGGGGGGGGGGGGGGGGGGGssGYDYDCDCDCDYDYssYYYYjjYYYYYYVVYYYggggbffffffff",
+  "ffffffffggggGGccccccGGGGGGGGGGGGssGYDYDYDYDYDYDYssYYYjjYYYYYYYYYYYYYggggffffffff",
+  "ffffffffgccccccccccccGGGGGGGGGGGssGYDYDYDYDYDYDYssYjjjYYYYYMMYYYYYYYGgggffffffff",
+  "ffffffffbccccbbccccccGGGGGGGGGGGssGYDYDYDYDYDYDYssYjjYYYYYYMMYYYYYYYGggbffffffff",
+  "fffffffbgccbCCCCbccccGGGGGGGGGGGssGYDYDYDYDYDYDYssYjjCCCCCCYYYYYYYYYGggbbfffffff",
+  "fffffffbgcbCUUUUCbccccGGGGGGGGGGssGYDYDYDYDYDYDYssGjYCZZZZCYYYYYYYYYGgggbfffffff",
+  "fffffffggvCUUUUUUCbcccGGGGGGGGGGssGYDYDYDYDYDYDYssGjYCZZZZCYYYYYYVVYGRRggfffffff",
+  "fffffffggvCUUUUUUCbccGGGGGGGGGGGssGYDYDYDYDYDYDYssjjYCCCCCCYYYYYYVVYGRRggfffffff",
+  "fffffffbggvCUUUUCbcccGGGGGGGGGGGssGYDYDCDCDCDYDYssjjYYYYYYYYVVYYYYYYYRRgbfffffff",
+  "fffffffgggcbCCCCvcccGGRRRRGGGGGGssGGCQQQQQQQQCGGssjjGYYYYYYYVVYYYYYYYRRggfffffff",
+  "fffffffgggcccbbcvvvGGGRRRRGGGGGGssGGCQQQQQQQQCGGssjGGGYYYYYYYYYYMMYYYGgggfffffff",
+  "fffffffbggccccccccvvGGGGGGGGGGGGssppGGCCCCCCGGGjssGGGGGYYVVYYYYYMMYYYGggbfffffff",
+  "ffffffbggGccccccccvvGGGGGGGGGGGGssssssssssssssssssGGGGGGGVVYYYYYYYYYYGggbbffffff",
+  "ffffffbggGGGGGGGGGvvGGGGGGGGGGGGFsssssssssssssssssGGGGGGGGGYYYYYYYYGGGGggbffffff",
+  "ffffffgggGGGFFGGGGvvGGGGGGGGGGGGFGGGGGGGssGGGGGGGGGGGGGGGGGGGYYYGGGGGGGgggffffff",
+  "ffffffgggGGGFFPPPPvvPPPPPPPPPPPPFGGpGGGGssGGGGGpGGGGGGGGGGGGGGGGGGGGGGGgggffffff",
+  "ffffffbggGGGFFPPPPvvvvPPPPPPPPPPFGGGGGGsssGGGGGGGGGGGGGGGGGGGGGGCCCCGGGggbffffff",
+  "ffffffgggGGGFFPPPPPvvvPPPPPPPPPPFGGGGGGsssGGGGGGGGGGGGGGGGGGGGGCUUUUCGGggbffffff",
+  "ffffffgggGGGFFPPPPPPPPPPPPPPPPPPFGGGGGGssGGGGVVGGGGGGGGGGGGGGGCUUUUUUCGgbbffffff",
+  "ffffffbgggGGFFPPPPPPPPPPPPPPPPPPFGGGGGGssGGGGVVGGGGGCCCCCCCCGGCUUUUUUCgggfffffff",
+  "fffffffgggGGFFPPPPPPPPPPPPPPPPPPFGGGpGGssGGGGGGGGGGCCQQQQQQCCGGCUUUUCGgggfffffff",
+  "fffffffbggGGFFPPPPPPPPPPPPPPPPPPFGGGGGsssGsGGGGGGGCCQQQQQQQQCCGGCCCCGGggbfffffff",
+  "fffffffgggGGFFPPPPPPPPPPPPPPPPPPFGGGGGssGGssGGGGGCCQQQQQQQQQQCCGGGGGGGgggfffffff",
+  "fffffffgggRRFFPPPPPPPPPPPPPPPPPPGGGGGGssGGGssGGGGCCQQQQQQQQQQCCGGGGGGGgggfffffff",
+  "fffffffbggRRFFPPPPPPPPPxPPPPPPPPGGGGGGssGGGGsssGGGCCQQQQQQQQCCGGGGGGGGggbfffffff",
+  "fffffffggggGGGGGGGGGGGsssssssGGGGGGGGsssGGGGGGssGGGCCQQQQQQCCGGGGGGGGgggbfffffff",
+  "fffffffgbggGGGGGGGGGGGGGsssssssssssssssGGGGGGGGsssGGCCCCCCCCGVVGGGGGGggbffffffff",
+  "ffffffffgggGGGGGGGGGGGGGGGGGGGGGGssssssGGGGGGGGGssssssGGGGGGGVVGGGGGGgggffffffff",
+  "ffffffffggggGGGGGGGGGGGGGGGGGGGGGGGGGsssGGGGGGGGGGGGssssGGGGGGGGGGGGggggffffffff",
+  "ffffffffbggggGGGGGGGGGGGGGGAAAAAAGGGGGssGGGGGGGGGGGGGGGGGGGGGGGGGGgggggbffffffff",
+  "fffffffffbgbgggGGGGGGGGGGGGAAAAAAGGGGGssGGGGGGGCCCCGGGGGGGGGGGGgRRRRgggfffffffff",
+  "fffffffffffbggggGGGGGGGGGGGGGGGGGRRGGGsssGGGGGCHHHHCGGGGGGGGGgggRRRRbfffffffffff",
+  "ffffffffffffbgbgggGGGGGGGGGGGGGGGRRGGGGssGGGGGCHHHHCGGGGGGGggggggbbfffffffffffff",
+  "ffffffffffffffggggggGGGGGGGGGGGGGGGGGGGssGGGGGGCCCCGGGGGgggggggggfffffffffffffff",
+  "ffffffffffffffffgbgggGGGGGGGGGGGGGGGGpGssGGpGGGGGGGGGgggggggbgbfffffffffffffffff",
+  "fffffffffffffffffbbggggggGGGGGGGGGGGGGGssGGGGGGGGGgggggggbgbbfffffffffffffffffff",
+  "fffffffffffffffffffgbgbgbgggggGGGGGGGGGssGGGGGGggggggggggfffffffffffffffffffffff",
+  "ffffffffffffffffffffffffbbgbgbgbgggGGGGssGGGggbgbgbgffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffgbgbgggssggbgbbfffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffbggssgggffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffbggssgggffffffffffffffffffffffffffffffffffff",
+  "ffffffffffffffffffffffffffffffffffffgggooogbffffffffffffffffffffffffffffffffffff"
+ ],
+ "codes": {
+  "R": {
+   "name": "礁石、岩石",
+   "color": "9a978c",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "g": {
+   "name": "草地",
+   "color": "b9dc8c",
+   "ground": "grass",
+   "walk": true,
+   "place": true,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "C": {
+   "name": "钙华台阶、池边岩",
+   "color": "f0e6cf",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "D": {
+   "name": "汤畑木槽（引水降温）",
+   "color": "8a6440",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "P": {
+   "name": "公共建筑",
+   "color": "c0504d",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "f": {
+   "name": "林子（装饰，砍不动）",
+   "color": "4f7a46",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "s": {
+   "name": "石板路、广场",
+   "color": "cdc6b8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "H": {
+   "name": "源泉池·赭红",
+   "color": "c4875c",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "Q": {
+   "name": "源泉池·乳白",
+   "color": "dfe9ec",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "c": {
+   "name": "能砍的树",
+   "color": "6f9e4f",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "j": {
+   "name": "木栈道",
+   "color": "b9895a",
+   "ground": "dirt",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "U": {
+   "name": "源泉池·碧蓝",
+   "color": "5fbfd6",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "A": {
+   "name": "足汤",
+   "color": "9ed8d2",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "F": {
+   "name": "竹篱",
+   "color": "9bb46e",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "M": {
+   "name": "冒泡泥泉",
+   "color": "8f8274",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "Z": {
+   "name": "源泉池·翠绿",
+   "color": "6fc79a",
+   "ground": "pond",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "V": {
+   "name": "喷气孔",
+   "color": "f4f1e8",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "b": {
+   "name": "灌木、石头",
+   "color": "7f9a52",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "v": {
+   "name": "隐藏地点、隐藏小路",
+   "color": "f1e7bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "G": {
+   "name": "火山砂砾地",
+   "color": "bdb09c",
+   "ground": "dirt",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "Y": {
+   "name": "硫磺、钙华沉积（烫）",
+   "color": "ebdd8c",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  },
+  "x": {
+   "name": "门",
+   "color": "2b1d12",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "p": {
+   "name": "设施、装饰（告示板、水井、长椅……）",
+   "color": "7a5a3a",
+   "ground": "grass",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "forest",
+   "till": false
+  }
+ },
+ "doors": [
+  {
+   "at": [
+    23,
+    38
+   ],
+   "to": "onsen_v2_bathhouse",
+   "point": "进门",
+   "text": "汤屋"
+  }
+ ],
+ "exits": [
+  {
+   "at": [
+    39,
+    55
+   ],
+   "size": [
+    3,
+    1
+   ],
+   "to": "misake",
+   "text": "御岳",
+   "arrive": [
+    40,
+    53
+   ]
+  }
+ ],
+ "spots": {
+  "露天温泉池": [
+   56,
+   42.5
+  ],
+  "汤屋门口": [
+   23,
+   40
+  ],
+  "林子里的秘汤": [
+   14,
+   24.5
+  ],
+  "汤畑看台": [
+   41,
+   26.5
+  ],
+  "地狱谷看台": [
+   60.5,
+   10.5
+  ],
+  "足汤·1": [
+   27.5,
+   42.5
+  ],
+  "足汤·2": [
+   29.5,
+   42.5
+  ],
+  "足汤·3": [
+   31.5,
+   42.5
+  ],
+  "足汤·4": [
+   28.5,
+   45.5
+  ],
+  "足汤·5": [
+   30.5,
+   45.5
+  ],
+  "足汤·6": [
+   32.5,
+   45.5
+  ],
+  "长椅·1": [
+   34.5,
+   24.5
+  ],
+  "长椅·2": [
+   47.5,
+   24.5
+  ]
+ },
+ "labels": [
+  [
+   "汤屋",
+   23.0,
+   34.3,
+   6
+  ],
+  [
+   "大堂、男汤、女汤",
+   23.0,
+   36.0,
+   4.5
+  ],
+  [
+   "地狱谷（喷气孔、泥泉、翠绿池）",
+   59,
+   6.5,
+   5
+  ],
+  [
+   "木栈道",
+   50,
+   21,
+   5
+  ],
+  [
+   "看台",
+   60.5,
+   9.2,
+   5
+  ],
+  [
+   "汤畑：碧蓝源泉→木槽→乳白汇水池",
+   41,
+   10.4,
+   5
+  ],
+  [
+   "乳白源泉",
+   56,
+   36.5,
+   5
+  ],
+  [
+   "碧蓝池",
+   66,
+   30,
+   5
+  ],
+  [
+   "赭红铁泉",
+   49,
+   49.6,
+   5
+  ],
+  [
+   "汤屋（门口蓝红两色门帘）",
+   23,
+   33.5,
+   5
+  ],
+  [
+   "足汤（小屋顶）",
+   30,
+   47.6,
+   5
+  ],
+  [
+   "竹篱",
+   12.4,
+   27.5,
+   5
+  ],
+  [
+   "★ 秘汤",
+   14,
+   13.6,
+   5
+  ],
+  [
+   "↓ 御岳",
+   40,
+   54.4,
+   5
+  ],
+  [
+   "石灯笼",
+   40,
+   49.8,
+   5
+  ]
+ ],
+ "dashed": []
+}

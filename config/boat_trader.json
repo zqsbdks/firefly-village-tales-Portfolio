@@ -1,0 +1,244 @@
+{
+ "schema": "boat_trader_v1",
+ "note": "海运杂货船商久住航一规则表（docs/gameplay/船商.md）：到港时间、停航天气/节日、南北双航线货池、价钱与限量、订货定金/余款/退定规则、码头站点与贴图、对白文本键。",
+ "npc_id": "kusumi_koichi",
+ "shop_id": "boat_trader",
+ "site_id": "boat_trader",
+ "schedule": {
+  "start_day": 16,
+  "weekdays": [
+   1,
+   3
+  ],
+  "dock_start_minute": 510,
+  "stall_open_minute": 540,
+  "stall_close_minute": 960,
+  "dock_end_minute": 990,
+  "skip_weathers": [
+   "storm"
+  ],
+  "skip_festivals": true
+ },
+ "order_rules": {
+  "rate_num": 11,
+  "rate_den": 10,
+  "deposit_num": 3,
+  "deposit_den": 10,
+  "refund_num": 1,
+  "refund_den": 2,
+  "hold_visits": 3
+ },
+ "special_egg": {
+  "item": "rare_egg",
+  "buy": 2500,
+  "stock": 1,
+  "chance": 0.15,
+  "orderable": false
+ },
+ "charm_slot_chance": 0.3,
+ "route_order": [
+  "north",
+  "south"
+ ],
+ "routes": {
+  "north": {
+   "name_key": "ui.boat.route_north",
+   "flag_art": "res://assets/map_world/shiomi_merchant/flag_north.png",
+   "seed_count_range": [
+    1,
+    2
+   ],
+   "furniture_count": 2,
+   "bait_count": 1,
+   "food_count": 1,
+   "seeds": [
+    {
+     "item": "rye_seed",
+     "buy": 90,
+     "stock": 5
+    },
+    {
+     "item": "kohlrabi_seed",
+     "buy": 70,
+     "stock": 5
+    }
+   ],
+   "furniture": [
+    {
+     "item": "glass_buoy_chandelier",
+     "buy": 3200,
+     "stock": 1
+    },
+    {
+     "item": "copper_ship_lantern",
+     "buy": 2400,
+     "stock": 1
+    },
+    {
+     "item": "nautical_crate",
+     "buy": 2200,
+     "stock": 1
+    },
+    {
+     "item": "helm_wall_decor",
+     "buy": 2800,
+     "stock": 1
+    },
+    {
+     "item": "felt_tapestry",
+     "buy": 3600,
+     "stock": 1
+    },
+    {
+     "item": "cast_iron_stove",
+     "buy": 5600,
+     "stock": 1
+    }
+   ],
+   "baits": [
+    {
+     "item": "herring_roe_bait",
+     "buy": 30,
+     "stock": 20
+    }
+   ],
+   "charms": [
+    {
+     "item": "compass_pendant",
+     "buy": 3500,
+     "stock": 1
+    }
+   ],
+   "insect_foods": [
+    {
+     "item": "pine_resin_candy",
+     "buy": 80,
+     "stock": 10
+    },
+    {
+     "item": "pear_honey",
+     "buy": 100,
+     "stock": 10
+    }
+   ]
+  },
+  "south": {
+   "name_key": "ui.boat.route_south",
+   "flag_art": "res://assets/map_world/shiomi_merchant/flag_south.png",
+   "seed_count_range": [
+    1,
+    2
+   ],
+   "furniture_count": 2,
+   "bait_count": 1,
+   "food_count": 1,
+   "seeds": [
+    {
+     "item": "passionfruit_seed",
+     "buy": 160,
+     "stock": 5
+    },
+    {
+     "item": "lemongrass_seed",
+     "buy": 60,
+     "stock": 5
+    }
+   ],
+   "furniture": [
+    {
+     "item": "hibiscus_screen",
+     "buy": 5800,
+     "stock": 1
+    },
+    {
+     "item": "shell_chime",
+     "buy": 1600,
+     "stock": 1
+    },
+    {
+     "item": "coconut_lamp",
+     "buy": 1500,
+     "stock": 1
+    },
+    {
+     "item": "rattan_hanging_chair",
+     "buy": 6000,
+     "stock": 1
+    },
+    {
+     "item": "indigo_wave_tapestry",
+     "buy": 3800,
+     "stock": 1
+    },
+    {
+     "item": "coral_stone_ornament",
+     "buy": 2600,
+     "stock": 1
+    }
+   ],
+   "baits": [
+    {
+     "item": "coconut_fiber_bait",
+     "buy": 30,
+     "stock": 20
+    }
+   ],
+   "charms": [
+    {
+     "item": "cowrie_charm",
+     "buy": 3000,
+     "stock": 1
+    }
+   ],
+   "insect_foods": [
+    {
+     "item": "coconut_syrup",
+     "buy": 120,
+     "stock": 10
+    },
+    {
+     "item": "roasted_banana",
+     "buy": 150,
+     "stock": 10
+    }
+   ]
+  }
+ },
+ "art": {
+  "boat": "res://assets/map_world/shiomi_merchant/cargo_boat.png",
+  "stall": "res://assets/map_world/shiomi_merchant/dock_stall.png",
+  "npc_walk": "res://assets/characters/kusumi_koichi/walk.png",
+  "npc_portrait": "res://assets/characters/kusumi_koichi/portrait_normal.png",
+  "flag_north": "res://assets/map_world/shiomi_merchant/flag_north.png",
+  "flag_south": "res://assets/map_world/shiomi_merchant/flag_south.png"
+ },
+ "harbor_layout": {
+  "area": "shiomi_harbor",
+  "site_pos": [696, 800],
+  "stall_pos": [694, 786],
+  "npc_pos": [715, 790],
+  "boat_pos": [626, 822],
+  "flag_offset": [-2, -126]
+ },
+ "dialogues": {
+  "greetings": [
+   "ui.boat.greet_1",
+   "ui.boat.greet_2",
+   "ui.boat.greet_3"
+  ],
+  "lore": {
+   "north": {
+    "spring": ["ui.boat.lore_north_spring_1", "ui.boat.lore_north_spring_2"],
+    "summer": ["ui.boat.lore_north_summer_1", "ui.boat.lore_north_summer_2"],
+    "autumn": ["ui.boat.lore_north_autumn_1", "ui.boat.lore_north_autumn_2"],
+    "winter": ["ui.boat.lore_north_winter_1", "ui.boat.lore_north_winter_2"]
+   },
+   "south": {
+    "spring": ["ui.boat.lore_south_spring_1", "ui.boat.lore_south_spring_2"],
+    "summer": ["ui.boat.lore_south_summer_1", "ui.boat.lore_south_summer_2"],
+    "autumn": ["ui.boat.lore_south_autumn_1", "ui.boat.lore_south_autumn_2"],
+    "winter": ["ui.boat.lore_south_winter_1", "ui.boat.lore_south_winter_2"]
+   }
+  }
+ }
+}

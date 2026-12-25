@@ -1,0 +1,385 @@
+{
+ "id": "home_lv3",
+ "title": "主角家（3级一楼）",
+ "size": [
+  30,
+  24
+ ],
+ "farm": false,
+ "start": [
+  9,
+  22
+ ],
+ "rows": [
+  "##############################",
+  "##############################",
+  "#__________#________#LLL#LLLL#",
+  "#__________#________#___#_LLL#",
+  "#__________#________#___#____#",
+  "#__________#________#___#____#",
+  "#__________#________#________#",
+  "#__________#________#___#____#",
+  "#__________#________#__L#__L_#",
+  "#__________#________#__L#____#",
+  "#__________#________#___#____#",
+  "#####_#########_#####_########",
+  "#oo______LL________#_________#",
+  "#oo________________#_________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#____________________________#",
+  "#____________________________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#__________________#_________#",
+  "#__________________#_______LL#",
+  "#__________________#_________#",
+  "#########oo###################"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    9,
+    23
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "farm",
+   "text": "出门",
+   "arrive": [
+    10.0,
+    21.875
+   ],
+   "point": "自己家门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    1,
+    12
+   ],
+   "size": [
+    2,
+    2
+   ],
+   "to": "home_2f",
+   "text": "上二楼",
+   "arrive": [
+    3.5,
+    13.5
+   ],
+   "point": "上二楼",
+   "arrive_name": "上二楼"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "living",
+   "name": "起居室",
+   "rect": [
+    1,
+    12,
+    18,
+    11
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_wood_light",
+   "beam": 12
+  },
+  {
+   "key": "genkan",
+   "name": "玄关",
+   "rect": [
+    8,
+    21,
+    4,
+    2
+   ],
+   "wall": "wall_earth",
+   "floor": "floor_doma",
+   "beam": 21
+  },
+  {
+   "key": "kitchen",
+   "name": "厨房",
+   "rect": [
+    20,
+    12,
+    9,
+    11
+   ],
+   "wall": "wall_kitchen",
+   "floor": "floor_pine",
+   "beam": 12
+  },
+  {
+   "key": "kitchen_doma",
+   "name": "灶台土间",
+   "rect": [
+    20,
+    12,
+    6,
+    3
+   ],
+   "wall": "wall_kitchen",
+   "floor": "floor_doma",
+   "beam": 12
+  },
+  {
+   "key": "master",
+   "name": "主卧室",
+   "rect": [
+    1,
+    2,
+    10,
+    9
+   ],
+   "wall": "wall_washi",
+   "floor": "floor_tatami_mat",
+   "beam": -1
+  },
+  {
+   "key": "spouse",
+   "name": "配偶房",
+   "rect": [
+    12,
+    2,
+    8,
+    9
+   ],
+   "wall": "wall_tsuchi_light",
+   "floor": "floor_tatami_mat",
+   "beam": -1
+  },
+  {
+   "key": "change",
+   "name": "脱衣间",
+   "rect": [
+    21,
+    2,
+    3,
+    9
+   ],
+   "wall": "wall_boards",
+   "floor": "floor_wood_light",
+   "beam": -1
+  },
+  {
+   "key": "bath",
+   "name": "浴室",
+   "rect": [
+    25,
+    2,
+    4,
+    9
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_tile_white",
+   "beam": -1
+  }
+ ],
+ "gaps": [
+  [
+   9,
+   23
+  ],
+  [
+   10,
+   23
+  ],
+  [
+   19,
+   16
+  ],
+  [
+   19,
+   17
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   15,
+   11
+  ],
+  [
+   21,
+   11
+  ],
+  [
+   24,
+   6
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "iv/washstand_wood_mirror",
+   21,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/towel_basket",
+   23,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/bamboo_shelf_bath",
+   23,
+   8,
+   1,
+   2
+  ],
+  [
+   "f",
+   "iv/bathtub_wood_home",
+   26,
+   2,
+   3,
+   2
+  ],
+  [
+   "f",
+   "bath_bucket_wood",
+   25,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_stool_wood",
+   27,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/butsudan_grandparents",
+   9,
+   12,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/sink_stone",
+   27,
+   21,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_shoji",
+   4.8,
+   1.4
+  ],
+  [
+   "w",
+   "window_shoji",
+   9.0,
+   1.4
+  ],
+  [
+   "w",
+   "f_painting",
+   6.9,
+   1.3
+  ],
+  [
+   "w",
+   "window_shoji",
+   15.5,
+   1.4
+  ],
+  [
+   "w",
+   "f_painting",
+   18.2,
+   1.3
+  ],
+  [
+   "w",
+   "window_narrow",
+   27.0,
+   1.3
+  ],
+  [
+   "r",
+   "iv/bath_mat_stripe",
+   23.5,
+   6.5
+  ],
+  [
+   "r",
+   "iv/rug_round_braided",
+   15.5,
+   6.5
+  ],
+  [
+   "stair",
+   "上楼",
+   1,
+   12,
+   2,
+   2
+  ]
+ ]
+}

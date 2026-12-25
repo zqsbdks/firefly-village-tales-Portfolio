@@ -1,0 +1,2859 @@
+{
+ "version": 1,
+ "status": "开发定·暂定（2026-11-11 主管定排进出图，样子原件没定）",
+ "source": "tools/data/festival_decor_kinds.py + tools/data/festival_layouts/*.py（build_festival_decor.py 生成，别手改）",
+ "skip_maps": [
+  "room_hall"
+ ],
+ "kinds": {
+  "bench": {
+   "name": "长凳",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 0.8,
+   "ground": true,
+   "blocks": false
+  },
+  "picnic_mat": {
+   "name": "野餐垫",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.0,
+   "ground": true,
+   "blocks": false
+  },
+  "sign_board": {
+   "name": "立牌",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.6,
+   "ground": false,
+   "blocks": true
+  },
+  "sign_board_wide": {
+   "name": "大告示牌",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.9,
+   "ground": false,
+   "blocks": true
+  },
+  "sign_post": {
+   "name": "指路桩",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 1.6,
+   "ground": false,
+   "blocks": true
+  },
+  "host_table": {
+   "name": "主持台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.1,
+   "ground": false,
+   "blocks": true
+  },
+  "reception_table": {
+   "name": "登记桌",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.1,
+   "ground": false,
+   "blocks": true
+  },
+  "banner_pole": {
+   "name": "布幡杆",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 2.6,
+   "ground": false,
+   "blocks": true
+  },
+  "bunting": {
+   "name": "彩旗串",
+   "size": [
+    4,
+    1
+   ],
+   "tall": 2.2,
+   "ground": false,
+   "blocks": false
+  },
+  "festival_lantern": {
+   "name": "立灯笼",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "lantern_string": {
+   "name": "灯笼串",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 2.2,
+   "ground": false,
+   "blocks": false
+  },
+  "lantern_pole": {
+   "name": "灯笼杆",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "stall_day_a": {
+   "name": "小吃摊",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "stall_day_b": {
+   "name": "玩具摊",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "stall_day_c": {
+   "name": "饮料摊",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "start_arch": {
+   "name": "起点拱门",
+   "size": [
+    4,
+    1
+   ],
+   "tall": 3.0,
+   "ground": false,
+   "blocks": false
+  },
+  "stamp_post": {
+   "name": "盖章桩",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 1.5,
+   "ground": false,
+   "blocks": true
+  },
+  "stall_night_a": {
+   "name": "夜祭小吃摊",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "stall_night_b": {
+   "name": "捞水球摊",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "stall_night_c": {
+   "name": "面具风车摊",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "wish_card_stall": {
+   "name": "花笺摊",
+   "size": [
+    6,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "wish_writing_table": {
+   "name": "写愿台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.0,
+   "ground": false,
+   "blocks": true
+  },
+  "circus_tent": {
+   "name": "马戏团大帐篷",
+   "size": [
+    9,
+    7
+   ],
+   "tall": 10.0,
+   "ground": false,
+   "blocks": true
+  },
+  "circus_wagon": {
+   "name": "马戏团大篷车",
+   "size": [
+    4,
+    2
+   ],
+   "tall": 2.6,
+   "ground": false,
+   "blocks": true
+  },
+  "circus_stage": {
+   "name": "马戏团低台",
+   "size": [
+    3,
+    5
+   ],
+   "tall": 5.3,
+   "ground": true,
+   "blocks": false
+  },
+  "backstage_props": {
+   "name": "后台道具",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.2,
+   "ground": false,
+   "blocks": true
+  },
+  "ring_toss_stall": {
+   "name": "套环摊",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.6,
+   "ground": false,
+   "blocks": true
+  },
+  "cup_game_table": {
+   "name": "找纸花台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.1,
+   "ground": false,
+   "blocks": true
+  },
+  "ball_catch_stall": {
+   "name": "接彩球架",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 2.0,
+   "ground": false,
+   "blocks": true
+  },
+  "bug_ring_main": {
+   "name": "斗虫擂台",
+   "size": [
+    6,
+    4
+   ],
+   "tall": 4.6,
+   "ground": false,
+   "blocks": true
+  },
+  "bug_ring_small": {
+   "name": "练习擂台",
+   "size": [
+    3,
+    3
+   ],
+   "tall": 3.4,
+   "ground": false,
+   "blocks": true
+  },
+  "commentary_desk": {
+   "name": "解说桌",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.2,
+   "ground": false,
+   "blocks": false
+  },
+  "equipment_crates": {
+   "name": "器材箱",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.2,
+   "ground": false,
+   "blocks": true
+  },
+  "prize_showcase": {
+   "name": "奖品橱窗",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "banquet_boat": {
+   "name": "舟宴船",
+   "size": [
+    7,
+    7
+   ],
+   "tall": 6.0,
+   "ground": false,
+   "blocks": true
+  },
+  "platter_table": {
+   "name": "拼盘展示台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.1,
+   "ground": false,
+   "blocks": true
+  },
+  "banquet_table": {
+   "name": "岸上宴席",
+   "size": [
+    4,
+    1
+   ],
+   "tall": 0.6,
+   "ground": true,
+   "blocks": false
+  },
+  "dish_return": {
+   "name": "收盘处",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.1,
+   "ground": false,
+   "blocks": true
+  },
+  "boarding_post": {
+   "name": "登船桩",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "harvest_stall_a": {
+   "name": "蔬菜展台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "harvest_stall_b": {
+   "name": "米果展台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "label_box": {
+   "name": "展签箱",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 1.0,
+   "ground": false,
+   "blocks": true
+  },
+  "exhibit_long_table": {
+   "name": "村民展品长台",
+   "size": [
+    5,
+    1
+   ],
+   "tall": 1.4,
+   "ground": false,
+   "blocks": true
+  },
+  "shared_dining_table": {
+   "name": "共享饭桌",
+   "size": [
+    5,
+    1
+   ],
+   "tall": 1.3,
+   "ground": false,
+   "blocks": true
+  },
+  "fish_scale_table": {
+   "name": "称量台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "rod_rental": {
+   "name": "借竿处",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 2.0,
+   "ground": false,
+   "blocks": true
+  },
+  "tackle_rack": {
+   "name": "器材架",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "release_buckets": {
+   "name": "放归水桶",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 1.0,
+   "ground": false,
+   "blocks": true
+  },
+  "rest_tent": {
+   "name": "休息棚",
+   "size": [
+    3,
+    2
+   ],
+   "tall": 2.4,
+   "ground": false,
+   "blocks": true
+  },
+  "spot_flag": {
+   "name": "钓点小旗",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 0.9,
+   "ground": true,
+   "blocks": false
+  },
+  "parade_stage": {
+   "name": "小戏台",
+   "size": [
+    7,
+    1
+   ],
+   "tall": 1.8,
+   "ground": false,
+   "blocks": true
+  },
+  "mask_table": {
+   "name": "面具领取台",
+   "size": [
+    3,
+    1
+   ],
+   "tall": 1.2,
+   "ground": false,
+   "blocks": true
+  },
+  "riddle_table": {
+   "name": "灯谜台",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 2.0,
+   "ground": false,
+   "blocks": true
+  },
+  "products_tent": {
+   "name": "物产展棚",
+   "size": [
+    8,
+    2
+   ],
+   "tall": 2.6,
+   "ground": false,
+   "blocks": true
+  },
+  "brazier": {
+   "name": "暖炉",
+   "size": [
+    1,
+    1
+   ],
+   "tall": 1.0,
+   "ground": false,
+   "blocks": true
+  },
+  "wish_rack": {
+   "name": "愿签挂架",
+   "size": [
+    4,
+    1
+   ],
+   "tall": 2.0,
+   "ground": false,
+   "blocks": true
+  },
+  "fortune_booth": {
+   "name": "年签处",
+   "size": [
+    2,
+    1
+   ],
+   "tall": 2.0,
+   "ground": false,
+   "blocks": true
+  },
+  "bonfire": {
+   "name": "篝火",
+   "size": [
+    2,
+    2
+   ],
+   "tall": 2.2,
+   "ground": false,
+   "blocks": true
+  },
+  "bell_frame": {
+   "name": "钟架",
+   "size": [
+    2,
+    2
+   ],
+   "tall": 2.6,
+   "ground": false,
+   "blocks": true
+  }
+ },
+ "festivals": {
+  "festival.autumn_fishing": [
+   {
+    "map": "shiomi_harbor",
+    "name": "称量台",
+    "kind": "fish_scale_table",
+    "at": [
+     48.5,
+     40
+    ],
+    "rect": [
+     47.0,
+     39,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "成绩牌",
+    "kind": "sign_board",
+    "at": [
+     51.0,
+     39
+    ],
+    "rect": [
+     50.0,
+     38,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "规则牌",
+    "kind": "sign_board",
+    "at": [
+     45.0,
+     38
+    ],
+    "rect": [
+     44.0,
+     37,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "报名借竿",
+    "kind": "rod_rental",
+    "at": [
+     39.5,
+     38
+    ],
+    "rect": [
+     38.0,
+     37,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "器材架",
+    "kind": "tackle_rack",
+    "at": [
+     36.0,
+     38
+    ],
+    "rect": [
+     35.0,
+     37,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "放归水桶",
+    "kind": "release_buckets",
+    "at": [
+     52.0,
+     41
+    ],
+    "rect": [
+     51.0,
+     40,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "休息棚",
+    "kind": "rest_tent",
+    "at": [
+     61.5,
+     38
+    ],
+    "rect": [
+     60.0,
+     36,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "观赛长凳",
+    "kind": "bench",
+    "at": [
+     50.0,
+     34
+    ],
+    "rect": [
+     48.5,
+     33,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "观赛长凳",
+    "kind": "bench",
+    "at": [
+     56.0,
+     34
+    ],
+    "rect": [
+     54.5,
+     33,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     42.5,
+     48
+    ],
+    "rect": [
+     42.0,
+     47,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     43.5,
+     51
+    ],
+    "rect": [
+     43.0,
+     50,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     43.5,
+     55
+    ],
+    "rect": [
+     43.0,
+     54,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     59.5,
+     48
+    ],
+    "rect": [
+     59.0,
+     47,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     59.5,
+     53
+    ],
+    "rect": [
+     59.0,
+     52,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     55.5,
+     43
+    ],
+    "rect": [
+     55.0,
+     42,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "钓点",
+    "kind": "spot_flag",
+    "at": [
+     66.5,
+     43
+    ],
+    "rect": [
+     66.0,
+     42,
+     1,
+     1
+    ]
+   }
+  ],
+  "festival.autumn_harvest": [
+   {
+    "map": "shop_street",
+    "name": "仁的展台",
+    "kind": "harvest_stall_a",
+    "at": [
+     40.5,
+     48
+    ],
+    "rect": [
+     39.0,
+     47,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "澄江的展台",
+    "kind": "harvest_stall_b",
+    "at": [
+     43.5,
+     48
+    ],
+    "rect": [
+     42.0,
+     47,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "实的展台",
+    "kind": "harvest_stall_a",
+    "at": [
+     47.5,
+     48
+    ],
+    "rect": [
+     46.0,
+     47,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "梓的展台",
+    "kind": "harvest_stall_b",
+    "at": [
+     50.5,
+     47
+    ],
+    "rect": [
+     49.0,
+     46,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "主持台",
+    "kind": "host_table",
+    "at": [
+     43.5,
+     44
+    ],
+    "rect": [
+     42.0,
+     43,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "登记台",
+    "kind": "reception_table",
+    "at": [
+     26.5,
+     53
+    ],
+    "rect": [
+     25.0,
+     52,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "村民展品长台",
+    "kind": "exhibit_long_table",
+    "at": [
+     24.5,
+     39
+    ],
+    "rect": [
+     22.0,
+     38,
+     5,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "村民展品长台",
+    "kind": "exhibit_long_table",
+    "at": [
+     30.5,
+     35
+    ],
+    "rect": [
+     28.0,
+     34,
+     5,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "展签箱",
+    "kind": "label_box",
+    "at": [
+     20.5,
+     53
+    ],
+    "rect": [
+     20.0,
+     52,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "共享饭桌",
+    "kind": "shared_dining_table",
+    "at": [
+     54.5,
+     39
+    ],
+    "rect": [
+     52.0,
+     38,
+     5,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "共享饭桌",
+    "kind": "shared_dining_table",
+    "at": [
+     62.5,
+     36
+    ],
+    "rect": [
+     60.0,
+     35,
+     5,
+     1
+    ]
+   }
+  ],
+  "festival.autumn_night_parade": [
+   {
+    "map": "shop_street",
+    "name": "出发小戏台",
+    "kind": "parade_stage",
+    "at": [
+     44.5,
+     51
+    ],
+    "rect": [
+     41.0,
+     50,
+     7,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "面具领取",
+    "kind": "mask_table",
+    "at": [
+     41.5,
+     40
+    ],
+    "rect": [
+     40.0,
+     39,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "灯谜台",
+    "kind": "riddle_table",
+    "at": [
+     41.0,
+     42
+    ],
+    "rect": [
+     40.0,
+     41,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "灯画",
+    "kind": "lantern_pole",
+    "at": [
+     37.5,
+     43
+    ],
+    "rect": [
+     37.0,
+     42,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "灯画",
+    "kind": "lantern_pole",
+    "at": [
+     37.5,
+     45
+    ],
+    "rect": [
+     37.0,
+     44,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "指引牌",
+    "kind": "sign_board",
+    "at": [
+     29.0,
+     57
+    ],
+    "rect": [
+     28.0,
+     56,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "灯A",
+    "kind": "festival_lantern",
+    "at": [
+     46.5,
+     49
+    ],
+    "rect": [
+     46.0,
+     48,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "furinkoji",
+    "name": "指引",
+    "kind": "sign_post",
+    "at": [
+     4.5,
+     30
+    ],
+    "rect": [
+     4.0,
+     29,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "指引牌",
+    "kind": "sign_board",
+    "at": [
+     60.0,
+     26
+    ],
+    "rect": [
+     59.0,
+     25,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "灯谜提示",
+    "kind": "riddle_table",
+    "at": [
+     50.0,
+     28
+    ],
+    "rect": [
+     49.0,
+     27,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "灯画",
+    "kind": "lantern_string",
+    "at": [
+     44.5,
+     31
+    ],
+    "rect": [
+     43.0,
+     30,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "揭面谢幕台",
+    "kind": "parade_stage",
+    "at": [
+     30.0,
+     41
+    ],
+    "rect": [
+     26.5,
+     40,
+     7,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "灯B",
+    "kind": "festival_lantern",
+    "at": [
+     17.5,
+     51
+    ],
+    "rect": [
+     17.0,
+     50,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "灯C",
+    "kind": "festival_lantern",
+    "at": [
+     30.5,
+     43
+    ],
+    "rect": [
+     30.0,
+     42,
+     1,
+     1
+    ]
+   }
+  ],
+  "festival.joint_festival": [
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_a",
+    "at": [
+     31.5,
+     67
+    ],
+    "rect": [
+     30.0,
+     65,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_b",
+    "at": [
+     31.5,
+     72
+    ],
+    "rect": [
+     30.0,
+     70,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_c",
+    "at": [
+     31.5,
+     79
+    ],
+    "rect": [
+     30.0,
+     77,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_a",
+    "at": [
+     44.5,
+     68
+    ],
+    "rect": [
+     43.0,
+     66,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_b",
+    "at": [
+     44.5,
+     75
+    ],
+    "rect": [
+     43.0,
+     73,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_c",
+    "at": [
+     44.5,
+     83
+    ],
+    "rect": [
+     43.0,
+     81,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_a",
+    "at": [
+     104.5,
+     68
+    ],
+    "rect": [
+     103.0,
+     66,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_b",
+    "at": [
+     112.5,
+     68
+    ],
+    "rect": [
+     111.0,
+     66,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_c",
+    "at": [
+     104.5,
+     75
+    ],
+    "rect": [
+     103.0,
+     73,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "摊位",
+    "kind": "stall_day_a",
+    "at": [
+     112.5,
+     75
+    ],
+    "rect": [
+     111.0,
+     73,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "斗虫表演擂台",
+    "kind": "bug_ring_small",
+    "at": [
+     126.0,
+     54
+    ],
+    "rect": [
+     124.5,
+     51,
+     3,
+     3
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "野餐席",
+    "kind": "picnic_mat",
+    "at": [
+     118.5,
+     66
+    ],
+    "rect": [
+     117.0,
+     64,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "野餐席",
+    "kind": "picnic_mat",
+    "at": [
+     121.5,
+     66
+    ],
+    "rect": [
+     120.0,
+     64,
+     3,
+     2
+    ]
+   }
+  ],
+  "festival.sea_boat_banquet": [
+   {
+    "map": "shiomi_harbor",
+    "name": "集合牌",
+    "kind": "sign_board",
+    "at": [
+     47.0,
+     25
+    ],
+    "rect": [
+     46.0,
+     24,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "拼盘展示台",
+    "kind": "platter_table",
+    "at": [
+     51.5,
+     28
+    ],
+    "rect": [
+     50.0,
+     27,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "菜单牌",
+    "kind": "sign_board",
+    "at": [
+     58.0,
+     27
+    ],
+    "rect": [
+     57.0,
+     26,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "岸上宴席",
+    "kind": "banquet_table",
+    "at": [
+     49.0,
+     30
+    ],
+    "rect": [
+     47.0,
+     29,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "岸上宴席",
+    "kind": "banquet_table",
+    "at": [
+     55.0,
+     30
+    ],
+    "rect": [
+     53.0,
+     29,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "公共席",
+    "kind": "banquet_table",
+    "at": [
+     63.0,
+     34
+    ],
+    "rect": [
+     61.0,
+     33,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "野餐席",
+    "kind": "picnic_mat",
+    "at": [
+     21.0,
+     33
+    ],
+    "rect": [
+     19.5,
+     31,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "野餐席",
+    "kind": "picnic_mat",
+    "at": [
+     29.0,
+     36
+    ],
+    "rect": [
+     27.5,
+     34,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "收盘处",
+    "kind": "dish_return",
+    "at": [
+     44.0,
+     28
+    ],
+    "rect": [
+     43.0,
+     27,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "舟宴船",
+    "kind": "banquet_boat",
+    "at": [
+     64.5,
+     51
+    ],
+    "rect": [
+     61.0,
+     44,
+     7,
+     7
+    ]
+   },
+   {
+    "map": "shiomi_harbor",
+    "name": "登船口",
+    "kind": "boarding_post",
+    "at": [
+     60.5,
+     46
+    ],
+    "rect": [
+     60.0,
+     45,
+     1,
+     1
+    ]
+   }
+  ],
+  "festival.spring_circus": [
+   {
+    "map": "bus_stop",
+    "name": "马戏团大帐篷",
+    "kind": "circus_tent",
+    "at": [
+     49.5,
+     28
+    ],
+    "rect": [
+     45.0,
+     21,
+     9,
+     7
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "舞台（低台）",
+    "kind": "circus_stage",
+    "at": [
+     43.5,
+     26
+    ],
+    "rect": [
+     42.0,
+     21,
+     3,
+     5
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     33.5,
+     21
+    ],
+    "rect": [
+     32.0,
+     20,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     36.5,
+     21
+    ],
+    "rect": [
+     35.0,
+     20,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     39.5,
+     21
+    ],
+    "rect": [
+     38.0,
+     20,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     33.5,
+     23
+    ],
+    "rect": [
+     32.0,
+     22,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     36.5,
+     23
+    ],
+    "rect": [
+     35.0,
+     22,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     39.5,
+     23
+    ],
+    "rect": [
+     38.0,
+     22,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     33.5,
+     25
+    ],
+    "rect": [
+     32.0,
+     24,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     36.5,
+     25
+    ],
+    "rect": [
+     35.0,
+     24,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     39.5,
+     25
+    ],
+    "rect": [
+     38.0,
+     24,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     33.5,
+     27
+    ],
+    "rect": [
+     32.0,
+     26,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     36.5,
+     27
+    ],
+    "rect": [
+     35.0,
+     26,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "观众席（长凳）",
+    "kind": "bench",
+    "at": [
+     39.5,
+     27
+    ],
+    "rect": [
+     38.0,
+     26,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "套环",
+    "kind": "ring_toss_stall",
+    "at": [
+     25.5,
+     21
+    ],
+    "rect": [
+     24.0,
+     20,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "找纸花",
+    "kind": "cup_game_table",
+    "at": [
+     25.5,
+     25
+    ],
+    "rect": [
+     24.0,
+     24,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "接彩球",
+    "kind": "ball_catch_stall",
+    "at": [
+     58.5,
+     21
+    ],
+    "rect": [
+     57.0,
+     20,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "节目牌",
+    "kind": "sign_board_wide",
+    "at": [
+     32.5,
+     13
+    ],
+    "rect": [
+     31.0,
+     12,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "长椅（候车亭前）",
+    "kind": "bench",
+    "at": [
+     22.5,
+     14
+    ],
+    "rect": [
+     21.0,
+     13,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "长椅（候车亭前）",
+    "kind": "bench",
+    "at": [
+     25.5,
+     14
+    ],
+    "rect": [
+     24.0,
+     13,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "小吃摊",
+    "kind": "stall_day_a",
+    "at": [
+     14.5,
+     20
+    ],
+    "rect": [
+     13.0,
+     18,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "入口彩门",
+    "kind": "banner_pole",
+    "at": [
+     61.5,
+     14
+    ],
+    "rect": [
+     61.0,
+     13,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "入口彩门",
+    "kind": "banner_pole",
+    "at": [
+     61.5,
+     19
+    ],
+    "rect": [
+     61.0,
+     18,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "后台道具",
+    "kind": "backstage_props",
+    "at": [
+     55.5,
+     27
+    ],
+    "rect": [
+     54.0,
+     25,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "野餐垫",
+    "kind": "picnic_mat",
+    "at": [
+     44.5,
+     12
+    ],
+    "rect": [
+     43.0,
+     10,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "bus_stop",
+    "name": "马戏团大篷车",
+    "kind": "circus_wagon",
+    "at": [
+     10.0,
+     13
+    ],
+    "rect": [
+     8.0,
+     11,
+     4,
+     2
+    ]
+   }
+  ],
+  "festival.spring_stamp_rally": [
+   {
+    "map": "shop_street",
+    "name": "起点·终点",
+    "kind": "start_arch",
+    "at": [
+     42.0,
+     38
+    ],
+    "rect": [
+     40.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "起点·终点",
+    "kind": "start_arch",
+    "at": [
+     47.0,
+     38
+    ],
+    "rect": [
+     45.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "报名桌",
+    "kind": "reception_table",
+    "at": [
+     53.5,
+     39
+    ],
+    "rect": [
+     52.0,
+     38,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "①",
+    "kind": "stamp_post",
+    "at": [
+     37.5,
+     47
+    ],
+    "rect": [
+     37.0,
+     46,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "路线牌",
+    "kind": "sign_board_wide",
+    "at": [
+     39.5,
+     42
+    ],
+    "rect": [
+     38.0,
+     41,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "furinkoji",
+    "name": "②",
+    "kind": "stamp_post",
+    "at": [
+     36.5,
+     44
+    ],
+    "rect": [
+     36.0,
+     43,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "③",
+    "kind": "stamp_post",
+    "at": [
+     40.5,
+     44
+    ],
+    "rect": [
+     40.0,
+     43,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "cicada_forest",
+    "name": "④",
+    "kind": "stamp_post",
+    "at": [
+     54.5,
+     45
+    ],
+    "rect": [
+     54.0,
+     44,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "bamboo_grove",
+    "name": "⑤",
+    "kind": "stamp_post",
+    "at": [
+     32.5,
+     43
+    ],
+    "rect": [
+     32.0,
+     42,
+     1,
+     1
+    ]
+   }
+  ],
+  "festival.spring_water_fireworks": [
+   {
+    "map": "misake",
+    "name": "节目牌",
+    "kind": "sign_board",
+    "at": [
+     43.0,
+     90
+    ],
+    "rect": [
+     42.0,
+     89,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_a",
+    "at": [
+     31.5,
+     67
+    ],
+    "rect": [
+     30.0,
+     65,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_b",
+    "at": [
+     31.5,
+     72
+    ],
+    "rect": [
+     30.0,
+     70,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_c",
+    "at": [
+     31.5,
+     77
+    ],
+    "rect": [
+     30.0,
+     75,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_a",
+    "at": [
+     31.5,
+     82
+    ],
+    "rect": [
+     30.0,
+     80,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_b",
+    "at": [
+     31.5,
+     87
+    ],
+    "rect": [
+     30.0,
+     85,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_c",
+    "at": [
+     44.5,
+     68
+    ],
+    "rect": [
+     43.0,
+     66,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_a",
+    "at": [
+     44.5,
+     73
+    ],
+    "rect": [
+     43.0,
+     71,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_b",
+    "at": [
+     44.5,
+     78
+    ],
+    "rect": [
+     43.0,
+     76,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "夜祭摊位",
+    "kind": "stall_night_c",
+    "at": [
+     44.5,
+     84
+    ],
+    "rect": [
+     43.0,
+     82,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "休息长凳",
+    "kind": "bench",
+    "at": [
+     52.0,
+     75
+    ],
+    "rect": [
+     50.5,
+     74,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "路线牌",
+    "kind": "sign_post",
+    "at": [
+     41.5,
+     51
+    ],
+    "rect": [
+     41.0,
+     50,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "花笺摊",
+    "kind": "wish_card_stall",
+    "at": [
+     30.0,
+     46
+    ],
+    "rect": [
+     27.0,
+     44,
+     6,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "写愿台",
+    "kind": "wish_writing_table",
+    "at": [
+     27.5,
+     51
+    ],
+    "rect": [
+     26.0,
+     50,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "写愿台",
+    "kind": "wish_writing_table",
+    "at": [
+     32.5,
+     51
+    ],
+    "rect": [
+     31.0,
+     50,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "观赏席",
+    "kind": "picnic_mat",
+    "at": [
+     56.0,
+     45
+    ],
+    "rect": [
+     54.5,
+     43,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "观赏席",
+    "kind": "picnic_mat",
+    "at": [
+     60.5,
+     47
+    ],
+    "rect": [
+     59.0,
+     45,
+     3,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "观赏席",
+    "kind": "picnic_mat",
+    "at": [
+     57.0,
+     50
+    ],
+    "rect": [
+     55.5,
+     48,
+     3,
+     2
+    ]
+   }
+  ],
+  "festival.summer_insect_tournament": [
+   {
+    "map": "shop_street",
+    "name": "斗虫擂台",
+    "kind": "bug_ring_main",
+    "at": [
+     49.0,
+     50
+    ],
+    "rect": [
+     46.0,
+     46,
+     6,
+     4
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "主持台",
+    "kind": "host_table",
+    "at": [
+     43.5,
+     44
+    ],
+    "rect": [
+     42.0,
+     43,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "解说席",
+    "kind": "commentary_desk",
+    "at": [
+     51.0,
+     45
+    ],
+    "rect": [
+     50.0,
+     44,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "参赛者休息区",
+    "kind": "bench",
+    "at": [
+     40.0,
+     48
+    ],
+    "rect": [
+     38.5,
+     47,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "参赛者休息区",
+    "kind": "bench",
+    "at": [
+     40.0,
+     50
+    ],
+    "rect": [
+     38.5,
+     49,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "参赛者休息区",
+    "kind": "bench",
+    "at": [
+     40.0,
+     52
+    ],
+    "rect": [
+     38.5,
+     51,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "赛表牌",
+    "kind": "sign_board_wide",
+    "at": [
+     41.5,
+     39
+    ],
+    "rect": [
+     40.0,
+     38,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "器材箱",
+    "kind": "equipment_crates",
+    "at": [
+     57.0,
+     45
+    ],
+    "rect": [
+     56.0,
+     44,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "应援旗",
+    "kind": "bunting",
+    "at": [
+     41.0,
+     38
+    ],
+    "rect": [
+     39.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "应援旗",
+    "kind": "bunting",
+    "at": [
+     45.0,
+     38
+    ],
+    "rect": [
+     43.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "应援旗",
+    "kind": "bunting",
+    "at": [
+     49.0,
+     38
+    ],
+    "rect": [
+     47.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "应援旗",
+    "kind": "bunting",
+    "at": [
+     53.0,
+     38
+    ],
+    "rect": [
+     51.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "应援旗",
+    "kind": "bunting",
+    "at": [
+     57.0,
+     38
+    ],
+    "rect": [
+     55.0,
+     37,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "斗虫用品店奖品橱窗",
+    "kind": "prize_showcase",
+    "at": [
+     31.0,
+     50
+    ],
+    "rect": [
+     30.0,
+     49,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "练习擂台",
+    "kind": "bug_ring_small",
+    "at": [
+     90.5,
+     51
+    ],
+    "rect": [
+     89.0,
+     48,
+     3,
+     3
+    ]
+   }
+  ],
+  "festival.winter_craft_exhibition": [
+   {
+    "map": "shop_street",
+    "name": "物产展棚（加工品）",
+    "kind": "products_tent",
+    "at": [
+     50.0,
+     48
+    ],
+    "rect": [
+     46.0,
+     46,
+     8,
+     2
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "展览招牌",
+    "kind": "sign_board",
+    "at": [
+     43.0,
+     38
+    ],
+    "rect": [
+     42.0,
+     37,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "导览牌",
+    "kind": "sign_board",
+    "at": [
+     48.0,
+     39
+    ],
+    "rect": [
+     47.0,
+     38,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "暖炉",
+    "kind": "brazier",
+    "at": [
+     68.5,
+     52
+    ],
+    "rect": [
+     68.0,
+     51,
+     1,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "长凳",
+    "kind": "bench",
+    "at": [
+     53.0,
+     39
+    ],
+    "rect": [
+     51.5,
+     38,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "shop_street",
+    "name": "长凳",
+    "kind": "bench",
+    "at": [
+     72.0,
+     52
+    ],
+    "rect": [
+     70.5,
+     51,
+     3,
+     1
+    ]
+   }
+  ],
+  "festival.year_end_prayer": [
+   {
+    "map": "misake",
+    "name": "今夜安排牌",
+    "kind": "sign_board",
+    "at": [
+     43.0,
+     59
+    ],
+    "rect": [
+     42.0,
+     58,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "愿签挂架",
+    "kind": "wish_rack",
+    "at": [
+     31.0,
+     43
+    ],
+    "rect": [
+     29.0,
+     42,
+     4,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "写愿签台",
+    "kind": "wish_writing_table",
+    "at": [
+     25.5,
+     51
+    ],
+    "rect": [
+     24.0,
+     50,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "写愿签台",
+    "kind": "wish_writing_table",
+    "at": [
+     30.5,
+     51
+    ],
+    "rect": [
+     29.0,
+     50,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "写愿签台",
+    "kind": "wish_writing_table",
+    "at": [
+     33.5,
+     48
+    ],
+    "rect": [
+     32.0,
+     47,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "年签处",
+    "kind": "fortune_booth",
+    "at": [
+     20.0,
+     48
+    ],
+    "rect": [
+     19.0,
+     47,
+     2,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "篝火",
+    "kind": "bonfire",
+    "at": [
+     48.0,
+     51
+    ],
+    "rect": [
+     47.0,
+     49,
+     2,
+     2
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "休息长凳",
+    "kind": "bench",
+    "at": [
+     49.5,
+     47
+    ],
+    "rect": [
+     48.0,
+     46,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "休息长凳",
+    "kind": "bench",
+    "at": [
+     56.5,
+     50
+    ],
+    "rect": [
+     55.0,
+     49,
+     3,
+     1
+    ]
+   },
+   {
+    "map": "misake",
+    "name": "钟架",
+    "kind": "bell_frame",
+    "at": [
+     59.0,
+     45
+    ],
+    "rect": [
+     58.0,
+     43,
+     2,
+     2
+    ]
+   }
+  ]
+ }
+}

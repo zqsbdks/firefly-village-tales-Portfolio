@@ -1,0 +1,4471 @@
+{
+ "schema": "battle_rules",
+ "flight": {
+  "default": {"p":0.35,"t":0.8},
+  "clamps": ["clamp","pincer","lock"],
+  "air_reach": ["leap","kick","dive","dash","whip","lance","sweep"],
+  "cruise_drain": 0.3,
+  "swoop_recovery": 0.5,
+  "escape_speed": 3.0,
+  "tiers": {
+   "none": {"chance":0,"duration":0,"cooldown":0,"cruise":false,"skill_cost":0},
+   "weak": {"chance":0.5,"duration":0.75,"cooldown":8,"cruise":false,"skill_cost":1.35},
+   "full": {"chance":1,"duration":1,"cooldown":5,"cruise":true,"skill_cost":1}
+  }
+ },
+ "note": "斗虫规则表（2026-11-15 规则表统一）。现在搬了斗虫塔（dojo，原 runtime/dojo_config.gd）、招表（skills，原 runtime/battle_skills.gd）、类别（families，原 runtime/battle_families.gd）、对手分级（rival_tiers，原 runtime/rival_tiers.gd）、习性被动（passives，原 runtime/battle_passive_adapter.gd，第二轮改成带字段名的写法）五节，数值没变。伤害、闪避等计算公式在 core/battle_*.gd。",
+ "dojo": {
+  "note": "斗虫塔（段位赛十层）、限定挑战、周六擂台赛、斗虫大会、试炼之窟斗虫台（用户 2026-11-09 确认，docs/gameplay/斗虫馆.md、斗虫大会与试炼之窟.md；名单、数值暂定）。键名和读表模块 runtime/dojo_config.gd 里的名字一样；虫种、守关人按中文名写（斗虫各表都按虫名查）。",
+  "fields": {
+   "OPEN_MINUTE": "斗虫塔（原斗虫馆，斗虫用品店后屋）开门时刻（分钟，13:00）",
+   "CLOSE_MINUTE": "关门时刻（21:00）",
+   "CLOSED_WEEKDAY": "休息日（0 = 周一）",
+   "TEAM_SIZE": "每套阵容几只",
+   "SERIES_WINS": "三局两胜",
+   "KEEPERS": "斗虫塔第 1～10 层的守关人：pool 用哪类虫（common 孩子的普通虫、mixed 花哨、normal 照打法、rare 冷门、ancient 远古），smart 总挑克制，favorite 三套里一定有这一套，star_floor／star_cap 属性总量按几星抬或压，level_drop 等级低几级",
+   "GATES": "打这一层前要修好的惊蛰宫地方（层 → 修复编号）",
+   "ARCHETYPES": "四种阵容：打法和用的虫种（按虫名）",
+   "ARCHETYPE_ORDER": "阵容轮换顺序",
+   "RARE": "第 6 层南条律用的冷门虫种",
+   "STAR_TOTAL": "各星级的属性总值（和物品表各虫 stats_base 的总量对应）",
+   "ANCIENT": "远古虫名单（久世小澄用）",
+   "REWARDS": "每打过一层第一次给的钱、东西、称号",
+   "SPAR": "陪练能指定的阵容",
+   "CHALLENGE_OPEN_RANK": "限定挑战在普通段位到第几层开放",
+   "CHALLENGES": "九条限定挑战：出场条件、奖杯、称号",
+   "HALL_TROPHY": "九条挑战都打通给的金斗盆",
+   "WINBACK_DAYS": "赌输的虫几天内能赢回来",
+   "ARENA_WEEKDAY": "周六擂台赛（5 = 周六）",
+   "ARENA_OPEN": "擂台赛开始（18:00）",
+   "ARENA_CLOSE": "擂台赛结束（21:00）",
+   "ARENA_MIN_TIER": "参赛村民的切磋档位至少几档",
+   "ARENA_POINTS": "名次积分（第 1、2、3 名，前 5）",
+   "SEASON_PRIZES": "赛季前三名奖金",
+   "CUP_ENTRANTS": "斗虫大会参赛村民（照原件签表，从强到弱）",
+   "CUP_TIERS": "斗虫大会旧的按年份分档（第一到第三年）",
+   "CUP_TEAM": "斗虫大会每人报几只",
+   "CUP_PRIZES": "斗虫大会前三名奖金和奖杯",
+   "CUP_STREAK_TITLE": "连霸称号",
+   "CUP_STAGE_TIERS": "斗虫大会按玩家解锁进度（普通、融合、远古、超自然）分的对手档位 [最弱, 最强]",
+   "TRIALS": "试炼之窟每 10 层一座古斗虫台的考验条件（blind 盲派、no_grass 不能引草收虫、series 三局两胜）"
+  },
+  "OPEN_MINUTE": 780,
+  "CLOSE_MINUTE": 1260,
+  "CLOSED_WEEKDAY": 0,
+  "TEAM_SIZE": 3,
+  "SERIES_WINS": 2,
+  "KEEPERS": [
+   {
+    "name": "野村桃",
+    "note": "孩子，抓来的普通虫，教基本玩法",
+    "pool": "common"
+   },
+   {
+    "name": "滨野小凪",
+    "note": "孩子，跟着姐姐学斗虫",
+    "pool": "common"
+   },
+   {
+    "name": "松原叶太",
+    "note": "孩子，最爱硬碰硬",
+    "pool": "common"
+   },
+   {
+    "name": "橘悠真",
+    "note": "中二派，阵容花哨、爱用奇招",
+    "pool": "mixed"
+   },
+   {
+    "name": "片山文",
+    "note": "看了几十年比赛，会针对你的阵容排顺序",
+    "pool": "normal",
+    "smart": true
+   },
+   {
+    "name": "南条律",
+    "note": "研究狂，用冷门虫种的组合",
+    "pool": "rare",
+    "star_floor": 2
+   },
+   {
+    "name": "榊怜司",
+    "note": "数据流，阵容最均衡",
+    "pool": "normal"
+   },
+   {
+    "name": "久世小澄",
+    "note": "带惊蛰宫的远古虫",
+    "pool": "ancient",
+    "level_drop": 2,
+    "star_cap": 3.2
+   },
+   {
+    "name": "田所日和",
+    "note": "镇上公认的擂主，重甲硬拼",
+    "pool": "normal",
+    "favorite": "heavy"
+   },
+   {
+    "name": "久世守一",
+    "note": "老祭司，懂古时候的斗虫传统，最终对手",
+    "pool": "normal"
+   }
+  ],
+  "GATES": {
+   "4": "ruin_01",
+   "6": "ruin_02",
+   "8": "ruin_08",
+   "10": "ruin_11"
+  },
+  "ARCHETYPES": {
+   "heavy": {
+    "name": "重甲",
+    "tactic": "guard",
+    "species": [
+     "独角仙",
+     "锹形虫",
+     "鹿角锹甲",
+     "长臂天牛",
+     "天牛",
+     "金龟子",
+     "圣甲虫",
+     "彩虹吉丁虫",
+     "瓢虫",
+     "鼠妇"
+    ]
+   },
+   "skirmish": {
+    "name": "游击",
+    "tactic": "skirmish",
+    "species": [
+     "红蜻蜓",
+     "枯叶蝶",
+     "胡蜂",
+     "提灯虫",
+     "透翅天蛾",
+     "凤蝶",
+     "蝉",
+     "萤火虫"
+    ]
+   },
+   "attrition": {
+    "name": "消耗",
+    "tactic": "grapple",
+    "species": [
+     "盲蛛",
+     "盲眼甲虫",
+     "蜜蜂",
+     "椿象",
+     "鼠妇",
+     "蚂蚁",
+     "络新妇"
+    ]
+   },
+   "burst": {
+    "name": "爆发",
+    "tactic": "assault",
+    "species": [
+     "螳螂",
+     "金钟儿",
+     "灶马",
+     "跳蛛",
+     "东亚飞蝗",
+     "田鳖",
+     "虎甲"
+    ]
+   }
+  },
+  "ARCHETYPE_ORDER": [
+   "heavy",
+   "skirmish",
+   "attrition",
+   "burst"
+  ],
+  "RARE": [
+   "竹节虫",
+   "枯叶蝶",
+   "豉甲",
+   "龙虱",
+   "水黾",
+   "金钟儿",
+   "纺织娘",
+   "蝉",
+   "蚱蜢",
+   "象鼻虫",
+   "红娘华",
+   "田鳖",
+   "仰泳蝽",
+   "蠼螋",
+   "草蛉",
+   "蜉蝣"
+  ],
+  "STAR_TOTAL": {
+   "1": 112,
+   "2": 125,
+   "3": 145,
+   "4": 165,
+   "5": 200
+  },
+  "ANCIENT": [
+   "巨脉蜻蜓",
+   "三叶虫",
+   "板足鲎",
+   "原蜚蠊",
+   "琥珀蚁",
+   "古马陆",
+   "巨型古跳蚤",
+   "奇虾"
+  ],
+  "REWARDS": [
+   {
+    "money": 300,
+    "items": {},
+    "title": "登塔一层"
+   },
+   {
+    "money": 500,
+    "items": {
+     "train_post": 1
+    },
+    "title": "登塔二层"
+   },
+   {
+    "money": 800,
+    "items": {
+     "train_wheel": 1
+    },
+    "title": "登塔三层"
+   },
+   {
+    "money": 1000,
+    "items": {
+     "train_weight": 1
+    },
+    "title": "登塔四层"
+   },
+   {
+    "money": 1500,
+    "items": {
+     "train_rope": 1
+    },
+    "title": "登塔五层"
+   },
+   {
+    "money": 2000,
+    "items": {
+     "regen_fluid": 3
+    },
+    "title": "登塔六层"
+   },
+   {
+    "money": 2500,
+    "items": {
+     "rare_egg": 1
+    },
+    "title": "登塔七层"
+   },
+   {
+    "money": 3000,
+    "items": {
+     "amber": 1
+    },
+    "title": "登塔八层"
+   },
+   {
+    "money": 4000,
+    "items": {
+     "rare_egg": 2
+    },
+    "title": "登塔九层"
+   },
+   {
+    "money": 6000,
+    "items": {
+     "trophy_master": 1
+    },
+    "title": "名人"
+   }
+  ],
+  "SPAR": {
+   "heavy": "重甲",
+   "skirmish": "游击",
+   "burst": "连击",
+   "attrition": "消耗"
+  },
+  "CHALLENGE_OPEN_RANK": 3,
+  "CHALLENGES": {
+   "tiny": {
+    "name": "小虫赛",
+    "rule": {
+     "size_max": 0.55,
+     "count": 3
+    },
+    "trophy": "trophy_ch_tiny",
+    "title": "小虫王"
+   },
+   "shell": {
+    "name": "甲系赛",
+    "rule": {
+     "element": "甲",
+     "count": 3
+    },
+    "trophy": "trophy_ch_shell",
+    "title": "甲之主"
+   },
+   "blade": {
+    "name": "刃系赛",
+    "rule": {
+     "element": "刃",
+     "count": 3
+    },
+    "trophy": "trophy_ch_blade",
+    "title": "刃之主"
+   },
+   "wing": {
+    "name": "翅系赛",
+    "rule": {
+     "element": "翅",
+     "count": 3
+    },
+    "trophy": "trophy_ch_wing",
+    "title": "翅之主"
+   },
+   "venom": {
+    "name": "毒系赛",
+    "rule": {
+     "element": "毒",
+     "count": 3
+    },
+    "trophy": "trophy_ch_venom",
+    "title": "毒之主"
+   },
+   "native": {
+    "name": "土生土长",
+    "rule": {
+     "kinds": [
+      "normal"
+     ],
+     "count": 3
+    },
+    "trophy": "trophy_ch_native",
+    "title": "本地通"
+   },
+   "solo": {
+    "name": "独虫",
+    "rule": {
+     "count": 1
+    },
+    "trophy": "trophy_ch_solo",
+    "title": "一虫到底"
+   },
+   "kin": {
+    "name": "一族",
+    "rule": {
+     "same_species": true,
+     "count": 3
+    },
+    "trophy": "trophy_ch_kin",
+    "title": "一族之长"
+   },
+   "fused": {
+    "name": "融合赛",
+    "rule": {
+     "kinds": [
+      "fused"
+     ],
+     "count": 3
+    },
+    "trophy": "trophy_ch_fused",
+    "title": "融合师"
+   }
+  },
+  "HALL_TROPHY": "trophy_golden_tub",
+  "WINBACK_DAYS": 7,
+  "ARENA_WEEKDAY": 5,
+  "ARENA_OPEN": 1080,
+  "ARENA_CLOSE": 1260,
+  "ARENA_MIN_TIER": 3,
+  "ARENA_POINTS": {
+   "1": 10,
+   "2": 6,
+   "3": 3,
+   "5": 1
+  },
+  "SEASON_PRIZES": [
+   3000,
+   2000,
+   1000
+  ],
+  "CUP_ENTRANTS": [
+   "田所日和",
+   "南条律",
+   "早濑树",
+   "片山文",
+   "片桐岳",
+   "早濑梓",
+   "田所仁"
+  ],
+  "CUP_TIERS": [
+   [
+    3,
+    6
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    7,
+    10
+   ]
+  ],
+  "CUP_TEAM": 3,
+  "CUP_PRIZES": {
+   "1": {
+    "money": 2500,
+    "items": {
+     "trophy_cup_gold": 1
+    }
+   },
+   "2": {
+    "money": 1200,
+    "items": {
+     "trophy_cup_silver": 1
+    }
+   },
+   "3": {
+    "money": 600,
+    "items": {
+     "trophy_cup_bronze": 1
+    }
+   }
+  },
+  "CUP_STREAK_TITLE": "斗虫大会连霸",
+  "CUP_STAGE_TIERS": [
+   [
+    3,
+    6
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    9
+   ],
+   [
+    7,
+    10
+   ]
+  ],
+  "TRIALS": {
+   "10": {
+    "name": "铁甲",
+    "rule": {
+     "element": "甲",
+     "count": 3
+    }
+   },
+   "20": {
+    "name": "盲丝",
+    "rule": {
+     "count": 3
+    },
+    "blind": true
+   },
+   "30": {
+    "name": "晶刺",
+    "rule": {
+     "element": "刃",
+     "count": 3
+    }
+   },
+   "40": {
+    "name": "影翅",
+    "rule": {
+     "element": "翅",
+     "count": 3
+    }
+   },
+   "50": {
+    "name": "石牙",
+    "rule": {
+     "size_min": 1.25,
+     "count": 3
+    }
+   },
+   "60": {
+    "name": "熔心",
+    "rule": {
+     "count": 3
+    },
+    "no_grass": true
+   },
+   "70": {
+    "name": "幽光",
+    "rule": {
+     "element": "毒",
+     "count": 3
+    }
+   },
+   "80": {
+    "name": "古魂",
+    "rule": {
+     "kinds": [
+      "ancient"
+     ],
+     "count": 3
+    }
+   },
+   "90": {
+    "name": "金辉",
+    "rule": {
+     "count": 1
+    }
+   },
+   "100": {
+    "name": "最后一座台",
+    "rule": {
+     "count": 3
+    },
+    "series": true
+   }
+  }
+ },
+ "skills": {
+  "note": "斗虫招表（用户 2026-11-09 确认斗虫技能，2026-11-10 主管确认招表；数值暂定）：每一招在斗盆里怎么算、按类分的名单、逐种虫能学的招。键名和读表模块 runtime/battle_skills.gd 里的名字一样；虫种、招式按中文名写。字段含义见 runtime/battle_skills.gd 开头和 docs/gameplay/斗虫招表.md。",
+  "float_fields_note": "JSON 里的数读进游戏都是小数；float_fields 里的字段照小数用，别的字段里整数值的数换回整数（读表 runtime/rule_tables.gd 的 typed）。",
+  "float_fields": [
+   "aura_poison",
+   "crit_bonus",
+   "def_pierce",
+   "duration",
+   "flip_mult",
+   "grip_tick",
+   "guard_cut",
+   "lifesteal",
+   "multiplier",
+   "next_back",
+   "next_sure",
+   "on_hit_poison",
+   "rate",
+   "reflect",
+   "rush_mult",
+   "scare",
+   "self_damage",
+   "self_dodge",
+   "self_energy",
+   "self_guard",
+   "sever_mult",
+   "stack_min",
+   "strike_scale",
+   "stun",
+   "time",
+   "wall_stun",
+   "甲"
+  ],
+  "SKILLS": {
+   "夹摔": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 70,
+    "move": "toss",
+    "stun": 0.5
+   },
+   "钳制": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 40,
+    "move": "pincer"
+   },
+   "挑角": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 75,
+    "move": "uplift",
+    "flip_mult": 2.0
+   },
+   "角推": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 45,
+    "move": "push",
+    "wall_stun": 0.5
+   },
+   "缩壳": {
+    "kind": "special",
+    "special": "shell",
+    "time": 3.0
+   },
+   "苦汁": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 20,
+    "move": "bite",
+    "on_hit_debuff": {
+     "attribute": "攻击",
+     "multiplier": 0.8,
+     "time": 8.0
+    }
+   },
+   "疾驰咬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 55,
+    "move": "sprint"
+   },
+   "咬了就跑": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 40,
+    "move": "bite",
+    "retreat": true
+   },
+   "破甲啃": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 50,
+    "move": "bite",
+    "def_pierce": 0.7
+   },
+   "长吻刺": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "probe"
+   },
+   "双镰锁": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 50,
+    "move": "lock"
+   },
+   "静伏": {
+    "kind": "special",
+    "special": "still",
+    "time": 8.0
+   },
+   "后腿蹬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 55,
+    "move": "kick"
+   },
+   "振翅鸣": {
+    "kind": "debuff",
+    "attribute": "敏捷",
+    "multiplier": 0.8,
+    "policy": "refresh",
+    "time": 6.0,
+    "move": "chirp"
+   },
+   "空中扑击": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 80,
+    "move": "dive",
+    "always_back": true
+   },
+   "悬停": {
+    "kind": "buff",
+    "attribute": "速度",
+    "multiplier": 1.25,
+    "policy": "refresh",
+    "time": 6.0,
+    "move": "harden"
+   },
+   "拍翅": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 55,
+    "move": "flap"
+   },
+   "假眼纹": {
+    "kind": "special",
+    "special": "eyespot",
+    "time": 12.0
+   },
+   "群咬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 40,
+    "move": "bite",
+    "ally_power": 10
+   },
+   "警报素": {
+    "kind": "buff",
+    "attribute": "攻击",
+    "attrs": [
+     "攻击",
+     "速度"
+    ],
+    "multiplier": 1.25,
+    "policy": "refresh",
+    "time": 8.0,
+    "move": "rally"
+   },
+   "刺吸": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 35,
+    "move": "sting",
+    "lifesteal": 0.5
+   },
+   "蝉噪": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "multiplier": 0.8,
+    "policy": "refresh",
+    "time": 8.0,
+    "move": "chirp",
+    "self_energy": 10.0
+   },
+   "毒螫": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 60,
+    "move": "sting",
+    "on_hit_poison": 4.0
+   },
+   "织网": {
+    "kind": "special",
+    "special": "web",
+    "time": 8.0
+   },
+   "装死偷袭": {
+    "kind": "special",
+    "special": "fakedeath",
+    "time": 5.0
+   },
+   "断肢逃生": {
+    "kind": "special",
+    "special": "escape"
+   },
+   "抱击": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 50,
+    "move": "clasp"
+   },
+   "划水冲": {
+    "kind": "physical",
+    "element": "neutral",
+    "power": 45,
+    "move": "surge",
+    "rush_mult": 1.3
+   },
+   "卷球": {
+    "kind": "special",
+    "special": "ball",
+    "time": 3.0
+   },
+   "毒腺分泌": {
+    "kind": "special",
+    "special": "gland",
+    "time": 5.0
+   },
+   "扇翅起风": {
+    "kind": "magic",
+    "element": "翅",
+    "power": 70,
+    "move": "gust"
+   },
+   "撒鳞粉": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "multiplier": 0.8,
+    "policy": "refresh",
+    "time": 6.0,
+    "move": "dust"
+   },
+   "闪光": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.64,
+    "policy": "refresh",
+    "time": 3.0,
+    "move": "flare"
+   },
+   "喷热液": {
+    "kind": "magic",
+    "element": "毒",
+    "power": 50,
+    "move": "spray",
+    "on_hit_poison": 3.0
+   },
+   "喷臭液": {
+    "kind": "debuff",
+    "attribute": "防御",
+    "multiplier": 0.8,
+    "policy": "refresh",
+    "time": 8.0,
+    "move": "spray"
+   },
+   "喷蚁酸": {
+    "kind": "magic",
+    "element": "毒",
+    "power": 35,
+    "move": "spray",
+    "on_hit_poison": 2.0
+   },
+   "撒毒毛": {
+    "kind": "poison",
+    "duration": 4.0,
+    "policy": "refresh",
+    "move": "spray",
+    "on_hit_debuff": {
+     "attribute": "攻击",
+     "multiplier": 0.8,
+     "time": 4.0
+    }
+   },
+   "刨土扬沙": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.8,
+    "policy": "refresh",
+    "time": 4.0,
+    "move": "sand"
+   },
+   "流光": {
+    "kind": "magic",
+    "element": "翅",
+    "power": 60,
+    "move": "beam"
+   },
+   "喷丝": {
+    "kind": "debuff",
+    "attribute": "速度",
+    "multiplier": 0.8,
+    "policy": "refresh",
+    "time": 0.8,
+    "move": "silk"
+   },
+   "千钧角": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 110,
+    "move": "heavy_horn",
+    "flip_mult": 99.0
+   },
+   "无影斩": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 90,
+    "move": "slash",
+    "always_back": true
+   },
+   "暴风翼": {
+    "kind": "magic",
+    "element": "翅",
+    "power": 80,
+    "move": "gale"
+   },
+   "剧毒针": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 60,
+    "move": "sting",
+    "on_hit_poison": 8.0,
+    "on_hit_debuff": {
+     "attribute": "防御",
+     "multiplier": 0.8,
+     "time": 8.0
+    }
+   },
+   "绝地反击": {
+    "kind": "special",
+    "special": "last_hit",
+    "time": 10.0
+   },
+   "王者之吼": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "attrs": [
+     "攻击",
+     "防御",
+     "耐久",
+     "速度",
+     "敏捷"
+    ],
+    "multiplier": 0.9,
+    "policy": "refresh",
+    "time": 8.0,
+    "move": "chirp"
+   },
+   "回马枪": {
+    "kind": "special",
+    "special": "counter_turn",
+    "secret": true,
+    "uses": 3
+   },
+   "借力": {
+    "kind": "special",
+    "special": "counter_flip",
+    "secret": true,
+    "element": "甲",
+    "uses": 2
+   },
+   "护肢": {
+    "kind": "special",
+    "special": "guard_limb",
+    "secret": true,
+    "time": 12.0
+   },
+   "刃风": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 60,
+    "move": "slash",
+    "strike_scale": 0.5,
+    "secret": true
+   },
+   "乘风": {
+    "kind": "special",
+    "special": "ride_wind",
+    "secret": true,
+    "element": "翅",
+    "time": 8.0
+   },
+   "毒血": {
+    "kind": "special",
+    "special": "gland",
+    "secret": true,
+    "element": "毒",
+    "time": 10.0
+   },
+   "振翅冲": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 55,
+    "move": "dash"
+   },
+   "掀翻": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 70,
+    "move": "uplift",
+    "flip_mult": 3.0,
+    "stun": 0.3
+   },
+   "缩壳反撞": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 60,
+    "move": "ram",
+    "self_guard": 1.5
+   },
+   "疾驰连咬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 60,
+    "move": "sprint",
+    "retreat": true
+   },
+   "抱住刺吸": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 45,
+    "move": "clasp",
+    "lifesteal": 0.5
+   },
+   "蹬腿跃击": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 60,
+    "move": "leap",
+    "retreat": true
+   },
+   "静伏突抓": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 60,
+    "move": "lock",
+    "strike_scale": 0.6
+   },
+   "飞刺连击": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 55,
+    "move": "flurry",
+    "on_hit_poison": 3.0
+   },
+   "跳扑": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 55,
+    "move": "far_leap",
+    "on_hit_debuff": {
+     "attribute": "速度",
+     "multiplier": 0.7,
+     "time": 3.0
+    }
+   },
+   "钳住尾刺": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 60,
+    "move": "pincer",
+    "on_hit_poison": 5.0
+   },
+   "卷球滚撞": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 65,
+    "move": "ram",
+    "self_guard": 1.5
+   },
+   "叉角挑飞": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 80,
+    "move": "uplift",
+    "flip_mult": 3.0,
+    "toss_behind": true
+   },
+   "双戟钳举": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 85,
+    "move": "pincer",
+    "stun": 0.8
+   },
+   "锁颚": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 75,
+    "move": "pincer",
+    "grip_tick": 0.4,
+    "tick_power": 18
+   },
+   "鹿角挑刺": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 70,
+    "move": "uplift",
+    "def_pierce": 0.7,
+    "flip_mult": 1.5
+   },
+   "虹光壳": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.6,
+    "time": 3.0,
+    "move": "flare",
+    "self_guard": 3.0,
+    "guard_cut": 0.1
+   },
+   "贴地盾": {
+    "kind": "special",
+    "special": "shell",
+    "time": 3.0,
+    "anchor": true
+   },
+   "断枝咬": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 55,
+    "move": "bite",
+    "def_pierce": 0.6,
+    "sever_mult": 2.0
+   },
+   "长臂扫": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 55,
+    "move": "sweep"
+   },
+   "振翅撞": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 60,
+    "move": "surge",
+    "rush_mult": 1.4
+   },
+   "钻孔": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 55,
+    "move": "probe",
+    "def_pierce": 0.5,
+    "strike_scale": 1.5
+   },
+   "甩颈": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 50,
+    "move": "sweep"
+   },
+   "追猎": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 60,
+    "move": "sprint",
+    "rush_mult": 1.5
+   },
+   "倒立喷雾": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.8,
+    "time": 4.0,
+    "move": "spray"
+   },
+   "毒液灼": {
+    "kind": "magic",
+    "element": "毒",
+    "power": 40,
+    "move": "spray",
+    "on_hit_poison": 6.0,
+    "on_hit_debuff": {
+     "attribute": "防御",
+     "multiplier": 0.85,
+     "time": 6.0
+    }
+   },
+   "蓝丝帘": {
+    "kind": "debuff",
+    "attribute": "速度",
+    "multiplier": 0.7,
+    "time": 3.0,
+    "move": "dust"
+   },
+   "水面打转": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 35,
+    "move": "surge",
+    "on_hit_debuff": {
+     "attribute": "速度",
+     "attrs": [
+      "速度",
+      "敏捷"
+     ],
+     "multiplier": 0.75,
+     "time": 6.0
+    }
+   },
+   "臭角": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 30,
+    "move": "flap",
+    "on_hit_debuff": {
+     "attribute": "攻击",
+     "multiplier": 0.8,
+     "time": 6.0
+    }
+   },
+   "霜粉": {
+    "kind": "debuff",
+    "attribute": "速度",
+    "attrs": [
+     "速度",
+     "敏捷"
+    ],
+    "multiplier": 0.8,
+    "time": 5.0,
+    "move": "dust"
+   },
+   "悬停刺吸": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 45,
+    "move": "probe",
+    "lifesteal": 0.4
+   },
+   "月华": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.64,
+    "time": 6.0,
+    "move": "flare",
+    "self_energy": 10.0
+   },
+   "筒巢": {
+    "kind": "special",
+    "special": "shell",
+    "time": 3.0
+   },
+   "点水回旋": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 60,
+    "move": "dive",
+    "retreat": true,
+    "next_back": 4.0
+   },
+   "金属闪翅": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 50,
+    "move": "flap",
+    "on_hit_debuff": {
+     "attribute": "命中",
+     "multiplier": 0.8,
+     "time": 3.0
+    }
+   },
+   "金声": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "attrs": [
+     "攻击",
+     "防御"
+    ],
+    "multiplier": 0.85,
+    "time": 8.0,
+    "move": "chirp"
+   },
+   "长鼻灯": {
+    "kind": "buff",
+    "attribute": "攻击",
+    "multiplier": 1.4,
+    "time": 4.0,
+    "move": "glow"
+   },
+   "刺喙注毒": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 45,
+    "move": "sting",
+    "on_hit_debuff": {
+     "attribute": "敏捷",
+     "multiplier": 0.7,
+     "time": 5.0
+    }
+   },
+   "注液": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 50,
+    "move": "clasp",
+    "lifesteal": 0.5,
+    "on_hit_poison": 5.0
+   },
+   "呼吸管刺": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 50,
+    "move": "probe",
+    "strike_scale": 0.7,
+    "any_angle": true
+   },
+   "仰泳突刺": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 55,
+    "move": "sting",
+    "always_back": true
+   },
+   "斗鸣": {
+    "kind": "buff",
+    "attribute": "敏捷",
+    "multiplier": 1.25,
+    "time": 5.0,
+    "move": "chirp"
+   },
+   "铃音": {
+    "kind": "debuff",
+    "attribute": "敏捷",
+    "attrs": [
+     "敏捷",
+     "速度"
+    ],
+    "multiplier": 0.85,
+    "time": 5.0,
+    "move": "chirp"
+   },
+   "雷鸣": {
+    "kind": "magic",
+    "element": "刃",
+    "power": 35,
+    "move": "chirp",
+    "stun": 0.6,
+    "on_hit_debuff": {
+     "attribute": "敏捷",
+     "multiplier": 0.8,
+     "time": 5.0
+    }
+   },
+   "蹬腿弹开": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "kick",
+    "retreat": true
+   },
+   "螳臂威吓": {
+    "kind": "buff",
+    "attribute": "攻击",
+    "multiplier": 1.3,
+    "time": 4.0,
+    "move": "rally",
+    "scare": 1.5
+   },
+   "化枝": {
+    "kind": "buff",
+    "attribute": "防御",
+    "multiplier": 1.3,
+    "time": 4.0,
+    "move": "harden",
+    "self_dodge": 0.3
+   },
+   "叶片摇曳": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.75,
+    "time": 3.0,
+    "move": "dust"
+   },
+   "小镰突刺": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "lock",
+    "strike_scale": 0.6
+   },
+   "蛇颈突咬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 50,
+    "move": "probe",
+    "strike_scale": 0.6
+   },
+   "剪齿": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 70,
+    "move": "clamp",
+    "sever_mult": 2.0
+   },
+   "翘尾恫吓": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "multiplier": 0.85,
+    "time": 6.0,
+    "move": "chirp"
+   },
+   "雪上跳": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 50,
+    "move": "leap",
+    "on_hit_debuff": {
+     "attribute": "速度",
+     "multiplier": 0.8,
+     "time": 2.0
+    }
+   },
+   "连螫": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 70,
+    "move": "flurry",
+    "on_hit_poison": 6.0,
+    "hits": 3
+   },
+   "产卵管钻刺": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 50,
+    "move": "lance",
+    "def_pierce": 0.6
+   },
+   "举重": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "uplift",
+    "flip_mult": 1.5
+   },
+   "蛀蚀": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "bite",
+    "on_hit_debuff": {
+     "attribute": "防御",
+     "multiplier": 0.9,
+     "time": 8.0,
+     "stack_min": 0.81
+    },
+    "vs_element": {
+     "甲": 1.3
+    }
+   },
+   "尾铗夹": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "clamp",
+    "any_angle": true
+   },
+   "凝视飞扑": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 60,
+    "move": "far_leap",
+    "always_back": true
+   },
+   "金丝大网": {
+    "kind": "special",
+    "special": "web",
+    "time": 12.0
+   },
+   "鞭须探扫": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 40,
+    "move": "whip",
+    "next_sure": 4.0
+   },
+   "巨螯乱剪": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 80,
+    "move": "flurry",
+    "sever_mult": 1.5,
+    "hits": 3
+   },
+   "晶尾刺": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 70,
+    "move": "pincer",
+    "on_hit_poison": 6.0,
+    "sure": true,
+    "crit_bonus": 0.3
+   },
+   "毒颚缠身": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 65,
+    "move": "coil",
+    "on_hit_poison": 4.0,
+    "hits": 2
+   },
+   "氰气": {
+    "kind": "poison",
+    "duration": 4.0,
+    "move": "mist"
+   },
+   "滚球撞": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 55,
+    "move": "ram",
+    "rush_mult": 1.5,
+    "self_guard": 1.5
+   },
+   "熔壳": {
+    "kind": "special",
+    "special": "shell",
+    "time": 2.0,
+    "reflect": 0.25
+   },
+   "扁身潜行": {
+    "kind": "special",
+    "special": "slip",
+    "time": 10.0
+   },
+   "叩弹": {
+    "kind": "special",
+    "special": "click_up",
+    "uses": 2
+   },
+   "腐气": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 50,
+    "move": "bite",
+    "on_hit_debuff": {
+     "attribute": "精力",
+     "multiplier": 1.0,
+     "rate": 3.0,
+     "time": 4.0
+    }
+   },
+   "明灭": {
+    "kind": "debuff",
+    "attribute": "命中",
+    "multiplier": 0.6,
+    "time": 1.5,
+    "move": "flare",
+    "blink": true
+   },
+   "触须探路": {
+    "kind": "special",
+    "special": "feel",
+    "time": 6.0
+   },
+   "灯笼光": {
+    "kind": "special",
+    "special": "lure",
+    "time": 8.0
+   },
+   "聒噪": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "multiplier": 0.8,
+    "time": 3.0,
+    "move": "chirp",
+    "interrupt": true
+   },
+   "织机声": {
+    "kind": "debuff",
+    "attribute": "精力",
+    "multiplier": 1.0,
+    "rate": 2.0,
+    "time": 5.0,
+    "move": "chirp"
+   },
+   "大颚回咬": {
+    "kind": "special",
+    "special": "bite_back"
+   },
+   "花伪装": {
+    "kind": "special",
+    "special": "bloom",
+    "time": 8.0
+   },
+   "眼柄比试": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "multiplier": 0.85,
+    "time": 6.0,
+    "move": "chirp",
+    "not_bigger": true
+   },
+   "舍身螫": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 100,
+    "move": "sting",
+    "on_hit_poison": 8.0,
+    "self_damage": 0.3,
+    "uses": 1
+   },
+   "嗡震": {
+    "kind": "buff",
+    "attribute": "攻击",
+    "multiplier": 1.15,
+    "time": 5.0,
+    "move": "rally",
+    "aura_poison": 2.0
+   },
+   "弹尾": {
+    "kind": "special",
+    "special": "spring",
+    "uses": 2
+   },
+   "抖足迷惑": {
+    "kind": "special",
+    "special": "decoy",
+    "time": 2.0
+   },
+   "尾剑撑翻": {
+    "kind": "special",
+    "special": "right_self",
+    "uses": 2
+   },
+   "憋气": {
+    "kind": "special",
+    "special": "submerge",
+    "time": 2.0,
+    "uses": 3
+   },
+   "合翅隐身": {
+    "kind": "special",
+    "special": "hide",
+    "time": 2.0,
+    "uses": 2
+   },
+   "钻地": {
+    "kind": "special",
+    "special": "burrow",
+    "time": 1.5,
+    "uses": 2
+   },
+   "推粪球": {
+    "kind": "special",
+    "special": "roll_ball",
+    "uses": 3
+   },
+   "狐火": {
+    "kind": "special",
+    "special": "foxfire",
+    "uses": 2
+   },
+   "臭气弹": {
+    "kind": "special",
+    "special": "stink_cloud",
+    "time": 4.0,
+    "uses": 3
+   },
+   "竖刺撞": {
+    "kind": "physical",
+    "element": "甲",
+    "power": 55,
+    "move": "push",
+    "stun": 0.4,
+    "self_guard": 2.0
+   },
+   "寒夜振翅": {
+    "kind": "buff",
+    "attribute": "速度",
+    "attrs": [
+     "速度",
+     "敏捷"
+    ],
+    "multiplier": 1.2,
+    "time": 6.0,
+    "move": "rally",
+    "self_energy": 8.0
+   },
+   "停枝突袭": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 50,
+    "move": "dive",
+    "strike_scale": 0.6,
+    "any_angle": true
+   },
+   "婚飞乱舞": {
+    "kind": "physical",
+    "element": "翅",
+    "power": 70,
+    "move": "flurry",
+    "hits": 2,
+    "self_damage": 0.08,
+    "uses": 2
+   },
+   "蚁卫蜜露": {
+    "kind": "buff",
+    "attribute": "防御",
+    "multiplier": 1.2,
+    "time": 5.0,
+    "move": "rally",
+    "self_dodge": 0.2
+   },
+   "踏波擒抱": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 50,
+    "move": "clasp",
+    "stun": 0.5,
+    "retreat": true
+   },
+   "水底伏刺": {
+    "kind": "physical",
+    "element": "毒",
+    "power": 55,
+    "move": "lance",
+    "on_hit_debuff": {
+     "attribute": "速度",
+     "multiplier": 0.8,
+     "time": 5.0
+    }
+   },
+   "千里迁飞": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 60,
+    "move": "far_leap",
+    "rush_mult": 1.3,
+    "retreat": true
+   },
+   "灶边弹跃": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 45,
+    "move": "leap",
+    "always_back": true
+   },
+   "薄翅臭雾": {
+    "kind": "debuff",
+    "attribute": "攻击",
+    "multiplier": 0.85,
+    "time": 5.0,
+    "move": "mist"
+   },
+   "长腿摇摆": {
+    "kind": "buff",
+    "attribute": "敏捷",
+    "multiplier": 1.3,
+    "time": 4.0,
+    "move": "rally",
+    "self_dodge": 0.25
+   },
+   "蛀书咬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 40,
+    "move": "bite",
+    "def_pierce": 0.5,
+    "strike_scale": 0.6,
+    "retreat": true
+   },
+   "冰隙伏咬": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 55,
+    "move": "bite",
+    "on_hit_debuff": {
+     "attribute": "速度",
+     "multiplier": 0.8,
+     "time": 4.0
+    }
+   },
+   "长足套索": {
+    "kind": "physical",
+    "element": "刃",
+    "power": 55,
+    "move": "whip",
+    "hits": 3,
+    "on_hit_poison": 3.0
+   }
+  },
+  "RANGED": [
+   "扇翅起风",
+   "撒鳞粉",
+   "流光",
+   "闪光",
+   "喷热液",
+   "喷臭液",
+   "喷蚁酸",
+   "喷丝",
+   "撒毒毛",
+   "刨土扬沙",
+   "虹光壳",
+   "倒立喷雾",
+   "毒液灼",
+   "蓝丝帘",
+   "霜粉",
+   "月华",
+   "叶片摇曳",
+   "明灭"
+  ],
+  "RENAMED": {
+   "疾风": "扇翅起风",
+   "鳞粉": "撒鳞粉",
+   "吐丝": "喷丝"
+  },
+  "CLASSES": {
+   "锹形虫类": [
+    "夹摔",
+    "钳制"
+   ],
+   "犀角类": [
+    "挑角",
+    "角推"
+   ],
+   "圆甲类": [
+    "缩壳",
+    "苦汁"
+   ],
+   "步甲类": [
+    "疾驰咬",
+    "咬了就跑",
+    "喷热液"
+   ],
+   "天牛象鼻类": [
+    "破甲啃",
+    "长吻刺"
+   ],
+   "螳螂类": [
+    "双镰锁",
+    "静伏"
+   ],
+   "直翅类": [
+    "后腿蹬",
+    "振翅鸣"
+   ],
+   "蜻蜓类": [
+    "空中扑击",
+    "悬停"
+   ],
+   "蝶蛾类": [
+    "拍翅",
+    "假眼纹",
+    "扇翅起风",
+    "撒鳞粉",
+    "撒毒毛"
+   ],
+   "蜂蚁类": [
+    "群咬",
+    "警报素",
+    "喷蚁酸"
+   ],
+   "蝉椿象类": [
+    "刺吸",
+    "蝉噪",
+    "喷臭液"
+   ],
+   "蛛蝎类": [
+    "毒螫",
+    "织网",
+    "喷丝"
+   ],
+   "拟态类": [
+    "装死偷袭",
+    "断肢逃生"
+   ],
+   "水生类": [
+    "抱击",
+    "划水冲"
+   ],
+   "多足鼠妇类": [
+    "卷球",
+    "毒腺分泌",
+    "刨土扬沙"
+   ],
+   "发光类": [
+    "流光",
+    "闪光"
+   ]
+  },
+  "COMMON": {
+   "甲": [
+    "撞击",
+    "甲壳冲撞",
+    "硬化"
+   ],
+   "刃": [
+    "啃咬",
+    "跃击"
+   ],
+   "翅": [
+    "翅击",
+    "振翅冲"
+   ],
+   "毒": [
+    "毒针",
+    "毒雾"
+   ],
+   "普": [
+    "休息"
+   ]
+  },
+  "RARE": {
+   "甲": "千钧角",
+   "刃": "无影斩",
+   "翅": "暴风翼",
+   "毒": "剧毒针"
+  },
+  "SECRET": [
+   "回马枪",
+   "借力",
+   "护肢",
+   "刃风",
+   "乘风",
+   "毒血"
+  ],
+  "SIGNATURE": {
+   "horned": "掀翻",
+   "shelled": "缩壳反撞",
+   "runner": "疾驰连咬",
+   "sprayer": "喷臭液",
+   "glow": "闪光",
+   "water": "抱住刺吸",
+   "moth": "撒鳞粉",
+   "hunter": "空中扑击",
+   "cicada": "蝉噪",
+   "jumper": "蹬腿跃击",
+   "lurker": "静伏突抓",
+   "wasp": "飞刺连击",
+   "ant": "群咬",
+   "spider": "跳扑",
+   "stinger": "钳住尾刺",
+   "roller": "卷球滚撞"
+  },
+  "CLASS_FX": {
+   "掀翻": "cls_toss",
+   "缩壳反撞": "cls_shell",
+   "疾驰连咬": "cls_dash",
+   "喷臭液": "cls_stink",
+   "闪光": "cls_glow",
+   "抱住刺吸": "cls_grab",
+   "撒鳞粉": "cls_powder",
+   "空中扑击": "cls_dive",
+   "蝉噪": "cls_song",
+   "蹬腿跃击": "cls_kick",
+   "静伏突抓": "cls_scythe",
+   "飞刺连击": "cls_sting",
+   "群咬": "cls_swarm",
+   "跳扑": "cls_web",
+   "钳住尾刺": "cls_tail",
+   "卷球滚撞": "cls_roll",
+   "钻地": "cls_burrow",
+   "霜粉": "cls_frost"
+  },
+  "UNIQUE_FX": {
+   "长足套索": "cls_u_lasso",
+   "婚飞乱舞": "cls_u_swarmdance",
+   "薄翅臭雾": "cls_u_thinmist",
+   "蚁卫蜜露": "cls_u_honeydew",
+   "寒夜振翅": "cls_u_frostwing",
+   "踏波擒抱": "cls_u_ripple",
+   "竖刺撞": "cls_u_spikeram",
+   "千里迁飞": "cls_u_migrate",
+   "水底伏刺": "cls_u_bubblestab",
+   "冰隙伏咬": "cls_u_icebite"
+  },
+  "UNIQUE": {
+   "瓢虫": "苦汁",
+   "独角仙": "叉角挑飞",
+   "长戟大兜虫": "双戟钳举",
+   "锹形虫": "锁颚",
+   "鹿角锹甲": "鹿角挑刺",
+   "彩虹吉丁虫": "虹光壳",
+   "龟甲虫": "贴地盾",
+   "天牛": "断枝咬",
+   "长臂天牛": "长臂扫",
+   "金龟子": "振翅撞",
+   "象鼻虫": "钻孔",
+   "长颈象鼻虫": "甩颈",
+   "虎甲": "追猎",
+   "拟步甲": "倒立喷雾",
+   "隐翅虫": "毒液灼",
+   "洞穴萤": "蓝丝帘",
+   "豉甲": "水面打转",
+   "凤蝶": "臭角",
+   "霜蝶": "霜粉",
+   "透翅天蛾": "悬停刺吸",
+   "月光天蚕蛾": "月华",
+   "石蛾": "筒巢",
+   "红蜻蜓": "点水回旋",
+   "日本色蟌": "金属闪翅",
+   "金蝉": "金声",
+   "提灯虫": "长鼻灯",
+   "轮背猎蝽": "刺喙注毒",
+   "田鳖": "注液",
+   "红娘华": "呼吸管刺",
+   "仰泳蝽": "仰泳突刺",
+   "蟋蟀": "斗鸣",
+   "金钟儿": "铃音",
+   "雷兽蟋": "雷鸣",
+   "蚱蜢": "蹬腿弹开",
+   "螳螂": "螳臂威吓",
+   "竹节虫": "化枝",
+   "叶䗛": "叶片摇曳",
+   "螳蛉": "小镰突刺",
+   "蛇蛉": "蛇颈突咬",
+   "巨齿蛉": "剪齿",
+   "蝎蛉": "翘尾恫吓",
+   "雪蝎蛉": "雪上跳",
+   "胡蜂": "连螫",
+   "长尾姬蜂": "产卵管钻刺",
+   "蚂蚁": "举重",
+   "白蚁": "蛀蚀",
+   "蠼螋": "尾铗夹",
+   "跳蛛": "凝视飞扑",
+   "络新妇": "金丝大网",
+   "鞭蛛": "鞭须探扫",
+   "骆驼蜘蛛": "巨螯乱剪",
+   "晶石蝎": "晶尾刺",
+   "蜈蚣": "毒颚缠身",
+   "穴居马陆": "氰气",
+   "鼠妇": "滚球撞",
+   "熔岩甲": "熔壳",
+   "提琴甲": "扁身潜行",
+   "叩头虫": "叩弹",
+   "埋葬虫": "腐气",
+   "萤火虫": "明灭",
+   "盲眼甲虫": "触须探路",
+   "灯笼蛾": "灯笼光",
+   "蝉": "聒噪",
+   "纺织娘": "织机声",
+   "蝈蝈": "大颚回咬",
+   "兰花螳螂": "花伪装",
+   "突眼蝇": "眼柄比试",
+   "蜜蜂": "舍身螫",
+   "熊蜂": "嗡震",
+   "雪蚤": "弹尾",
+   "盲蛛": "抖足迷惑",
+   "鲎": "尾剑撑翻",
+   "龙虱": "憋气",
+   "枯叶蝶": "合翅隐身",
+   "蝼蛄": "钻地",
+   "圣甲虫": "推粪球",
+   "狐火甲": "狐火",
+   "椿象": "臭气弹",
+   "刺铁甲": "竖刺撞",
+   "冬尺蛾": "寒夜振翅",
+   "豆娘": "停枝突袭",
+   "蜉蝣": "婚飞乱舞",
+   "角蝉": "蚁卫蜜露",
+   "水黾": "踏波擒抱",
+   "河童水虫": "水底伏刺",
+   "东亚飞蝗": "千里迁飞",
+   "灶马": "灶边弹跃",
+   "草蛉": "薄翅臭雾",
+   "大蚊": "长腿摇摆",
+   "衣鱼": "蛀书咬",
+   "蛩蠊": "冰隙伏咬",
+   "蚰蜒": "长足套索"
+  },
+  "TRAITS": {
+   "刺铁甲": "spiny",
+   "冬尺蛾": "hardy",
+   "豆娘": "slender",
+   "蜉蝣": "mayfly",
+   "角蝉": "thorn_mimic",
+   "水黾": "skater",
+   "河童水虫": "water_dish",
+   "东亚飞蝗": "swarm_flight",
+   "灶马": "feelers",
+   "草蛉": "glider",
+   "大蚊": "leg_drop",
+   "衣鱼": "slippery",
+   "蛩蠊": "ice_relic",
+   "蚰蜒": "many_legs"
+  },
+  "SPECIES": {
+   "独角仙": [
+    "撞击",
+    "挑角",
+    "掀翻",
+    "叉角挑飞",
+    "角推",
+    "千钧角"
+   ],
+   "长戟大兜虫": [
+    "撞击",
+    "挑角",
+    "掀翻",
+    "双戟钳举",
+    "角推",
+    "千钧角"
+   ],
+   "锹形虫": [
+    "撞击",
+    "钳制",
+    "掀翻",
+    "锁颚",
+    "夹摔",
+    "千钧角"
+   ],
+   "鹿角锹甲": [
+    "撞击",
+    "钳制",
+    "掀翻",
+    "鹿角挑刺",
+    "夹摔",
+    "千钧角"
+   ],
+   "熔岩甲": [
+    "撞击",
+    "挑角",
+    "缩壳反撞",
+    "熔壳",
+    "角推",
+    "千钧角"
+   ],
+   "狐火甲": [
+    "翅击",
+    "流光",
+    "闪光",
+    "狐火",
+    "发光",
+    "千钧角"
+   ],
+   "彩虹吉丁虫": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "虹光壳",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "瓢虫": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "苦汁",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "龟甲虫": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "贴地盾",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "刺铁甲": [
+    "撞击",
+    "喷热液",
+    "喷臭液",
+    "竖刺撞",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "天牛": [
+    "撞击",
+    "破甲啃",
+    "缩壳反撞",
+    "断枝咬",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "长臂天牛": [
+    "撞击",
+    "破甲啃",
+    "缩壳反撞",
+    "长臂扫",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "金龟子": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "振翅撞",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "圣甲虫": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "推粪球",
+    "休息",
+    "千钧角"
+   ],
+   "象鼻虫": [
+    "撞击",
+    "长吻刺",
+    "缩壳反撞",
+    "钻孔",
+    "破甲啃",
+    "千钧角"
+   ],
+   "长颈象鼻虫": [
+    "撞击",
+    "长吻刺",
+    "缩壳反撞",
+    "甩颈",
+    "破甲啃",
+    "千钧角"
+   ],
+   "虎甲": [
+    "啃咬",
+    "疾驰咬",
+    "疾驰连咬",
+    "追猎",
+    "咬了就跑",
+    "无影斩"
+   ],
+   "提琴甲": [
+    "啃咬",
+    "疾驰咬",
+    "疾驰连咬",
+    "扁身潜行",
+    "咬了就跑",
+    "无影斩"
+   ],
+   "叩头虫": [
+    "撞击",
+    "长吻刺",
+    "缩壳反撞",
+    "叩弹",
+    "破甲啃",
+    "千钧角"
+   ],
+   "拟步甲": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "倒立喷雾",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "埋葬虫": [
+    "撞击",
+    "缩壳",
+    "缩壳反撞",
+    "腐气",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "隐翅虫": [
+    "毒针",
+    "刺吸",
+    "喷臭液",
+    "毒液灼",
+    "毒雾",
+    "剧毒针"
+   ],
+   "萤火虫": [
+    "翅击",
+    "流光",
+    "闪光",
+    "明灭",
+    "发光",
+    "暴风翼"
+   ],
+   "洞穴萤": [
+    "翅击",
+    "流光",
+    "闪光",
+    "蓝丝帘",
+    "发光",
+    "暴风翼"
+   ],
+   "龙虱": [
+    "撞击",
+    "划水冲",
+    "抱住刺吸",
+    "憋气",
+    "抱击",
+    "千钧角"
+   ],
+   "豉甲": [
+    "撞击",
+    "划水冲",
+    "抱住刺吸",
+    "水面打转",
+    "抱击",
+    "千钧角"
+   ],
+   "盲眼甲虫": [
+    "撞击",
+    "疾驰咬",
+    "缩壳反撞",
+    "触须探路",
+    "咬了就跑",
+    "千钧角"
+   ],
+   "凤蝶": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "臭角",
+    "假眼纹",
+    "暴风翼"
+   ],
+   "枯叶蝶": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "合翅隐身",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "霜蝶": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "霜粉",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "冬尺蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "寒夜振翅",
+    "休息",
+    "暴风翼"
+   ],
+   "透翅天蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "悬停刺吸",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "灯笼蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "灯笼光",
+    "假眼纹",
+    "暴风翼"
+   ],
+   "月光天蚕蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "月华",
+    "假眼纹",
+    "暴风翼"
+   ],
+   "石蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "筒巢",
+    "休息",
+    "暴风翼"
+   ],
+   "红蜻蜓": [
+    "翅击",
+    "悬停",
+    "空中扑击",
+    "点水回旋",
+    "拍翅",
+    "暴风翼"
+   ],
+   "豆娘": [
+    "翅击",
+    "悬停",
+    "空中扑击",
+    "停枝突袭",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "日本色蟌": [
+    "翅击",
+    "悬停",
+    "空中扑击",
+    "金属闪翅",
+    "拍翅",
+    "暴风翼"
+   ],
+   "蜉蝣": [
+    "翅击",
+    "拍翅",
+    "空中扑击",
+    "婚飞乱舞",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "蝉": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "聒噪",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "金蝉": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "金声",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "角蝉": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "蚁卫蜜露",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "提灯虫": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "长鼻灯",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "椿象": [
+    "撞击",
+    "喷热液",
+    "喷臭液",
+    "臭气弹",
+    "毒雾",
+    "千钧角"
+   ],
+   "轮背猎蝽": [
+    "刺吸",
+    "抱击",
+    "静伏突抓",
+    "刺喙注毒",
+    "静伏",
+    "剧毒针"
+   ],
+   "田鳖": [
+    "啃咬",
+    "抱击",
+    "抱住刺吸",
+    "注液",
+    "划水冲",
+    "剧毒针"
+   ],
+   "红娘华": [
+    "啃咬",
+    "抱击",
+    "抱住刺吸",
+    "呼吸管刺",
+    "划水冲",
+    "无影斩"
+   ],
+   "水黾": [
+    "啃咬",
+    "划水冲",
+    "抱住刺吸",
+    "踏波擒抱",
+    "刺吸",
+    "无影斩"
+   ],
+   "仰泳蝽": [
+    "毒针",
+    "划水冲",
+    "抱住刺吸",
+    "仰泳突刺",
+    "抱击",
+    "剧毒针"
+   ],
+   "河童水虫": [
+    "啃咬",
+    "抱击",
+    "抱住刺吸",
+    "水底伏刺",
+    "刺吸",
+    "剧毒针"
+   ],
+   "蟋蟀": [
+    "啃咬",
+    "振翅鸣",
+    "蹬腿跃击",
+    "斗鸣",
+    "后腿蹬",
+    "无影斩"
+   ],
+   "金钟儿": [
+    "啃咬",
+    "振翅鸣",
+    "蹬腿跃击",
+    "铃音",
+    "后腿蹬",
+    "无影斩"
+   ],
+   "雷兽蟋": [
+    "啃咬",
+    "振翅鸣",
+    "蹬腿跃击",
+    "雷鸣",
+    "后腿蹬",
+    "无影斩"
+   ],
+   "纺织娘": [
+    "啃咬",
+    "振翅鸣",
+    "蹬腿跃击",
+    "织机声",
+    "后腿蹬",
+    "无影斩"
+   ],
+   "蝈蝈": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "大颚回咬",
+    "振翅鸣",
+    "无影斩"
+   ],
+   "蚱蜢": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "蹬腿弹开",
+    "断肢逃生",
+    "无影斩"
+   ],
+   "东亚飞蝗": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "千里迁飞",
+    "跃击",
+    "无影斩"
+   ],
+   "蝼蛄": [
+    "啃咬",
+    "刨土扬沙",
+    "蹬腿跃击",
+    "钻地",
+    "休息",
+    "无影斩"
+   ],
+   "灶马": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "灶边弹跃",
+    "跃击",
+    "无影斩"
+   ],
+   "螳螂": [
+    "啃咬",
+    "双镰锁",
+    "静伏突抓",
+    "螳臂威吓",
+    "静伏",
+    "无影斩"
+   ],
+   "兰花螳螂": [
+    "啃咬",
+    "双镰锁",
+    "静伏突抓",
+    "花伪装",
+    "静伏",
+    "无影斩"
+   ],
+   "竹节虫": [
+    "啃咬",
+    "装死偷袭",
+    "静伏突抓",
+    "化枝",
+    "断肢逃生",
+    "无影斩"
+   ],
+   "叶䗛": [
+    "啃咬",
+    "装死偷袭",
+    "静伏突抓",
+    "叶片摇曳",
+    "断肢逃生",
+    "无影斩"
+   ],
+   "草蛉": [
+    "翅击",
+    "拍翅",
+    "空中扑击",
+    "薄翅臭雾",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "螳蛉": [
+    "啃咬",
+    "双镰锁",
+    "静伏突抓",
+    "小镰突刺",
+    "静伏",
+    "无影斩"
+   ],
+   "蛇蛉": [
+    "啃咬",
+    "振翅冲",
+    "疾驰连咬",
+    "蛇颈突咬",
+    "疾驰咬",
+    "无影斩"
+   ],
+   "巨齿蛉": [
+    "啃咬",
+    "钳制",
+    "掀翻",
+    "剪齿",
+    "夹摔",
+    "无影斩"
+   ],
+   "蝎蛉": [
+    "毒针",
+    "喷热液",
+    "喷臭液",
+    "翘尾恫吓",
+    "刺吸",
+    "剧毒针"
+   ],
+   "雪蝎蛉": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "雪上跳",
+    "跃击",
+    "无影斩"
+   ],
+   "突眼蝇": [
+    "翅击",
+    "拍翅",
+    "空中扑击",
+    "眼柄比试",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "大蚊": [
+    "翅击",
+    "拍翅",
+    "空中扑击",
+    "长腿摇摆",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "蜜蜂": [
+    "毒针",
+    "群咬",
+    "飞刺连击",
+    "舍身螫",
+    "警报素",
+    "剧毒针"
+   ],
+   "熊蜂": [
+    "毒针",
+    "毒螫",
+    "飞刺连击",
+    "嗡震",
+    "群聚",
+    "剧毒针"
+   ],
+   "胡蜂": [
+    "毒针",
+    "群咬",
+    "飞刺连击",
+    "连螫",
+    "警报素",
+    "剧毒针"
+   ],
+   "长尾姬蜂": [
+    "毒针",
+    "毒螫",
+    "飞刺连击",
+    "产卵管钻刺",
+    "毒雾",
+    "剧毒针"
+   ],
+   "蚂蚁": [
+    "啃咬",
+    "喷蚁酸",
+    "群咬",
+    "举重",
+    "警报素",
+    "无影斩"
+   ],
+   "白蚁": [
+    "啃咬",
+    "喷蚁酸",
+    "群咬",
+    "蛀蚀",
+    "警报素",
+    "无影斩"
+   ],
+   "蠼螋": [
+    "啃咬",
+    "疾驰咬",
+    "疾驰连咬",
+    "尾铗夹",
+    "咬了就跑",
+    "无影斩"
+   ],
+   "衣鱼": [
+    "啃咬",
+    "疾驰咬",
+    "疾驰连咬",
+    "蛀书咬",
+    "跃击",
+    "无影斩"
+   ],
+   "蛩蠊": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "冰隙伏咬",
+    "跃击",
+    "无影斩"
+   ],
+   "雪蚤": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "弹尾",
+    "鸣叫",
+    "无影斩"
+   ],
+   "跳蛛": [
+    "毒针",
+    "毒螫",
+    "跳扑",
+    "凝视飞扑",
+    "跃击",
+    "剧毒针"
+   ],
+   "络新妇": [
+    "毒针",
+    "喷丝",
+    "跳扑",
+    "金丝大网",
+    "织网",
+    "剧毒针"
+   ],
+   "盲蛛": [
+    "啃咬",
+    "装死偷袭",
+    "跳扑",
+    "抖足迷惑",
+    "断肢逃生",
+    "剧毒针"
+   ],
+   "鞭蛛": [
+    "啃咬",
+    "钳制",
+    "跳扑",
+    "鞭须探扫",
+    "跃击",
+    "剧毒针"
+   ],
+   "骆驼蜘蛛": [
+    "啃咬",
+    "疾驰咬",
+    "跳扑",
+    "巨螯乱剪",
+    "咬了就跑",
+    "无影斩"
+   ],
+   "晶石蝎": [
+    "毒针",
+    "毒螫",
+    "钳住尾刺",
+    "晶尾刺",
+    "酸液",
+    "剧毒针"
+   ],
+   "蜈蚣": [
+    "毒针",
+    "毒螫",
+    "钳住尾刺",
+    "毒颚缠身",
+    "跃击",
+    "剧毒针"
+   ],
+   "蚰蜒": [
+    "啃咬",
+    "疾驰咬",
+    "疾驰连咬",
+    "长足套索",
+    "断肢逃生",
+    "无影斩"
+   ],
+   "穴居马陆": [
+    "撞击",
+    "卷球",
+    "卷球滚撞",
+    "氰气",
+    "休息",
+    "千钧角"
+   ],
+   "鼠妇": [
+    "撞击",
+    "卷球",
+    "卷球滚撞",
+    "滚球撞",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "鲎": [
+    "撞击",
+    "划水冲",
+    "卷球滚撞",
+    "尾剑撑翻",
+    "抱击",
+    "千钧角"
+   ],
+   "巨脉蜻蜓": [
+    "翅击",
+    "悬停",
+    "空中扑击",
+    "拍翅",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "三叶虫": [
+    "撞击",
+    "卷球",
+    "卷球滚撞",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "板足鲎": [
+    "毒针",
+    "毒螫",
+    "钳住尾刺",
+    "划水冲",
+    "毒雾",
+    "剧毒针"
+   ],
+   "原蜚蠊": [
+    "啃咬",
+    "疾驰咬",
+    "疾驰连咬",
+    "咬了就跑",
+    "跃击",
+    "无影斩"
+   ],
+   "琥珀蚁": [
+    "啃咬",
+    "喷蚁酸",
+    "群咬",
+    "警报素",
+    "群聚",
+    "无影斩"
+   ],
+   "古马陆": [
+    "撞击",
+    "卷球",
+    "卷球滚撞",
+    "毒腺分泌",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "巨型古跳蚤": [
+    "啃咬",
+    "后腿蹬",
+    "蹬腿跃击",
+    "刺吸",
+    "跃击",
+    "无影斩"
+   ],
+   "奇虾": [
+    "啃咬",
+    "划水冲",
+    "抱住刺吸",
+    "抱击",
+    "跃击",
+    "无影斩"
+   ]
+  },
+  "PRIOR_SPECIES": {
+   "独角仙": [
+    "撞击",
+    "挑角",
+    "甲壳冲撞",
+    "角推",
+    "角顶",
+    "千钧角"
+   ],
+   "长戟大兜虫": [
+    "撞击",
+    "挑角",
+    "甲壳冲撞",
+    "角推",
+    "角顶",
+    "千钧角"
+   ],
+   "锹形虫": [
+    "甲壳冲撞",
+    "钳制",
+    "硬化",
+    "夹摔",
+    "铁颚夹",
+    "千钧角"
+   ],
+   "鹿角锹甲": [
+    "甲壳冲撞",
+    "钳制",
+    "硬化",
+    "夹摔",
+    "铁颚夹",
+    "千钧角"
+   ],
+   "熔岩甲": [
+    "撞击",
+    "挑角",
+    "硬化",
+    "角推",
+    "角顶",
+    "千钧角"
+   ],
+   "狐火甲": [
+    "翅击",
+    "闪光",
+    "流光",
+    "发光",
+    "振翅冲",
+    "千钧角"
+   ],
+   "彩虹吉丁虫": [
+    "撞击",
+    "缩壳",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "瓢虫": [
+    "撞击",
+    "缩壳",
+    "苦汁",
+    "硬化",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "龟甲虫": [
+    "撞击",
+    "缩壳",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "刺铁甲": [
+    "刺吸",
+    "喷臭液",
+    "毒雾",
+    "撞击",
+    "休息",
+    "千钧角"
+   ],
+   "天牛": [
+    "撞击",
+    "破甲啃",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "长臂天牛": [
+    "撞击",
+    "破甲啃",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "金龟子": [
+    "撞击",
+    "缩壳",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "圣甲虫": [
+    "撞击",
+    "缩壳",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "象鼻虫": [
+    "撞击",
+    "长吻刺",
+    "硬化",
+    "破甲啃",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "长颈象鼻虫": [
+    "撞击",
+    "长吻刺",
+    "硬化",
+    "破甲啃",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "虎甲": [
+    "啃咬",
+    "疾驰咬",
+    "跃击",
+    "咬了就跑",
+    "休息",
+    "无影斩"
+   ],
+   "提琴甲": [
+    "啃咬",
+    "疾驰咬",
+    "跃击",
+    "咬了就跑",
+    "酸液",
+    "无影斩"
+   ],
+   "叩头虫": [
+    "撞击",
+    "长吻刺",
+    "硬化",
+    "破甲啃",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "拟步甲": [
+    "撞击",
+    "缩壳",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "埋葬虫": [
+    "撞击",
+    "缩壳",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "隐翅虫": [
+    "刺吸",
+    "喷臭液",
+    "毒雾",
+    "撞击",
+    "休息",
+    "剧毒针"
+   ],
+   "萤火虫": [
+    "翅击",
+    "闪光",
+    "流光",
+    "发光",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "洞穴萤": [
+    "翅击",
+    "闪光",
+    "流光",
+    "发光",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "龙虱": [
+    "撞击",
+    "划水冲",
+    "抱击",
+    "硬化",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "豉甲": [
+    "撞击",
+    "划水冲",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "盲眼甲虫": [
+    "撞击",
+    "疾驰咬",
+    "甲壳冲撞",
+    "咬了就跑",
+    "硬化",
+    "千钧角"
+   ],
+   "凤蝶": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "假眼纹",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "枯叶蝶": [
+    "翅击",
+    "拍翅",
+    "扇翅起风",
+    "撒鳞粉",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "霜蝶": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "扇翅起风",
+    "振翅冲",
+    "暴风翼"
+   ],
+   "冬尺蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "扇翅起风",
+    "休息",
+    "暴风翼"
+   ],
+   "透翅天蛾": [
+    "翅击",
+    "拍翅",
+    "扇翅起风",
+    "振翅冲",
+    "休息",
+    "暴风翼"
+   ],
+   "灯笼蛾": [
+    "翅击",
+    "拍翅",
+    "假眼纹",
+    "撒鳞粉",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "月光天蚕蛾": [
+    "翅击",
+    "拍翅",
+    "假眼纹",
+    "撒鳞粉",
+    "扇翅起风",
+    "暴风翼"
+   ],
+   "石蛾": [
+    "翅击",
+    "拍翅",
+    "撒鳞粉",
+    "扇翅起风",
+    "休息",
+    "暴风翼"
+   ],
+   "红蜻蜓": [
+    "翅击",
+    "空中扑击",
+    "振翅冲",
+    "悬停",
+    "休息",
+    "暴风翼"
+   ],
+   "豆娘": [
+    "翅击",
+    "空中扑击",
+    "振翅冲",
+    "悬停",
+    "休息",
+    "暴风翼"
+   ],
+   "日本色蟌": [
+    "翅击",
+    "空中扑击",
+    "振翅冲",
+    "悬停",
+    "休息",
+    "暴风翼"
+   ],
+   "蜉蝣": [
+    "翅击",
+    "振翅冲",
+    "休息",
+    "撞击",
+    "暴风翼"
+   ],
+   "蝉": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "振翅冲",
+    "休息",
+    "暴风翼"
+   ],
+   "金蝉": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "振翅冲",
+    "休息",
+    "暴风翼"
+   ],
+   "角蝉": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "振翅冲",
+    "休息",
+    "千钧角"
+   ],
+   "提灯虫": [
+    "翅击",
+    "刺吸",
+    "蝉噪",
+    "振翅冲",
+    "休息",
+    "暴风翼"
+   ],
+   "椿象": [
+    "刺吸",
+    "喷臭液",
+    "毒雾",
+    "撞击",
+    "休息",
+    "千钧角"
+   ],
+   "轮背猎蝽": [
+    "毒针",
+    "划水冲",
+    "抱击",
+    "刺吸",
+    "休息",
+    "剧毒针"
+   ],
+   "田鳖": [
+    "啃咬",
+    "抱击",
+    "划水冲",
+    "刺吸",
+    "休息",
+    "剧毒针"
+   ],
+   "红娘华": [
+    "啃咬",
+    "抱击",
+    "划水冲",
+    "刺吸",
+    "休息",
+    "无影斩"
+   ],
+   "水黾": [
+    "啃咬",
+    "划水冲",
+    "抱击",
+    "刺吸",
+    "跃击",
+    "无影斩"
+   ],
+   "仰泳蝽": [
+    "毒针",
+    "划水冲",
+    "抱击",
+    "刺吸",
+    "休息",
+    "剧毒针"
+   ],
+   "河童水虫": [
+    "啃咬",
+    "抱击",
+    "划水冲",
+    "刺吸",
+    "休息",
+    "剧毒针"
+   ],
+   "蟋蟀": [
+    "啃咬",
+    "振翅鸣",
+    "跃击",
+    "后腿蹬",
+    "鸣叫",
+    "无影斩"
+   ],
+   "金钟儿": [
+    "啃咬",
+    "振翅鸣",
+    "跃击",
+    "后腿蹬",
+    "鸣叫",
+    "无影斩"
+   ],
+   "雷兽蟋": [
+    "啃咬",
+    "振翅鸣",
+    "跃击",
+    "后腿蹬",
+    "鸣叫",
+    "无影斩"
+   ],
+   "纺织娘": [
+    "啃咬",
+    "振翅鸣",
+    "后腿蹬",
+    "鸣叫",
+    "跃击",
+    "无影斩"
+   ],
+   "蝈蝈": [
+    "啃咬",
+    "后腿蹬",
+    "振翅鸣",
+    "跃击",
+    "鸣叫",
+    "无影斩"
+   ],
+   "蚱蜢": [
+    "啃咬",
+    "后腿蹬",
+    "跃击",
+    "断肢逃生",
+    "休息",
+    "无影斩"
+   ],
+   "东亚飞蝗": [
+    "啃咬",
+    "后腿蹬",
+    "跃击",
+    "鸣叫",
+    "休息",
+    "无影斩"
+   ],
+   "蝼蛄": [
+    "啃咬",
+    "刨土扬沙",
+    "振翅鸣",
+    "鸣叫",
+    "休息",
+    "无影斩"
+   ],
+   "灶马": [
+    "啃咬",
+    "后腿蹬",
+    "跃击",
+    "休息",
+    "撞击",
+    "无影斩"
+   ],
+   "螳螂": [
+    "啃咬",
+    "双镰锁",
+    "跃击",
+    "静伏",
+    "镰刀斩",
+    "无影斩"
+   ],
+   "兰花螳螂": [
+    "啃咬",
+    "双镰锁",
+    "跃击",
+    "静伏",
+    "镰刀斩",
+    "无影斩"
+   ],
+   "竹节虫": [
+    "啃咬",
+    "装死偷袭",
+    "断肢逃生",
+    "休息",
+    "撞击",
+    "无影斩"
+   ],
+   "叶䗛": [
+    "啃咬",
+    "装死偷袭",
+    "断肢逃生",
+    "休息",
+    "撞击",
+    "无影斩"
+   ],
+   "草蛉": [
+    "翅击",
+    "振翅冲",
+    "休息",
+    "撞击",
+    "暴风翼"
+   ],
+   "螳蛉": [
+    "啃咬",
+    "双镰锁",
+    "跃击",
+    "静伏",
+    "镰刀斩",
+    "无影斩"
+   ],
+   "蛇蛉": [
+    "啃咬",
+    "振翅冲",
+    "休息",
+    "撞击",
+    "无影斩"
+   ],
+   "巨齿蛉": [
+    "甲壳冲撞",
+    "钳制",
+    "硬化",
+    "夹摔",
+    "铁颚夹",
+    "无影斩"
+   ],
+   "蝎蛉": [
+    "毒针",
+    "振翅冲",
+    "休息",
+    "撞击",
+    "剧毒针"
+   ],
+   "雪蝎蛉": [
+    "啃咬",
+    "后腿蹬",
+    "跃击",
+    "休息",
+    "撞击",
+    "无影斩"
+   ],
+   "突眼蝇": [
+    "翅击",
+    "拍翅",
+    "扇翅起风",
+    "振翅冲",
+    "休息",
+    "暴风翼"
+   ],
+   "大蚊": [
+    "翅击",
+    "振翅冲",
+    "休息",
+    "撞击",
+    "暴风翼"
+   ],
+   "蜜蜂": [
+    "毒针",
+    "群咬",
+    "警报素",
+    "群聚",
+    "休息",
+    "剧毒针"
+   ],
+   "熊蜂": [
+    "毒针",
+    "蜂刺连击",
+    "群聚",
+    "撞击",
+    "休息",
+    "剧毒针"
+   ],
+   "胡蜂": [
+    "毒针",
+    "群咬",
+    "蜂刺连击",
+    "警报素",
+    "毒雾",
+    "剧毒针"
+   ],
+   "长尾姬蜂": [
+    "毒针",
+    "群咬",
+    "蜂刺连击",
+    "警报素",
+    "群聚",
+    "剧毒针"
+   ],
+   "蚂蚁": [
+    "啃咬",
+    "群咬",
+    "喷蚁酸",
+    "警报素",
+    "群聚",
+    "无影斩"
+   ],
+   "白蚁": [
+    "啃咬",
+    "群咬",
+    "喷蚁酸",
+    "警报素",
+    "群聚",
+    "无影斩"
+   ],
+   "蠼螋": [
+    "啃咬",
+    "撞击",
+    "跃击",
+    "休息",
+    "无影斩"
+   ],
+   "衣鱼": [
+    "啃咬",
+    "撞击",
+    "跃击",
+    "休息",
+    "无影斩"
+   ],
+   "蛩蠊": [
+    "啃咬",
+    "后腿蹬",
+    "跃击",
+    "休息",
+    "撞击",
+    "无影斩"
+   ],
+   "雪蚤": [
+    "啃咬",
+    "后腿蹬",
+    "跃击",
+    "鸣叫",
+    "休息",
+    "无影斩"
+   ],
+   "跳蛛": [
+    "毒针",
+    "毒螫",
+    "跃击",
+    "撞击",
+    "休息",
+    "剧毒针"
+   ],
+   "络新妇": [
+    "毒针",
+    "毒螫",
+    "织网",
+    "喷丝",
+    "休息",
+    "剧毒针"
+   ],
+   "盲蛛": [
+    "啃咬",
+    "装死偷袭",
+    "断肢逃生",
+    "跃击",
+    "休息",
+    "剧毒针"
+   ],
+   "鞭蛛": [
+    "啃咬",
+    "装死偷袭",
+    "断肢逃生",
+    "跃击",
+    "休息",
+    "剧毒针"
+   ],
+   "骆驼蜘蛛": [
+    "毒针",
+    "毒螫",
+    "跃击",
+    "撞击",
+    "休息",
+    "无影斩"
+   ],
+   "晶石蝎": [
+    "毒针",
+    "毒螫",
+    "酸液",
+    "硬化",
+    "毒雾",
+    "剧毒针"
+   ],
+   "蜈蚣": [
+    "毒针",
+    "毒螫",
+    "跃击",
+    "撞击",
+    "休息",
+    "剧毒针"
+   ],
+   "蚰蜒": [
+    "啃咬",
+    "装死偷袭",
+    "断肢逃生",
+    "跃击",
+    "休息",
+    "无影斩"
+   ],
+   "穴居马陆": [
+    "撞击",
+    "卷球",
+    "硬化",
+    "甲壳冲撞",
+    "休息",
+    "千钧角"
+   ],
+   "鼠妇": [
+    "撞击",
+    "卷球",
+    "硬化",
+    "甲壳冲撞",
+    "休息",
+    "千钧角"
+   ],
+   "鲎": [
+    "撞击",
+    "划水冲",
+    "抱击",
+    "硬化",
+    "甲壳冲撞",
+    "千钧角"
+   ],
+   "巨脉蜻蜓": [
+    "翅击",
+    "空中扑击",
+    "振翅冲",
+    "悬停",
+    "暴风翼"
+   ],
+   "三叶虫": [
+    "撞击",
+    "卷球",
+    "甲壳冲撞",
+    "硬化",
+    "休息",
+    "千钧角"
+   ],
+   "板足鲎": [
+    "毒针",
+    "毒螫",
+    "划水冲",
+    "硬化",
+    "剧毒针"
+   ],
+   "原蜚蠊": [
+    "啃咬",
+    "跃击",
+    "撞击",
+    "休息",
+    "无影斩"
+   ],
+   "琥珀蚁": [
+    "啃咬",
+    "群咬",
+    "喷蚁酸",
+    "警报素",
+    "群聚",
+    "无影斩"
+   ],
+   "古马陆": [
+    "撞击",
+    "卷球",
+    "甲壳冲撞",
+    "毒腺分泌",
+    "硬化",
+    "千钧角"
+   ],
+   "巨型古跳蚤": [
+    "啃咬",
+    "跃击",
+    "后腿蹬",
+    "刺吸",
+    "休息",
+    "无影斩"
+   ],
+   "奇虾": [
+    "啃咬",
+    "划水冲",
+    "抱击",
+    "撞击",
+    "休息",
+    "无影斩"
+   ]
+  },
+  "GRANTED": [
+   "绝地反击",
+   "王者之吼"
+  ]
+ },
+ "families": {
+  "note": "斗虫类别（2026-11-12 三层方案第一层，docs/gameplay/斗虫三层方案.md）：100 种成虫各归 16 类里的一类，类别决定走位（算法在 core/battle_tactics.gd 的 FAMILIES）。键名同读表模块 runtime/battle_families.gd；虫种按中文名写。",
+  "float_fields": [],
+  "FAMILY": {
+   "独角仙": "horned",
+   "长戟大兜虫": "horned",
+   "锹形虫": "horned",
+   "鹿角锹甲": "horned",
+   "巨齿蛉": "horned",
+   "熔岩甲": "shelled",
+   "彩虹吉丁虫": "shelled",
+   "瓢虫": "shelled",
+   "龟甲虫": "shelled",
+   "天牛": "shelled",
+   "长臂天牛": "shelled",
+   "金龟子": "shelled",
+   "圣甲虫": "shelled",
+   "象鼻虫": "shelled",
+   "长颈象鼻虫": "shelled",
+   "叩头虫": "shelled",
+   "拟步甲": "shelled",
+   "埋葬虫": "shelled",
+   "盲眼甲虫": "shelled",
+   "虎甲": "runner",
+   "提琴甲": "runner",
+   "蛇蛉": "runner",
+   "蠼螋": "runner",
+   "衣鱼": "runner",
+   "蚰蜒": "runner",
+   "原蜚蠊": "runner",
+   "刺铁甲": "sprayer",
+   "隐翅虫": "sprayer",
+   "椿象": "sprayer",
+   "蝎蛉": "sprayer",
+   "狐火甲": "glow",
+   "萤火虫": "glow",
+   "洞穴萤": "glow",
+   "龙虱": "water",
+   "豉甲": "water",
+   "田鳖": "water",
+   "红娘华": "water",
+   "水黾": "water",
+   "仰泳蝽": "water",
+   "河童水虫": "water",
+   "奇虾": "water",
+   "凤蝶": "moth",
+   "枯叶蝶": "moth",
+   "霜蝶": "moth",
+   "冬尺蛾": "moth",
+   "透翅天蛾": "moth",
+   "灯笼蛾": "moth",
+   "月光天蚕蛾": "moth",
+   "石蛾": "moth",
+   "红蜻蜓": "hunter",
+   "豆娘": "hunter",
+   "日本色蟌": "hunter",
+   "蜉蝣": "hunter",
+   "草蛉": "hunter",
+   "突眼蝇": "hunter",
+   "大蚊": "hunter",
+   "巨脉蜻蜓": "hunter",
+   "蝉": "cicada",
+   "金蝉": "cicada",
+   "角蝉": "cicada",
+   "提灯虫": "cicada",
+   "蟋蟀": "jumper",
+   "金钟儿": "jumper",
+   "雷兽蟋": "jumper",
+   "纺织娘": "jumper",
+   "蝈蝈": "jumper",
+   "蚱蜢": "jumper",
+   "东亚飞蝗": "jumper",
+   "蝼蛄": "jumper",
+   "灶马": "jumper",
+   "雪蝎蛉": "jumper",
+   "蛩蠊": "jumper",
+   "雪蚤": "jumper",
+   "巨型古跳蚤": "jumper",
+   "轮背猎蝽": "lurker",
+   "螳螂": "lurker",
+   "兰花螳螂": "lurker",
+   "竹节虫": "lurker",
+   "叶䗛": "lurker",
+   "螳蛉": "lurker",
+   "蜜蜂": "wasp",
+   "熊蜂": "wasp",
+   "胡蜂": "wasp",
+   "长尾姬蜂": "wasp",
+   "蚂蚁": "ant",
+   "白蚁": "ant",
+   "琥珀蚁": "ant",
+   "跳蛛": "spider",
+   "络新妇": "spider",
+   "盲蛛": "spider",
+   "鞭蛛": "spider",
+   "骆驼蜘蛛": "spider",
+   "晶石蝎": "stinger",
+   "蜈蚣": "stinger",
+   "板足鲎": "stinger",
+   "穴居马陆": "roller",
+   "鼠妇": "roller",
+   "鲎": "roller",
+   "三叶虫": "roller",
+   "古马陆": "roller"
+  }
+ },
+ "rival_tiers": {
+  "note": "NPC 对手能用的虫种类跟着玩家的惊蛰宫修复进度走（用户 2026-11-13 定）：FUSED_REGION 修好前只有普通虫，ANCIENT_REGION 修好前没有远古虫，SUPER_REGION 修好前没有超自然虫（SUPERNATURAL 名单）。村民切磋、斗虫大会、斗虫塔、试炼之窟都按这个分级。键名同读表模块 runtime/rival_tiers.gd。",
+  "float_fields": [],
+  "FUSED_REGION": "ruin_04",
+  "ANCIENT_REGION": "ruin_08",
+  "SUPER_REGION": "ruin_11",
+  "SUPERNATURAL": [
+   "熔岩甲",
+   "狐火甲",
+   "洞穴萤",
+   "霜蝶",
+   "灯笼蛾",
+   "月光天蚕蛾",
+   "金蝉",
+   "河童水虫",
+   "雷兽蟋",
+   "晶石蝎"
+  ]
+ },
+ "pace": {
+  "note": "攻防比指数和对局节奏（原 runtime/game_config.gd 的 BATTLE_PACE，2026-11-16 搬来；不进存档指纹，改了旧存档照读；说明和试跑表在 docs/gameplay/斗虫三层方案.md“时长试验”）。ratio_curve 攻防比取几次方；pace_open_for 开头几秒是试探期，直接伤害从 pace_open 倍匀速升到满，招牌招、专属招最低按 pace_special_floor 倍；pace_entry_scale 开场类效果（鸣唱、荧光、炫光、耐寒、朝生暮死）时长的倍数；pace_damage 伤害整体倍数（按时间掉血回血的也乘）；pace_tempo 出手间隔倍数；过了 pace_late_from 秒每秒再加 pace_late_rate（越打越急）；体力低于 pace_brink_hp 的一方出手间隔再乘 pace_brink；开打 pace_min_ko 秒内被打到 0 的留 5% 体力；time_limit 一场最多几秒。2026-11-16 用户嫌开头慢、试探期太长：试探期 25 秒 → 10 秒、起点 0.25 → 0.4 倍、伤害 0.42 → 0.38、保底 30 → 25 秒，其余没动。",
+  "ratio_curve": 0.7,
+  "pace_open": 0.4,
+  "pace_open_for": 10.0,
+  "pace_entry_scale": 2.5,
+  "pace_special_floor": 0.8,
+  "pace_damage": 0.38,
+  "pace_tempo": 1.6,
+  "pace_late_from": 45.0,
+  "pace_late_rate": 0.06,
+  "pace_brink_hp": 0.3,
+  "pace_brink": 0.75,
+  "pace_min_ko": 25.0,
+  "time_limit": 150.0
+ },
+ "passives": {
+  "note": "斗虫习性被动（用户 2026-11-09 改定，2026-11-11 第三版名单 100 种；原 runtime/battle_passive_adapter.gd 的 TABLE、BY_NAME，2026-11-15 规则表统一第二轮搬来）。species：虫名 → kind 斗虫核心的机制（默认参数见 core/battle_tactics.gd 的 PASSIVE_DEFAULTS）、p 和 t 两个参数（没写就用机制默认）、name 叫法。by_name：表里没有的虫种按原件被动名退回的机制。",
+  "species": {
+   "独角仙": {
+    "kind": "horn_toss",
+    "p": 0.6,
+    "name": "角挑"
+   },
+   "长戟大兜虫": {
+    "kind": "horn_toss",
+    "p": 0.6,
+    "name": "角挑"
+   },
+   "锹形虫": {
+    "kind": "jaw_lock",
+    "p": 0.25,
+    "t": 0.7,
+    "name": "大颚"
+   },
+   "鹿角锹甲": {
+    "kind": "jaw_lock",
+    "p": 0.25,
+    "t": 0.7,
+    "name": "大颚"
+   },
+   "熔岩甲": {
+    "kind": "spines",
+    "p": 0.1,
+    "name": "熔岩"
+   },
+   "狐火甲": {
+    "kind": "flash",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "荧光"
+   },
+   "彩虹吉丁虫": {
+    "kind": "crystal_armor",
+    "p": 0.1,
+    "name": "虹彩甲"
+   },
+   "瓢虫": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "硬壳"
+   },
+   "龟甲虫": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "硬壳"
+   },
+   "刺铁甲": {
+    "kind": "spines",
+    "p": 0.08,
+    "name": "臭腺"
+   },
+   "天牛": {
+    "kind": "jaw_lock",
+    "p": 0.2,
+    "t": 0.6,
+    "name": "大颚"
+   },
+   "长臂天牛": {
+    "kind": "crystal_armor",
+    "p": 0.1,
+    "name": "虹彩甲"
+   },
+   "金龟子": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "硬壳"
+   },
+   "圣甲虫": {
+    "kind": "grit",
+    "p": 0.3,
+    "name": "坚忍"
+   },
+   "象鼻虫": {
+    "kind": "play_dead",
+    "t": 1.4,
+    "name": "装死"
+   },
+   "长颈象鼻虫": {
+    "kind": "play_dead",
+    "t": 1.4,
+    "name": "装死"
+   },
+   "虎甲": {
+    "kind": "flight",
+    "p": 0.35,
+    "t": 0.8,
+    "name": "飞行"
+   },
+   "提琴甲": {
+    "kind": "spines",
+    "p": 0.08,
+    "name": "臭液"
+   },
+   "叩头虫": {
+    "kind": "play_dead",
+    "t": 1.4,
+    "name": "装死"
+   },
+   "拟步甲": {
+    "kind": "grit",
+    "p": 0.3,
+    "name": "坚忍"
+   },
+   "埋葬虫": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "硬壳"
+   },
+   "隐翅虫": {
+    "kind": "spines",
+    "p": 0.08,
+    "name": "臭腺"
+   },
+   "萤火虫": {
+    "kind": "flash",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "荧光"
+   },
+   "洞穴萤": {
+    "kind": "flash",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "荧光"
+   },
+   "龙虱": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "硬壳"
+   },
+   "豉甲": {
+    "kind": "flight",
+    "p": 0.3,
+    "t": 0.6,
+    "name": "飞行"
+   },
+   "盲眼甲虫": {
+    "kind": "grit",
+    "p": 0.3,
+    "name": "坚忍"
+   },
+   "凤蝶": {
+    "kind": "scales",
+    "p": 0.25,
+    "name": "鳞粉"
+   },
+   "枯叶蝶": {
+    "kind": "scales",
+    "p": 0.25,
+    "name": "鳞粉"
+   },
+   "霜蝶": {
+    "kind": "crystal_armor",
+    "p": 0.2,
+    "name": "晶甲"
+   },
+   "冬尺蛾": {
+    "kind": "scales",
+    "p": 0.25,
+    "name": "鳞粉"
+   },
+   "透翅天蛾": {
+    "kind": "flight",
+    "p": 0.55,
+    "t": 1.2,
+    "name": "飞行"
+   },
+   "灯笼蛾": {
+    "kind": "flash",
+    "p": 0.64,
+    "t": 6.0,
+    "name": "炫光"
+   },
+   "月光天蚕蛾": {
+    "kind": "flash",
+    "p": 0.64,
+    "t": 6.0,
+    "name": "炫光"
+   },
+   "石蛾": {
+    "kind": "scales",
+    "p": 0.25,
+    "name": "鳞粉"
+   },
+   "红蜻蜓": {
+    "kind": "flight",
+    "p": 0.35,
+    "t": 0.8,
+    "name": "飞行"
+   },
+   "豆娘": {
+    "kind": "flight",
+    "p": 0.3,
+    "t": 0.8,
+    "name": "飞行"
+   },
+   "日本色蟌": {
+    "kind": "flight",
+    "p": 0.5,
+    "t": 1.2,
+    "name": "飞行"
+   },
+   "蜉蝣": {
+    "kind": "flight",
+    "p": 0.5,
+    "t": 1.0,
+    "name": "飞行"
+   },
+   "蝉": {
+    "kind": "song",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "鸣唱"
+   },
+   "金蝉": {
+    "kind": "golden_molt",
+    "p": 0.5,
+    "name": "金蝉脱壳"
+   },
+   "角蝉": {
+    "kind": "scales",
+    "p": 0.3,
+    "name": "拟态"
+   },
+   "提灯虫": {
+    "kind": "song",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "鸣唱"
+   },
+   "椿象": {
+    "kind": "spines",
+    "p": 0.08,
+    "name": "臭腺"
+   },
+   "轮背猎蝽": {
+    "kind": "venom",
+    "p": 0.2,
+    "t": 4.0,
+    "name": "毒涎"
+   },
+   "田鳖": {
+    "kind": "venom",
+    "p": 0.25,
+    "t": 4.0,
+    "name": "毒涎"
+   },
+   "红娘华": {
+    "kind": "ambush",
+    "name": "伏击"
+   },
+   "水黾": {
+    "kind": "bounce",
+    "p": 0.12,
+    "name": "点水"
+   },
+   "仰泳蝽": {
+    "kind": "venom",
+    "p": 0.2,
+    "t": 4.0,
+    "name": "毒涎"
+   },
+   "河童水虫": {
+    "kind": "venom",
+    "p": 0.25,
+    "t": 4.0,
+    "name": "毒涎"
+   },
+   "蟋蟀": {
+    "kind": "song",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "鸣唱"
+   },
+   "金钟儿": {
+    "kind": "song",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "鸣唱"
+   },
+   "雷兽蟋": {
+    "kind": "song",
+    "p": 0.75,
+    "t": 8.0,
+    "name": "雷鸣"
+   },
+   "纺织娘": {
+    "kind": "song",
+    "p": 0.8,
+    "t": 8.0,
+    "name": "鸣唱"
+   },
+   "蝈蝈": {
+    "kind": "bounce",
+    "p": 0.12,
+    "name": "弹跳"
+   },
+   "蚱蜢": {
+    "kind": "scales",
+    "p": 0.18,
+    "name": "拟态"
+   },
+   "东亚飞蝗": {
+    "kind": "bounce",
+    "p": 0.15,
+    "name": "弹跳"
+   },
+   "蝼蛄": {
+    "kind": "vigor",
+    "p": 0.4,
+    "name": "耐力"
+   },
+   "灶马": {
+    "kind": "bounce",
+    "p": 0.12,
+    "name": "弹跳"
+   },
+   "螳螂": {
+    "kind": "scythe",
+    "p": 0.5,
+    "name": "镰刀"
+   },
+   "兰花螳螂": {
+    "kind": "ambush",
+    "name": "伏击"
+   },
+   "竹节虫": {
+    "kind": "scales",
+    "p": 0.18,
+    "name": "拟态"
+   },
+   "叶䗛": {
+    "kind": "scales",
+    "p": 0.18,
+    "name": "拟态"
+   },
+   "草蛉": {
+    "kind": "spines",
+    "p": 0.06,
+    "name": "臭腺"
+   },
+   "螳蛉": {
+    "kind": "ambush",
+    "name": "伏击"
+   },
+   "蛇蛉": {
+    "kind": "spines",
+    "p": 0.06,
+    "name": "臭腺"
+   },
+   "巨齿蛉": {
+    "kind": "jaw_lock",
+    "p": 0.3,
+    "t": 0.7,
+    "name": "大颚"
+   },
+   "蝎蛉": {
+    "kind": "spines",
+    "p": 0.06,
+    "name": "臭腺"
+   },
+   "雪蝎蛉": {
+    "kind": "bounce",
+    "p": 0.12,
+    "name": "弹跳"
+   },
+   "突眼蝇": {
+    "kind": "flight",
+    "p": 0.55,
+    "t": 1.2,
+    "name": "飞行"
+   },
+   "大蚊": {
+    "kind": "flight",
+    "p": 0.5,
+    "t": 1.0,
+    "name": "飞行"
+   },
+   "蜜蜂": {
+    "kind": "colony",
+    "p": 0.06,
+    "name": "群居"
+   },
+   "熊蜂": {
+    "kind": "grit",
+    "p": 0.3,
+    "name": "坚忍"
+   },
+   "胡蜂": {
+    "kind": "frenzy",
+    "p": 0.3,
+    "name": "狂暴"
+   },
+   "长尾姬蜂": {
+    "kind": "venom",
+    "p": 0.25,
+    "t": 4.0,
+    "name": "毒刺"
+   },
+   "蚂蚁": {
+    "kind": "colony",
+    "p": 0.06,
+    "name": "群居"
+   },
+   "白蚁": {
+    "kind": "colony",
+    "p": 0.06,
+    "name": "群居"
+   },
+   "蠼螋": {
+    "kind": "jaw_lock",
+    "p": 0.2,
+    "t": 0.6,
+    "name": "尾铗"
+   },
+   "衣鱼": {
+    "kind": "jaw_lock",
+    "p": 0.2,
+    "t": 0.6,
+    "name": "尾铗"
+   },
+   "蛩蠊": {
+    "kind": "bounce",
+    "p": 0.12,
+    "name": "弹跳"
+   },
+   "雪蚤": {
+    "kind": "bounce",
+    "p": 0.12,
+    "name": "弹跳"
+   },
+   "跳蛛": {
+    "kind": "ambush",
+    "name": "伏击"
+   },
+   "络新妇": {
+    "kind": "venom",
+    "p": 0.3,
+    "t": 4.0,
+    "name": "毒牙"
+   },
+   "盲蛛": {
+    "kind": "play_dead",
+    "t": 1.2,
+    "name": "装死"
+   },
+   "鞭蛛": {
+    "kind": "play_dead",
+    "t": 1.2,
+    "name": "装死"
+   },
+   "骆驼蜘蛛": {
+    "kind": "ambush",
+    "name": "伏击"
+   },
+   "晶石蝎": {
+    "kind": "venom",
+    "p": 0.3,
+    "t": 4.0,
+    "name": "毒刺"
+   },
+   "蜈蚣": {
+    "kind": "venom",
+    "p": 0.3,
+    "t": 4.0,
+    "name": "毒牙"
+   },
+   "蚰蜒": {
+    "kind": "play_dead",
+    "t": 1.2,
+    "name": "装死"
+   },
+   "穴居马陆": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "卷甲"
+   },
+   "鼠妇": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "卷甲"
+   },
+   "鲎": {
+    "kind": "hard_shell",
+    "p": 0.15,
+    "name": "硬壳"
+   },
+   "巨脉蜻蜓": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "三叶虫": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "板足鲎": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "原蜚蠊": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "琥珀蚁": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "古马陆": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "巨型古跳蚤": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   },
+   "奇虾": {
+    "kind": "ancient_power",
+    "name": "远古之力"
+   }
+  },
+  "by_name": {
+   "硬壳": "hard_shell",
+   "铁颚": "jaw_lock",
+   "鳞翅": "scales",
+   "虹彩": "crystal_armor",
+   "晶甲": "crystal_armor",
+   "毒腺": "venom",
+   "疾行": "flight",
+   "伏击": "ambush",
+   "鸣唱": "song",
+   "荧光": "flash",
+   "炫光": "flash",
+   "群居": "colony",
+   "坚忍": "grit",
+   "狂暴": "frenzy",
+   "蜕皮": "play_dead",
+   "金蝉脱壳": "golden_molt",
+   "飞扑": "ambush",
+   "耐寒": "cold_resist",
+   "弹跳": "bounce",
+   "拟态": "scales",
+   "精力旺盛": "vigor",
+   "熔岩": "spines",
+   "远古之力": "ancient_power"
+  }
+ },
+ "body_names": {
+  "stag": {
+   "啃咬": "颚咬",
+   "撞击": "颚顶",
+   "无影斩": "颚剪",
+   "掀翻": "钳掀",
+   "千钧角": "千钧颚"
+  },
+  "horn": {
+   "撞击": "角顶"
+  },
+  "beetle": {
+   "啃咬": "小颚啃",
+   "撞击": "壳撞",
+   "千钧角": "千钧顶",
+   "翅击": "翅扇",
+   "刺吸": "口针刺",
+   "毒针": "腹刺",
+   "剧毒针": "毒腹刺",
+   "喷热液": "尾喷热液"
+  },
+  "mantis": {
+   "啃咬": "镰抓啃",
+   "无影斩": "镰斩",
+   "刺吸": "口针吸",
+   "剧毒针": "毒喙刺",
+   "毒针": "口针",
+   "跃击": "扑抓"
+  },
+  "hopper": {
+   "啃咬": "大颚咬",
+   "无影斩": "颚剪",
+   "跃击": "后腿跃击",
+   "刺吸": "口针刺"
+  },
+  "butterfly": {
+   "翅击": "翅扑",
+   "刺吸": "伸喙吸",
+   "毒针": "尾针",
+   "剧毒针": "毒尾针"
+  },
+  "dragonfly": {
+   "翅击": "翅掠",
+   "拍翅": "翅掠",
+   "啃咬": "大颚咬"
+  },
+  "wasp": {
+   "毒针": "尾针",
+   "剧毒针": "毒尾针",
+   "毒螫": "尾螫",
+   "翅击": "翅拍",
+   "啃咬": "颚咬"
+  },
+  "ant": {
+   "啃咬": "咬扯",
+   "无影斩": "颚剪",
+   "群咬": "群咬扯"
+  },
+  "spider": {
+   "啃咬": "螯咬",
+   "毒针": "毒牙",
+   "剧毒针": "毒牙咬",
+   "毒螫": "毒牙螫",
+   "无影斩": "螯剪",
+   "跃击": "弹扑"
+  },
+  "cicada": {
+   "刺吸": "口针吸",
+   "翅击": "振翅撞",
+   "千钧角": "千钧撞"
+  },
+  "waterbug": {
+   "啃咬": "抱咬",
+   "撞击": "划水撞",
+   "千钧角": "千钧冲",
+   "刺吸": "口针吸",
+   "毒针": "口针",
+   "剧毒针": "毒口针"
+  },
+  "stick": {
+   "啃咬": "啃叶咬",
+   "无影斩": "长足鞭"
+  },
+  "strider": {
+   "啃咬": "抱咬",
+   "刺吸": "口针吸",
+   "无影斩": "前足划"
+  },
+  "roller": {
+   "撞击": "滚撞",
+   "千钧角": "千钧滚"
+  },
+  "晶石蝎": {
+   "毒针": "尾钩",
+   "剧毒针": "弓尾蛰",
+   "毒螫": "尾蛰",
+   "啃咬": "钳夹"
+  },
+  "板足鲎": {
+   "毒针": "尾钩",
+   "剧毒针": "弓尾蛰",
+   "毒螫": "尾蛰"
+  },
+  "蜈蚣": {
+   "毒针": "毒颚",
+   "剧毒针": "毒颚咬",
+   "毒螫": "毒颚螫"
+  },
+  "蚰蜒": {
+   "啃咬": "毒颚咬"
+  },
+  "跳蛛": {
+   "跃击": "弹射扑",
+   "跳扑": "弹射扑"
+  },
+  "琥珀蚁": {
+   "啃咬": "咬扯",
+   "无影斩": "颚剪"
+  }
+ },
+ "species_actions": {
+  "晶石蝎": {
+   "stab": "scorpion_sting",
+   "tail_strike": "scorpion_sting"
+  },
+  "拟步甲": {
+   "tail_spray": "headstand_spray",
+   "spray": "headstand_spray"
+  },
+  "长戟大兜虫": {
+   "uplift": "horn_lift",
+   "toss_up": "horn_lift",
+   "lift_slam": "stag_clamp"
+  },
+  "跳蛛": {
+   "butt": "jump_pounce",
+   "hop_kick": "jump_pounce"
+  },
+  "蜈蚣": {
+   "tail_strike": "centipede_coil",
+   "stab": "spider_fang",
+   "pinch": "spider_fang",
+   "butt": "spider_fang"
+  },
+  "鞭蛛": {
+   "tail_strike": "spider_fang"
+  },
+  "板足鲎": {
+   "stab": "scorpion_sting",
+   "tail_strike": "scorpion_sting"
+  },
+  "琥珀蚁": {
+   "pinch": "ant_bite",
+   "slash": "ant_bite",
+   "spray": "ant_spray"
+  }
+ }
+}

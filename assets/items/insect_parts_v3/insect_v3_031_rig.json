@@ -1,0 +1,243 @@
+{
+ "note": "冬尺蛾（第三版名单 031，画的是有翅的雄蛾）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 244,196）。羽状触角被品红底色渗成粉紫，切件时给触角和整只图加了去紫边（--membrane 031:hindwing,antenna,whole）。前后翅图画的就是右侧的样子，不翻转。三条足的图根部都多画了一节带爪的脚，用取图框裁掉，接点放在腿节根上；足按体形放小、大多藏在翅下。预览工具的静止姿势取待机第 0 秒、翅膀半合；pv_031_rest.png 是待机 1.8 秒翅膀全开的对照。",
+ "motion": "butterfly",
+ "wings_spread": true,
+ "hind_under": true,
+ "whole_origin": [
+  244,
+  196
+ ],
+ "body": 223,
+ "front": 101,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -21,
+  27,
+  68
+ ],
+ "belly_joints": [
+  [
+   15,
+   -49
+  ],
+  [
+   18,
+   -33
+  ],
+  [
+   16,
+   -16
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_031_rig_thorax.png",
+   "pivot": [
+    58,
+    180
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_031_rig_head.png",
+   "pivot": [
+    47,
+    90
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    -66
+   ]
+  },
+  "mouth": {
+   "file": "insect_v3_031_rig_mouth.png",
+   "pivot": [
+    12,
+    25
+   ],
+   "scale": 0.2,
+   "rot": -90,
+   "at": [
+    0,
+    -10
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_031_rig_antenna.png",
+   "pivot": [
+    12,
+    100
+   ],
+   "tip": [
+    232,
+    8
+   ],
+   "scale": 0.59,
+   "rot": -16,
+   "at": [
+    11,
+    -33
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_031_rig_abdomen.png",
+   "pivot": [
+    42,
+    3
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_031_rig_elytron.png",
+   "pivot": [
+    12,
+    158
+   ],
+   "scale": 0.69,
+   "rot": 11,
+   "at": [
+    19,
+    -48
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_031_rig_hindwing.png",
+   "pivot": [
+    6,
+    75
+   ],
+   "scale": 0.93,
+   "rot": -5,
+   "at": [
+    10,
+    -18
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_031_rig_leg_front.png",
+   "region": [
+    50,
+    0,
+    149,
+    101
+   ],
+   "pivot": [
+    5,
+    45
+   ],
+   "knee": [
+    50,
+    5
+   ],
+   "tip": [
+    146,
+    98
+   ],
+   "scale": 0.6,
+   "at": [
+    8,
+    -55
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_031_rig_leg_mid.png",
+   "region": [
+    63,
+    0,
+    210,
+    115
+   ],
+   "pivot": [
+    5,
+    62
+   ],
+   "knee": [
+    59,
+    5
+   ],
+   "tip": [
+    207,
+    108
+   ],
+   "scale": 0.6,
+   "at": [
+    9,
+    -40
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_031_rig_leg_hind.png",
+   "region": [
+    75,
+    0,
+    290,
+    153
+   ],
+   "pivot": [
+    5,
+    92
+   ],
+   "knee": [
+    120,
+    5
+   ],
+   "tip": [
+    287,
+    150
+   ],
+   "scale": 0.65,
+   "at": [
+    8,
+    -24
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_031_rig_head_belly.png",
+   "pivot": [
+    57,
+    3
+   ],
+   "scale": 0.42,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_031_rig_thorax_belly.png",
+   "pivot": [
+    71,
+    3
+   ],
+   "scale": 0.32,
+   "at": [
+    0,
+    -66
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_031_rig_abdomen_belly.png",
+   "pivot": [
+    58,
+    3
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    -2
+   ]
+  }
+ },
+ "v3_name": "冬尺蛾"
+}

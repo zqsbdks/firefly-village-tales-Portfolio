@@ -1,0 +1,24 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://tools/art/map_format/tilesets/earth_cliff_data_icons.res" id="1_n3gem"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_waa82"]
+texture = ExtResource("1_n3gem")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/custom_data_0 = "earth1"
+0:0/0/custom_data_1 = "高一级"
+1:0/0 = 0
+1:0/0/custom_data_0 = "earth2"
+1:0/0/custom_data_1 = "高两级"
+2:0/0 = 0
+2:0/0/custom_data_0 = "earth3"
+2:0/0/custom_data_1 = "高三级"
+
+[resource]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "id"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "name"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_waa82")

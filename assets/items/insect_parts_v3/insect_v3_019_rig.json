@@ -1,0 +1,219 @@
+{
+ "note": "叩头虫（第三版名单 019）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 174,186）。前胸背板连同一对眼斑是胸图上半截，用取图框（0,0,177,200）裁掉下面的中胸。头大半压在前胸背板下面，只露复眼和额。头腹面图按口器朝前翻过来用（flip_y），上半截压在胸腹面下。部件图的问题：鞘翅单片比整只图宽而短（长宽比约 3.0，整只图里约 4.4），按长宽折中缩放，比整只图胖、短一些。",
+ "motion": "beetle",
+ "whole_origin": [
+  174,
+  186
+ ],
+ "body": 388,
+ "front": 144,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -20,
+  14,
+  43
+ ],
+ "belly_joints": [
+  [
+   48,
+   -92
+  ],
+  [
+   59,
+   -36
+  ],
+  [
+   56,
+   34
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_019_rig_thorax_pn.png",
+   "region": [
+    0,
+    0,
+    177,
+    200
+   ],
+   "pivot": [
+    88,
+    196
+   ],
+   "scale": 0.64,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_019_rig_head.png",
+   "pivot": [
+    59,
+    80
+   ],
+   "scale": 0.68,
+   "at": [
+    0,
+    -93
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_019_rig_antenna.png",
+   "pivot": [
+    5,
+    53
+   ],
+   "tip": [
+    307,
+    21
+   ],
+   "scale": 0.41,
+   "rot": -19,
+   "at": [
+    23,
+    -35
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_019_rig_abdomen.png",
+   "pivot": [
+    63,
+    4
+   ],
+   "scale": 0.9,
+   "at": [
+    0,
+    -6
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_019_rig_elytron.png",
+   "pivot": [
+    105,
+    6
+   ],
+   "scale": 0.72,
+   "rot": 4,
+   "at": [
+    1,
+    -9
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_019_rig_hindwing.png",
+   "pivot": [
+    10,
+    12
+   ],
+   "scale": 0.75,
+   "rot": 25,
+   "at": [
+    8,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_019_rig_leg_front.png",
+   "pivot": [
+    14,
+    46
+   ],
+   "knee": [
+    146,
+    7
+   ],
+   "tip": [
+    275,
+    104
+   ],
+   "scale": 0.46,
+   "flip_y": true,
+   "at": [
+    19,
+    -31
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_019_rig_leg_mid.png",
+   "pivot": [
+    11,
+    39
+   ],
+   "knee": [
+    135,
+    8
+   ],
+   "tip": [
+    283,
+    96
+   ],
+   "scale": 0.65,
+   "at": [
+    14,
+    28
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_019_rig_leg_hind.png",
+   "pivot": [
+    14,
+    75
+   ],
+   "knee": [
+    167,
+    9
+   ],
+   "tip": [
+    356,
+    129
+   ],
+   "scale": 0.59,
+   "at": [
+    7,
+    91
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_019_rig_head_belly.png",
+   "pivot": [
+    63,
+    40
+   ],
+   "scale": 0.68,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_019_rig_thorax_belly.png",
+   "pivot": [
+    82,
+    3
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    -114
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_019_rig_abdomen_belly.png",
+   "pivot": [
+    70,
+    4
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    62
+   ]
+  }
+ },
+ "v3_name": "叩头虫"
+}

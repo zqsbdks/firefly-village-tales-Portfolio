@@ -1,0 +1,3739 @@
+{
+ "_说明": "村民卧室的门（tools/data/build_bedroom_doors.py 从室内布局生成，别手改 doors、maps；改门槛改 rules、special）。照星露谷：任一住户好感到 rules.hearts 心能进；同一户的家人和住户本人不受限；和住户结了婚的不受限；夜里村民睡着也照样能进。special 按“图|房间代号”单独改门槛（设定原件没写特殊条件，现在是空的）。2026-11-16 开发定·暂定。",
+ "rules": {
+  "hearts": 2,
+  "married_ok": true
+ },
+ "special": {},
+ "doors": {
+  "room_asakura": [
+   {
+    "cells": [
+     [
+      16,
+      12
+     ],
+     [
+      16,
+      13
+     ],
+     [
+      16,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "正臣卧室",
+    "key": "0_B",
+    "rect": [
+     12,
+     3,
+     9,
+     9
+    ],
+    "from": "玄关",
+    "style": "shoji",
+    "wall": "wall_bamboo_wainscot",
+    "owners": [
+     "npc.asakura_masaomi"
+    ],
+    "households": [
+     "home.spring_shrine"
+    ]
+   }
+  ],
+  "room_asakura_2f": [
+   {
+    "cells": [
+     [
+      7,
+      12
+     ],
+     [
+      7,
+      13
+     ],
+     [
+      7,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "直央房间",
+    "key": "1_D",
+    "rect": [
+     1,
+     3,
+     12,
+     9
+    ],
+    "from": "兄妹茶棋角",
+    "style": "shoji",
+    "wall": "wall_koshi_paper_ws",
+    "owners": [
+     "npc.asakura_nao"
+    ],
+    "households": [
+     "home.spring_shrine"
+    ]
+   },
+   {
+    "cells": [
+     [
+      21,
+      12
+     ],
+     [
+      21,
+      13
+     ],
+     [
+      21,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "千夏房间",
+    "key": "1_E",
+    "rect": [
+     14,
+     3,
+     13,
+     9
+    ],
+    "from": "走廊",
+    "style": "shoji",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.asakura_chinatsu"
+    ],
+    "households": [
+     "home.spring_shrine"
+    ]
+   }
+  ],
+  "room_boat": [
+   {
+    "cells": [
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      6,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "岩男卧室",
+    "key": "0_C",
+    "rect": [
+     1,
+     3,
+     8,
+     7
+    ],
+    "from": "船坞工作间",
+    "style": "plank",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.urata_iwao"
+    ],
+    "households": [
+     "home.boat_repair"
+    ]
+   },
+   {
+    "cells": [
+     [
+      12,
+      10
+     ],
+     [
+      12,
+      11
+     ],
+     [
+      12,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "实的卧室",
+    "key": "0_D",
+    "rect": [
+     10,
+     3,
+     8,
+     7
+    ],
+    "from": "船坞工作间",
+    "style": "plank",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.urata_minoru"
+    ],
+    "households": [
+     "home.boat_repair"
+    ]
+   }
+  ],
+  "room_carpenter": [
+   {
+    "cells": [
+     [
+      7,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_F",
+    "rect": [
+     1,
+     2,
+     11,
+     7
+    ],
+    "from": "木工间",
+    "style": "fusuma",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.morita_tetsuo",
+     "npc.morita_fumie"
+    ],
+    "households": [
+     "home.carpenter"
+    ]
+   },
+   {
+    "cells": [
+     [
+      18,
+      9
+     ],
+     [
+      18,
+      10
+     ],
+     [
+      18,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "真帆房间",
+    "key": "1_G",
+    "rect": [
+     13,
+     2,
+     9,
+     7
+    ],
+    "from": "涂装配色间",
+    "style": "fusuma",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.morita_maho"
+    ],
+    "households": [
+     "home.carpenter"
+    ]
+   }
+  ],
+  "room_clinic_2f": [
+   {
+    "cells": [
+     [
+      13,
+      8
+     ],
+     [
+      13,
+      9
+     ],
+     [
+      13,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_F",
+    "rect": [
+     1,
+     2,
+     13,
+     6
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_koshi_paper_ws",
+    "owners": [
+     "npc.mizusawa_shugo",
+     "npc.mizusawa_nao"
+    ],
+    "households": [
+     "home.clinic"
+    ]
+   },
+   {
+    "cells": [
+     [
+      21,
+      8
+     ],
+     [
+      21,
+      9
+     ],
+     [
+      21,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "透的房间",
+    "key": "1_G",
+    "rect": [
+     15,
+     2,
+     16,
+     6
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_koshi_paper_ws",
+    "owners": [
+     "npc.mizusawa_toru"
+    ],
+    "households": [
+     "home.clinic"
+    ]
+   }
+  ],
+  "room_dyework_2f": [
+   {
+    "cells": [
+     [
+      8,
+      11
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      8,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "沙耶房间",
+    "key": "1_D",
+    "rect": [
+     1,
+     2,
+     12,
+     9
+    ],
+    "from": "小起居间",
+    "style": "shoji",
+    "wall": "wall_tiny_floral_ws",
+    "owners": [
+     "npc.oribe_saya"
+    ],
+    "households": [
+     "home.dyework"
+    ]
+   },
+   {
+    "cells": [
+     [
+      18,
+      9
+     ],
+     [
+      18,
+      10
+     ],
+     [
+      18,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "杏的房间",
+    "key": "1_E",
+    "rect": [
+     14,
+     2,
+     14,
+     7
+    ],
+    "from": "走廊",
+    "style": "shoji",
+    "wall": "wall_koshi_paper_ws",
+    "owners": [
+     "npc.oribe_anzu"
+    ],
+    "households": [
+     "home.dyework"
+    ]
+   }
+  ],
+  "room_forester": [
+   {
+    "cells": [
+     [
+      9,
+      10
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      9,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "0_C",
+    "rect": [
+     1,
+     3,
+     11,
+     7
+    ],
+    "from": "大开间",
+    "style": "plank",
+    "wall": "wall_tsuchi_dark_ws",
+    "owners": [
+     "npc.hayase_seiichi",
+     "npc.hayase_azusa"
+    ],
+    "households": [
+     "home.forester"
+    ]
+   },
+   {
+    "cells": [
+     [
+      17,
+      10
+     ],
+     [
+      17,
+      11
+     ],
+     [
+      17,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "树的卧室",
+    "key": "1_D",
+    "rect": [
+     13,
+     3,
+     9,
+     7
+    ],
+    "from": "大开间",
+    "style": "plank",
+    "wall": "wall_tsuchi_dark_ws",
+    "owners": [
+     "npc.hayase_itsuki"
+    ],
+    "households": [
+     "home.forester"
+    ]
+   }
+  ],
+  "room_grocery_2f": [
+   {
+    "cells": [
+     [
+      8,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "叶太房间",
+    "key": "G",
+    "rect": [
+     1,
+     13,
+     7,
+     7
+    ],
+    "from": "楼梯起居间",
+    "style": "fusuma",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.matsubara_yota"
+    ],
+    "households": [
+     "home.grocery"
+    ]
+   },
+   {
+    "cells": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      10,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "D",
+    "rect": [
+     2,
+     3,
+     10,
+     7
+    ],
+    "from": "楼梯起居间",
+    "style": "fusuma",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.matsubara_kosuke",
+     "npc.matsubara_noriko"
+    ],
+    "households": [
+     "home.grocery"
+    ]
+   },
+   {
+    "cells": [
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      19
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "face": "front",
+    "room": "莉央房间",
+    "key": "F",
+    "rect": [
+     12,
+     21,
+     10,
+     7
+    ],
+    "from": "楼梯起居间",
+    "style": "fusuma",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.matsubara_rio"
+    ],
+    "households": [
+     "home.grocery"
+    ]
+   },
+   {
+    "cells": [
+     [
+      19,
+      10
+     ],
+     [
+      19,
+      11
+     ],
+     [
+      19,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "晴人房间",
+    "key": "E",
+    "rect": [
+     14,
+     3,
+     10,
+     7
+    ],
+    "from": "楼梯起居间",
+    "style": "fusuma",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.matsubara_haruto"
+    ],
+    "households": [
+     "home.grocery"
+    ]
+   }
+  ],
+  "room_hamano": [
+   {
+    "cells": [
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      6,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "庄吉卧室",
+    "key": "D",
+    "rect": [
+     1,
+     3,
+     8,
+     7
+    ],
+    "from": "土间·渔具间",
+    "style": "fusuma",
+    "wall": "wall_bamboo_wainscot",
+    "owners": [
+     "npc.hamano_shokichi"
+    ],
+    "households": [
+     "home.fisher"
+    ]
+   },
+   {
+    "cells": [
+     [
+      14,
+      10
+     ],
+     [
+      14,
+      11
+     ],
+     [
+      14,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "凑的房间",
+    "key": "E",
+    "rect": [
+     10,
+     3,
+     8,
+     7
+    ],
+    "from": "起居间",
+    "style": "fusuma",
+    "wall": "wall_shoji_pattern_ws",
+    "owners": [
+     "npc.hamano_minato"
+    ],
+    "households": [
+     "home.fisher"
+    ]
+   },
+   {
+    "cells": [
+     [
+      21,
+      10
+     ],
+     [
+      21,
+      11
+     ],
+     [
+      21,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "小凪房间",
+    "key": "F",
+    "rect": [
+     19,
+     3,
+     8,
+     7
+    ],
+    "from": "起居间",
+    "style": "fusuma",
+    "wall": "wall_shoji_pattern_ws",
+    "owners": [
+     "npc.hamano_konagi"
+    ],
+    "households": [
+     "home.fisher"
+    ]
+   }
+  ],
+  "room_kashiwagi_2f": [
+   {
+    "cells": [
+     [
+      10,
+      12
+     ],
+     [
+      10,
+      13
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_D",
+    "rect": [
+     1,
+     3,
+     11,
+     19
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.kashiwagi_nobuhiko",
+     "npc.kashiwagi_miki"
+    ],
+    "households": [
+     "home.teacher"
+    ]
+   },
+   {
+    "cells": [
+     [
+      16,
+      12
+     ],
+     [
+      16,
+      13
+     ],
+     [
+      16,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "纱穗房间",
+    "key": "1_E",
+    "rect": [
+     13,
+     3,
+     9,
+     9
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.kashiwagi_saho"
+    ],
+    "households": [
+     "home.teacher"
+    ]
+   },
+   {
+    "cells": [
+     [
+      23,
+      12
+     ],
+     [
+      23,
+      13
+     ],
+     [
+      23,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "铃的房间",
+    "key": "1_F",
+    "rect": [
+     23,
+     3,
+     8,
+     19
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.kashiwagi_suzu"
+    ],
+    "households": [
+     "home.teacher"
+    ]
+   }
+  ],
+  "room_katayama": [
+   {
+    "cells": [
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      11
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_E",
+    "rect": [
+     2,
+     3,
+     10,
+     7
+    ],
+    "from": "起居兼牌棋室",
+    "style": "fusuma",
+    "wall": "wall_shoji_pattern_ws",
+    "owners": [
+     "npc.katayama_tatsuo",
+     "npc.katayama_fumi"
+    ],
+    "households": [
+     "home.retired"
+    ]
+   }
+  ],
+  "room_kuno": [
+   {
+    "cells": [
+     [
+      15,
+      11
+     ],
+     [
+      15,
+      12
+     ],
+     [
+      15,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "朔的卧室",
+    "key": "0_B",
+    "rect": [
+     11,
+     3,
+     8,
+     8
+    ],
+    "from": "起居间",
+    "style": "plank",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.kuno_saku"
+    ],
+    "households": [
+     "home.surveyor"
+    ]
+   }
+  ],
+  "room_kuze": [
+   {
+    "cells": [
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      6,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "守一卧室",
+    "key": "0_A",
+    "rect": [
+     1,
+     3,
+     8,
+     7
+    ],
+    "from": "围炉间",
+    "style": "shoji",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.kuze_moriichi"
+    ],
+    "households": [
+     "home.insect_shrine"
+    ]
+   },
+   {
+    "cells": [
+     [
+      12,
+      10
+     ],
+     [
+      12,
+      11
+     ],
+     [
+      12,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "小澄卧室",
+    "key": "0_C",
+    "rect": [
+     10,
+     3,
+     8,
+     7
+    ],
+    "from": "围炉间",
+    "style": "shoji",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.kuze_kozumi"
+    ],
+    "households": [
+     "home.insect_shrine"
+    ]
+   }
+  ],
+  "room_mayor": [
+   {
+    "cells": [
+     [
+      10,
+      10
+     ],
+     [
+      10,
+      11
+     ],
+     [
+      10,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_D",
+    "rect": [
+     1,
+     3,
+     11,
+     7
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.fujino_sohei",
+     "npc.fujino_harue"
+    ],
+    "households": [
+     "home.mayor"
+    ]
+   }
+  ],
+  "room_nomura_2f": [
+   {
+    "cells": [
+     [
+      10,
+      11
+     ],
+     [
+      10,
+      12
+     ],
+     [
+      10,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_D",
+    "rect": [
+     1,
+     3,
+     13,
+     17
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_bamboo_wainscot",
+    "owners": [
+     "npc.nomura_keisuke",
+     "npc.nomura_miho"
+    ],
+    "households": [
+     "home.residents"
+    ]
+   },
+   {
+    "cells": [
+     [
+      16,
+      11
+     ],
+     [
+      16,
+      12
+     ],
+     [
+      16,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "桃的房间",
+    "key": "1_E",
+    "rect": [
+     15,
+     3,
+     11,
+     17
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_bamboo_wainscot",
+    "owners": [
+     "npc.nomura_momo"
+    ],
+    "households": [
+     "home.residents"
+    ]
+   }
+  ],
+  "room_ranch_2f": [
+   {
+    "cells": [
+     [
+      11,
+      18
+     ]
+    ],
+    "face": "side",
+    "room": "夫妻卧室",
+    "key": "1_E",
+    "rect": [
+     1,
+     2,
+     13,
+     23
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.tadokoro_jin",
+     "npc.tadokoro_sumie"
+    ],
+    "households": [
+     "home.farmer"
+    ]
+   },
+   {
+    "cells": [
+     [
+      19,
+      10
+     ],
+     [
+      19,
+      11
+     ],
+     [
+      19,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "日和房间",
+    "key": "1_F",
+    "rect": [
+     15,
+     2,
+     9,
+     8
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_wood_panel",
+    "owners": [
+     "npc.tadokoro_hiyori"
+    ],
+    "households": [
+     "home.farmer"
+    ]
+   }
+  ],
+  "room_research_2f": [
+   {
+    "cells": [
+     [
+      10,
+      12
+     ],
+     [
+      10,
+      13
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "佐伯卧室",
+    "key": "0_D",
+    "rect": [
+     1,
+     3,
+     12,
+     19
+    ],
+    "from": "玄关走廊",
+    "style": "fusuma",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.saeki_shiro"
+    ],
+    "households": [
+     "home.research"
+    ]
+   },
+   {
+    "cells": [
+     [
+      18,
+      12
+     ],
+     [
+      18,
+      13
+     ],
+     [
+      18,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "律的卧室",
+    "key": "0_E",
+    "rect": [
+     14,
+     3,
+     12,
+     9
+    ],
+    "from": "玄关走廊",
+    "style": "fusuma",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.nanjo_ritsu"
+    ],
+    "households": [
+     "home.research"
+    ]
+   }
+  ],
+  "room_restaurant_2f": [
+   {
+    "cells": [
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "夫妻卧室",
+    "key": "1_D",
+    "rect": [
+     1,
+     2,
+     10,
+     7
+    ],
+    "from": "家用客厅",
+    "style": "fusuma",
+    "wall": "wall_bamboo_wainscot",
+    "owners": [
+     "npc.hanai_shogo",
+     "npc.hanai_kano"
+    ],
+    "households": [
+     "home.restaurant"
+    ]
+   },
+   {
+    "cells": [
+     [
+      18,
+      6
+     ]
+    ],
+    "face": "side",
+    "room": "结衣房间",
+    "key": "1_E",
+    "rect": [
+     19,
+     2,
+     11,
+     8
+    ],
+    "from": "走廊",
+    "style": "fusuma",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.hanai_yui"
+    ],
+    "households": [
+     "home.restaurant"
+    ]
+   },
+   {
+    "cells": [
+     [
+      19,
+      15
+     ]
+    ],
+    "face": "side",
+    "room": "悠的房间",
+    "key": "1_F",
+    "rect": [
+     20,
+     13,
+     10,
+     11
+    ],
+    "from": "走廊",
+    "style": "fusuma",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.hanai_yu"
+    ],
+    "households": [
+     "home.restaurant"
+    ]
+   }
+  ],
+  "room_saegusa": [
+   {
+    "cells": [
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      6,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "登志卧室",
+    "key": "0_C",
+    "rect": [
+     1,
+     3,
+     8,
+     7
+    ],
+    "from": "土间",
+    "style": "fusuma",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.saegusa_toshi"
+    ],
+    "households": [
+     "home.herbal"
+    ]
+   },
+   {
+    "cells": [
+     [
+      16,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "航的房间",
+    "key": "0_D",
+    "rect": [
+     17,
+     13,
+     9,
+     7
+    ],
+    "from": "土间",
+    "style": "fusuma",
+    "wall": "wall_tsuchi_light_ws",
+    "owners": [
+     "npc.saegusa_wataru"
+    ],
+    "households": [
+     "home.herbal"
+    ]
+   }
+  ],
+  "room_shared_2f": [
+   {
+    "cells": [
+     [
+      8,
+      11
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      8,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "悠真房间",
+    "key": "D",
+    "rect": [
+     1,
+     3,
+     10,
+     17
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.tachibana_yuma"
+    ],
+    "households": [
+     "home.shared_youth"
+    ]
+   },
+   {
+    "cells": [
+     [
+      15,
+      11
+     ],
+     [
+      15,
+      12
+     ],
+     [
+      15,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "怜司房间",
+    "key": "E",
+    "rect": [
+     12,
+     3,
+     11,
+     17
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.sakaki_reiji"
+    ],
+    "households": [
+     "home.shared_youth"
+    ]
+   }
+  ],
+  "room_smithy_2f": [
+   {
+    "cells": [
+     [
+      5,
+      11
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      5,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "源藏卧室",
+    "key": "1_D",
+    "rect": [
+     1,
+     2,
+     8,
+     9
+    ],
+    "from": "小起居间",
+    "style": "fusuma",
+    "wall": "wall_bamboo_wainscot",
+    "owners": [
+     "npc.kurokawa_genzo"
+    ],
+    "households": [
+     "home.smith"
+    ]
+   },
+   {
+    "cells": [
+     [
+      13,
+      10
+     ],
+     [
+      13,
+      11
+     ],
+     [
+      13,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "铃音房间",
+    "key": "1_E",
+    "rect": [
+     10,
+     2,
+     10,
+     8
+    ],
+    "from": "走廊",
+    "style": "fusuma",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.kurokawa_suzune"
+    ],
+    "households": [
+     "home.smith"
+    ]
+   },
+   {
+    "cells": [
+     [
+      21,
+      17
+     ]
+    ],
+    "face": "side",
+    "room": "岳的房间",
+    "key": "1_F",
+    "rect": [
+     22,
+     12,
+     7,
+     13
+    ],
+    "from": "走廊",
+    "style": "fusuma",
+    "wall": "wall_sugi_wainscot",
+    "owners": [
+     "npc.katagiri_gaku"
+    ],
+    "households": [
+     "home.smith"
+    ]
+   }
+  ],
+  "room_takahashi_2f": [
+   {
+    "cells": [
+     [
+      10,
+      18
+     ]
+    ],
+    "face": "side",
+    "room": "修的房间",
+    "key": "1_D",
+    "rect": [
+     1,
+     15,
+     9,
+     9
+    ],
+    "from": "走廊",
+    "style": "shoji",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.takahashi_osamu"
+    ],
+    "households": [
+     "home.shrine_clerk"
+    ]
+   },
+   {
+    "cells": [
+     [
+      13,
+      11
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      13,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "由纪房间",
+    "key": "1_C",
+    "rect": [
+     1,
+     3,
+     18,
+     9
+    ],
+    "from": "走廊",
+    "style": "shoji",
+    "wall": "wall_plaster_wainscot",
+    "owners": [
+     "npc.takahashi_yuki"
+    ],
+    "households": [
+     "home.shrine_clerk"
+    ]
+   }
+  ]
+ },
+ "maps": {},
+ "free": {
+  "room_asakura": [
+   {
+    "cells": [
+     [
+      6,
+      12
+     ],
+     [
+      6,
+      13
+     ],
+     [
+      6,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "客间",
+    "key": "0_A",
+    "rect": [
+     1,
+     3,
+     10,
+     9
+    ],
+    "from": "厨房兼餐厅",
+    "style": "shopglass",
+    "wall": "wall_sugi_wainscot"
+   },
+   {
+    "cells": [
+     [
+      10,
+      12
+     ],
+     [
+      10,
+      13
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "客间",
+    "key": "0_A",
+    "rect": [
+     1,
+     3,
+     10,
+     9
+    ],
+    "from": "玄关",
+    "style": "fusuma",
+    "wall": "wall_bamboo_wainscot"
+   },
+   {
+    "cells": [
+     [
+      23,
+      12
+     ],
+     [
+      23,
+      13
+     ],
+     [
+      23,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     22,
+     3,
+     5,
+     9
+    ],
+    "from": "玄关",
+    "style": "bath",
+    "wall": "wall_bamboo_wainscot"
+   }
+  ],
+  "room_boat": [
+   {
+    "cells": [
+     [
+      15,
+      17
+     ]
+    ],
+    "face": "side",
+    "room": "船坞工作间",
+    "key": "0_A",
+    "rect": [
+     1,
+     13,
+     14,
+     10
+    ],
+    "from": "起居兼厨房",
+    "style": "panel",
+    "wall": "wall_tsuchi_light_ws"
+   },
+   {
+    "cells": [
+     [
+      24,
+      10
+     ],
+     [
+      24,
+      11
+     ],
+     [
+      24,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "工具间",
+    "key": "0_T",
+    "rect": [
+     19,
+     4,
+     8,
+     6
+    ],
+    "from": "起居兼厨房",
+    "style": "panel",
+    "wall": "wall_tsuchi_light_ws"
+   },
+   {
+    "cells": [
+     [
+      27,
+      18
+     ]
+    ],
+    "face": "side",
+    "room": "浴室",
+    "key": "V",
+    "rect": [
+     28,
+     15,
+     5,
+     6
+    ],
+    "from": "起居兼厨房",
+    "style": "bath",
+    "wall": "wall_tsuchi_light_ws"
+   }
+  ],
+  "room_bug_shop": [
+   {
+    "cells": [
+     [
+      9,
+      7
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      9,
+      9
+     ]
+    ],
+    "face": "front",
+    "room": "饲养间",
+    "key": "0_K",
+    "rect": [
+     1,
+     2,
+     19,
+     5
+    ],
+    "from": "店面",
+    "style": "shopglass",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      20,
+      14
+     ]
+    ],
+    "face": "side",
+    "room": "起居间",
+    "key": "L",
+    "rect": [
+     21,
+     10,
+     7,
+     7
+    ],
+    "from": "店面",
+    "style": "panel",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      25,
+      7
+     ],
+     [
+      25,
+      8
+     ],
+     [
+      25,
+      9
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     21,
+     2,
+     7,
+     5
+    ],
+    "from": "起居间",
+    "style": "bath",
+    "wall": "wall_bamboo_wainscot"
+   }
+  ],
+  "room_carpenter": [
+   {
+    "cells": [
+     [
+      22,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "客厅",
+    "key": "1_E",
+    "rect": [
+     23,
+     12,
+     15,
+     7
+    ],
+    "from": "涂装配色间",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      35,
+      9
+     ],
+     [
+      35,
+      10
+     ],
+     [
+      35,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "浴室",
+    "key": "V",
+    "rect": [
+     33,
+     2,
+     5,
+     7
+    ],
+    "from": "客厅",
+    "style": "bath",
+    "wall": "wall_tiny_floral_ws"
+   }
+  ],
+  "room_clinic": [
+   {
+    "cells": [
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      5,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "诊察室",
+    "key": "0_B",
+    "rect": [
+     1,
+     2,
+     7,
+     6
+    ],
+    "from": "候诊室",
+    "style": "doubleglass",
+    "wall": "wall_stripe_green_ws"
+   },
+   {
+    "cells": [
+     [
+      13,
+      8
+     ],
+     [
+      13,
+      9
+     ],
+     [
+      13,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "处置室",
+    "key": "0_C",
+    "rect": [
+     9,
+     2,
+     6,
+     6
+    ],
+    "from": "候诊室",
+    "style": "doubleglass",
+    "wall": "wall_stripe_green_ws"
+   },
+   {
+    "cells": [
+     [
+      20,
+      8
+     ],
+     [
+      20,
+      9
+     ],
+     [
+      20,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "侧屋厨房",
+    "key": "0_D",
+    "rect": [
+     16,
+     2,
+     8,
+     6
+    ],
+    "from": "候诊室",
+    "style": "doubleglass",
+    "wall": "wall_stripe_green_ws"
+   },
+   {
+    "cells": [
+     [
+      28,
+      8
+     ],
+     [
+      28,
+      9
+     ],
+     [
+      28,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     25,
+     2,
+     6,
+     6
+    ],
+    "from": "玄关走廊",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_dyework": [
+   {
+    "cells": [
+     [
+      18,
+      9
+     ],
+     [
+      18,
+      10
+     ],
+     [
+      18,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "厨房兼餐厅",
+    "key": "0_C",
+    "rect": [
+     13,
+     2,
+     8,
+     7
+    ],
+    "from": "店面",
+    "style": "shopglass",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      26,
+      9
+     ],
+     [
+      26,
+      10
+     ],
+     [
+      26,
+      11
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     22,
+     2,
+     6,
+     7
+    ],
+    "from": "楼梯间",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_forester": [
+   {
+    "cells": [
+     [
+      4,
+      20
+     ],
+     [
+      4,
+      21
+     ],
+     [
+      4,
+      22
+     ]
+    ],
+    "face": "front",
+    "room": "浴室",
+    "key": "V",
+    "rect": [
+     1,
+     13,
+     5,
+     7
+    ],
+    "from": "玄关工作间",
+    "style": "bath",
+    "wall": "wall_tsuchi_dark_ws"
+   },
+   {
+    "cells": [
+     [
+      6,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "浴室",
+    "key": "V",
+    "rect": [
+     1,
+     13,
+     5,
+     7
+    ],
+    "from": "大开间",
+    "style": "bath",
+    "wall": "wall_tsuchi_dark_ws"
+   }
+  ],
+  "room_grocery": [
+   {
+    "cells": [
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "进货仓库",
+    "key": "C",
+    "rect": [
+     2,
+     3,
+     6,
+     5
+    ],
+    "from": "店面",
+    "style": "shopglass",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      13,
+      8
+     ],
+     [
+      13,
+      9
+     ],
+     [
+      13,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "茶之间",
+    "key": "L",
+    "rect": [
+     9,
+     3,
+     9,
+     5
+    ],
+    "from": "店面",
+    "style": "shopglass",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      26,
+      17
+     ],
+     [
+      26,
+      18
+     ],
+     [
+      26,
+      19
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     23,
+     13,
+     6,
+     4
+    ],
+    "from": "家用楼梯口",
+    "style": "bath",
+    "wall": "wall_wood_panel"
+   }
+  ],
+  "room_hall": [
+   {
+    "cells": [
+     [
+      15,
+      19
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     11,
+     16,
+     4,
+     5
+    ],
+    "from": "玄关走廊",
+    "style": "bath",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      19,
+      6
+     ]
+    ],
+    "face": "side",
+    "room": "器材室",
+    "key": "0_E",
+    "rect": [
+     20,
+     2,
+     8,
+     11
+    ],
+    "from": "大厅",
+    "style": "panel",
+    "wall": "wall_wood_panel"
+   },
+   {
+    "cells": [
+     [
+      23,
+      13
+     ],
+     [
+      23,
+      14
+     ],
+     [
+      23,
+      15
+     ]
+    ],
+    "face": "front",
+    "room": "器材室",
+    "key": "0_E",
+    "rect": [
+     20,
+     2,
+     8,
+     11
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   }
+  ],
+  "room_hamano": [
+   {
+    "cells": [
+     [
+      24,
+      17
+     ]
+    ],
+    "face": "side",
+    "room": "浴室",
+    "key": "W",
+    "rect": [
+     25,
+     15,
+     5,
+     5
+    ],
+    "from": "起居间",
+    "style": "bath",
+    "wall": "wall_shoji_pattern_ws"
+   }
+  ],
+  "room_kashiwagi": [
+   {
+    "cells": [
+     [
+      7,
+      12
+     ],
+     [
+      7,
+      13
+     ],
+     [
+      7,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "书房",
+    "key": "0_B",
+    "rect": [
+     1,
+     3,
+     10,
+     9
+    ],
+    "from": "厨房兼餐厅",
+    "style": "shopglass",
+    "wall": "wall_sugi_wainscot"
+   },
+   {
+    "cells": [
+     [
+      11,
+      8
+     ]
+    ],
+    "face": "side",
+    "room": "书房",
+    "key": "0_B",
+    "rect": [
+     1,
+     3,
+     10,
+     9
+    ],
+    "from": "客厅",
+    "style": "panel",
+    "wall": "wall_tiny_floral_ws"
+   },
+   {
+    "cells": [
+     [
+      25,
+      12
+     ],
+     [
+      25,
+      13
+     ],
+     [
+      25,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     24,
+     15,
+     7,
+     7
+    ],
+    "from": "客厅",
+    "style": "bath",
+    "wall": "wall_mosaic_tile"
+   }
+  ],
+  "room_katayama": [
+   {
+    "cells": [
+     [
+      18,
+      10
+     ],
+     [
+      18,
+      11
+     ],
+     [
+      18,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "纸戏道具间",
+    "key": "0_D",
+    "rect": [
+     13,
+     3,
+     11,
+     7
+    ],
+    "from": "厨房兼餐厅",
+    "style": "shopglass",
+    "wall": "wall_sugi_wainscot"
+   },
+   {
+    "cells": [
+     [
+      19,
+      20
+     ],
+     [
+      19,
+      21
+     ],
+     [
+      19,
+      22
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     16,
+     23,
+     7,
+     3
+    ],
+    "from": "厨房兼餐厅",
+    "style": "bath",
+    "wall": "wall_mosaic_tile"
+   }
+  ],
+  "room_kuno": [
+   {
+    "cells": [
+     [
+      7,
+      11
+     ],
+     [
+      7,
+      12
+     ],
+     [
+      7,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "工作间",
+    "key": "0_A",
+    "rect": [
+     1,
+     3,
+     9,
+     8
+    ],
+    "from": "小厨房",
+    "style": "panel",
+    "wall": "wall_tsuchi_light_ws"
+   },
+   {
+    "cells": [
+     [
+      21,
+      11
+     ],
+     [
+      21,
+      12
+     ],
+     [
+      21,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     20,
+     4,
+     4,
+     7
+    ],
+    "from": "起居间",
+    "style": "bath",
+    "wall": "wall_wood_panel"
+   }
+  ],
+  "room_kuze": [
+   {
+    "cells": [
+     [
+      14,
+      26
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     9,
+     24,
+     5,
+     4
+    ],
+    "from": "厨房",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   },
+   {
+    "cells": [
+     [
+      22,
+      10
+     ],
+     [
+      22,
+      11
+     ],
+     [
+      22,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "储物间",
+    "key": "0_D",
+    "rect": [
+     19,
+     4,
+     7,
+     6
+    ],
+    "from": "土间",
+    "style": "panel",
+    "wall": "wall_bamboo_wainscot"
+   }
+  ],
+  "room_mayor": [
+   {
+    "cells": [
+     [
+      11,
+      17
+     ],
+     [
+      11,
+      18
+     ],
+     [
+      11,
+      19
+     ]
+    ],
+    "face": "front",
+    "room": "书房",
+    "key": "0_B",
+    "rect": [
+     9,
+     20,
+     6,
+     6
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      16,
+      10
+     ],
+     [
+      16,
+      11
+     ],
+     [
+      16,
+      12
+     ]
+    ],
+    "face": "front",
+    "room": "手工间",
+    "key": "1_E",
+    "rect": [
+     13,
+     3,
+     9,
+     7
+    ],
+    "from": "走廊",
+    "style": "panel",
+    "wall": "wall_tsuchi_light_ws"
+   },
+   {
+    "cells": [
+     [
+      16,
+      17
+     ],
+     [
+      16,
+      18
+     ],
+     [
+      16,
+      19
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     16,
+     20,
+     4,
+     5
+    ],
+    "from": "走廊",
+    "style": "bath",
+    "wall": "wall_mosaic_tile"
+   }
+  ],
+  "room_nomura": [
+   {
+    "cells": [
+     [
+      17,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     18,
+     14,
+     8,
+     6
+    ],
+    "from": "玄关",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_office": [
+   {
+    "cells": [
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "村长办公室",
+    "key": "0_M",
+    "rect": [
+     1,
+     2,
+     13,
+     6
+    ],
+    "from": "办事大厅",
+    "style": "doubleglass",
+    "wall": "wall_stripe_ws"
+   },
+   {
+    "cells": [
+     [
+      20,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     21,
+     11,
+     6,
+     7
+    ],
+    "from": "办事大厅",
+    "style": "bath",
+    "wall": "wall_stripe_ws"
+   }
+  ],
+  "room_office_2f": [
+   {
+    "cells": [
+     [
+      8,
+      8
+     ],
+     [
+      8,
+      9
+     ],
+     [
+      8,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "小会议室",
+    "key": "0_R",
+    "rect": [
+     1,
+     2,
+     14,
+     6
+    ],
+    "from": "资料阅览室",
+    "style": "panel",
+    "wall": "wall_koshi_paper_ws"
+   },
+   {
+    "cells": [
+     [
+      15,
+      6
+     ]
+    ],
+    "face": "side",
+    "room": "小会议室",
+    "key": "0_R",
+    "rect": [
+     1,
+     2,
+     14,
+     6
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_wood_panel"
+   },
+   {
+    "cells": [
+     [
+      21,
+      8
+     ],
+     [
+      21,
+      9
+     ],
+     [
+      21,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "资料阅览室",
+    "key": "S",
+    "rect": [
+     1,
+     11,
+     26,
+     9
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_koshi_paper_ws"
+   }
+  ],
+  "room_onsen_men": [
+   {
+    "cells": [
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      8,
+      7
+     ]
+    ],
+    "face": "front",
+    "room": "露天岩汤",
+    "key": "O",
+    "rect": [
+     1,
+     2,
+     19,
+     3
+    ],
+    "from": "浴场",
+    "style": "onsenglass",
+    "wall": "wall_mosaic_tile"
+   }
+  ],
+  "room_onsen_women": [
+   {
+    "cells": [
+     [
+      8,
+      5
+     ],
+     [
+      8,
+      6
+     ],
+     [
+      8,
+      7
+     ]
+    ],
+    "face": "front",
+    "room": "露天岩汤",
+    "key": "O",
+    "rect": [
+     1,
+     2,
+     19,
+     3
+    ],
+    "from": "浴场",
+    "style": "onsenglass",
+    "wall": "wall_mosaic_tile"
+   }
+  ],
+  "room_post": [
+   {
+    "cells": [
+     [
+      13,
+      7
+     ],
+     [
+      13,
+      8
+     ],
+     [
+      13,
+      9
+     ]
+    ],
+    "face": "front",
+    "room": "分拣室",
+    "key": "0_S",
+    "rect": [
+     1,
+     2,
+     15,
+     5
+    ],
+    "from": "柜台大厅",
+    "style": "doubleglass",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      16,
+      5
+     ]
+    ],
+    "face": "side",
+    "room": "分拣室",
+    "key": "0_S",
+    "rect": [
+     1,
+     2,
+     15,
+     5
+    ],
+    "from": "起居间",
+    "style": "panel",
+    "wall": "wall_koshi_paper_ws"
+   },
+   {
+    "cells": [
+     [
+      19,
+      15
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     20,
+     10,
+     6,
+     7
+    ],
+    "from": "柜台大厅",
+    "style": "bath",
+    "wall": "wall_plaster_wainscot"
+   }
+  ],
+  "room_ranch": [
+   {
+    "cells": [
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "厨房兼餐厅",
+    "key": "0_C",
+    "rect": [
+     1,
+     2,
+     10,
+     6
+    ],
+    "from": "直售间",
+    "style": "shopglass",
+    "wall": "wall_bamboo_wainscot"
+   },
+   {
+    "cells": [
+     [
+      18,
+      8
+     ],
+     [
+      18,
+      9
+     ],
+     [
+      18,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "客厅",
+    "key": "0_D",
+    "rect": [
+     12,
+     2,
+     9,
+     6
+    ],
+    "from": "分拣间",
+    "style": "panel",
+    "wall": "wall_sugi_wainscot"
+   },
+   {
+    "cells": [
+     [
+      25,
+      15
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     26,
+     11,
+     6,
+     5
+    ],
+    "from": "分拣间",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_repair": [
+   {
+    "cells": [
+     [
+      25,
+      7
+     ],
+     [
+      25,
+      8
+     ],
+     [
+      25,
+      9
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     20,
+     2,
+     7,
+     5
+    ],
+    "from": "玄关走廊",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_repair_2f": [
+   {
+    "cells": [
+     [
+      20,
+      13
+     ]
+    ],
+    "face": "side",
+    "room": "零件与待修品储藏",
+    "key": "S",
+    "rect": [
+     1,
+     2,
+     26,
+     23
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_research": [
+   {
+    "cells": [
+     [
+      7,
+      12
+     ],
+     [
+      7,
+      13
+     ],
+     [
+      7,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "研究室",
+    "key": "0_A",
+    "rect": [
+     1,
+     3,
+     13,
+     9
+    ],
+    "from": "厨房兼起居",
+    "style": "plank",
+    "wall": "wall_bamboo_wainscot"
+   },
+   {
+    "cells": [
+     [
+      19,
+      18
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     14,
+     15,
+     5,
+     7
+    ],
+    "from": "玄关走廊",
+    "style": "bath",
+    "wall": "wall_sugi_wainscot"
+   },
+   {
+    "cells": [
+     [
+      22,
+      12
+     ],
+     [
+      22,
+      13
+     ],
+     [
+      22,
+      14
+     ]
+    ],
+    "face": "front",
+    "room": "资料室",
+    "key": "0_R",
+    "rect": [
+     15,
+     3,
+     11,
+     9
+    ],
+    "from": "玄关走廊",
+    "style": "plank",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_restaurant": [
+   {
+    "cells": [
+     [
+      5,
+      6
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "face": "front",
+    "room": "后厨",
+    "key": "0_K",
+    "rect": [
+     1,
+     2,
+     10,
+     4
+    ],
+    "from": "餐厅",
+    "style": "shopglass",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      20,
+      6
+     ],
+     [
+      20,
+      7
+     ],
+     [
+      20,
+      8
+     ]
+    ],
+    "face": "front",
+    "room": "储藏",
+    "key": "0_Z",
+    "rect": [
+     19,
+     2,
+     5,
+     4
+    ],
+    "from": "餐厅",
+    "style": "shopglass",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      27,
+      6
+     ],
+     [
+      27,
+      7
+     ],
+     [
+      27,
+      8
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     25,
+     2,
+     5,
+     4
+    ],
+    "from": "餐厅",
+    "style": "bath",
+    "wall": "wall_plaster_wainscot"
+   }
+  ],
+  "room_saegusa": [
+   {
+    "cells": [
+     [
+      10,
+      25
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     5,
+     23,
+     5,
+     4
+    ],
+    "from": "玄关走廊",
+    "style": "bath",
+    "wall": "wall_tsuchi_light_ws"
+   }
+  ],
+  "room_school": [
+   {
+    "cells": [
+     [
+      6,
+      11
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      6,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "教室",
+    "key": "0_C",
+    "rect": [
+     1,
+     2,
+     24,
+     9
+    ],
+    "from": "教员室",
+    "style": "panel",
+    "wall": "wall_stripe_ws"
+   },
+   {
+    "cells": [
+     [
+      15,
+      11
+     ],
+     [
+      15,
+      12
+     ],
+     [
+      15,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     13,
+     14,
+     4,
+     5
+    ],
+    "from": "教室",
+    "style": "bath",
+    "wall": "wall_mosaic_tile"
+   },
+   {
+    "cells": [
+     [
+      22,
+      11
+     ],
+     [
+      22,
+      12
+     ],
+     [
+      22,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "教室",
+    "key": "0_C",
+    "rect": [
+     1,
+     2,
+     24,
+     9
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_sugi_wainscot"
+   }
+  ],
+  "room_school_2f": [
+   {
+    "cells": [
+     [
+      6,
+      11
+     ],
+     [
+      6,
+      12
+     ],
+     [
+      6,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "储藏室",
+    "key": "0_S",
+    "rect": [
+     1,
+     2,
+     16,
+     18
+    ],
+    "from": "储藏室",
+    "style": "panel",
+    "wall": "wall_wood_panel"
+   },
+   {
+    "cells": [
+     [
+      12,
+      6
+     ]
+    ],
+    "face": "side",
+    "room": "储藏室",
+    "key": "0_S",
+    "rect": [
+     1,
+     2,
+     16,
+     18
+    ],
+    "from": "资料阅览室",
+    "style": "panel",
+    "wall": "wall_koshi_paper_ws"
+   },
+   {
+    "cells": [
+     [
+      17,
+      17
+     ]
+    ],
+    "face": "side",
+    "room": "储藏室",
+    "key": "0_S",
+    "rect": [
+     1,
+     2,
+     16,
+     18
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      19,
+      11
+     ],
+     [
+      19,
+      12
+     ],
+     [
+      19,
+      13
+     ]
+    ],
+    "face": "front",
+    "room": "资料阅览室",
+    "key": "S",
+    "rect": [
+     13,
+     2,
+     12,
+     9
+    ],
+    "from": "玄关走廊",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   }
+  ],
+  "room_shared": [
+   {
+    "cells": [
+     [
+      15,
+      16
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     16,
+     14,
+     7,
+     6
+    ],
+    "from": "公共客厅",
+    "style": "bath",
+    "wall": "wall_stripe_green_ws"
+   }
+  ],
+  "room_shrine_office": [
+   {
+    "cells": [
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ]
+    ],
+    "face": "front",
+    "room": "休息间",
+    "key": "0_R",
+    "rect": [
+     1,
+     2,
+     8,
+     5
+    ],
+    "from": "授与所",
+    "style": "shopglass",
+    "wall": "wall_koshi_paper_ws"
+   },
+   {
+    "cells": [
+     [
+      16,
+      7
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      16,
+      9
+     ]
+    ],
+    "face": "front",
+    "room": "事务室",
+    "key": "0_O",
+    "rect": [
+     10,
+     2,
+     10,
+     5
+    ],
+    "from": "授与所",
+    "style": "shopglass",
+    "wall": "wall_koshi_paper_ws"
+   },
+   {
+    "cells": [
+     [
+      20,
+      5
+     ]
+    ],
+    "face": "side",
+    "room": "事务室",
+    "key": "0_O",
+    "rect": [
+     10,
+     2,
+     10,
+     5
+    ],
+    "from": "茶水厨房",
+    "style": "panel",
+    "wall": "wall_bamboo_wainscot"
+   },
+   {
+    "cells": [
+     [
+      20,
+      15
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     21,
+     10,
+     6,
+     7
+    ],
+    "from": "授与所",
+    "style": "bath",
+    "wall": "wall_koshi_paper_ws"
+   }
+  ],
+  "room_smithy": [
+   {
+    "cells": [
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "厨房兼餐厅",
+    "key": "0_C",
+    "rect": [
+     1,
+     2,
+     8,
+     6
+    ],
+    "from": "店面",
+    "style": "shopglass",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      21,
+      14
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     22,
+     11,
+     7,
+     5
+    ],
+    "from": "店面",
+    "style": "bath",
+    "wall": "wall_shop_lattice"
+   },
+   {
+    "cells": [
+     [
+      26,
+      8
+     ],
+     [
+      26,
+      9
+     ],
+     [
+      26,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     22,
+     11,
+     7,
+     5
+    ],
+    "from": "楼梯间",
+    "style": "bath",
+    "wall": "wall_mosaic_tile"
+   }
+  ],
+  "room_takahashi": [
+   {
+    "cells": [
+     [
+      7,
+      22
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "W",
+    "rect": [
+     3,
+     21,
+     4,
+     3
+    ],
+    "from": "玄关走廊",
+    "style": "bath",
+    "wall": "wall_tsuchi_light_ws"
+   }
+  ],
+  "room_vacant_book": [
+   {
+    "cells": [
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      5,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "洗手间",
+    "key": "0_C",
+    "rect": [
+     1,
+     3,
+     8,
+     5
+    ],
+    "from": "旧起居兼厨房",
+    "style": "bath",
+    "wall": "wall_tsuchi_light_ws"
+   },
+   {
+    "cells": [
+     [
+      9,
+      14
+     ]
+    ],
+    "face": "side",
+    "room": "旧书房工作间",
+    "key": "0_A",
+    "rect": [
+     10,
+     3,
+     11,
+     15
+    ],
+    "from": "旧起居兼厨房",
+    "style": "panel",
+    "wall": "wall_tsuchi_light_ws"
+   }
+  ],
+  "room_vacant_puppet": [
+   {
+    "cells": [
+     [
+      16,
+      14
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "0_D",
+    "rect": [
+     17,
+     11,
+     5,
+     7
+    ],
+    "from": "前厅木工角",
+    "style": "bath",
+    "wall": "wall_coastal"
+   }
+  ],
+  "room_vacant_tailor": [
+   {
+    "cells": [
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      5,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "起居工作间",
+    "key": "0_A",
+    "rect": [
+     1,
+     11,
+     14,
+     7
+    ],
+    "from": "旧厨房",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      14,
+      8
+     ],
+     [
+      14,
+      9
+     ],
+     [
+      14,
+      10
+     ]
+    ],
+    "face": "front",
+    "room": "起居工作间",
+    "key": "0_A",
+    "rect": [
+     1,
+     11,
+     14,
+     7
+    ],
+    "from": "空卧室",
+    "style": "panel",
+    "wall": "wall_plaster_wainscot"
+   },
+   {
+    "cells": [
+     [
+      15,
+      14
+     ]
+    ],
+    "face": "side",
+    "room": "洗手间",
+    "key": "0_D",
+    "rect": [
+     16,
+     11,
+     6,
+     7
+    ],
+    "from": "起居工作间",
+    "style": "bath",
+    "wall": "wall_plaster_wainscot"
+   }
+  ]
+ }
+}

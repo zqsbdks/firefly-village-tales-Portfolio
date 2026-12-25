@@ -1,0 +1,21 @@
+{
+  "note": "蟋蟀部件拼装布局（2026-11-08，从 art_work/minigames_20261108/raw/21_蟋蟀部件.png 切出，蟋蟀、蚱蜢一类长后足体型）。原点为前胸背板中心，y 向下；坐标约等于整只图 whole.png 的像素，各部件的 scale 按整只图里的大小量出。前翅（elytron）平时顺着背往后叠，飞起来向两侧张开；没画后翅。",
+  "source": "art_work/minigames_20261108/raw/21_蟋蟀部件.png",
+  "fx_scale": 8.0,
+  "front": 110,
+  "legs": ["leg_front", "leg_mid", "leg_hind"],
+  "leg_base": [-65, -7, 40],
+  "parts": {
+    "thorax": {"file": "cricket_parts/thorax.png", "pivot": [97, 83], "scale": 0.62, "at": [0, 0]},
+    "head": {"file": "cricket_parts/head.png", "pivot": [156, 140], "scale": 0.62, "at": [0, -58]},
+    "abdomen": {"file": "cricket_parts/abdomen.png", "pivot": [74, 0], "scale": 0.75, "at": [0, 28]},
+    "elytron": {"file": "cricket_parts/elytron.png", "pivot": [4, 62], "scale": 0.45, "at": [8, 35], "rot": 87},
+    "leg_front": {"file": "cricket_parts/leg_front.png", "pivot": [20, 22], "scale": 0.72, "at": [45, -2]},
+    "leg_mid": {"file": "cricket_parts/leg_mid.png", "pivot": [20, 24], "scale": 0.72, "at": [40, 45]},
+    "leg_hind": {"file": "cricket_parts/leg_hind.png", "pivot": [20, 46], "scale": 0.8, "at": [40, 92]},
+    "head_belly": {"file": "cricket_parts/head_belly.png", "pivot": [84, 82], "scale": 0.6},
+    "thorax_belly": {"file": "cricket_parts/thorax_belly.png", "pivot": [96, 0], "scale": 0.55, "at": [0, -45]},
+    "abdomen_belly": {"file": "cricket_parts/abdomen_belly.png", "pivot": [78, 0], "scale": 0.7, "at": [0, 80]}
+  },
+  "belly_joints": [[24, -18], [31, 8], [19, 47]]
+}

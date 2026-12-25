@@ -1,0 +1,210 @@
+{
+ "note": "盲眼甲虫（第三版名单 027）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸后缘（鞘翅前缘）中点（整只图的 188,205）。部件表第一排多画了一张后翅（sheets.json 没列），照 sheets.json 切会把头和胸并成一件、后面件名错一位，所以第一排按 6 件（加 hindwing）重切。胸件 insect_027_rig_thorax_pronotum.png 是从 thorax 手工裁的：保留领圈和整段前胸的原轮廓，沿肩棱下沿的深色轮廓线描一圈去掉下面被鞘翅盖住的中后胸（11-11 大图复查前用直线取图框切掉了前胸上半截和下面，上下都是一刀直边，已改）。部件图的前胸细长（和名单“前胸细长”一致），整只图画得短粗，按肩宽缩放后头比整只图靠前一截。鞘翅件是两头尖的叶形、整只图是圆球，鞘翅尖顶塞进肩棱下、中缝略叠，肩部比整只图窄一点；真虫没有后翅，这张后翅要不要用由主管定。",
+ "motion": "beetle",
+ "whole_origin": [
+  188,
+  205
+ ],
+ "body": 305,
+ "front": 136,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -12,
+  26,
+  62
+ ],
+ "belly_joints": [
+  [
+   37,
+   -67
+  ],
+  [
+   43,
+   -15
+  ],
+  [
+   34,
+   32
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_027_rig_thorax_pronotum.png",
+   "pivot": [
+    79,
+    142
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_027_rig_head.png",
+   "pivot": [
+    46,
+    75
+   ],
+   "scale": 0.63,
+   "at": [
+    0,
+    -89
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_027_rig_antenna.png",
+   "pivot": [
+    8,
+    57
+   ],
+   "tip": [
+    296,
+    58
+   ],
+   "scale": 0.58,
+   "rot": -31,
+   "at": [
+    18,
+    -36
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_027_rig_abdomen.png",
+   "pivot": [
+    71,
+    3
+   ],
+   "scale": 0.65,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_027_rig_elytron.png",
+   "pivot": [
+    100,
+    5
+   ],
+   "scale": 0.7,
+   "flip": true,
+   "at": [
+    7,
+    -14
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_027_rig_hindwing.png",
+   "pivot": [
+    18,
+    20
+   ],
+   "scale": 0.65,
+   "rot": -20,
+   "at": [
+    12,
+    5
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_027_rig_leg_front.png",
+   "pivot": [
+    10,
+    45
+   ],
+   "knee": [
+    103,
+    8
+   ],
+   "tip": [
+    260,
+    103
+   ],
+   "scale": 0.44,
+   "at": [
+    30,
+    -32
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_027_rig_leg_mid.png",
+   "pivot": [
+    10,
+    42
+   ],
+   "knee": [
+    140,
+    12
+   ],
+   "tip": [
+    332,
+    110
+   ],
+   "scale": 0.5,
+   "at": [
+    37,
+    10
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_027_rig_leg_hind.png",
+   "pivot": [
+    10,
+    55
+   ],
+   "knee": [
+    145,
+    10
+   ],
+   "tip": [
+    343,
+    125
+   ],
+   "scale": 0.55,
+   "at": [
+    60,
+    63
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_027_rig_head_belly.png",
+   "pivot": [
+    79,
+    3
+   ],
+   "scale": 0.5,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_027_rig_thorax_belly.png",
+   "pivot": [
+    102,
+    3
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    -97
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_027_rig_abdomen_belly.png",
+   "pivot": [
+    83,
+    3
+   ],
+   "scale": 0.47,
+   "at": [
+    0,
+    62
+   ]
+  }
+ },
+ "v3_name": "盲眼甲虫"
+}

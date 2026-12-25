@@ -1,0 +1,202 @@
+{
+ "motion": "ant",
+ "whole_origin": [
+  151,
+  237
+ ],
+ "body": 297,
+ "front": 163,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -6,
+  14.6,
+  43
+ ],
+ "belly_joints": [
+  [
+   37,
+   -85
+  ],
+  [
+   39,
+   -49
+  ],
+  [
+   37,
+   -14
+  ]
+ ],
+ "note": "可爱版的斗虫骨架初稿（2026-11-12）：从写实版 079 的手工骨架迁移（from_real.py：接点按件里的相对位置换算，位置和缩放按两张整只图的比例换算），再看预览手调。可爱版去掉的件：无。单位是整只可爱版图的像素。 看预览后手调：abdomen 缩放 ×0.75；abdomen_belly 缩放 ×0.75。",
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_079_rig_thorax.png",
+   "pivot": [
+    108,
+    255
+   ],
+   "scale": 0.441,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_079_rig_head.png",
+   "pivot": [
+    103,
+    138
+   ],
+   "scale": 0.398,
+   "at": [
+    0,
+    -106
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_079_rig_abdomen.png",
+   "pivot": [
+    92,
+    0
+   ],
+   "tip": [
+    92,
+    161
+   ],
+   "scale": 0.655,
+   "at": [
+    0,
+    -7
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_079_rig_abdomen_2.png",
+   "pivot": [
+    12,
+    74
+   ],
+   "tip": [
+    283,
+    57
+   ],
+   "scale": 0.502,
+   "rot": 93
+  },
+  "antenna": {
+   "file": "insect_v3_079_rig_antenna.png",
+   "pivot": [
+    5,
+    71
+   ],
+   "tip": [
+    267,
+    3
+   ],
+   "scale": 0.546,
+   "rot": -22,
+   "at": [
+    21,
+    -49
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_079_rig_leg_front.png",
+   "pivot": [
+    3,
+    36
+   ],
+   "knee": [
+    74,
+    8
+   ],
+   "tip": [
+    147,
+    70
+   ],
+   "scale": 0.562,
+   "flip_y": true,
+   "at": [
+    37,
+    -99
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_079_rig_leg_mid.png",
+   "pivot": [
+    3,
+    41
+   ],
+   "knee": [
+    86,
+    7
+   ],
+   "tip": [
+    151,
+    77
+   ],
+   "scale": 0.685,
+   "at": [
+    43,
+    -55
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_079_rig_leg_hind.png",
+   "pivot": [
+    3,
+    38
+   ],
+   "knee": [
+    81,
+    5
+   ],
+   "tip": [
+    165,
+    78
+   ],
+   "scale": 0.689,
+   "at": [
+    41,
+    -18
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_079_rig_head_belly.png",
+   "pivot": [
+    93,
+    4
+   ],
+   "scale": 0.577,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_079_rig_thorax_belly.png",
+   "pivot": [
+    105,
+    6
+   ],
+   "scale": 0.516,
+   "at": [
+    0,
+    -119
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_079_rig_abdomen_belly.png",
+   "pivot": [
+    75,
+    0
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -4
+   ]
+  }
+ },
+ "v3_name": "衣鱼"
+}

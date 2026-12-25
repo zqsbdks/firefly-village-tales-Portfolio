@@ -1,0 +1,19 @@
+{
+ "_说明": "房子会动的部件规则表（2026-11-16）：每种部件（种类名照 docs/art/房子重新设计_20261116.md“部件的四季和日夜”）的默认动法、四季、日夜。anim_parts.json 里某件写了同名键就覆盖这里。mode：swing 绕挂点（box 上沿中点）摆；cloth 上沿钉住、越往下摆得越多、下摆被风吹起；water 水面轻晃；fire 炉火（火光、火星，夜里压小剩暗红）；cat 逐帧小动物；smoke 程序冒烟（只要 point）；closed（种类名“打烊”或 closed）门板、雨户、拉门，从 house_<名>_打烊.png 切，店开着不显示、打烊显示，按 room（默认房子名对到的室内）的营业时间、休息日、节日，或者写 open [从, 到]；slide 切换动作 slide_left 门板从左边一块块滑进来、slide_right 从右边、split 两半从两边合拢、drop 卷帘从上往下拉、fade 淡入；segments 门板分块（数字等分几块，或从左到右每块宽的列表）；door 店主出来站的脚底位置（源像素，默认框底边中点）；time 门板全部拉上的秒数（默认 1.2）。amp_deg 摆的角度、amp_px 布横向最多挪几个源像素（都是风力 1 时，风力 3 约 1.9 倍）；lift 下摆被吹起占布长的比例；pad 切出来的层四周留多少透明边。seasons 四季：{季节: \"hide\"} 那季不挂。daynight.show [从, 到] 只在这几点之间出来（小时，后面比前面小是跨半夜）。light 到点亮灯：from/to 时段、color、glow 本体外一团光的大小、ground 地上光圈大小、seasons 只在这几季亮。rain \"hide\" 雨雪天收起。名字里带“窗”的灯不摆（只亮）。",
+ "帘": {"mode": "cloth", "amp_px": 14.0, "lift": 0.22, "pad": 30},
+ "灯": {"mode": "swing", "amp_deg": 8.0, "pad": 30,
+  "light": {"from": 17.5, "to": 6.0, "color": "#FFA050", "glow": 1.0, "ground": 1.0}},
+ "火": {"mode": "fire", "pad": 0,
+  "light": {"from": 0.0, "to": 24.0, "color": "#FF8030", "glow": 1.0, "ground": 0.8}},
+ "晒": {"mode": "cloth", "amp_px": 12.0, "lift": 0.25, "pad": 30, "daynight": {"show": [6.0, 17.0]}, "rain": "hide"},
+ "笼": {"mode": "swing", "amp_deg": 6.0, "pad": 24, "seasons": {"winter": "hide"},
+  "light": {"from": 19.0, "to": 4.0, "color": "#C8FF70", "glow": 0.5, "ground": 0.0, "seasons": ["summer"]}},
+ "铃": {"mode": "swing", "amp_deg": 14.0, "pad": 24, "seasons": {"spring": "hide", "autumn": "hide", "winter": "hide"}},
+ "标": {"mode": "swing", "amp_deg": 18.0, "speed": 0.4, "pad": 24},
+ "旗": {"mode": "cloth", "amp_px": 16.0, "lift": 0.18, "pad": 34},
+ "水": {"mode": "water", "amp_px": 1.5, "pad": 4, "by_season": {"winter": {"amp_px": 0.0}}},
+ "动物": {"mode": "cat", "daynight": {"show": [6.0, 18.5]}, "rain": "hide"},
+ "烟": {"mode": "smoke"},
+ "打烊": {"mode": "closed", "pad": 0, "slide": "slide_left"},
+ "closed": {"mode": "closed", "pad": 0, "slide": "slide_left"}
+}

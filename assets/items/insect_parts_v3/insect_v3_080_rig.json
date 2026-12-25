@@ -1,0 +1,197 @@
+{
+ "note": "蛩蠊（第三版名单 080）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 164.5,239.5）。切件用手工分排（cut_v3 分不出排）。尾须一对：组件没有成对的尾部件，照 051 的做法用 make_cerci.py 按看图定的位置把两根尾须（abdomen_2 那张）贴在腹部图下面，存成 abdomen_cerci；腹面图没有尾须。没有翅、没有大颚件。腹部图比整只图长约三成，前段用取图框裁掉、接点藏在胸后缘底下；腹面腹部图同样裁掉前段。头图自带一对触角柄节，触角件接在柄节尖上。前足图膝往前弯，用 flip_y 翻成膝朝外。2026-11-11 大图复查：头和前胸之间透出一道月牙缝，头往后压 5。",
+ "motion": "ant",
+ "whole_origin": [
+  164.5,
+  239.5
+ ],
+ "body": 291,
+ "front": 151,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -18,
+  8.4,
+  44.4
+ ],
+ "belly_joints": [
+  [
+   28.8,
+   -89.5
+  ],
+  [
+   30.4,
+   -55
+  ],
+  [
+   28.8,
+   -23.5
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_080_rig_thorax.png",
+   "pivot": [
+    68,
+    188
+   ],
+   "scale": 0.566,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_080_rig_head.png",
+   "pivot": [
+    61,
+    100
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -100
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_080_rig_abdomen_cerci.png",
+   "region": [
+    0,
+    93,
+    204,
+    422
+   ],
+   "pivot": [
+    102,
+    0
+   ],
+   "scale": 0.646,
+   "at": [
+    0,
+    -6
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_080_rig_antenna.png",
+   "pivot": [
+    6,
+    62
+   ],
+   "tip": [
+    348,
+    3
+   ],
+   "scale": 0.497,
+   "rot": -19.7,
+   "at": [
+    12.5,
+    -47.5
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_080_rig_leg_front.png",
+   "pivot": [
+    4,
+    35
+   ],
+   "knee": [
+    77,
+    8
+   ],
+   "tip": [
+    157,
+    69
+   ],
+   "scale": 0.457,
+   "flip_y": true,
+   "at": [
+    25.5,
+    -81.5
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_080_rig_leg_mid.png",
+   "pivot": [
+    4,
+    50
+   ],
+   "knee": [
+    83,
+    7
+   ],
+   "tip": [
+    168,
+    89
+   ],
+   "scale": 0.635,
+   "at": [
+    25.5,
+    -47.5
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_080_rig_leg_hind.png",
+   "pivot": [
+    4,
+    67
+   ],
+   "knee": [
+    100,
+    7
+   ],
+   "tip": [
+    245,
+    117
+   ],
+   "scale": 0.56,
+   "at": [
+    25.5,
+    -14.5
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_080_rig_head_belly.png",
+   "pivot": [
+    65,
+    5
+   ],
+   "scale": 0.52,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_080_rig_thorax_belly.png",
+   "pivot": [
+    79,
+    5
+   ],
+   "scale": 0.45,
+   "at": [
+    0,
+    -108
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_080_rig_abdomen_belly.png",
+   "region": [
+    0,
+    78,
+    133,
+    241
+   ],
+   "pivot": [
+    66,
+    0
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    3
+   ]
+  }
+ },
+ "v3_name": "蛩蠊"
+}

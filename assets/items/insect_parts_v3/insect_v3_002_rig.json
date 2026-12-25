@@ -1,0 +1,230 @@
+{
+ "note": "长戟大兜虫（第三版名单 002）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 186,240）。两根长胸角和前胸背板画在一件里，按背板下沿的弧形轮廓手工裁掉下面的中胸（另存 insect_002_rig_pronotum.png；11-11 大图复查时发现原来的矩形取图框留下一道直边）；部件图的前胸背板比整只图长一些，胸角比整只图略窄，按前胸宽度和角尖对齐取 0.82。整只图里头角画成一对小叉，部件图的头角是一根侧面角，按一对镜像摆在头前缘（motion 仍按 horn）；头图按头前缘的弧线手工裁掉顶上自带的两个小钩（另存 insect_002_rig_head_trim.png，原来矩形取图框在头顶留下直边），头大部分压在前胸背板底下，整只图在前胸前角露出的两只眼睛骨架里看不见。鞘翅部件比整只图略窄，放大到 0.86，往里转 3 度（原来 5 度在合缝处叠压） 让宽度接近，尾端比整只图长约 10 像素。",
+ "motion": "horn",
+ "whole_origin": [
+  186,
+  240
+ ],
+ "body": 320,
+ "front": 240,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -36,
+  28,
+  47
+ ],
+ "belly_joints": [
+  [
+   47,
+   -19
+  ],
+  [
+   50,
+   18
+  ],
+  [
+   41,
+   65
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_002_rig_pronotum.png",
+   "pivot": [
+    89,
+    300
+   ],
+   "scale": 0.82,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_002_rig_head_trim.png",
+   "pivot": [
+    56,
+    88
+   ],
+   "scale": 0.9,
+   "at": [
+    0,
+    -26
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_002_rig_horn.png",
+   "pivot": [
+    14,
+    118
+   ],
+   "tip": [
+    125,
+    3
+   ],
+   "scale": 0.36,
+   "flip": true,
+   "rot": 34,
+   "open": 20,
+   "at": [
+    10,
+    -54
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_002_rig_antenna.png",
+   "pivot": [
+    5,
+    13
+   ],
+   "tip": [
+    150,
+    15
+   ],
+   "scale": 0.3,
+   "rot": -26,
+   "at": [
+    40,
+    -47
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_002_rig_abdomen.png",
+   "pivot": [
+    75,
+    5
+   ],
+   "scale": 0.8,
+   "at": [
+    0,
+    -8
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_002_rig_elytron.png",
+   "pivot": [
+    4,
+    18
+   ],
+   "scale": 0.86,
+   "rot": 3,
+   "at": [
+    0,
+    8
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_002_rig_hindwing.png",
+   "pivot": [
+    16,
+    14
+   ],
+   "scale": 0.75,
+   "rot": 12,
+   "at": [
+    10,
+    15
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_002_rig_leg_front.png",
+   "pivot": [
+    10,
+    32
+   ],
+   "knee": [
+    113,
+    22
+   ],
+   "tip": [
+    220,
+    112
+   ],
+   "scale": 0.59,
+   "flip_y": true,
+   "at": [
+    55,
+    -22
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_002_rig_leg_mid.png",
+   "pivot": [
+    12,
+    45
+   ],
+   "knee": [
+    105,
+    12
+   ],
+   "tip": [
+    258,
+    118
+   ],
+   "scale": 0.67,
+   "at": [
+    58,
+    12
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_002_rig_leg_hind.png",
+   "pivot": [
+    12,
+    60
+   ],
+   "knee": [
+    118,
+    20
+   ],
+   "tip": [
+    330,
+    128
+   ],
+   "scale": 0.565,
+   "at": [
+    52,
+    72
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_002_rig_head_belly.png",
+   "pivot": [
+    73,
+    140
+   ],
+   "scale": 0.75
+  },
+  "thorax_belly": {
+   "file": "insect_v3_002_rig_thorax_belly.png",
+   "pivot": [
+    116,
+    5
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -63
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_002_rig_abdomen_belly.png",
+   "pivot": [
+    90,
+    5
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    85
+   ]
+  }
+ },
+ "v3_name": "长戟大兜虫"
+}

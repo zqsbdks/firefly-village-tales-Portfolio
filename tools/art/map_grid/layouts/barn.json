@@ -1,0 +1,283 @@
+{
+ "id": "barn",
+ "title": "牧棚",
+ "size": [
+  22,
+  12
+ ],
+ "farm": false,
+ "start": [
+  10,
+  11
+ ],
+ "rows": [
+  "######################",
+  "######################",
+  "#LLLLLLLLLLLLLLLLLLLL#",
+  "#____________________#",
+  "#____________________#",
+  "#LL________________LL#",
+  "#LL________________LL#",
+  "#____________________#",
+  "#________L__L________#",
+  "#________L__L________#",
+  "#LLLLLLLL____LLLLLLLL#",
+  "##########oo##########"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    10,
+    11
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "farm",
+   "text": "出门",
+   "arrive": [
+    11.0,
+    10.5
+   ],
+   "point": "开局牧棚",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "栏位1": [
+   3.5,
+   3.5
+  ],
+  "栏位2": [
+   8.5,
+   3.5
+  ],
+  "栏位3": [
+   13.5,
+   3.5
+  ],
+  "栏位4": [
+   18.5,
+   3.5
+  ],
+  "栏位5": [
+   3.5,
+   9.5
+  ],
+  "栏位6": [
+   7.5,
+   9.5
+  ],
+  "栏位7": [
+   15.5,
+   9.5
+  ],
+  "栏位8": [
+   19.5,
+   9.5
+  ],
+  "槽头前": [
+   3.5,
+   5.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "a1",
+   "name": "牧棚",
+   "rect": [
+    1,
+    2,
+    20,
+    9
+   ],
+   "wall": "wall_barn",
+   "floor": "floor_straw",
+   "beam": -1
+  }
+ ],
+ "gaps": [
+  [
+   10,
+   11
+  ],
+  [
+   11,
+   11
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "upgrade/barn_trough_5",
+   1,
+   2,
+   5,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_5",
+   6,
+   2,
+   5,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_5",
+   11,
+   2,
+   5,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_5",
+   16,
+   2,
+   5,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   1,
+   10,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   5,
+   10,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   13,
+   10,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   17,
+   10,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_feed_bin",
+   1,
+   5,
+   2,
+   2
+  ],
+  [
+   "f",
+   "upgrade/barn_hay",
+   19,
+   5,
+   2,
+   2
+  ],
+  [
+   "f",
+   "upgrade/barn_tool_rack",
+   9,
+   8,
+   1,
+   2
+  ],
+  [
+   "f",
+   "upgrade/barn_buckets",
+   12,
+   8,
+   1,
+   2
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   6,
+   5.0
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   11,
+   5.0
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   16,
+   5.0
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   5,
+   10.0
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   17,
+   10.0
+  ]
+ ]
+}

@@ -1,0 +1,1213 @@
+{
+  "items": [
+    {
+      "id": "turnip",
+      "name": "萝卜",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "potato",
+      "name": "土豆",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "egg",
+      "name": "鸡蛋",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "wood",
+      "name": "木材",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "fiber",
+      "name": "纤维",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "bait",
+      "name": "鱼饵",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "wild_berry",
+      "name": "野莓",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "milk",
+      "name": "牛奶",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "insect_jelly",
+      "name": "虫果冻",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "apple",
+      "name": "苹果",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "tomato",
+      "name": "番茄",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "stone",
+      "name": "石头",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "mushroom",
+      "name": "蘑菇",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_strawberry_jam",
+      "name": "配方：草莓酱",
+      "recipe_id": "strawberry_jam",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_tomato_egg",
+      "name": "配方：番茄炒蛋",
+      "recipe_id": "tomato_egg",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_pumpkin_pie",
+      "name": "配方：南瓜饼",
+      "recipe_id": "pumpkin_pie",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_cabbage_stew",
+      "name": "配方：白菜炖菜",
+      "recipe_id": "cabbage_stew",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_melon_smoothie",
+      "name": "配方：甜瓜冰沙",
+      "recipe_id": "melon_smoothie",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_strawberry_roll",
+      "name": "配方：草莓奶油卷",
+      "recipe_id": "strawberry_roll",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_steamed_egg",
+      "name": "配方：蒸蛋羹",
+      "recipe_id": "steamed_egg",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_fish_steak",
+      "name": "配方：香煎鱼排",
+      "recipe_id": "fish_steak",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_apple_pie",
+      "name": "配方：苹果派",
+      "recipe_id": "apple_pie",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_mixed_casserole",
+      "name": "配方：什锦砂锅",
+      "recipe_id": "mixed_casserole",
+      "status": "observed_existing_id"
+    },
+    {
+      "id": "recipe_fruit_icecream",
+      "name": "配方：水果冰淇淋",
+      "recipe_id": "fruit_icecream",
+      "status": "observed_existing_id"
+    }
+  ],
+  "recipes": [
+    {
+      "recipe_id": "strawberry_jam",
+      "recipe_item_id": "recipe_strawberry_jam",
+      "name": "草莓酱",
+      "basic": false,
+      "ingredients": {
+        "strawberry": 3
+      },
+      "kitchen_id": null,
+      "required_house_level": 0,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 500,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:15dad09015a31dd39f13",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8787,
+            "line_end": 8787,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "草莓为春作物，初熟 8 日、再生 4 日；需 3 个。无厨具门槛。果酱罐可另行产出同名料理，保留该加工来源。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 404,
+          "line_end": 404,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_strawberry_jam": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "strawberry_jam"
+          }
+        },
+        "dedupe_key": "recipe_known:strawberry_jam",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "tomato_egg",
+      "recipe_item_id": "recipe_tomato_egg",
+      "name": "番茄炒蛋",
+      "basic": false,
+      "ingredients": {
+        "tomato": 1,
+        "egg": 1
+      },
+      "kitchen_id": "frying_pan",
+      "required_house_level": 1,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 600,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:5e1ac87a2e0cc719eedd",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8815,
+            "line_end": 8815,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "番茄为夏作物；鸡蛋需要养鸡、喂养并产出普通 egg。需要平底锅与 1 级房屋。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 405,
+          "line_end": 405,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_tomato_egg": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "tomato_egg"
+          }
+        },
+        "dedupe_key": "recipe_known:tomato_egg",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "pumpkin_pie",
+      "recipe_item_id": "recipe_pumpkin_pie",
+      "name": "南瓜饼",
+      "basic": false,
+      "ingredients": {
+        "pumpkin": 1,
+        "egg": 1
+      },
+      "kitchen_id": "oven",
+      "required_house_level": 2,
+      "current_acquisition": {
+        "status": "registered_item_without_live_acquisition_source_found",
+        "preserve_existing_sources": true,
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/runtime/game_config.gd",
+            "line_start": 408,
+            "line_end": 408,
+            "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 31,
+            "line_end": 31,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ],
+        "negative_search_scope": [
+          "runtime",
+          "core",
+          "config"
+        ],
+        "note": "非全仓不存在证明：当前生产、商店、邮件与进度配置未找到实际授予路径；旧档案愿望或待定剧情只属历史设计，不是 V4.1 已实现事件。"
+      },
+      "material_access_risk": "南瓜为秋作物且生长 12 日；另需普通鸡蛋。烤箱及 2 级房屋使其不适合作为开局可立刻完成的任务。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 408,
+          "line_end": 408,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_pumpkin_pie": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "pumpkin_pie"
+          }
+        },
+        "dedupe_key": "recipe_known:pumpkin_pie",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "cabbage_stew",
+      "recipe_item_id": "recipe_cabbage_stew",
+      "name": "白菜炖菜",
+      "basic": false,
+      "ingredients": {
+        "cabbage": 1,
+        "spinach": 1
+      },
+      "kitchen_id": "clay_pot",
+      "required_house_level": 2,
+      "current_acquisition": {
+        "status": "registered_item_without_live_acquisition_source_found",
+        "preserve_existing_sources": true,
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/runtime/game_config.gd",
+            "line_start": 409,
+            "line_end": 409,
+            "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 31,
+            "line_end": 31,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ],
+        "negative_search_scope": [
+          "runtime",
+          "core",
+          "config"
+        ],
+        "note": "非全仓不存在证明：当前生产、商店、邮件与进度配置未找到实际授予路径；旧档案愿望或待定剧情只属历史设计，不是 V4.1 已实现事件。"
+      },
+      "material_access_risk": "白菜、菠菜为冬作物。常规杂货种子需 winter_seeds；秋作物捐献章会送种并解锁。白菜还有周六早市备选来源，不能写成唯一来源。需砂锅与 2 级房屋。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 409,
+          "line_end": 409,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_cabbage_stew": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "cabbage_stew"
+          }
+        },
+        "dedupe_key": "recipe_known:cabbage_stew",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "melon_smoothie",
+      "recipe_item_id": "recipe_melon_smoothie",
+      "name": "甜瓜冰沙",
+      "basic": false,
+      "ingredients": {
+        "melon": 1
+      },
+      "kitchen_id": "dessert_table",
+      "required_house_level": 3,
+      "current_acquisition": {
+        "status": "registered_item_without_live_acquisition_source_found",
+        "preserve_existing_sources": true,
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/runtime/game_config.gd",
+            "line_start": 410,
+            "line_end": 410,
+            "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 31,
+            "line_end": 31,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ],
+        "negative_search_scope": [
+          "runtime",
+          "core",
+          "config"
+        ],
+        "note": "非全仓不存在证明：当前生产、商店、邮件与进度配置未找到实际授予路径；旧档案愿望或待定剧情只属历史设计，不是 V4.1 已实现事件。"
+      },
+      "material_access_risk": "甜瓜为夏作物、生长 12 日；甜品台需 3 级房屋，资金与房屋材料门槛较高。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 410,
+          "line_end": 410,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_melon_smoothie": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "melon_smoothie"
+          }
+        },
+        "dedupe_key": "recipe_known:melon_smoothie",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "strawberry_roll",
+      "recipe_item_id": "recipe_strawberry_roll",
+      "name": "草莓奶油卷",
+      "basic": false,
+      "ingredients": {
+        "strawberry": 2,
+        "milk": 1,
+        "egg": 1
+      },
+      "kitchen_id": "oven",
+      "required_house_level": 2,
+      "current_acquisition": {
+        "status": "registered_item_without_live_acquisition_source_found",
+        "preserve_existing_sources": true,
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/runtime/game_config.gd",
+            "line_start": 411,
+            "line_end": 411,
+            "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 31,
+            "line_end": 31,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ],
+        "negative_search_scope": [
+          "runtime",
+          "core",
+          "config"
+        ],
+        "note": "非全仓不存在证明：当前生产、商店、邮件与进度配置未找到实际授予路径；旧档案愿望或待定剧情只属历史设计，不是 V4.1 已实现事件。"
+      },
+      "material_access_risk": "春草莓、普通牛奶及普通鸡蛋；牛奶涉及奶牛、挤奶器与饲养。需烤箱及 2 级房屋。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 411,
+          "line_end": 411,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_strawberry_roll": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "strawberry_roll"
+          }
+        },
+        "dedupe_key": "recipe_known:strawberry_roll",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "steamed_egg",
+      "recipe_item_id": "recipe_steamed_egg",
+      "name": "蒸蛋羹",
+      "basic": false,
+      "ingredients": {
+        "egg": 2
+      },
+      "kitchen_id": "steamer",
+      "required_house_level": 1,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 800,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:4b250b15a3f250bdcfd8",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8843,
+            "line_end": 8843,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "需 2 个普通鸡蛋、蒸笼及 1 级房屋；大鸡蛋没有材料替代规则。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 412,
+          "line_end": 412,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_steamed_egg": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "steamed_egg"
+          }
+        },
+        "dedupe_key": "recipe_known:steamed_egg",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "fish_steak",
+      "recipe_item_id": "recipe_fish_steak",
+      "name": "香煎鱼排",
+      "basic": false,
+      "ingredients": {
+        "content:fish:43f10f589664589548e9": 1
+      },
+      "kitchen_id": "frying_pan",
+      "required_house_level": 1,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 1000,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:f4026c0b78e94a617532",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8871,
+            "line_end": 8871,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "材料必须是稳定 ID 的鲈鱼，不接受通用 fish 或其他鱼。当前鲈鱼配置为春夏、6–20 时；需平底锅及 1 级房屋。钓点属于仓库现行候选地图信息，不移作 V4.1 已定地名。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 413,
+          "line_end": 413,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_fishing.gd",
+          "line_start": 7,
+          "line_end": 7,
+          "sha256": "9bee75cba84caf1fd16cce28c2125c8c00a61843c5880d8692f1d2da91bcde05"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_fishing.gd",
+          "line_start": 28,
+          "line_end": 48,
+          "sha256": "9bee75cba84caf1fd16cce28c2125c8c00a61843c5880d8692f1d2da91bcde05"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_session.gd",
+          "line_start": 657,
+          "line_end": 657,
+          "sha256": "b120986725439db3baae3231f8710864e4e6f932b8bc34bbec2365ac9422902c"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_fish_steak": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "fish_steak"
+          }
+        },
+        "dedupe_key": "recipe_known:fish_steak",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "apple_pie",
+      "recipe_item_id": "recipe_apple_pie",
+      "name": "苹果派",
+      "basic": false,
+      "ingredients": {
+        "apple": 2,
+        "egg": 1
+      },
+      "kitchen_id": "oven",
+      "required_house_level": 2,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 1500,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:2ab17e4f311cf47bee27",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8899,
+            "line_end": 8899,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "苹果果树成长 28 日、秋季结果；需要普通鸡蛋、烤箱及 2 级房屋。不以随机刮风掉落作任务必备来源。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 414,
+          "line_end": 414,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_apple_pie": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "apple_pie"
+          }
+        },
+        "dedupe_key": "recipe_known:apple_pie",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "mixed_casserole",
+      "recipe_item_id": "recipe_mixed_casserole",
+      "name": "什锦砂锅",
+      "basic": false,
+      "ingredients": {
+        "cabbage": 1,
+        "potato": 1,
+        "mushroom": 1
+      },
+      "kitchen_id": "clay_pot",
+      "required_house_level": 2,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 1500,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:b83ebc48a7ec12680a95",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8927,
+            "line_end": 8927,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "冬白菜、春土豆、秋蘑菇跨季组合，依赖留存或适用温室等既有渠道；需砂锅与 2 级房屋，不能限短期交货。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 415,
+          "line_end": 415,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_mixed_casserole": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "mixed_casserole"
+          }
+        },
+        "dedupe_key": "recipe_known:mixed_casserole",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    },
+    {
+      "recipe_id": "fruit_icecream",
+      "recipe_item_id": "recipe_fruit_icecream",
+      "name": "水果冰淇淋",
+      "basic": false,
+      "ingredients": {
+        "milk": 1,
+        "strawberry": 1,
+        "peach": 1
+      },
+      "kitchen_id": "dessert_table",
+      "required_house_level": 3,
+      "current_acquisition": {
+        "status": "existing_shop_source",
+        "preserve_existing_sources": true,
+        "price_g": 2500,
+        "shop_legacy_label": "米拉杂货店（9:00–17:00）",
+        "seasons": "全年",
+        "unlock": "—",
+        "reference_id": "source_ref:shop_offers:f56c914db0b6464b6e69",
+        "evidence": [
+          {
+            "path": "F:/gg_game_cloud/config/reference_catalog.json",
+            "line_start": 8955,
+            "line_end": 8955,
+            "sha256": "79ad96259cf29a0962138f51da95318132ccd23e540dc7f8aa3c3c2b8a563e0c"
+          },
+          {
+            "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+            "line_start": 164,
+            "line_end": 169,
+            "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+          }
+        ]
+      },
+      "material_access_risk": "普通牛奶、春草莓、夏桃跨季组合；桃树成长 28 日；需甜品台及 3 级房屋。不应仅因收到信就认定玩家材料齐全。",
+      "evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 416,
+          "line_end": 416,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 432,
+          "line_end": 441,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/economy_rules.gd",
+          "line_start": 31,
+          "line_end": 31,
+          "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170"
+        }
+      ],
+      "material_evidence": [
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 61,
+          "line_end": 75,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/runtime/game_config.gd",
+          "line_start": 358,
+          "line_end": 367,
+          "sha256": "5829336d857bb89013ffa148e84913b59f53d2d93b8fe3599eb98889578b286f"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/livestock_domain.gd",
+          "line_start": 11,
+          "line_end": 12,
+          "sha256": "606824656a9fff676aa1a4254f7f3b45dfe8c919d2a7c06a673433aa768f7eae"
+        },
+        {
+          "path": "F:/gg_game_cloud/core/production_domain.gd",
+          "line_start": 153,
+          "line_end": 170,
+          "sha256": "5594758dbaaefd1fc718f27beccd2a71ae11276bc2cfc54a17a055e837dcb552"
+        }
+      ],
+      "mail_grant_proposal": {
+        "attachments": {
+          "recipe_fruit_icecream": 1
+        },
+        "learn_command": {
+          "action": "learn_recipe",
+          "args": {
+            "recipe_id": "fruit_icecream"
+          }
+        },
+        "dedupe_key": "recipe_known:fruit_icecream",
+        "status": "requires_new_delivery_configuration_and_known_recipe_guard"
+      }
+    }
+  ],
+  "evidence": {
+    "path": "F:\\gg_game_cloud\\runtime\\economy_rules.gd",
+    "sha256": "0bf2aa879092e9523e85e8dcf8d97a71b4259b830bb3538c7a4058ba49d3c170",
+    "anchors": [
+      "CURRENT_BINDINGS",
+      "NEW_BINDINGS",
+      "Crops.prepare_configuration"
+    ]
+  },
+  "limits": "现有ID已核查，地图/可达来源需接入时再校验；仅允许表内附件与委托目标"
+}

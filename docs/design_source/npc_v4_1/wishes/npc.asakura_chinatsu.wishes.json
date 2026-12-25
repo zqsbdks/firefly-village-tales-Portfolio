@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.2.0",
+  "npc_id": "npc.asakura_chinatsu",
+  "npc_name": "朝仓千夏",
+  "status": "editorial_draft_no_wish_mechanics",
+  "wish_count": 10,
+  "wishes": [
+    {
+      "id": "npc.asakura_chinatsu.wish_01",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 1,
+      "unlock_to_heart": 2,
+      "title": "纸花·整理",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看纸花，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我正想整理一下纸花，但还没有想好从哪里下手。你能帮我看看，给个建议吗？"
+        ],
+        "progress": [
+          "纸花还放在那里，不用特意赶时间。"
+        ],
+        "complete": [
+          "这个办法挺好，我想试试。谢谢你愿意听我说。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_03",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 3,
+      "unlock_to_heart": 4,
+      "title": "纸玩具·换个做法",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看纸玩具，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我准备换种方法弄纸玩具。你若有空，愿意帮我做个选择吗？"
+        ],
+        "progress": [
+          "那件关于纸玩具的小事，我还没决定。"
+        ],
+        "complete": [
+          "你这么说，我倒是有了另一种思路。多谢。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_05",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 5,
+      "unlock_to_heart": 6,
+      "title": "彩绳·小小试验",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看彩绳，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "关于彩绳，我想做个小试验。你愿不愿意帮我核对一下？"
+        ],
+        "progress": [
+          "我还在等你有空一起看看彩绳。"
+        ],
+        "complete": [
+          "果然换个人来看，会发现我忽略的地方。谢谢。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_07",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 7,
+      "unlock_to_heart": 8,
+      "title": "糕点·听听意见",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看糕点，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我在犹豫糕点该怎么处理。你能听听我的想法，再说说你的意见吗？"
+        ],
+        "progress": [
+          "不着急。关于糕点，我也想再想想。"
+        ],
+        "complete": [
+          "我知道该怎么处理了。谢谢你没有替我急着决定。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_09",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 9,
+      "unlock_to_heart": 10,
+      "title": "喜剧·留个纪念",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看喜剧，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我想把喜剧留作一个小纪念。可以请你帮忙看看怎样比较合适吗？"
+        ],
+        "progress": [
+          "喜剧还没收起来，等你有空再说。"
+        ],
+        "complete": [
+          "这样就好了。一个小小的念头，也算认真留下了。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_11",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 11,
+      "unlock_to_heart": 12,
+      "title": "纸花·一起挑选",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "与已确认的恋人一起就纸花做一次简单决定",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我有件关于纸花的小事，想听听你的意见。我们找个空闲一起决定，好吗？"
+        ],
+        "progress": [
+          "那件关于纸花的小事还没定下来。我等你有空。"
+        ],
+        "complete": [
+          "和你一起做决定，感觉比独自想半天轻松。谢谢。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "dating"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_13",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 13,
+      "unlock_to_heart": 14,
+      "title": "纸玩具·再试一次",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "与已确认的恋人一起就纸玩具做一次简单决定",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我有件关于纸玩具的小事，想听听你的意见。我们找个空闲一起决定，好吗？"
+        ],
+        "progress": [
+          "那件关于纸玩具的小事还没定下来。我等你有空。"
+        ],
+        "complete": [
+          "和你一起做决定，感觉比独自想半天轻松。谢谢。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "dating"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_15",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 15,
+      "unlock_to_heart": 16,
+      "title": "彩绳·家里的小角落",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "与同住农场的配偶一起整理或欣赏彩绳相关的小事",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我想找个不忙的时候，一起收拾一下彩绳。你愿意陪我吗？"
+        ],
+        "progress": [
+          "关于彩绳的事还没忙完。家里的事不必抢这一会儿。"
+        ],
+        "complete": [
+          "这样挺好。日子里这些不起眼的小事，和你一起做也很有意思。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "married"
+        ],
+        "spouse_npc_id": "must_match_npc"
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_17",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 17,
+      "unlock_to_heart": 18,
+      "title": "糕点·闲下来的约定",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "与同住农场的配偶一起整理或欣赏糕点相关的小事",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我想找个不忙的时候，一起收拾一下糕点。你愿意陪我吗？"
+        ],
+        "progress": [
+          "关于糕点的事还没忙完。家里的事不必抢这一会儿。"
+        ],
+        "complete": [
+          "这样挺好。日子里这些不起眼的小事，和你一起做也很有意思。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "married"
+        ],
+        "spouse_npc_id": "must_match_npc"
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.asakura_chinatsu.wish_19",
+      "npc_id": "npc.asakura_chinatsu",
+      "required_heart": 19,
+      "unlock_to_heart": 20,
+      "title": "喜剧·今晚的小事",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "与同住农场的配偶一起整理或欣赏喜剧相关的小事",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我想找个不忙的时候，一起收拾一下喜剧。你愿意陪我吗？"
+        ],
+        "progress": [
+          "关于喜剧的事还没忙完。家里的事不必抢这一会儿。"
+        ],
+        "complete": [
+          "这样挺好。日子里这些不起眼的小事，和你一起做也很有意思。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "married"
+        ],
+        "spouse_npc_id": "must_match_npc"
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    }
+  ]
+}

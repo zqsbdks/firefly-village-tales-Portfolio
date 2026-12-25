@@ -1,0 +1,15 @@
+{
+ "schema": "control_feel",
+ "note": "操作手感（2026-11-15 玩家体验会话，检查和改前改后数值见 docs/gameplay/操作手感检查_20261115.md）。只有界面 ui/clear_farm/farm.gd 读，不进存档指纹。单位：一格 16 世界单位。",
+ "run_speed": 75.0,
+ "walk_speed": 30.0,
+ "speed_note": "跑、走速度（2026-11-16 用户定：走路速度要统一，不跟镜头变）：按格对齐星露谷，跑约 4.7 格/秒、走约 1.9 格/秒（一格 16 单位）。原来跑 115、走 78。",
+ "corner_nudge": 7.0,
+ "corner_nudge_speed": 0.8,
+ "wall_contact": 0.25,
+ "tool_buffer": 1,
+ "gift_confirm_note": "举着东西对着村民互动就是送礼（2026-11-16 用户定，照星露谷不确认）。只有贵重的（单价不低于 min_price）和不可再得的（categories 里的物品类别，比物品的 cls 或 category，如古物 relic，不论价钱）先问一句“把××送给××？”，免得手滑送掉。disliked（2026-11-16 主管定）：村里人多半不爱收、又常拿在手上的基础材料也先问一句（礼物喜好表里全村“不喜欢”“讨厌”的五类：材料 material 木材石头纤维、矿石 ore、饲料 feed、钓饵钓具 bait、垃圾 junk），确认框多一句“这类东西村里人多半不爱收”；disliked_items 可以按物品编号单独加。",
+ "gift_confirm": {"min_price": 500, "categories": ["relic"], "disliked": ["material", "ore", "feed", "bait", "junk"], "disliked_items": []},
+ "foot_box_note": "脚底碰撞框（2026-11-15 第三批，照星露谷约 0.75 格宽，取 11 单位约 0.69 格：农场上两棵树中间的一格宽口子只空出 12，框 12 宽要正好对准才过，留 1 单位余量）：脚底点往左右各 half_width、往上 up、往下 down 单位，这一块里都能走才算能站（只管主角走路；放东西、摆人、测试照旧按脚底一点）。一格宽的路口、门口宽 16，框宽 11，左右各有 2.5 单位余量，差得多时靠擦角滑入对齐。",
+ "foot_box": {"half_width": 5.5, "up": 4.0, "down": 1.0}
+}

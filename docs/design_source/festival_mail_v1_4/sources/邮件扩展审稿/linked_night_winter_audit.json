@@ -1,0 +1,45 @@
+{
+  "scope": "authored_text_static_coverage_and_manual_source_review",
+  "engine_executed": false,
+  "count": 460,
+  "kind_counts": {
+    "wish_offer": 115,
+    "wish_progress": 115,
+    "wish_thanks": 115,
+    "story_invitation": 115
+  },
+  "length_min_han": 59,
+  "length_max_han": 83,
+  "checks": {
+    "exact_460": true,
+    "exact_18_people": true,
+    "exact_source_coverage": true,
+    "unique_target_stage": true,
+    "115_each_kind": true,
+    "two_complete_paragraphs": true,
+    "length_45_100_han": true,
+    "unique_full_bodies": true,
+    "canonical_signatures": true,
+    "exact_event_tokens": true,
+    "no_tokens_in_wish_letters": true,
+    "no_new_task_or_attachment_fields": true,
+    "momo_invites_daytime_public": true
+  },
+  "all_static_checks_pass": true,
+  "source_sha256": "77ce65d94c453bb13a24f7ed8ade06b088530f59e1ee8762805dd5fba0aa305d",
+  "manual_review": [
+    "18人人设及原voice_sample/dialogue_samples/life_and_wish逐人复核。",
+    "115心愿正文仅通知原ID的语义，感谢不指定玩家选项、奖励、升心或偶数剧情记忆。",
+    "115剧情信只引出开端，不揭示结局或断言牵手、亲吻、私密留白。",
+    "三枝共享事实用本次具体安排兼容先后；美穗活动邀请不重置是否须参加的既有共识。",
+    "原dating_or_married事件不锁定未婚或婚后；married事件保留农场共居。",
+    "所有地图时间由候选占位承接，原ready条件及适配器未实现状态仍由主包负责。",
+    "末审自然化18处：移除祭典公告、新路线确认、离别故事及感谢信无任务等不必要的守则解释，改为人物自身关注。"
+  ],
+  "needs_integration_review": [
+    "源wish_01至wish_09的unpartnered条件及旧档晚补规则未改写。",
+    "原心愿均未由本文新增可执行目标；需权威适配才能触发邮件。",
+    "配偶发送渠道、真实ready/active/completed前提、跳过节流与旧档去重均需主程序验收。"
+  ],
+  "authored_file_sha256": "d23a46d18f09745e567d514416c25ed1869244038f313a91ffb3cd574c26e5b0"
+}

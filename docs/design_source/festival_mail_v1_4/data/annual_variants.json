@@ -1,0 +1,2338 @@
+{
+  "schema_version": "1.2.0",
+  "cycle": {
+    "A": "existing base edition",
+    "B": "first authored side program",
+    "C": "second authored side program"
+  },
+  "selection": {
+    "formula": "[A,B,C][(calendar_year-1)%3]",
+    "year_source": "authoritative positive integer calendar year",
+    "not_attendance_count": true,
+    "freeze_when": "first announcement/instance creation; persisted in same annual instance",
+    "legacy_active": "keep original revision/A until this instance closes; do not inject a new show mid-event",
+    "source_truth": "calendar year alone never implies previous attendance"
+  },
+  "state_machine": {
+    "initial": "AVAILABLE",
+    "states": [
+      "AVAILABLE",
+      "PRESENTING",
+      "CHOOSING",
+      "COMMITTED",
+      "CLOSED_UNCHOSEN"
+    ],
+    "transitions": [
+      {
+        "from": "AVAILABLE",
+        "event": "open",
+        "to": "PRESENTING",
+        "guard": "valid annual variant and before_core and legal anchor",
+        "effect": "resume cursor; if cursor >= 2 enter CHOOSING"
+      },
+      {
+        "from": "PRESENTING",
+        "event": "segment_finished or skip_visual",
+        "to": "PRESENTING or CHOOSING",
+        "guard": "current segment exists",
+        "effect": "advance visual cursor only; never choose an option"
+      },
+      {
+        "from": "CHOOSING",
+        "event": "confirm_choice",
+        "to": "COMMITTED",
+        "guard": "option_id in three authored options or leave_blank or explicitly supported quiet",
+        "effect": "persist choice once; then display response; no inventory or source-event writes"
+      },
+      {
+        "from": "AVAILABLE/PRESENTING/CHOOSING",
+        "event": "leave_for_now",
+        "to": "AVAILABLE",
+        "guard": "window still open",
+        "effect": "retain cursor, no choice, no penalty"
+      },
+      {
+        "from": "AVAILABLE/PRESENTING/CHOOSING",
+        "event": "close_window",
+        "to": "CLOSED_UNCHOSEN",
+        "guard": "core starts or event closes",
+        "effect": "no forced choice; can read public program archive later"
+      },
+      {
+        "from": "COMMITTED",
+        "event": "reopen/confirm_choice/close_window",
+        "to": "COMMITTED",
+        "guard": "same instance",
+        "effect": "read-only replay, never change chosen option"
+      }
+    ],
+    "clock": "use existing dialogue/cutscene pause; no automatic wait, date advance, scoring-time consumption or year rollover",
+    "archive_after_core": "public program description and committed choice may be read as static archive; not an active add-on, no new choice and no before_core NPC annual lines",
+    "restart_on_read": "restore cursor and choice only with the owning durable-save policy; no claim of mid-day save support"
+  },
+  "programs": [
+    {
+      "id": "festival.spring_circus.annual.B",
+      "festival_id": "festival.spring_circus",
+      "variant": "B",
+      "title": "纸环与影子",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.spring_circus.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.spring_circus.annual.B.step.1",
+          "kind": "visual",
+          "direction": "演员把纸环移近布幕，圆影由小变大。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_circus.annual.B.step.2",
+          "kind": "visual",
+          "direction": "纸鸟从圆影中穿过；翻转纸片，展开一束纸花。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_circus.annual.B.step.3",
+          "kind": "choice",
+          "direction": "三个剪影并排停留，玩家选择喜欢的一个，或直接退出。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "ring",
+          "label": "纸环",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_circus.annual.B.choice.ring"
+        },
+        {
+          "id": "bird",
+          "label": "纸鸟",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_circus.annual.B.choice.bird"
+        },
+        {
+          "id": "flower",
+          "label": "花束",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_circus.annual.B.choice.flower"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.spring_circus.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.fujino_sohei",
+      "mail_appendix": "今年添了一段纸环影戏，喜欢的剪影可以留在年度纪念页；三项互动的规则照常。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.fujino_sohei",
+        "helper_npc_ids": [],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": "reuse original anonymous temporary stage actors without permanent NPC IDs"
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.spring_circus.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.spring_circus.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.spring_circus.annual.B.host_close"
+    },
+    {
+      "id": "festival.spring_circus.annual.C",
+      "festival_id": "festival.spring_circus",
+      "variant": "C",
+      "title": "倒序谢幕",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.spring_circus.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.spring_circus.annual.C.step.1",
+          "kind": "visual",
+          "direction": "布幕后先递出花束，演员朝空着的台口行礼。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_circus.annual.C.step.2",
+          "kind": "visual",
+          "direction": "纸鸟、彩球依次从布幕两端递出，演员发现道具次序反了，互相交换。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_circus.annual.C.step.3",
+          "kind": "choice",
+          "direction": "三种谢幕彩带样式同时展示，玩家任选纹样作纪念。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "bouquet",
+          "label": "花束彩带",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_circus.annual.C.choice.bouquet"
+        },
+        {
+          "id": "bird",
+          "label": "纸鸟彩带",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_circus.annual.C.choice.bird"
+        },
+        {
+          "id": "ball",
+          "label": "彩球彩带",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_circus.annual.C.choice.ball"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.spring_circus.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.fujino_sohei",
+      "mail_appendix": "今年有“倒序谢幕”小戏和三种纪念彩带纹样，正场演出与互动分数照常。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.fujino_sohei",
+        "helper_npc_ids": [],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": "reuse original anonymous temporary stage actors without permanent NPC IDs"
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.spring_circus.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.spring_circus.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.spring_circus.annual.C.host_close"
+    },
+    {
+      "id": "festival.summer_insect_tournament.annual.B",
+      "festival_id": "festival.summer_insect_tournament",
+      "variant": "B",
+      "title": "动作观察册",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.summer_insect_tournament.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.summer_insect_tournament.annual.B.step.1",
+          "kind": "visual",
+          "direction": "工作人员展示合法演示虫的起步慢动作；无攻击和胜负。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.summer_insect_tournament.annual.B.step.2",
+          "kind": "visual",
+          "direction": "画面依次显示转向、停步，图示标明仅为动作观察。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.summer_insect_tournament.annual.B.step.3",
+          "kind": "choice",
+          "direction": "三帧并列，玩家任选一帧记入年度页；演示虫来源取已解锁公共展示池。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "start",
+          "label": "起步",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.summer_insect_tournament.annual.B.choice.start"
+        },
+        {
+          "id": "turn",
+          "label": "转向",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.summer_insect_tournament.annual.B.choice.turn"
+        },
+        {
+          "id": "stop",
+          "label": "停步",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.summer_insect_tournament.annual.B.choice.stop"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.summer_insect_tournament.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.fujino_sohei",
+      "mail_appendix": "赛前增加三段动作观察，空手也能选一帧留念；八人赛制和战斗规则照常。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.fujino_sohei",
+        "helper_npc_ids": [
+          "npc.nanjo_ritsu"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.summer_insect_tournament.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.summer_insect_tournament.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.summer_insect_tournament.annual.B.host_close"
+    },
+    {
+      "id": "festival.summer_insect_tournament.annual.C",
+      "festival_id": "festival.summer_insect_tournament",
+      "variant": "C",
+      "title": "纹样应援牌",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.summer_insect_tournament.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.summer_insect_tournament.annual.C.step.1",
+          "kind": "visual",
+          "direction": "工作人员把叶、点、线三种中性纹样牌展开，不印选手姓名。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.summer_insect_tournament.annual.C.step.2",
+          "kind": "visual",
+          "direction": "三牌轮流举起，观众用动作回应；无投票栏或支持率。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.summer_insect_tournament.annual.C.step.3",
+          "kind": "choice",
+          "direction": "玩家选纹样或只看，演示结束后应援牌退到背景层。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "leaf",
+          "label": "叶纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.summer_insect_tournament.annual.C.choice.leaf"
+        },
+        {
+          "id": "dot",
+          "label": "点纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.summer_insect_tournament.annual.C.choice.dot"
+        },
+        {
+          "id": "line",
+          "label": "线纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.summer_insect_tournament.annual.C.choice.line"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.summer_insect_tournament.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.fujino_sohei",
+      "mail_appendix": "今年备了叶、点、线三种应援牌纹样，可自由挑选留念，不影响任何选手属性。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.fujino_sohei",
+        "helper_npc_ids": [
+          "npc.nanjo_ritsu"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.summer_insect_tournament.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.summer_insect_tournament.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.summer_insect_tournament.annual.C.host_close"
+    },
+    {
+      "id": "festival.spring_water_fireworks.annual.B",
+      "festival_id": "festival.spring_water_fireworks",
+      "variant": "B",
+      "title": "折扇花纹",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.spring_water_fireworks.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.spring_water_fireworks.annual.B.step.1",
+          "kind": "visual",
+          "direction": "纸扇在柔光下缓慢展开，展示波纹、扇纹、点纹。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_water_fireworks.annual.B.step.2",
+          "kind": "visual",
+          "direction": "布幕呈现纸扇投影，光线只渐变，不闪烁。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_water_fireworks.annual.B.step.3",
+          "kind": "choice",
+          "direction": "三张纸卡放在同一画面，玩家选择或留白；纸卡不写私人愿望。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "wave",
+          "label": "波纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_water_fireworks.annual.B.choice.wave"
+        },
+        {
+          "id": "fan",
+          "label": "扇纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_water_fireworks.annual.B.choice.fan"
+        },
+        {
+          "id": "dot",
+          "label": "点纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_water_fireworks.annual.B.choice.dot"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.spring_water_fireworks.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.asakura_masaomi",
+      "mail_appendix": "今晚增设折扇灯影与三种纪念纸卡；遇天气调整，纸扇节目仍可在候选遮蔽场地呈现。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.asakura_masaomi",
+        "helper_npc_ids": [
+          "npc.takahashi_yuki"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.spring_water_fireworks.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.spring_water_fireworks.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.spring_water_fireworks.annual.B.host_close"
+    },
+    {
+      "id": "festival.spring_water_fireworks.annual.C",
+      "festival_id": "festival.spring_water_fireworks",
+      "variant": "C",
+      "title": "留白画框",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.spring_water_fireworks.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.spring_water_fireworks.annual.C.step.1",
+          "kind": "visual",
+          "direction": "一张普通色纸在宽边、窄边、圆角三个纸框中轮流展示。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_water_fireworks.annual.C.step.2",
+          "kind": "visual",
+          "direction": "镜头仅示构图差别，不拍玩家或NPC，不生成照片。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.spring_water_fireworks.annual.C.step.3",
+          "kind": "choice",
+          "direction": "玩家任选纪念框；中心保持抽象颜色，不补造实际看见烟花的记录。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "wide",
+          "label": "宽边",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_water_fireworks.annual.C.choice.wide"
+        },
+        {
+          "id": "narrow",
+          "label": "窄边",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_water_fireworks.annual.C.choice.narrow"
+        },
+        {
+          "id": "round",
+          "label": "圆角",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.spring_water_fireworks.annual.C.choice.round"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.spring_water_fireworks.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.asakura_masaomi",
+      "mail_appendix": "今年可挑宽边、窄边或圆角纪念画框；无需拍照，正常花火和天气替代节目均可参加。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.asakura_masaomi",
+        "helper_npc_ids": [
+          "npc.takahashi_yuki"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.spring_water_fireworks.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.spring_water_fireworks.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.spring_water_fireworks.annual.C.host_close"
+    },
+    {
+      "id": "festival.sea_boat_banquet.annual.B",
+      "festival_id": "festival.sea_boat_banquet",
+      "variant": "B",
+      "title": "桌边故事卡",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.sea_boat_banquet.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.sea_boat_banquet.annual.B.step.1",
+          "kind": "visual",
+          "direction": "风、餐具、归途三张故事卡放在桌面，岸席与船上提供同样内容。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.sea_boat_banquet.annual.B.step.2",
+          "kind": "visual",
+          "direction": "玩家选一张，显示对应短故事；也可选“安静待会儿”而不播任何故事。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.sea_boat_banquet.annual.B.step.3",
+          "kind": "choice",
+          "direction": "餐桌画面停留，故事结束后只记录选择，不切换船舱或强制登船。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "wind",
+          "label": "风",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.sea_boat_banquet.annual.B.choice.wind"
+        },
+        {
+          "id": "tableware",
+          "label": "餐具",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.sea_boat_banquet.annual.B.choice.tableware"
+        },
+        {
+          "id": "homeward",
+          "label": "归途",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.sea_boat_banquet.annual.B.choice.homeward"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.sea_boat_banquet.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": {
+        "id": "quiet",
+        "label": "安静待会儿",
+        "response_text": null,
+        "effects": [
+          "complete_addon_without_story"
+        ]
+      },
+      "host_npc_id": "npc.hamano_shokichi",
+      "mail_appendix": "今年船上与岸席都放了桌边故事卡，可选普通生活小故事，也可安静用餐。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.hamano_shokichi",
+        "helper_npc_ids": [],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.sea_boat_banquet.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.sea_boat_banquet.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.sea_boat_banquet.annual.B.host_close"
+    },
+    {
+      "id": "festival.sea_boat_banquet.annual.C",
+      "festival_id": "festival.sea_boat_banquet",
+      "variant": "C",
+      "title": "分餐色签",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.sea_boat_banquet.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.sea_boat_banquet.annual.C.step.1",
+          "kind": "visual",
+          "direction": "餐巾依次折成扇形、平角和小三角，只展示，不要求玩家操作。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.sea_boat_banquet.annual.C.step.2",
+          "kind": "visual",
+          "direction": "叶纹、格纹、素面三种桌签与餐巾并列。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.sea_boat_banquet.annual.C.step.3",
+          "kind": "choice",
+          "direction": "玩家选一张作年度记号；桌签不改变清淡、丰盛、甜点的分餐选择。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "leaf",
+          "label": "叶纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.sea_boat_banquet.annual.C.choice.leaf"
+        },
+        {
+          "id": "check",
+          "label": "格纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.sea_boat_banquet.annual.C.choice.check"
+        },
+        {
+          "id": "plain",
+          "label": "素面",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.sea_boat_banquet.annual.C.choice.plain"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.sea_boat_banquet.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.hamano_shokichi",
+      "mail_appendix": "今年增设餐巾折形展示和纪念桌签；岸席同样齐全，分餐仍可自由选择。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.hamano_shokichi",
+        "helper_npc_ids": [],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.sea_boat_banquet.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.sea_boat_banquet.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.sea_boat_banquet.annual.C.host_close"
+    },
+    {
+      "id": "festival.autumn_harvest.annual.B",
+      "festival_id": "festival.autumn_harvest",
+      "variant": "B",
+      "title": "收成轮廓册",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.autumn_harvest.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.autumn_harvest.annual.B.step.1",
+          "kind": "visual",
+          "direction": "长、圆、弯三种抽象作物轮廓画卡展开，不绑定新物品。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_harvest.annual.B.step.2",
+          "kind": "visual",
+          "direction": "工作人员把画卡旋转，让同一形状出现不同朝向。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_harvest.annual.B.step.3",
+          "kind": "choice",
+          "direction": "玩家选一种印样；此处没有优劣、品质与作物来源检查。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "long",
+          "label": "长轮廓",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_harvest.annual.B.choice.long"
+        },
+        {
+          "id": "round",
+          "label": "圆轮廓",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_harvest.annual.B.choice.round"
+        },
+        {
+          "id": "bent",
+          "label": "弯轮廓",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_harvest.annual.B.choice.bent"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.autumn_harvest.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.fujino_sohei",
+      "mail_appendix": "今年增设收成轮廓册，空手来观展也能留一枚图样；正式作物评分照常。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.fujino_sohei",
+        "helper_npc_ids": [
+          "npc.tadokoro_sumie"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.autumn_harvest.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.autumn_harvest.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.autumn_harvest.annual.B.host_close"
+    },
+    {
+      "id": "festival.autumn_harvest.annual.C",
+      "festival_id": "festival.autumn_harvest",
+      "variant": "C",
+      "title": "田间便笺",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.autumn_harvest.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.autumn_harvest.annual.C.step.1",
+          "kind": "visual",
+          "direction": "浇水、等待、采收三张公共劳动图卡依次翻开。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_harvest.annual.C.step.2",
+          "kind": "visual",
+          "direction": "工作人员示范把一张图卡贴在公共板上；不配具体NPC成就故事。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_harvest.annual.C.step.3",
+          "kind": "choice",
+          "direction": "玩家选一张或留白；图卡仅表示今日想留下的主题，不验证玩家曾做过该劳动。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "water",
+          "label": "浇水图",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_harvest.annual.C.choice.water"
+        },
+        {
+          "id": "wait",
+          "label": "等待图",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_harvest.annual.C.choice.wait"
+        },
+        {
+          "id": "pick",
+          "label": "采收图",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_harvest.annual.C.choice.pick"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.autumn_harvest.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.fujino_sohei",
+      "mail_appendix": "今年可在纪念板上选择浇水、等待、采收图卡，也可留白，不要求持有作物。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.fujino_sohei",
+        "helper_npc_ids": [
+          "npc.tadokoro_sumie"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.autumn_harvest.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.autumn_harvest.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.autumn_harvest.annual.C.host_close"
+    },
+    {
+      "id": "festival.autumn_fishing.annual.B",
+      "festival_id": "festival.autumn_fishing",
+      "variant": "B",
+      "title": "水面观察卡",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.autumn_fishing.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.autumn_fishing.annual.B.step.1",
+          "kind": "visual",
+          "direction": "平纹、细纹、圆纹三张水面图板依次揭开。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_fishing.annual.B.step.2",
+          "kind": "visual",
+          "direction": "主持将图板并排，只讲形状；不推断下方有哪种鱼。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_fishing.annual.B.step.3",
+          "kind": "choice",
+          "direction": "玩家选一个留在年度页；真实水面或天气替代场地都用同一组画卡。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "flat",
+          "label": "平纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_fishing.annual.B.choice.flat"
+        },
+        {
+          "id": "fine",
+          "label": "细纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_fishing.annual.B.choice.fine"
+        },
+        {
+          "id": "circle",
+          "label": "圆纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_fishing.annual.B.choice.circle"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.autumn_fishing.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.hamano_shokichi",
+      "mail_appendix": "今年赛前加了水面观察卡；图板不提供鱼种线索或咬钩加成，观赛者也能参加。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.hamano_shokichi",
+        "helper_npc_ids": [
+          "npc.hamano_minato"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.autumn_fishing.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.autumn_fishing.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.autumn_fishing.annual.B.host_close"
+    },
+    {
+      "id": "festival.autumn_fishing.annual.C",
+      "festival_id": "festival.autumn_fishing",
+      "variant": "C",
+      "title": "器具示范台",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.autumn_fishing.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.autumn_fishing.annual.C.step.1",
+          "kind": "visual",
+          "direction": "工作人员用展示杆演示浮漂起伏，以图标说明当前只看示范。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_fishing.annual.C.step.2",
+          "kind": "visual",
+          "direction": "画面依次展示收线与放归；无实际鱼获、背包鱼或玩家操作成绩。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_fishing.annual.C.step.3",
+          "kind": "choice",
+          "direction": "三张图并列，玩家选喜欢的一项或跳过，不据此选择比赛策略。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "float",
+          "label": "浮漂",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_fishing.annual.C.choice.float"
+        },
+        {
+          "id": "reel",
+          "label": "收线",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_fishing.annual.C.choice.reel"
+        },
+        {
+          "id": "release",
+          "label": "放归",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_fishing.annual.C.choice.release"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.autumn_fishing.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.hamano_shokichi",
+      "mail_appendix": "今年增设器具与放归示范，使用活动展示物，不耗自己的鱼饵，也不改变正式局时限。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.hamano_shokichi",
+        "helper_npc_ids": [
+          "npc.hamano_minato"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.autumn_fishing.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.autumn_fishing.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.autumn_fishing.annual.C.host_close"
+    },
+    {
+      "id": "festival.autumn_night_parade.annual.B",
+      "festival_id": "festival.autumn_night_parade",
+      "variant": "B",
+      "title": "影子换帽",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.autumn_night_parade.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.autumn_night_parade.annual.B.step.1",
+          "kind": "visual",
+          "direction": "操偶者在布幕后给同一纸偶换圆帽，露出操作杆。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_night_parade.annual.B.step.2",
+          "kind": "visual",
+          "direction": "尖帽、宽檐帽接着登场，纸偶夸张歪头，帽沿遮住自己的眼睛。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_night_parade.annual.B.step.3",
+          "kind": "choice",
+          "direction": "三种剪影并排，玩家选一个；不把它作为三灯谜题答案。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "round",
+          "label": "圆帽",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_night_parade.annual.B.choice.round"
+        },
+        {
+          "id": "point",
+          "label": "尖帽",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_night_parade.annual.B.choice.point"
+        },
+        {
+          "id": "wide",
+          "label": "宽檐帽",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_night_parade.annual.B.choice.wide"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.autumn_night_parade.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.katayama_tatsuo",
+      "mail_appendix": "今年有纸偶换帽小戏，三种帽影可作纪念；寻灯仍使用叶、月、波三种提示。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.katayama_tatsuo",
+        "helper_npc_ids": [],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.autumn_night_parade.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.autumn_night_parade.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.autumn_night_parade.annual.B.host_close"
+    },
+    {
+      "id": "festival.autumn_night_parade.annual.C",
+      "festival_id": "festival.autumn_night_parade",
+      "variant": "C",
+      "title": "纸面具表情",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.autumn_night_parade.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.autumn_night_parade.annual.C.step.1",
+          "kind": "visual",
+          "direction": "辰夫翻出笑脸面具，摆好架势又翻成困脸，动作慢半拍。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_night_parade.annual.C.step.2",
+          "kind": "visual",
+          "direction": "下一页是惊讶脸，演员看见自己的面具也夸张一愣。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.autumn_night_parade.annual.C.step.3",
+          "kind": "choice",
+          "direction": "三张表情并排，玩家选纪念图；不改变永久脸部或装备。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "smile",
+          "label": "笑脸",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_night_parade.annual.C.choice.smile"
+        },
+        {
+          "id": "sleepy",
+          "label": "困脸",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_night_parade.annual.C.choice.sleepy"
+        },
+        {
+          "id": "surprise",
+          "label": "惊讶脸",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.autumn_night_parade.annual.C.choice.surprise"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.autumn_night_parade.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.katayama_tatsuo",
+      "mail_appendix": "今年添了纸面具翻页小戏，可选笑脸、困脸或惊讶脸作纪念，不更改永久外观。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.katayama_tatsuo",
+        "helper_npc_ids": [],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.autumn_night_parade.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.autumn_night_parade.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.autumn_night_parade.annual.C.host_close"
+    },
+    {
+      "id": "festival.winter_craft_exhibition.annual.B",
+      "festival_id": "festival.winter_craft_exhibition",
+      "variant": "B",
+      "title": "材料触感图",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.winter_craft_exhibition.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.winter_craft_exhibition.annual.B.step.1",
+          "kind": "visual",
+          "direction": "展示木纹、布纹、锤纹三幅放大图，纹理来自活动示意素材。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.winter_craft_exhibition.annual.B.step.2",
+          "kind": "visual",
+          "direction": "三幅图由近景切到完整图，说明是观察，不替玩家鉴定物品。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.winter_craft_exhibition.annual.B.step.3",
+          "kind": "choice",
+          "direction": "玩家选纪念页底纹；不购买、不接受订单、不解锁制作。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "wood",
+          "label": "木纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.winter_craft_exhibition.annual.B.choice.wood"
+        },
+        {
+          "id": "cloth",
+          "label": "布纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.winter_craft_exhibition.annual.B.choice.cloth"
+        },
+        {
+          "id": "hammer",
+          "label": "锤纹",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.winter_craft_exhibition.annual.B.choice.hammer"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.winter_craft_exhibition.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.takahashi_yuki",
+      "mail_appendix": "今年新增木纹、布纹、锤纹观察图和纪念底样，不涉及购买或制作解锁。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.takahashi_yuki",
+        "helper_npc_ids": [
+          "npc.morita_tetsuo"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.winter_craft_exhibition.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.winter_craft_exhibition.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.winter_craft_exhibition.annual.B.host_close"
+    },
+    {
+      "id": "festival.winter_craft_exhibition.annual.C",
+      "festival_id": "festival.winter_craft_exhibition",
+      "variant": "C",
+      "title": "用途翻页牌",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.winter_craft_exhibition.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.winter_craft_exhibition.annual.C.step.1",
+          "kind": "visual",
+          "direction": "三张翻页牌展示普通器物用于盛放、握持、装饰的图示。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.winter_craft_exhibition.annual.C.step.2",
+          "kind": "visual",
+          "direction": "同一抽象器形从不同角度呈现，讲解不指定唯一用途。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.winter_craft_exhibition.annual.C.step.3",
+          "kind": "choice",
+          "direction": "玩家选一个图标或留白；不改变展品描述栏或评审分数。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "hold",
+          "label": "盛放",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.winter_craft_exhibition.annual.C.choice.hold"
+        },
+        {
+          "id": "grip",
+          "label": "握持",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.winter_craft_exhibition.annual.C.choice.grip"
+        },
+        {
+          "id": "decorate",
+          "label": "装饰",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.winter_craft_exhibition.annual.C.choice.decorate"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.winter_craft_exhibition.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.takahashi_yuki",
+      "mail_appendix": "今年新增用途翻页牌，可自由选择纪念图标，不代填展品说明，不影响分数。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.takahashi_yuki",
+        "helper_npc_ids": [
+          "npc.morita_tetsuo"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.winter_craft_exhibition.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.winter_craft_exhibition.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.winter_craft_exhibition.annual.C.host_close"
+    },
+    {
+      "id": "festival.year_end_prayer.annual.B",
+      "festival_id": "festival.year_end_prayer",
+      "variant": "B",
+      "title": "留白年笺",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.year_end_prayer.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.year_end_prayer.annual.B.step.1",
+          "kind": "visual",
+          "direction": "横线、圆点、素面三种纸样缓缓展开，纸上没有NPC愿望。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.year_end_prayer.annual.B.step.2",
+          "kind": "visual",
+          "direction": "镜头在空白纸面与灯光之间停留，留一个安静停顿。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.year_end_prayer.annual.B.step.3",
+          "kind": "choice",
+          "direction": "玩家选纸样；愿望仍去原祈愿入口自选，留白不扣任何奖励。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "line",
+          "label": "横线",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.year_end_prayer.annual.B.choice.line"
+        },
+        {
+          "id": "dot",
+          "label": "圆点",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.year_end_prayer.annual.B.choice.dot"
+        },
+        {
+          "id": "plain",
+          "label": "素面",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.year_end_prayer.annual.B.choice.plain"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.year_end_prayer.annual.B.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.asakura_masaomi",
+      "mail_appendix": "今年可选三种留白年笺纸样；不必公开愿望，听钟不自动结束当天或跨年。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.asakura_masaomi",
+        "helper_npc_ids": [
+          "npc.takahashi_yuki"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.year_end_prayer.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.year_end_prayer.annual.B.host_intro",
+      "host_close_dialogue_id": "festival.year_end_prayer.annual.B.host_close"
+    },
+    {
+      "id": "festival.year_end_prayer.annual.C",
+      "festival_id": "festival.year_end_prayer",
+      "variant": "C",
+      "title": "灯影书签",
+      "status": "authored_design_requires_engine_binding",
+      "runtime_enabled": false,
+      "entry": {
+        "parent_states": [
+          "OPEN",
+          "SOCIAL"
+        ],
+        "festival_phase": "before_core",
+        "requires_tags": [
+          "annual_program_announced",
+          "festival_free_social"
+        ],
+        "ui_label": "看看今年的小节目",
+        "anchor_ref": "festival.year_end_prayer.anchor.annual_display",
+        "anchor_binding_status": "candidate_replaceable",
+        "map_id": null,
+        "node_path": null,
+        "position": null
+      },
+      "steps": [
+        {
+          "step_id": "festival.year_end_prayer.annual.C.step.1",
+          "kind": "visual",
+          "direction": "叶形、弧形、方形纸书签在稳定柔光前展示。",
+          "duration_seconds_candidate": 15,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.year_end_prayer.annual.C.step.2",
+          "kind": "visual",
+          "direction": "纸片折角改变投影，操作过程可见，不暗示神明显灵。",
+          "duration_seconds_candidate": 20,
+          "can_skip_visual": true,
+          "on_visual_skip": "advance_cursor_only_no_choice_no_story_completion"
+        },
+        {
+          "step_id": "festival.year_end_prayer.annual.C.step.3",
+          "kind": "choice",
+          "direction": "玩家选纪念纹样；只写年度记录，不生成持有道具，不影响年签。",
+          "duration_seconds_candidate": 0,
+          "can_skip_visual": false,
+          "on_visual_skip": null
+        }
+      ],
+      "options": [
+        {
+          "id": "leaf",
+          "label": "叶形",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.year_end_prayer.annual.C.choice.leaf"
+        },
+        {
+          "id": "arc",
+          "label": "弧形",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.year_end_prayer.annual.C.choice.arc"
+        },
+        {
+          "id": "square",
+          "label": "方形",
+          "effects": [
+            "set_annual_decoration_choice_only"
+          ],
+          "response_dialogue_id": "festival.year_end_prayer.annual.C.choice.square"
+        }
+      ],
+      "skip_choice": {
+        "id": "leave_blank",
+        "label": "留白／不选了",
+        "effects": [
+          "complete_addon_without_choice"
+        ],
+        "response_dialogue_id": "festival.year_end_prayer.annual.C.choice.leave_blank"
+      },
+      "quiet_story_option": null,
+      "host_npc_id": "npc.asakura_masaomi",
+      "mail_appendix": "今年添了灯影书签演示，可选三种纪念样式；不影响祈愿、年签和年度评价。",
+      "npc_participation": {
+        "attendance": "inherit all 56 festival attendees; nobody is removed by annual pattern",
+        "host": "npc.asakura_masaomi",
+        "helper_npc_ids": [
+          "npc.takahashi_yuki"
+        ],
+        "helper_role": "递换图板/操作示意道具；只在明确预约的附加节目时段，不能与参赛、检录或主持核心工作冲突",
+        "helper_unavailable": "use the same static diagram board with the actual reserved host; do not show or claim an absent helper performed",
+        "others": "可观看、休息或主动聊天；不强制操作小节目，不写全员都看过",
+        "circus_performers": null
+      },
+      "base_gameplay_policy": "retain all base mechanics, scoring, entrants, mandatory shows, dates, attendance and ranking; this is an independent optional pre-core side program",
+      "availability": "open before core; at core start close unfinished addon without choosing; after core only read the static program archive or committed choice, no new choice or pre-core NPC annual lines",
+      "host_reservation": "reserve actual base host for this optional before-core slot; do not overlap registration/core essential duty; if no valid slot exists use a separately scheduled before-core slot or disable addon, retaining the base festival",
+      "weather_fallback": {
+        "mode": "same_content_static_board",
+        "anchor_ref": "festival.year_end_prayer.anchor.fallback_weather",
+        "description": "完整保留三幅图与所有选择，以静态图文代替动作；不假定天气、燃放、登船或成功渔获。"
+      },
+      "shrine_state_policy": "inherit the base ruined_or_fully_restored venue selection; partial=ruined; annual pattern independent of restoration; no third venue state",
+      "rewards": {
+        "gold": 0,
+        "affection": 0,
+        "inventory_items": [],
+        "record": "annual_decoration_choice",
+        "affects_base_memo": false,
+        "affects_achievement_completion": false,
+        "dedupe_key": "save/festival/year/annual_addon",
+        "note": "仅在本年记录旁记图样/留白；不新增全收集门槛，也不扩大正式竞技奖励。"
+      },
+      "edge_cases": [
+        "无节目资源则使用同内容图文板；若连图文板或合法交互点均未绑定，仅禁用附加节目，不取消原节日。",
+        "提前离场保留已确认选择，未确认保持未选择；重新进入不随机换主题。",
+        "可重看图文与本年已选样式；一旦确认不改选，防止同年度记录多版本。",
+        "选项无对错，无计时，不消耗道具、不推进个人剧情、不执行亲密动作。"
+      ],
+      "host_intro_dialogue_id": "festival.year_end_prayer.annual.C.host_intro",
+      "host_close_dialogue_id": "festival.year_end_prayer.annual.C.host_close"
+    }
+  ]
+}

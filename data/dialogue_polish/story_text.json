@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "status": "开发定（用户 2026-11-09 授权）",
+  "sources": [
+    "runtime/main_story.gd",
+    "runtime/heart_events.gd",
+    "docs/design_source/世界观与主线剧情.md",
+    "docs/design_source/npc_v4_1/source_v3_3/characters/"
+  ],
+  "rules": [
+    "只替换完整句子，格式参数顺序不变。",
+    "不改触发、分支、出场、动作和奖励。",
+    "开场引用的祖母信件、残缺碑文与专名保留原文。"
+  ],
+  "entries": [
+    {
+      "id": "story.polish.001",
+      "file": "runtime/main_story.gd",
+      "source": "第 1 年春 1 日。巴士在樱坂的候车场停下，你拎着行李下了车。",
+      "text": "第 1 年春 1 日。巴士停在樱坂候车场，你拎着行李下了车。"
+    },
+    {
+      "id": "story.polish.002",
+      "file": "runtime/main_story.gd",
+      "source": "你就是那家的孙子吧？我是流萤村的村长，藤野宗平。一路上辛苦了。",
+      "text": "你是来接手农场的吧？我是村长藤野宗平。一路辛苦了，欢迎来流萤村！"
+    },
+    {
+      "id": "story.polish.003",
+      "file": "runtime/main_story.gd",
+      "source": "村长领着你穿过商店街，一路往东走。",
+      "text": "村长带路穿过商店街，往村东走去。"
+    },
+    {
+      "id": "story.polish.004",
+      "file": "runtime/main_story.gd",
+      "source": "你爷爷奶奶走了好些年，农场一直空着。他们留了话，说要把这里交给你。",
+      "text": "你爷爷奶奶走了好些年，农场便一直空着。他们早就交代好，这地方得留给你。"
+    },
+    {
+      "id": "story.polish.005",
+      "file": "runtime/main_story.gd",
+      "source": "农场的草长得比人还高，屋子倒还结实。",
+      "text": "院里荒草过了人头，屋子倒还结实。"
+    },
+    {
+      "id": "story.polish.006",
+      "file": "runtime/main_story.gd",
+      "source": "先住下来，慢慢收拾。地先用锄头翻一翻，撒上种子，每天记得浇水。收下来的东西放进门口的出货箱，第二天一早就有人来收。",
+      "text": "先歇息安顿，再开地。用锄头翻土播种，每天别忘浇水。收下来的放门口出货箱，一早自有人来收。"
+    },
+    {
+      "id": "story.polish.007",
+      "file": "runtime/main_story.gd",
+      "source": "种子和工具在商店街的松原杂货店买。缺什么就到村里来问，大家都很好说话。",
+      "text": "买种子、工具就去商店街松原杂货店。别的摸不清的地方，尽管上村里问问大伙。"
+    },
+    {
+      "id": "story.polish.008",
+      "file": "runtime/main_story.gd",
+      "source": "还有，山上有座老庙，叫惊蛰宫，荒了好些年了，只剩守庙的久世家爷孙俩。有空可以上去看看。",
+      "text": "山上还有座惊蛰宫，荒了好些年，久世家爷孙俩一直守着。得空也上去走走呗。"
+    },
+    {
+      "id": "story.polish.009",
+      "file": "runtime/main_story.gd",
+      "source": "对了，这封信是他们留给你的。",
+      "text": "对了，这是他们留给你的那封信，收好。"
+    },
+    {
+      "id": "story.polish.010",
+      "file": "runtime/main_story.gd",
+      "source": "桌上果然压着一本旧笔记，封面写着“观察笔记·一”。（线索和笔记可以在惊蛰宫遗址的修复牌里重看）",
+      "text": "桌上压着一本旧笔记，封面写着“观察笔记·一”。（在惊蛰宫遗址木牌处，可重看已收齐的线索与笔记。）"
+    },
+    {
+      "id": "story.polish.011",
+      "file": "runtime/main_story.gd",
+      "source": "山路走到头，是一片倒塌的殿宇。石阶裂开了缝，草从缝里长出来。",
+      "text": "山路尽头，殿宇早已倒塌。野草顺着开裂的石阶长了出来。"
+    },
+    {
+      "id": "story.polish.012",
+      "file": "runtime/main_story.gd",
+      "source": "啊，有人来了！爷爷，是新搬来的那位吧？村长说过的。",
+      "text": "爷爷，有人上来了。是新搬来的那位……村长先前念叨过。"
+    },
+    {
+      "id": "story.polish.013",
+      "file": "runtime/main_story.gd",
+      "source": "……我是守这座庙的久世守一，这是我孙女小澄。这里是惊蛰宫，从前供的是虫神。",
+      "text": "我叫久世守一，守这庙的。这是孙女小澄。这里叫惊蛰宫，从前供奉的是虫神。"
+    },
+    {
+      "id": "story.polish.014",
+      "file": "runtime/main_story.gd",
+      "source": "如今大半都塌了，来上香的人也少了。村里有人说干脆拆了算了——我们爷孙俩舍不得。",
+      "text": "殿塌了大半，上香的也少。早有人劝我们干脆拆了。可我们爷孙俩，还是舍不得。"
+    },
+    {
+      "id": "story.polish.015",
+      "file": "runtime/main_story.gd",
+      "source": "每处废墟前都立了木牌，写着修好要些什么。你要是愿意帮忙，备齐了在木牌前交上就行！",
+      "text": "每处废墟前都有木牌，写着修复材料。你愿意帮手的话，凑齐放到木牌前就行。"
+    },
+    {
+      "id": "story.polish.016",
+      "file": "runtime/main_story.gd",
+      "source": "不急。这庙等了几十年了，不差这些日子。",
+      "text": "不急。庙都等了这么多年，你照自己的日子慢慢来。"
+    },
+    {
+      "id": "story.polish.017",
+      "file": "runtime/main_story.gd",
+      "source": "（右键点废墟前的木牌，能看修复要的东西；修好的地方会换回原来的样子）",
+      "text": "（右键点击废墟前的木牌查看修复材料。修复后建筑会恢复原貌。）"
+    },
+    {
+      "id": "story.polish.018",
+      "file": "runtime/main_story.gd",
+      "source": "山门立起来了。几十年了，总算又像个庙的样子。",
+      "text": "山门总算立稳了。几十年过去，今儿才又像座庙。"
+    },
+    {
+      "id": "story.polish.019",
+      "file": "runtime/main_story.gd",
+      "source": "爷爷你看，门楣上的字也露出来了——“惊蛰”。",
+      "text": "爷爷，看门楣。“惊蛰”两个字露出来了。"
+    },
+    {
+      "id": "story.polish.020",
+      "file": "runtime/main_story.gd",
+      "source": "山门后头那道往下的石阶也通了，底下就是试炼之窟。老辈人说，那是虫神留下的考验。",
+      "text": "门后那条往下走的石阶也通了，底下去试炼之窟。听老辈人说，是虫神留下的试炼。"
+    },
+    {
+      "id": "story.polish.021",
+      "file": "runtime/main_story.gd",
+      "source": "参道修好了，以后上山不用绕路了！",
+      "text": "参道通了。往后上山，不必绕路了。"
+    },
+    {
+      "id": "story.polish.022",
+      "file": "runtime/main_story.gd",
+      "source": "从前村里人就在这条参道上斗虫，赢的去拜殿上香。往后村里的人，又能来这儿找你斗虫了。",
+      "text": "早年间大伙就在这条参道斗虫，赢了再上拜殿烧香。路通了，改天也能邀你比一场喽。"
+    },
+    {
+      "id": "story.polish.023",
+      "file": "runtime/main_story.gd",
+      "source": "修拜殿的时候，在供桌底下找到了这个……封皮上的名字，是你奶奶吧？",
+      "text": "修拜殿时在供桌底下找到的。你看看封皮——这是你奶奶的名字吧？"
+    },
+    {
+      "id": "story.polish.024",
+      "file": "runtime/main_story.gd",
+      "source": "是一本旧日记，封面写着“巫女日记”。奶奶年轻的时候，在惊蛰宫当过巫女。",
+      "text": "旧日记的封面写着“巫女日记”。奶奶年轻时，曾在惊蛰宫做巫女。"
+    },
+    {
+      "id": "story.polish.025",
+      "file": "runtime/main_story.gd",
+      "source": "……是她的字。你拿着吧，她会高兴的。",
+      "text": "是她的字……收好吧。交到你手里，她会高兴的。"
+    },
+    {
+      "id": "story.polish.026",
+      "file": "runtime/main_story.gd",
+      "source": "最后一根梁架上去的时候，脚下的地轻轻震了一下。",
+      "text": "最后一根梁架稳时，脚下的地面轻颤了一下。"
+    },
+    {
+      "id": "story.polish.027",
+      "file": "runtime/main_story.gd",
+      "source": "庙里的虫子一下子全叫了起来，又一下子全停了。",
+      "text": "庙里的虫鸣忽然齐声响起，随即又一起歇了。"
+    },
+    {
+      "id": "story.polish.028",
+      "file": "runtime/main_story.gd",
+      "source": "……你也听见了吧？活了七十多年，头一回听见这样的虫声。",
+      "text": "你也听见了？我守了七十多年，头一回听见这样的虫鸣。"
+    },
+    {
+      "id": "story.polish.029",
+      "file": "runtime/main_story.gd",
+      "source": "爷爷，本殿里面……好像有什么醒了。",
+      "text": "爷爷。本殿里，似乎有什么醒了。"
+    },
+    {
+      "id": "story.polish.030",
+      "file": "runtime/main_story.gd",
+      "source": "别乱说。……不过本殿的祭台，往后可以用了。",
+      "text": "先别急着猜，这倒值得想想。不过本殿的祭台，今后倒能用了。"
+    },
+    {
+      "id": "story.polish.031",
+      "file": "runtime/main_story.gd",
+      "source": "西回廊通了，下雨天也能从这边走到本殿了。",
+      "text": "西回廊通了。下雨天也能顺着廊子走到本殿。"
+    },
+    {
+      "id": "story.polish.032",
+      "file": "runtime/main_story.gd",
+      "source": "墙上那幅画，我小时候就是这个样子，一直没人看得懂。",
+      "text": "那幅壁画，打我小时候便是这样。到现在也没谁看明白。"
+    },
+    {
+      "id": "story.polish.033",
+      "file": "runtime/main_story.gd",
+      "source": "东回廊也修好了。这些虫笼，都是从前村里人挂上去的。",
+      "text": "东回廊也修妥了。你看这排虫笼，当年全是村里人亲手挂上的。"
+    },
+    {
+      "id": "story.polish.034",
+      "file": "runtime/main_story.gd",
+      "source": "我想把它们擦干净，一个个挂回去。",
+      "text": "我擦干净，再一只只挂回原处。"
+    },
+    {
+      "id": "story.polish.035",
+      "file": "runtime/main_story.gd",
+      "source": "守一试着敲了一下钟。钟声传得很远，后山的虫子跟着叫了几声。",
+      "text": "守一拿起槌试敲了一记钟。钟声荡开去，后山远远应了几声虫鸣。"
+    },
+    {
+      "id": "story.polish.036",
+      "file": "runtime/main_story.gd",
+      "source": "你奶奶年轻的时候，每天早晚都来敲这口钟。……这本是她留下的，一直放在我这儿。",
+      "text": "你奶奶年轻时早晚都来敲这口钟。这本日记也是她当年留的，我替她一直收着。"
+    },
+    {
+      "id": "story.polish.037",
+      "file": "runtime/main_story.gd",
+      "source": "往后早上六点、傍晚六点，我来敲。",
+      "text": "今后早六点、晚六点，照旧由我来敲。"
+    },
+    {
+      "id": "story.polish.038",
+      "file": "runtime/main_story.gd",
+      "source": "宝物殿的台座上，放着一把刻着水纹的石钥匙。",
+      "text": "台座上留着一把石钥匙。你看柄端，刻着水纹。"
+    },
+    {
+      "id": "story.polish.039",
+      "file": "runtime/main_story.gd",
+      "source": "老辈人只说要好好收着。至于开什么，我也说不上来。",
+      "text": "老辈人只嘱咐稳妥收着。究竟开哪扇门？这倒说不清。"
+    },
+    {
+      "id": "story.polish.040",
+      "file": "runtime/main_story.gd",
+      "source": "（来帮忙搬东西的史郎凑过来看了看）往后我和律每周来两天，看看这里的旧东西。",
+      "text": "（凑过来细看的史郎忙压住声）我少讲一句，这些旧东西值当细看，我和律往后每周来两天。"
+    },
+    {
+      "id": "story.polish.041",
+      "file": "runtime/main_story.gd",
+      "source": "庭院平整了。孩子们说，以后休息日傍晚要来这儿斗虫！",
+      "text": "庭院平整了。孩子们早约好休息日傍晚过来斗虫。"
+    },
+    {
+      "id": "story.polish.042",
+      "file": "runtime/main_story.gd",
+      "source": "热闹点好。庙本来就是给人来的。",
+      "text": "由着他们来吧。老庙修好了，总归要听点人声才成。"
+    },
+    {
+      "id": "story.polish.043",
+      "file": "runtime/main_story.gd",
+      "source": "傍晚，小澄把石灯笼一盏一盏点亮。",
+      "text": "傍晚，小澄顺着路走过，挨个点亮石灯笼。"
+    },
+    {
+      "id": "story.polish.044",
+      "file": "runtime/main_story.gd",
+      "source": "从山下看，应该能看见这一排灯吧。",
+      "text": "这一排灯亮起来，山下也能望见吧。"
+    },
+    {
+      "id": "story.polish.045",
+      "file": "runtime/main_story.gd",
+      "source": "后山的小祠，是整个惊蛰宫最老的地方。你奶奶出嫁前，最后来拜的就是这儿。",
+      "text": "这座小祠比惊蛰宫别处都古老。你奶奶当年出嫁前，最后来拜过的便是这里。"
+    },
+    {
+      "id": "story.polish.046",
+      "file": "runtime/main_story.gd",
+      "source": "守一从怀里取出一本更旧的日记，交给了你。",
+      "text": "守一从怀里取出一本更旧的日记，递到你手中。"
+    },
+    {
+      "id": "story.polish.047",
+      "file": "runtime/main_story.gd",
+      "source": "……十一处，全修好了。明天，请两边的神社一起办一场祭典吧。",
+      "text": "十一处，一处不缺。明儿，请两边神社一道办场祭典吧。"
+    },
+    {
+      "id": "story.polish.048",
+      "file": "runtime/main_story.gd",
+      "source": "我这就去告诉朝仓家和村长！",
+      "text": "我去知会朝仓家，还有村长。"
+    },
+    {
+      "id": "story.polish.049",
+      "file": "runtime/main_story.gd",
+      "source": "御岳一大早就热闹起来。清源神社和惊蛰宫之间的侧院小路上挂满了灯笼，两边的摊子连成了一条街。",
+      "text": "一早御岳就热闹了。灯笼挂满两社间的侧院小路，各色摊子顺着摆出一条长街。"
+    },
+    {
+      "id": "story.polish.050",
+      "file": "runtime/main_story.gd",
+      "source": "两边的神社一起办祭典，在村里还是头一回。泉水也好，虫子也好，往后都请多关照了。",
+      "text": "两社合办祭典，是村里头一回。愿泉水长流，百虫安好。往后，还请大伙多关照。"
+    },
+    {
+      "id": "story.polish.051",
+      "file": "runtime/main_story.gd",
+      "source": "爷爷你看——拜殿前排队上香的人，一直排到山门外面去了。",
+      "text": "爷爷，往拜殿前瞧。今天来上香的人，排到山门外了。"
+    },
+    {
+      "id": "story.polish.052",
+      "file": "runtime/main_story.gd",
+      "source": "……守了一辈子庙，能看到今天，够了。",
+      "text": "守了这辈子，总算又望见这光景。够了。"
+    },
+    {
+      "id": "story.polish.053",
+      "file": "runtime/main_story.gd",
+      "source": "庭院里，孩子们围着斗虫的格子大喊大叫。",
+      "text": "庭院里，孩子们把斗虫格围了一圈，喝彩声一阵高过一阵。"
+    },
+    {
+      "id": "story.polish.054",
+      "file": "runtime/main_story.gd",
+      "source": "我原来总想着，要让村子变得多么了不起。……现在看看，大家能这样聚在一起，就已经很好了。",
+      "text": "从前我老想把村子办得多风光体面才算本事。如今看大伙和和气气聚在这儿……这样便很好嘛。"
+    },
+    {
+      "id": "story.polish.055",
+      "file": "runtime/main_story.gd",
+      "source": "谢谢你。往后的日子，就照这样过吧。",
+      "text": "这回真是多亏你了，头一份功劳算你的！往后一块好好过日子。"
+    },
+    {
+      "id": "story.polish.056",
+      "file": "runtime/main_story.gd",
+      "source": "傍晚，守一敲响了钟楼的钟。钟声里，后山的虫子一起叫了起来，像是在回答。",
+      "text": "傍晚，守一再次敲响大钟。钟音荡进后山，林里的虫鸣随之齐响应答。"
+    },
+    {
+      "id": "story.polish.057",
+      "file": "runtime/main_story.gd",
+      "source": "期限之内全都修好了呢。爷爷说，今天这钟是为你敲的。",
+      "text": "没赶误期限，全修好了。爷爷说，今夜这钟是为你敲的。"
+    },
+    {
+      "id": "story.polish.058",
+      "file": "runtime/main_story.gd",
+      "source": "惊蛰宫修复完成。之后照常生活。",
+      "text": "惊蛰宫十一处已全部修完。流萤村安稳寻常的日子，仍在继续。"
+    },
+    {
+      "id": "story.polish.059",
+      "file": "runtime/main_story.gd",
+      "source": "早啊。……有件事想跟你商量，就直接过来了。",
+      "text": "早啊！有桩村里的大事想先听听你的意思，我干脆亲自上门了。"
+    },
+    {
+      "id": "story.polish.060",
+      "file": "runtime/main_story.gd",
+      "source": "风物志快写完了。村子的历史、祭典、田地、虫和鱼、每个人的故事，都记下来了。",
+      "text": "咱们那本风物志快齐稿了！村史、祭典、田地、虫鱼，连各家故事都在里头了。"
+    },
+    {
+      "id": "story.polish.061",
+      "file": "runtime/main_story.gd",
+      "source": "可我翻来翻去，总觉得少了一页——少了写下这些的人。",
+      "text": "可我来回翻了好几遍，总嫌还缺一页——亲手写下这些事的人，反倒没写进去。"
+    },
+    {
+      "id": "story.polish.062",
+      "file": "runtime/main_story.gd",
+      "source": "这几年村子热闹起来，惊蛰宫又有人去参拜了。大家都说，多亏了你。",
+      "text": "这几年村子重新闹热起来，惊蛰宫也迎回了香客。大伙私下聊起这番变化，人人都记着你的好。"
+    },
+    {
+      "id": "story.polish.063",
+      "file": "runtime/main_story.gd",
+      "source": "我想把你的名字和你做过的事，写进风物志的最后一页。……不过这事，得先问问大家。",
+      "text": "我想在末页记下你的名字和实打实的功劳！不过这么大事得算大家一份，还是听听全村怎么说。"
+    },
+    {
+      "id": "story.polish.064",
+      "file": "runtime/main_story.gd",
+      "source": "广场上站满了人。村长清了清嗓子，把事情说了一遍。",
+      "text": "广场站满了村民。村长清了清嗓子，把这份提议讲给大伙听。"
+    },
+    {
+      "id": "story.polish.065",
+      "file": "runtime/main_story.gd",
+      "source": "惊蛰宫能修好，全靠这孩子。我们久世家第一个同意。",
+      "text": "惊蛰宫能修成这样，这孩子的辛苦得记下。久世家头一个赞成。"
+    },
+    {
+      "id": "story.polish.066",
+      "file": "runtime/main_story.gd",
+      "source": "清源神社也同意。两社能一起办祭典，也是托了你的福。",
+      "text": "清源神社也由衷赞同。两社得以合办祭典，全赖你的诚心奔走。"
+    },
+    {
+      "id": "story.polish.067",
+      "file": "runtime/main_story.gd",
+      "source": "要我说，早就该写了！",
+      "text": "算我一份！你点点滴滴攒下的好事，值得好好写上去。"
+    },
+    {
+      "id": "story.polish.068",
+      "file": "runtime/main_story.gd",
+      "source": "斗虫大会的冠军，当然要写进去！",
+      "text": "嗯。斗虫大会冠军别漏。那场节奏漂亮，该记一笔。"
+    },
+    {
+      "id": "story.polish.069",
+      "file": "runtime/main_story.gd",
+      "source": "我……当然同意。这几年，谢谢你。",
+      "text": "这还用说吗？这些年能一直有你陪着，真好，谢谢。"
+    },
+    {
+      "id": "story.polish.070",
+      "file": "runtime/main_story.gd",
+      "source": "大家你一言我一语，最后全都举起了手。",
+      "text": "大家一个接一个念出自己记得的事。末了，场上的手齐刷刷举了起来。"
+    },
+    {
+      "id": "story.polish.071",
+      "file": "runtime/main_story.gd",
+      "source": "那就这么定了。",
+      "text": "好极啦！这一页，大伙一块儿定下来！"
+    },
+    {
+      "id": "story.polish.072",
+      "file": "runtime/main_story.gd",
+      "source": "（隐藏结局《风物志的最后一页》。之后照常生活，存档不会重置。）",
+      "text": "（已达成隐藏结局《风物志的最后一页》。村中日子可以继续，存档照常保留。）"
+    },
+    {
+      "id": "story.polish.073",
+      "file": "runtime/main_story.gd",
+      "source": "第 1 年春 1 日，你来到流萤村，接手了爷爷奶奶留下的农场。",
+      "text": "第 1 年春 1 日，你来到流萤村，接下爷爷奶奶留下的农场。"
+    },
+    {
+      "id": "story.polish.074",
+      "file": "runtime/main_story.gd",
+      "source": "到今天，你在村里生活了 %d 天，种出了 %d 个作物，钓到过 %d 种鱼，捉到过 %d 种虫。",
+      "text": "迄今，你在村中已生活 %d 天，收获 %d 个作物，钓到 %d 种鱼，捕获 %d 种虫。"
+    },
+    {
+      "id": "story.polish.075",
+      "file": "runtime/main_story.gd",
+      "source": "%s，惊蛰宫十一处全部修好；第二天，清源神社和惊蛰宫第一次一起办了祭典。",
+      "text": "%s，惊蛰宫十一处重修完工；不久后，两社破例合办了首次祭典。"
+    },
+    {
+      "id": "story.polish.076",
+      "file": "runtime/main_story.gd",
+      "source": "你和 %d 位村民成了挚友。",
+      "text": "全村共有 %d 位乡亲与你结下了实在的情谊。"
+    },
+    {
+      "id": "story.polish.077",
+      "file": "runtime/main_story.gd",
+      "source": "你参加过 %d 场节日。",
+      "text": "这一路办过的 %d 场村中节日，里头都有你的身影。"
+    },
+    {
+      "id": "story.polish.078",
+      "file": "runtime/main_story.gd",
+      "source": "刚开始都不容易。想再评一次，随时来村务所找我。",
+      "text": "开头最难，能稳稳当当走到今儿已经不易！想重评一回，随时上村务所找我便是。"
+    },
+    {
+      "id": "story.polish.079",
+      "file": "runtime/main_story.gd",
+      "source": "不错。日子慢慢来，不着急。",
+      "text": "挺好，攒出不少收成喽。照你自家步子踏实走下去，不用急着赶。"
+    },
+    {
+      "id": "story.polish.080",
+      "file": "runtime/main_story.gd",
+      "source": "很好。日子就是这样一天天过出来的。",
+      "text": "真漂亮！这份实打实的成绩，全是你一天天攒出来的。"
+    },
+    {
+      "id": "story.polish.081",
+      "file": "runtime/main_story.gd",
+      "source": "了不起。你爷爷奶奶要是看到这块地，一定高兴。",
+      "text": "太了不起了！爷爷奶奶若看得见你把地打理成这样，指不定多欢喜呢。"
+    },
+    {
+      "id": "story.polish.082",
+      "file": "runtime/main_story.gd",
+      "source": "早啊。转眼你来村里已经三年了。",
+      "text": "早啊！一晃神，你在流萤村已经扎扎实实住了三年整啦。"
+    },
+    {
+      "id": "story.polish.083",
+      "file": "runtime/main_story.gd",
+      "source": "这三年你过得怎么样，我替你记了一笔——不是查账，就是想看看。",
+      "text": "我把这三年的收成和账全顺了顺。来，咱们一块瞅瞅你做出了多少成绩。"
+    },
+    {
+      "id": "story.polish.084",
+      "file": "runtime/main_story.gd",
+      "source": "以后想再评一次，就到村务所来找我。",
+      "text": "日后哪天想再拿出来翻看一二，推门上村务所找我就好。"
+    },
+    {
+      "id": "story.polish.091",
+      "file": "runtime/heart_events.gd",
+      "source": "清源神社的拜殿前。村里的人都来了，站满了参道两边。",
+      "text": "清源神社拜殿前，大伙站满参道两旁，安静等着婚礼开场。"
+    },
+    {
+      "id": "story.polish.092",
+      "file": "runtime/heart_events.gd",
+      "source": "今天，%s与你在神前结为夫妇。请上前来。",
+      "text": "今日，%s与你在神前结成夫妇。有请二位向前一步。"
+    },
+    {
+      "id": "story.polish.093",
+      "file": "runtime/heart_events.gd",
+      "source": "宫司念完祝词。你和%s各饮了三口神酒，交换了戒指。",
+      "text": "宫司诵罢祝词。你和%s各自饮下三口神酒，交换婚戒。"
+    },
+    {
+      "id": "story.polish.094",
+      "file": "runtime/heart_events.gd",
+      "source": "流萤村又多了一户人家。往后的日子，大家多照应。",
+      "text": "喜事！咱们村又添一户新人家，往后过日子乡里乡亲多相互照应！"
+    },
+    {
+      "id": "story.polish.095",
+      "file": "runtime/heart_events.gd",
+      "source": "……以后，也请多关照。",
+      "text": "往后的日子，就我们一起过吧。"
+    },
+    {
+      "id": "story.polish.096",
+      "file": "runtime/heart_events.gd",
+      "source": "%s的东西已经搬进了农场的家。",
+      "text": "%s的行李已稳稳搬进农场的小屋。"
+    },
+    {
+      "id": "story.polish.097",
+      "file": "runtime/main_story.gd",
+      "source": "流萤村的虫子比别处多，种类也杂。蝉时雨森林里的锹形虫，个头普遍比山外的大一圈。我总觉得这里的虫和地下的水脉有些关系，可惜说不出道理来。",
+      "text": "流萤村生境繁杂、虫种也丰沛。实测过蝉时雨森林几头雄锹形虫，体型普遍比山外种群大上一圈。我疑心与地下暗水脉脱不开干系，眼下尚无实据。"
+    },
+    {
+      "id": "story.polish.098",
+      "file": "runtime/main_story.gd",
+      "source": "瀑布后的小洞里塞着一个油纸包，里面是一本旧笔记。",
+      "text": "水帘后头岩石凹洞里塞着一只防水油纸包，里面竟裹着一本旧手记。"
+    },
+    {
+      "id": "story.polish.099",
+      "file": "runtime/main_story.gd",
+      "source": "青叶峡石门两边的岩壁上，有很细的刮痕，一道压着一道，像是什么东西一点一点刨出来的，不像水冲的。最宽的一道还没有我的小指宽。门打不开，我只能在外面看。",
+      "text": "青叶峡石门左右岩壁布满层层叠叠的细窄刮痕，像是被什么一遍遍仔细刨出，绝非流水冲磨所留。最宽的一道尚不及小指。石门推不开，只得退回门外描摹记账。"
+    },
+    {
+      "id": "story.polish.100",
+      "file": "runtime/main_story.gd",
+      "source": "古树根下压着一个生锈的铁盒，里面是一本旧笔记。",
+      "text": "老树根隙下压着只发锈铁盒，掀开是几张发黄笔记。"
+    },
+    {
+      "id": "story.polish.101",
+      "file": "runtime/main_story.gd",
+      "source": "古树底下的土里有很多细小的虫道，弯弯曲曲往深处去，挖下去两尺还没到头。下雨前一天，虫道口会渗出水来。我把这事讲给她听，她笑着说，那是惊蛰宫的虫子在干活。",
+      "text": "古树底盘缠满细碎虫道，曲曲折折往岩石深处钻，连掘两尺仍不见底。暴雨将至前一天，洞口边缘会渗出凉水气。拿给她看时，她笑称是惊蛰宫的小虫子在忙活。"
+    },
+    {
+      "id": "story.polish.102",
+      "file": "runtime/main_story.gd",
+      "source": "来惊蛰宫参拜的人一年比一年少了。守一说，清源神社那边香火旺，大家都往那边去。我不难过。我只是觉得，这里供着的，一定不是坏的神。",
+      "text": "上山参拜惊蛰宫的乡亲一年比一年稀疏了。守一感叹清源神社香客络绎不绝，大伙儿都往西社走。我倒不觉冷落——无论香火盛衰，这殿里敬奉的绝非恶神。"
+    },
+    {
+      "id": "story.polish.103",
+      "file": "runtime/main_story.gd",
+      "source": "敲完晚钟，后山的虫子会一起叫起来，像在回答。守一说是凑巧。我记下来了：春天叫得最响，冬天也有几声。",
+      "text": "每逢暮鼓晚钟响落，后山林间的虫子仿佛约好似的齐齐鸣叫应声。守一总打趣说是凑巧，我仍工工整整落进本里：春夜声音最齐，寒冬也能听得零星几声。"
+    },
+    {
+      "id": "story.polish.104",
+      "file": "runtime/main_story.gd",
+      "source": "今天辞了巫女的差事，要嫁到村东的农场去了。临走前去后山小祠拜了拜。老人们说，大旱那年大家在这里求了七天的雨，一滴也没下；后来泉水自己冒了出来。我不知道泉水是谁给的。可我总觉得，有谁在帮我们。",
+      "text": "今日卸下神官院这边的守社差事，明日就要嫁去东头农场落户了。临别专程拜过后山古小祠。村老常传大旱那年大伙祈雨七日毫无音信，而后却有清泉自行涌出。我不晓得水从何来，唯觉曾有谁护过这村子。"
+    },
+    {
+      "id": "story.polish.105",
+      "file": "runtime/main_story.gd",
+      "source": "参道的石阶缝里卡着一块巴掌大的旧木牌，一面画着两只顶角的虫，另一面写着“奉纳 惊蛰宫”。小澄说，从前村里斗虫赢了的人，要上山来献一块这样的牌子。",
+      "text": "参道石阶窄缝里楔着块巴掌见方的旧木签。正面画着两只抵角争胜的甲虫，反面工整题着“奉纳 惊蛰宫”。据小澄解释，旧时村斗虫拔得头筹者会上山呈献一块这般木牌。"
+    },
+    {
+      "id": "story.polish.106",
+      "file": "runtime/main_story.gd",
+      "source": "回廊墙上有一幅褪了色的壁画：田里的人抬头望天，天上一片云也没有。画的下半截剥落了，看不出后来怎样。",
+      "text": "斑驳褪色的回廊壁画里，田间农人一齐抬头望向万里无云的干裂晴天。下方大半截石灰剥落净尽，往后情景无从推详。"
+    },
+    {
+      "id": "story.polish.107",
+      "file": "runtime/main_story.gd",
+      "source": "柱子上挂着一排竹编的小虫笼，是从前村里人供奉的。最老的一只已经发黑，笼底垫着一片干透的稻叶，写着“愿虫安，愿田丰”。",
+      "text": "回廊木柱上仍悬着过往乡亲留下的旧竹虫笼。当中最年深月久的一只早己泛黑，笼底铺的干稻叶上写着：“愿虫安，愿田丰”。"
+    },
+    {
+      "id": "story.polish.108",
+      "file": "runtime/main_story.gd",
+      "source": "宝物殿的台座上放着一把石钥匙，柄上刻着水纹。守一说，老辈人只交代过“好好收着”，没人说得清它是开什么的。钥匙上的水纹，和青叶峡那道石门上的花纹很像。",
+      "text": "高台石座所存的石钥匙，柄身仔细刻了一圈清晰水纹。守一讲，先辈当年唯留一句话叫“好好收着”，来由早已断了传承。仔细辨看，这水纹却与青叶峡石门所雕花纹一般无二。"
+    },
+    {
+      "id": "story.polish.109",
+      "file": "runtime/main_story.gd",
+      "source": "庭院一角的老石板上刻着方方正正的格子线，边上磨得发亮。守一说，他小时候，这里一到傍晚就围满了斗虫的人。",
+      "text": "庭院角落铺着的几方厚石板刻有纵横斗虫格线，棱角已经被磨得油润。守一追忆幼年每逢黄昏，此处周遭总聚满来看虫搏斗的街坊。"
+    },
+    {
+      "id": "story.polish.110",
+      "file": "runtime/main_story.gd",
+      "source": "每盏石灯笼的底座上都刻着捐灯人家的名字，好几家现在村里还在：松原、田所、片山……最旧的几盏，名字已经认不出了。",
+      "text": "一列石灯笼基座面清晰镌着合捐的人家姓氏：松原、田所、片山……几户后代依旧守在流萤村里。至于年代最远的头几座石灯，铭字早经雨磨难辨。"
+    },
+    {
+      "id": "story.polish.111",
+      "file": "runtime/main_story.gd",
+      "source": "洞壁上布满细密的刮痕，一层压着一层。越往里，刨挖的纹路越大、越深，看起来不像是水冲出来的。",
+      "text": "穹壁四周密密麻麻错叠着细刮痕。越往洞穴深腹走，刨掘出的沟槽纹路就越加宽深规整，明显非流水自然冲刷所能雕出。"
+    },
+    {
+      "id": "story.polish.112",
+      "file": "runtime/main_story.gd",
+      "source": "和爷爷笔记里写的、青叶峡石门边的刮痕一模一样。",
+      "text": "这些纹路，与爷爷笔记里描摹的青叶峡石门边刮痕一般无二。"
+    },
+    {
+      "id": "story.polish.113",
+      "file": "runtime/main_story.gd",
+      "source": "地下河在这里分成好几股，往西的一股水声最响。按方向看，像是流往清源神社的泉眼。",
+      "text": "地下暗河在石柱前分成两股，偏往西边拐去的那一脉水流涌声最盛。循山脉走位推测，多半便潜流接通清源神社泉眼。"
+    }
+  ]
+}

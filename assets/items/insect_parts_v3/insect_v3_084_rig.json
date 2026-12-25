@@ -1,0 +1,213 @@
+{
+ "note": "盲蛛（第三版名单 084）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素。盲蛛头胸和腹愈合成一个圆身子、没有腰，原点放在圆身子中心（整只图的 320,200）。部件只有一件身体（thorax），骨架组件要求有 abdomen 件，用身体图左上角 2×2 的透明框占位（不显示），所以腹部不会单独摆动。身体图顶上画了一对短螯肢，用取图框从 y=30 裁掉，改用单独的螯肢件；长的触肢（antenna）竖在身体前面。head 是挂螯肢、触肢的空节点。部件足和整只图的足弯折位置不一样（整只图每条足弯三四处，部件只弯两处），按足根到足尖的方向和长度对。",
+ "motion": "spider",
+ "whole_origin": [
+  320,
+  200
+ ],
+ "body": 80,
+ "front": 103,
+ "legs": [
+  "leg_1",
+  "leg_2",
+  "leg_3",
+  "leg_4"
+ ],
+ "leg_base": [
+  -39,
+  -9,
+  19,
+  44
+ ],
+ "belly_joints": [
+  [
+   26,
+   -34
+  ],
+  [
+   34,
+   -14
+  ],
+  [
+   34,
+   4
+  ],
+  [
+   28,
+   22
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_084_rig_thorax.png",
+   "region": [
+    0,
+    30,
+    147,
+    154
+   ],
+   "pivot": [
+    73,
+    80
+   ],
+   "scale": 0.52,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "at": [
+    0,
+    -40
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_084_rig_thorax.png",
+   "region": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "pivot": [
+    1,
+    0
+   ],
+   "scale": 1,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_084_rig_mandible.png",
+   "pivot": [
+    62,
+    10
+   ],
+   "tip": [
+    5,
+    72
+   ],
+   "scale": 0.25,
+   "rot": 132,
+   "at": [
+    8,
+    0
+   ],
+   "open": 30
+  },
+  "antenna": {
+   "file": "insect_v3_084_rig_antenna.png",
+   "pivot": [
+    5,
+    35
+   ],
+   "tip": [
+    170,
+    60
+   ],
+   "scale": 0.38,
+   "rot": -83,
+   "flip_y": true,
+   "at": [
+    12,
+    2
+   ]
+  },
+  "leg_1": {
+   "file": "insect_v3_084_rig_leg_1.png",
+   "pivot": [
+    8,
+    58
+   ],
+   "knee": [
+    148,
+    4
+   ],
+   "tip": [
+    330,
+    137
+   ],
+   "scale": 0.86,
+   "at": [
+    22,
+    -25
+   ]
+  },
+  "leg_2": {
+   "file": "insect_v3_084_rig_leg_2.png",
+   "pivot": [
+    8,
+    45
+   ],
+   "knee": [
+    100,
+    4
+   ],
+   "tip": [
+    300,
+    135
+   ],
+   "scale": 0.88,
+   "at": [
+    34,
+    -18
+   ]
+  },
+  "leg_3": {
+   "file": "insect_v3_084_rig_leg_3.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    88,
+    5
+   ],
+   "tip": [
+    303,
+    142
+   ],
+   "scale": 1.06,
+   "at": [
+    38,
+    -3
+   ]
+  },
+  "leg_4": {
+   "file": "insect_v3_084_rig_leg_4.png",
+   "pivot": [
+    8,
+    50
+   ],
+   "knee": [
+    88,
+    5
+   ],
+   "tip": [
+    303,
+    147
+   ],
+   "scale": 0.94,
+   "at": [
+    32,
+    13
+   ]
+  },
+  "thorax_belly": {
+   "file": "insect_v3_084_rig_thorax_belly.png",
+   "pivot": [
+    96,
+    150
+   ],
+   "scale": 0.4,
+   "at": [
+    0,
+    0
+   ]
+  }
+ },
+ "v3_name": "盲蛛"
+}

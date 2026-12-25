@@ -1,0 +1,209 @@
+{
+ "note": "东亚飞蝗（第三版名单 057）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 171,164）。cut_v3.py 分不出排，用 055/cut_cc.py 切（排界 480、690）。前翅部件比整只图宽，两片在中线叠一点。",
+ "motion": "hopper",
+ "whole_origin": [
+  171,
+  164
+ ],
+ "body": 417,
+ "front": 110,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  10,
+  20,
+  68
+ ],
+ "belly_joints": [
+  [
+   27,
+   -37
+  ],
+  [
+   34,
+   -8
+  ],
+  [
+   29,
+   32
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_057_rig_thorax.png",
+   "pivot": [
+    86,
+    102
+   ],
+   "scale": 0.54,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_057_rig_head.png",
+   "pivot": [
+    74,
+    112
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -50
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_057_rig_antenna.png",
+   "pivot": [
+    10,
+    48
+   ],
+   "tip": [
+    248,
+    15
+   ],
+   "scale": 0.37,
+   "rot": -29,
+   "at": [
+    15,
+    -57
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_057_rig_abdomen.png",
+   "pivot": [
+    70,
+    5
+   ],
+   "scale": 0.82,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_057_rig_elytron.png",
+   "pivot": [
+    60,
+    8
+   ],
+   "scale": 0.75,
+   "at": [
+    33,
+    -4
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_057_rig_hindwing.png",
+   "pivot": [
+    25,
+    15
+   ],
+   "scale": 0.5,
+   "rot": 40,
+   "at": [
+    10,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_057_rig_leg_front.png",
+   "pivot": [
+    12,
+    85
+   ],
+   "knee": [
+    95,
+    8
+   ],
+   "tip": [
+    208,
+    105
+   ],
+   "scale": 0.57,
+   "at": [
+    34,
+    -28
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_057_rig_leg_mid.png",
+   "pivot": [
+    14,
+    85
+   ],
+   "knee": [
+    140,
+    8
+   ],
+   "tip": [
+    296,
+    122
+   ],
+   "scale": 0.5,
+   "at": [
+    37,
+    32
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_057_rig_leg_hind.png",
+   "pivot": [
+    15,
+    112
+   ],
+   "knee": [
+    205,
+    8
+   ],
+   "tip": [
+    440,
+    172
+   ],
+   "scale": 0.6,
+   "at": [
+    37,
+    60
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_057_rig_head_belly.png",
+   "pivot": [
+    80,
+    20
+   ],
+   "scale": 0.55,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_057_rig_thorax_belly.png",
+   "pivot": [
+    107,
+    5
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -55
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_057_rig_abdomen_belly.png",
+   "pivot": [
+    75,
+    5
+   ],
+   "scale": 0.82,
+   "at": [
+    0,
+    65
+   ]
+  }
+ },
+ "v3_name": "东亚飞蝗"
+}

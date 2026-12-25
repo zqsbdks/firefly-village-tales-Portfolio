@@ -1,0 +1,217 @@
+{
+ "note": "洞穴萤（第三版名单 024）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 151,166）。整只图里两片鞘翅本来就是分开的椭圆、中间露出发光的腹部，部件图的鞘翅也是椭圆，照整只图摆（上端靠中线、下端外斜 4 度）。头那张画的是正脸（触角根在上、口器在下），不翻，口器那头塞进前胸背板下面（整只图里只露一点颚尖）；胸用取图框去掉颈圈。垂下的光珠丝（prop）切成单独一件 insect_024_rig_prop.png，组件不认道具件，没挂；原图里它上端贴着整只图底边，切件时先单独抠出来。",
+ "motion": "beetle",
+ "whole_origin": [
+  151,
+  166
+ ],
+ "body": 307,
+ "front": 96,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -10,
+  1,
+  34
+ ],
+ "belly_joints": [
+  [
+   50,
+   -45
+  ],
+  [
+   54,
+   0
+  ],
+  [
+   50,
+   41
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_024_rig_thorax_pn.png",
+   "region": [
+    0,
+    0,
+    135,
+    119
+   ],
+   "pivot": [
+    67,
+    117
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_024_rig_head.png",
+   "pivot": [
+    68,
+    100
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    -38
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_024_rig_antenna.png",
+   "pivot": [
+    6,
+    56
+   ],
+   "tip": [
+    281,
+    21
+   ],
+   "scale": 0.5,
+   "rot": -33,
+   "at": [
+    16,
+    -50
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_024_rig_abdomen.png",
+   "pivot": [
+    65,
+    4
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    -2
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_024_rig_elytron.png",
+   "pivot": [
+    48,
+    4
+   ],
+   "scale": 0.68,
+   "rot": -4,
+   "at": [
+    27,
+    -11
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_024_rig_hindwing.png",
+   "pivot": [
+    13,
+    16
+   ],
+   "scale": 0.6,
+   "rot": 65,
+   "at": [
+    6,
+    0
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_024_rig_leg_front.png",
+   "pivot": [
+    14,
+    60
+   ],
+   "knee": [
+    106,
+    4
+   ],
+   "tip": [
+    232,
+    121
+   ],
+   "scale": 0.36,
+   "flip_y": true,
+   "at": [
+    33,
+    -31
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_024_rig_leg_mid.png",
+   "pivot": [
+    14,
+    49
+   ],
+   "knee": [
+    134,
+    6
+   ],
+   "tip": [
+    271,
+    117
+   ],
+   "scale": 0.53,
+   "at": [
+    10,
+    52
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_024_rig_leg_hind.png",
+   "pivot": [
+    14,
+    61
+   ],
+   "knee": [
+    151,
+    9
+   ],
+   "tip": [
+    299,
+    122
+   ],
+   "scale": 0.58,
+   "at": [
+    6,
+    90
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_024_rig_head_belly.png",
+   "pivot": [
+    76,
+    110
+   ],
+   "scale": 0.58
+  },
+  "thorax_belly": {
+   "file": "insect_v3_024_rig_thorax_belly.png",
+   "pivot": [
+    95,
+    3
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    -73
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_024_rig_abdomen_belly.png",
+   "pivot": [
+    70,
+    4
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    7
+   ]
+  }
+ },
+ "v3_name": "洞穴萤"
+}

@@ -1,0 +1,51 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://tools/art/map_format/tilesets/floor_data_icons.res" id="1_8riw8"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_whc7j"]
+texture = ExtResource("1_8riw8")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/custom_data_0 = "floor_stone"
+0:0/0/custom_data_1 = "石板地砖"
+1:0/0 = 0
+1:0/0/custom_data_0 = "floor_gravel"
+1:0/0/custom_data_1 = "碎石路"
+2:0/0 = 0
+2:0/0/custom_data_0 = "tile_11_3"
+2:0/0/custom_data_1 = "木板路"
+3:0/0 = 0
+3:0/0/custom_data_0 = "tile_11_4"
+3:0/0/custom_data_1 = "踏脚石"
+4:0/0 = 0
+4:0/0/custom_data_0 = "tile_12_1"
+4:0/0/custom_data_1 = "红砖路"
+5:0/0 = 0
+5:0/0/custom_data_0 = "tile_12_2"
+5:0/0/custom_data_1 = "鹅卵石路"
+6:0/0 = 0
+6:0/0/custom_data_0 = "tile_12_3"
+6:0/0/custom_data_1 = "枕木路"
+7:0/0 = 0
+7:0/0/custom_data_0 = "tile_12_4"
+7:0/0/custom_data_1 = "白砂路"
+0:1/0 = 0
+0:1/0/custom_data_0 = "tile_13_1"
+0:1/0/custom_data_1 = "水泥路"
+1:1/0 = 0
+1:1/0/custom_data_0 = "tile_13_2"
+1:1/0/custom_data_1 = "青石板路"
+2:1/0 = 0
+2:1/0/custom_data_0 = "tile_13_3"
+2:1/0/custom_data_1 = "竹排路"
+3:1/0 = 0
+3:1/0/custom_data_0 = "tile_13_4"
+3:1/0/custom_data_1 = "瓦片拼花路"
+
+[resource]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "id"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "name"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_whc7j")

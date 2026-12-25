@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.2.0",
+  "npc_id": "npc.takahashi_yuki",
+  "npc_name": "高桥由纪",
+  "status": "editorial_draft_no_wish_mechanics",
+  "wish_count": 5,
+  "wishes": [
+    {
+      "id": "npc.takahashi_yuki.wish_01",
+      "npc_id": "npc.takahashi_yuki",
+      "required_heart": 1,
+      "unlock_to_heart": 2,
+      "title": "名单·整理",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看名单，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我正想整理一下名单，但还没有想好从哪里下手。你能帮我看看，给个建议吗？"
+        ],
+        "progress": [
+          "名单还放在那里，不用特意赶时间。"
+        ],
+        "complete": [
+          "这个办法挺好，我想试试。谢谢你愿意听我说。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.takahashi_yuki.wish_03",
+      "npc_id": "npc.takahashi_yuki",
+      "required_heart": 3,
+      "unlock_to_heart": 4,
+      "title": "纸模型·换个做法",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看纸模型，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我准备换种方法弄纸模型。你若有空，愿意帮我做个选择吗？"
+        ],
+        "progress": [
+          "那件关于纸模型的小事，我还没决定。"
+        ],
+        "complete": [
+          "你这么说，我倒是有了另一种思路。多谢。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.takahashi_yuki.wish_05",
+      "npc_id": "npc.takahashi_yuki",
+      "required_heart": 5,
+      "unlock_to_heart": 6,
+      "title": "物资表·小小试验",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看物资表，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "关于物资表，我想做个小试验。你愿不愿意帮我核对一下？"
+        ],
+        "progress": [
+          "我还在等你有空一起看看物资表。"
+        ],
+        "complete": [
+          "果然换个人来看，会发现我忽略的地方。谢谢。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.takahashi_yuki.wish_07",
+      "npc_id": "npc.takahashi_yuki",
+      "required_heart": 7,
+      "unlock_to_heart": 8,
+      "title": "折叠箱·听听意见",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看折叠箱，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我在犹豫折叠箱该怎么处理。你能听听我的想法，再说说你的意见吗？"
+        ],
+        "progress": [
+          "不着急。关于折叠箱，我也想再想想。"
+        ],
+        "complete": [
+          "我知道该怎么处理了。谢谢你没有替我急着决定。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    },
+    {
+      "id": "npc.takahashi_yuki.wish_09",
+      "npc_id": "npc.takahashi_yuki",
+      "required_heart": 9,
+      "unlock_to_heart": 10,
+      "title": "晚饭菜单·留个纪念",
+      "goal": {
+        "type": "editorial_interaction",
+        "description": "请玩家一起看看晚饭菜单，并给出一个实际建议",
+        "item_id": null,
+        "quantity": null,
+        "implementation_state": "requires_existing_gameplay_mapping"
+      },
+      "dialogue": {
+        "offer": [
+          "我想把晚饭菜单留作一个小纪念。可以请你帮忙看看怎样比较合适吗？"
+        ],
+        "progress": [
+          "晚饭菜单还没收起来，等你有空再说。"
+        ],
+        "complete": [
+          "这样就好了。一个小小的念头，也算认真留下了。"
+        ]
+      },
+      "conditions": {
+        "relationship_status": [
+          "unpartnered"
+        ],
+        "spouse_npc_id": null
+      },
+      "status": "editorial_proposal_not_gameplay_implemented",
+      "event_independence": "does_not_require_even_heart_events_completed",
+      "editorial_warning": "需逐心审稿及验证任务可执行；当前只是心愿对白和目标语义，不代表存在对应程序操作。"
+    }
+  ]
+}

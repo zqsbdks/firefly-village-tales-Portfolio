@@ -1,0 +1,183 @@
+{
+ "note": "水黾（第三版名单 048）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在胸腹交界（整只图的 263,262）。没有翅。头图不翻面：上端两眼朝前，喙朝后压在前胸下。中后足极长，膝在腿节和胫节之间。腹部大半压在长胸下面，只露出尾端。",
+ "motion": "strider",
+ "whole_origin": [
+  263,
+  262
+ ],
+ "body": 250,
+ "front": 192,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -40,
+  14,
+  40
+ ],
+ "belly_joints": [
+  [
+   28,
+   -107
+  ],
+  [
+   24,
+   -74
+  ],
+  [
+   21,
+   -36
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_048_rig_thorax.png",
+   "pivot": [
+    55,
+    262
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_048_rig_head.png",
+   "pivot": [
+    62,
+    95
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    -152
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_048_rig_antenna.png",
+   "pivot": [
+    5,
+    85
+   ],
+   "tip": [
+    204,
+    10
+   ],
+   "scale": 0.6,
+   "rot": -18,
+   "at": [
+    9,
+    -29
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_048_rig_abdomen.png",
+   "pivot": [
+    46,
+    3
+   ],
+   "scale": 0.43,
+   "at": [
+    0,
+    -40
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_048_rig_leg_front.png",
+   "pivot": [
+    11,
+    32
+   ],
+   "knee": [
+    82,
+    10
+   ],
+   "tip": [
+    150,
+    92
+   ],
+   "scale": 0.6,
+   "at": [
+    22,
+    -134
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_048_rig_leg_mid.png",
+   "pivot": [
+    15,
+    50
+   ],
+   "knee": [
+    97,
+    5
+   ],
+   "tip": [
+    365,
+    113
+   ],
+   "scale": 0.69,
+   "at": [
+    32,
+    -72
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_048_rig_leg_hind.png",
+   "pivot": [
+    15,
+    62
+   ],
+   "knee": [
+    153,
+    4
+   ],
+   "tip": [
+    548,
+    132
+   ],
+   "scale": 0.6,
+   "at": [
+    29,
+    -47
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_048_rig_head_belly.png",
+   "pivot": [
+    65,
+    90
+   ],
+   "scale": 0.4
+  },
+  "thorax_belly": {
+   "file": "insect_v3_048_rig_thorax_belly.png",
+   "pivot": [
+    68,
+    3
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -155
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_048_rig_abdomen_belly.png",
+   "pivot": [
+    57,
+    5
+   ],
+   "scale": 0.35,
+   "at": [
+    0,
+    -30
+   ]
+  }
+ },
+ "v3_name": "水黾"
+}

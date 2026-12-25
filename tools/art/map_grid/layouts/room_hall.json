@@ -1,0 +1,814 @@
+{
+ "id": "room_hall",
+ "title": "集会所",
+ "size": [
+  29,
+  23
+ ],
+ "farm": false,
+ "start": [
+  20,
+  21
+ ],
+ "rows": [
+  "#############################",
+  "#############################",
+  "##LLLLL_LLLLLLLLLL_#L_LLLL###",
+  "#__________________#______###",
+  "#__________________#______LL#",
+  "#_LLL_________LLL__#________#",
+  "#_LLL_________LLL________LL_#",
+  "#__________________#________#",
+  "#_________________L#L______L#",
+  "#__________________#___LL___#",
+  "#__________________#_______L#",
+  "#________________L_#_L____###",
+  "##LL_______________#______###",
+  "#####_###########_#####_#####",
+  "#####_###########_#####_#####",
+  "#####_###########_#####_#####",
+  "#LL___LLLL#L_L_#L__LL____L###",
+  "#_________#____#__________###",
+  "#____LLL__#____#________L_###",
+  "#L________#_____________L_###",
+  "##_____LL_#___L##L_______####",
+  "##################_____L#####",
+  "####################o########"
+ ],
+ "codes": {
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    20,
+    22
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "shop_street",
+   "text": "出门",
+   "arrive": [
+    20.5,
+    21.5
+   ],
+   "point": "集会所门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "展台前": [
+   9.5,
+   3.5
+  ],
+  "大厅": [
+   9.5,
+   7.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_A",
+   "name": "大厅",
+   "rect": [
+    2,
+    2,
+    17,
+    1
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": -1
+  },
+  {
+   "key": "0_A",
+   "name": "大厅",
+   "rect": [
+    1,
+    3,
+    1,
+    9
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 0
+  },
+  {
+   "key": "0_A",
+   "name": "大厅",
+   "rect": [
+    2,
+    3,
+    17,
+    9
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 3
+  },
+  {
+   "key": "0_A",
+   "name": "大厅",
+   "rect": [
+    2,
+    12,
+    17,
+    1
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_oldplank",
+   "beam": 12
+  },
+  {
+   "key": "0_E",
+   "name": "器材室",
+   "rect": [
+    20,
+    2,
+    6,
+    2
+   ],
+   "wall": "wall_tsuchi_dark_ws",
+   "floor": "floor_concrete",
+   "beam": -1
+  },
+  {
+   "key": "0_E",
+   "name": "器材室",
+   "rect": [
+    20,
+    4,
+    6,
+    7
+   ],
+   "wall": "wall_tsuchi_dark_ws",
+   "floor": "floor_concrete",
+   "beam": 4
+  },
+  {
+   "key": "0_E",
+   "name": "器材室",
+   "rect": [
+    26,
+    4,
+    2,
+    7
+   ],
+   "wall": "wall_tsuchi_dark_ws",
+   "floor": "floor_concrete",
+   "beam": 1
+  },
+  {
+   "key": "0_E",
+   "name": "器材室",
+   "rect": [
+    20,
+    11,
+    6,
+    2
+   ],
+   "wall": "wall_tsuchi_dark_ws",
+   "floor": "floor_concrete",
+   "beam": 11
+  },
+  {
+   "key": "K",
+   "name": "茶水厨房",
+   "rect": [
+    1,
+    16,
+    9,
+    4
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_tile_white",
+   "beam": 13
+  },
+  {
+   "key": "K",
+   "name": "茶水厨房",
+   "rect": [
+    2,
+    20,
+    8,
+    1
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_tile_white",
+   "beam": 20
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    11,
+    16,
+    4,
+    5
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_lino",
+   "beam": 13
+  },
+  {
+   "key": "H",
+   "name": "玄关走廊",
+   "rect": [
+    16,
+    16,
+    10,
+    4
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_doma",
+   "beam": 13
+  },
+  {
+   "key": "H",
+   "name": "玄关走廊",
+   "rect": [
+    17,
+    20,
+    8,
+    1
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_doma",
+   "beam": 20
+  },
+  {
+   "key": "H",
+   "name": "玄关走廊",
+   "rect": [
+    18,
+    21,
+    6,
+    1
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_doma",
+   "beam": 21
+  }
+ ],
+ "gaps": [
+  [
+   19,
+   6
+  ],
+  [
+   5,
+   13
+  ],
+  [
+   5,
+   14
+  ],
+  [
+   5,
+   15
+  ],
+  [
+   17,
+   13
+  ],
+  [
+   17,
+   14
+  ],
+  [
+   17,
+   15
+  ],
+  [
+   23,
+   13
+  ],
+  [
+   23,
+   14
+  ],
+  [
+   23,
+   15
+  ],
+  [
+   15,
+   19
+  ]
+ ],
+ "furniture": [
+  [
+   "w",
+   "notice_board",
+   3.5,
+   1.22
+  ],
+  [
+   "w",
+   "lantern_string",
+   9.8,
+   1.22
+  ],
+  [
+   "w",
+   "window_big",
+   15.6,
+   1.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   18.0,
+   1.22
+  ],
+  [
+   "f",
+   "iv/shelf_store_three",
+   2,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/trophy_cabinet",
+   4,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_public_1_8",
+   6,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "hall_stage",
+   8,
+   2,
+   4,
+   1
+  ],
+  [
+   "f",
+   "prop_kamishibai",
+   12,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_shelf_doors",
+   14,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/appliance_shelf",
+   16,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "hall_table",
+   2,
+   5,
+   3,
+   1
+  ],
+  [
+   "on",
+   "npc/ni_x17_y06",
+   "hall_table",
+   3.5,
+   6
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   2,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   3,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   4,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "hall_table",
+   14,
+   5,
+   3,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "hall_table",
+   15.5,
+   6
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   14,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   15,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   16,
+   6,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_public_1_7",
+   18,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_public_2_1",
+   17,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/plant_big_fig",
+   2,
+   12,
+   2,
+   1
+  ],
+  [
+   "w",
+   "npc/ni_x17_x09",
+   21.3,
+   1.22
+  ],
+  [
+   "w",
+   "window_narrow",
+   23.3,
+   1.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   25.0,
+   1.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/scroll_ink",
+   27.0,
+   3.1
+  ],
+  [
+   "f",
+   "npc/ni_x_public_1_7",
+   20,
+   2,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_public_1_2",
+   22,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/crate_stack_plain",
+   24,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/festival_gear_box",
+   26,
+   4,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/special/hall_scroll_rack_down",
+   25,
+   6,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/rope_coil",
+   27,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/special/hall_scroll_rack_right",
+   27,
+   10,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_x_public_1_8",
+   20,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/writing_desk",
+   23,
+   9,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/radio",
+   "extra/furniture/writing_desk",
+   24.0,
+   10
+  ],
+  [
+   "f",
+   "npc/ni_x_public_2_1",
+   21,
+   11,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_jars",
+   2.5,
+   15.22
+  ],
+  [
+   "w",
+   "window_glass",
+   5.5,
+   15.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   9.0,
+   15.22
+  ],
+  [
+   "f",
+   "iv/counter_cutting_board",
+   1,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/gas_stove_two",
+   6,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_sink",
+   8,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_fridge",
+   1,
+   19,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/steel_worktable",
+   5,
+   18,
+   3,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers",
+   7,
+   20,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "extra/furniture/wide_lowcab_drawers",
+   8.0,
+   21
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   11.5,
+   15.2
+  ],
+  [
+   "w",
+   "iv/mirror_cabinet_small",
+   13.5,
+   15.0
+  ],
+  [
+   "f",
+   "bath_toilet",
+   11,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   13,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   14,
+   20,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_scroll",
+   18.5,
+   15.22
+  ],
+  [
+   "w",
+   "window_tall",
+   21.0,
+   15.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   25.0,
+   15.22
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   16,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   19,
+   16,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_coatrack",
+   25,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "onsen_lobby_bench",
+   24,
+   18,
+   1,
+   2
+  ],
+  [
+   "f",
+   "f_basket",
+   17,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/umbrella_stand_wagasa",
+   23,
+   21,
+   1,
+   1
+  ]
+ ]
+}

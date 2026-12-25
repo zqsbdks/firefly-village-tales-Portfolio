@@ -1,0 +1,181 @@
+{
+ "id": "temple_treasury",
+ "title": "惊蛰宫宝物殿",
+ "size": [
+  14,
+  10
+ ],
+ "farm": false,
+ "start": [
+  6,
+  9
+ ],
+ "rows": [
+  "##############",
+  "##############",
+  "#LLL_____LLL_#",
+  "#____________#",
+  "#_____LL_____#",
+  "#L____LL____L#",
+  "#L__________L#",
+  "#_LL_________#",
+  "#____________#",
+  "######oo######"
+ ],
+ "codes": {
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    6,
+    9
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "misake",
+   "text": "出门",
+   "arrive": [
+    7.0,
+    8.5
+   ],
+   "point": "惊蛰宫宝物殿前",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {
+  "守一": [
+   9.5,
+   6.5
+  ],
+  "台座前": [
+   6.5,
+   7.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "a1",
+   "name": "惊蛰宫宝物殿",
+   "rect": [
+    1,
+    2,
+    12,
+    7
+   ],
+   "wall": "wall_azekura",
+   "floor": "floor_wood_dark",
+   "beam": -1
+  }
+ ],
+ "gaps": [
+  [
+   6,
+   9
+  ],
+  [
+   7,
+   9
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "upgrade/treasury_pedestal",
+   6,
+   4,
+   2,
+   2
+  ],
+  [
+   "f",
+   "upgrade/treasury_scrolls",
+   1,
+   2,
+   3,
+   1
+  ],
+  [
+   "f",
+   "upgrade/treasury_cages",
+   9,
+   2,
+   3,
+   1
+  ],
+  [
+   "f",
+   "upgrade/treasury_bell",
+   1,
+   5,
+   1,
+   2
+  ],
+  [
+   "f",
+   "upgrade/treasury_plaques",
+   12,
+   5,
+   1,
+   2
+  ],
+  [
+   "f",
+   "upgrade/treasury_catalog",
+   2,
+   7,
+   2,
+   1
+  ],
+  [
+   "w",
+   "upgrade/treasury_window",
+   7.0,
+   0.30000000000000004
+  ]
+ ]
+}

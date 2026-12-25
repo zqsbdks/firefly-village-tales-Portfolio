@@ -1,0 +1,228 @@
+{
+ "note": "蝎蛉（第三版名单 068）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 233,205）。头图的长喙朝后画，整只图里喙也是贴在颈上朝后，照图不翻，头的接点放在喙上靠胸的一端。蝎尾 abdomen_2 横着画、往上卷，挂在腹末写 flip_y、转 90 度，变成往下再往左卷，和整只图一样。整只图四翅平摊，按整只图写 wings_spread；前后翅是黄底黑斑，11-11 大图复查时发现做成烟灰后膜上一块块发白，改成只去紫边（和整只图一样）。按会翘尾的虫动（wasp）。足图膝弯得比整只图大（整只图里中后足几乎伸直），静止时膝往外撑；中足大半压在翅下。后翅图画得小，按整只图放大；前后翅部件都画得比整只图宽（翅弦宽约 1.3 倍），静止时翅膀显得宽一些。",
+ "motion": "wasp",
+ "wings_spread": true,
+ "whole_origin": [
+  233,
+  205
+ ],
+ "body": 240,
+ "front": 130,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -21.2,
+  40.1,
+  54
+ ],
+ "belly_joints": [
+  [
+   17,
+   -53
+  ],
+  [
+   17,
+   -32
+  ],
+  [
+   13,
+   -14
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_068_rig_thorax.png",
+   "pivot": [
+    58,
+    172
+   ],
+   "scale": 0.34,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_068_rig_head.png",
+   "pivot": [
+    48,
+    125
+   ],
+   "scale": 0.56,
+   "at": [
+    0,
+    -60
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_068_rig_abdomen.png",
+   "pivot": [
+    50,
+    3
+   ],
+   "tip": [
+    50,
+    210
+   ],
+   "scale": 0.507,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_068_rig_abdomen_2.png",
+   "pivot": [
+    4,
+    137
+   ],
+   "tip": [
+    144,
+    48
+   ],
+   "scale": 0.34,
+   "flip_y": true,
+   "rot": 90
+  },
+  "antenna": {
+   "file": "insect_v3_068_rig_antenna.png",
+   "pivot": [
+    4,
+    60
+   ],
+   "tip": [
+    321,
+    22
+   ],
+   "scale": 0.4,
+   "rot": -28.7,
+   "at": [
+    8,
+    -68
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_068_rig_elytron.png",
+   "pivot": [
+    8,
+    58
+   ],
+   "scale": 0.66,
+   "rot": 9.5,
+   "at": [
+    21,
+    -8
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_068_rig_hindwing.png",
+   "pivot": [
+    10,
+    55
+   ],
+   "scale": 0.8,
+   "rot": 30,
+   "at": [
+    24,
+    4
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_068_rig_leg_front.png",
+   "pivot": [
+    4,
+    64
+   ],
+   "knee": [
+    82,
+    6
+   ],
+   "tip": [
+    161,
+    125
+   ],
+   "scale": 0.6,
+   "at": [
+    14,
+    -46
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_068_rig_leg_mid.png",
+   "pivot": [
+    4,
+    64
+   ],
+   "knee": [
+    96,
+    8
+   ],
+   "tip": [
+    227,
+    127
+   ],
+   "scale": 0.76,
+   "at": [
+    19,
+    -10
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_068_rig_leg_hind.png",
+   "pivot": [
+    4,
+    74
+   ],
+   "knee": [
+    100,
+    9
+   ],
+   "tip": [
+    270,
+    154
+   ],
+   "scale": 0.65,
+   "at": [
+    20,
+    10
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_068_rig_head_belly.png",
+   "pivot": [
+    54,
+    125
+   ],
+   "scale": 0.56
+  },
+  "thorax_belly": {
+   "file": "insect_v3_068_rig_thorax_belly.png",
+   "pivot": [
+    73,
+    243
+   ],
+   "scale": 0.3,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_068_rig_abdomen_belly.png",
+   "pivot": [
+    65,
+    3
+   ],
+   "scale": 0.374,
+   "at": [
+    0,
+    -1
+   ]
+  }
+ },
+ "v3_name": "蝎蛉"
+}

@@ -1,0 +1,220 @@
+{
+ "note": "蜉蝣（第三版名单 039）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 189,125）。原图目录里同编号还有 11-10 试画的旧图 ip_039（碧伟蜓），cut_v3.py 会先用旧图，这只是把 ip3_039 单独放一个目录切的。整只图画的是翅膀平摊（不是名单说的竖在背上），按整只图写 wings_spread；前后翅切件时做成半透明烟灰，整只图只去紫边。三根尾丝画在腹部后半截 abdomen_2 里，和身子同一比例尺缩放后尾丝比整只图短一截。三对足图的膝都往上弯、整只图里往外弯，都写 flip_y。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  189,
+  125
+ ],
+ "body": 250,
+ "front": 89,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -25,
+  -4,
+  68
+ ],
+ "belly_joints": [
+  [
+   20,
+   -45
+  ],
+  [
+   17,
+   -23
+  ],
+  [
+   12,
+   -10
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_039_rig_thorax.png",
+   "pivot": [
+    49,
+    182
+   ],
+   "scale": 0.36,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_039_rig_head.png",
+   "pivot": [
+    61,
+    92
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    -65
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_039_rig_abdomen.png",
+   "pivot": [
+    32,
+    3
+   ],
+   "tip": [
+    32,
+    190
+   ],
+   "scale": 0.49,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2": {
+   "file": "insect_v3_039_rig_abdomen_2.png",
+   "pivot": [
+    35,
+    3
+   ],
+   "tip": [
+    37,
+    365
+   ],
+   "scale": 0.54
+  },
+  "elytron": {
+   "file": "insect_v3_039_rig_elytron.png",
+   "pivot": [
+    6,
+    52
+   ],
+   "scale": 0.5,
+   "rot": -5,
+   "at": [
+    14,
+    -12
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_039_rig_hindwing.png",
+   "pivot": [
+    5,
+    12
+   ],
+   "scale": 0.673,
+   "rot": 10.6,
+   "at": [
+    14,
+    7
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_039_rig_leg_front.png",
+   "pivot": [
+    5,
+    40
+   ],
+   "knee": [
+    135,
+    8
+   ],
+   "tip": [
+    258,
+    104
+   ],
+   "scale": 0.25,
+   "flip_y": true,
+   "at": [
+    11,
+    -55
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_039_rig_leg_mid.png",
+   "pivot": [
+    5,
+    48
+   ],
+   "knee": [
+    135,
+    8
+   ],
+   "tip": [
+    298,
+    104
+   ],
+   "scale": 0.225,
+   "flip_y": true,
+   "at": [
+    18,
+    -29
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_039_rig_leg_hind.png",
+   "pivot": [
+    5,
+    42
+   ],
+   "knee": [
+    135,
+    8
+   ],
+   "tip": [
+    388,
+    104
+   ],
+   "scale": 0.314,
+   "flip_y": true,
+   "at": [
+    14,
+    10
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_039_rig_head_belly.png",
+   "pivot": [
+    60,
+    95
+   ],
+   "scale": 0.42
+  },
+  "thorax_belly": {
+   "file": "insect_v3_039_rig_thorax_belly.png",
+   "pivot": [
+    71,
+    205
+   ],
+   "scale": 0.314,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_039_rig_abdomen_belly.png",
+   "pivot": [
+    35,
+    2
+   ],
+   "scale": 0.48,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "abdomen_2_belly": {
+   "file": "insect_v3_039_rig_abdomen_2_belly.png",
+   "pivot": [
+    37,
+    2
+   ],
+   "scale": 0.5
+  }
+ },
+ "v3_name": "蜉蝣"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.2.0",
+  "pack_id": "clear_farm_annual_festivals_v1_2",
+  "status": "design_draft",
+  "runtime_enabled": false,
+  "festival_files": [
+    "festivals/spring_circus.json",
+    "festivals/summer_insect_tournament.json",
+    "festivals/spring_water_fireworks.json",
+    "festivals/sea_boat_banquet.json",
+    "festivals/autumn_harvest.json",
+    "festivals/autumn_fishing.json",
+    "festivals/autumn_night_parade.json",
+    "festivals/winter_craft_exhibition.json",
+    "festivals/year_end_prayer.json"
+  ],
+  "common_rules": "common_rules.json",
+  "dialogues": "dialogues.json",
+  "identities": "npc_identity_lock.json",
+  "coverage": "coverage.json",
+  "reference_rally": "../sources/春山巡游盖章赛_原对话样板_原文.md",
+  "rally_addendum": "../06_春山巡游补充规则.md",
+  "original_npc_pack": "../sources/clear_farm_npc_v4_1_original.zip",
+  "dialogue_rules": "dialogue_selection_rules.json",
+  "annual_variants": "annual_variants.json",
+  "story_reactions": "story_reactions.json",
+  "source_events": "source_event_lock.json",
+  "expansion": "expansion_v1_2_manifest.json",
+  "selector_reference": "../reference_selector.py"
+}

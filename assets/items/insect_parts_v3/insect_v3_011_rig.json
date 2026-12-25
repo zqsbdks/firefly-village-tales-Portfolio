@@ -1,0 +1,212 @@
+{
+ "note": "天牛（第三版名单 011）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 216,198）。前胸背板按下沿轮廓线手工裁掉下面带侧瘤的中胸（另存 insect_011_rig_pronotum.png；11-11 大图复查时发现原来矩形取图框在下沿外多留了一条中胸再直切）；部件的前胸比整只图高，按宽度取缩放。鞘翅部件是左侧那片（合缝直边在右），右侧镜像。整只图的触角是一条先往上再沿身体两侧弯下来的大弧（总长约 490），部件是一根几乎直的长触角，只能斜着朝前外伸出（取约 310 长，比体长还长），翻上下让中段微微往外拱；预览图里触角尖会伸出画框。",
+ "motion": "beetle",
+ "whole_origin": [
+  216,
+  198
+ ],
+ "body": 308,
+ "front": 93,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -22,
+  20,
+  49
+ ],
+ "belly_joints": [
+  [
+   23,
+   -31
+  ],
+  [
+   23,
+   9
+  ],
+  [
+   18,
+   46
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_011_rig_pronotum.png",
+   "pivot": [
+    82,
+    95
+   ],
+   "scale": 0.71,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_011_rig_head.png",
+   "pivot": [
+    62,
+    100
+   ],
+   "scale": 0.61,
+   "at": [
+    0,
+    -46
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_011_rig_antenna.png",
+   "pivot": [
+    15,
+    45
+   ],
+   "tip": [
+    512,
+    15
+   ],
+   "scale": 0.62,
+   "flip_y": true,
+   "rot": -64,
+   "at": [
+    16,
+    -50
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_011_rig_abdomen.png",
+   "pivot": [
+    63,
+    5
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_011_rig_elytron.png",
+   "pivot": [
+    80,
+    10
+   ],
+   "scale": 0.75,
+   "flip": true,
+   "at": [
+    0,
+    2
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_011_rig_hindwing.png",
+   "pivot": [
+    22,
+    18
+   ],
+   "scale": 0.7,
+   "rot": 12,
+   "at": [
+    6,
+    8
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_011_rig_leg_front.png",
+   "pivot": [
+    12,
+    35
+   ],
+   "knee": [
+    150,
+    14
+   ],
+   "tip": [
+    272,
+    118
+   ],
+   "scale": 0.41,
+   "flip_y": true,
+   "at": [
+    40,
+    -25
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_011_rig_leg_mid.png",
+   "pivot": [
+    14,
+    47
+   ],
+   "knee": [
+    117,
+    15
+   ],
+   "tip": [
+    240,
+    120
+   ],
+   "scale": 0.62,
+   "at": [
+    40,
+    10
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_011_rig_leg_hind.png",
+   "pivot": [
+    15,
+    53
+   ],
+   "knee": [
+    120,
+    10
+   ],
+   "tip": [
+    298,
+    128
+   ],
+   "scale": 0.72,
+   "at": [
+    40,
+    50
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_011_rig_head_belly.png",
+   "pivot": [
+    73,
+    125
+   ],
+   "scale": 0.6
+  },
+  "thorax_belly": {
+   "file": "insect_v3_011_rig_thorax_belly.png",
+   "pivot": [
+    90,
+    8
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -50
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_011_rig_abdomen_belly.png",
+   "pivot": [
+    74,
+    5
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    90
+   ]
+  }
+ },
+ "v3_name": "天牛"
+}

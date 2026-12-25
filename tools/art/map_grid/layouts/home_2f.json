@@ -1,0 +1,197 @@
+{
+ "id": "home_2f",
+ "title": "主角家（二楼）",
+ "size": [
+  28,
+  14
+ ],
+ "farm": false,
+ "start": [
+  3,
+  9
+ ],
+ "rows": [
+  "############################",
+  "############################",
+  "#____________#_____________#",
+  "#____________#_____________#",
+  "#____________#_____________#",
+  "#__________________________#",
+  "#____________#_____________#",
+  "#____________#_____________#",
+  "#____________#_____________#",
+  "#oo________________________#",
+  "#oo________________________#",
+  "#__________________________#",
+  "#__________________________#",
+  "############################"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    1,
+    9
+   ],
+   "size": [
+    2,
+    2
+   ],
+   "to": "home",
+   "text": "下一楼",
+   "arrive": [
+    3.5,
+    10.5
+   ],
+   "point": "下一楼",
+   "arrive_name": "下一楼"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "rooms": [
+  {
+   "key": "study",
+   "name": "书房",
+   "rect": [
+    1,
+    2,
+    12,
+    7
+   ],
+   "wall": "wall_wood_panel",
+   "floor": "floor_wood_dark",
+   "beam": -1
+  },
+  {
+   "key": "gallery",
+   "name": "展示室",
+   "rect": [
+    14,
+    2,
+    13,
+    7
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_wood_light",
+   "beam": -1
+  },
+  {
+   "key": "hall",
+   "name": "二楼走廊",
+   "rect": [
+    1,
+    9,
+    26,
+    2
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_wood_light",
+   "beam": 9
+  },
+  {
+   "key": "balcony",
+   "name": "阳台",
+   "rect": [
+    1,
+    11,
+    26,
+    2
+   ],
+   "wall": "wall_plaster",
+   "floor": "floor_wood_dark",
+   "beam": 11
+  }
+ ],
+ "gaps": [
+  [
+   13,
+   5
+  ]
+ ],
+ "furniture": [
+  [
+   "w",
+   "window_tall",
+   4.0,
+   1.5
+  ],
+  [
+   "w",
+   "window_tall",
+   9.5,
+   1.5
+  ],
+  [
+   "w",
+   "iv/painting_lake_big",
+   6.8,
+   1.4
+  ],
+  [
+   "w",
+   "window_tall",
+   15.5,
+   1.5
+  ],
+  [
+   "w",
+   "window_tall",
+   23.5,
+   1.5
+  ],
+  [
+   "w",
+   "iv/painting_still_life",
+   21.0,
+   1.4
+  ],
+  [
+   "r",
+   "iv/rug_runner_redbrown",
+   7.0,
+   6.0
+  ],
+  [
+   "stair",
+   "下楼",
+   1,
+   9,
+   2,
+   2
+  ]
+ ]
+}

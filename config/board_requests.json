@@ -1,0 +1,989 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "id": "genzo_forge_ore",
+      "npc": "npc.kurokawa_genzo",
+      "text": "哼，开春翻地前赶打几副厚实犁头，炉边还差 {n} 份{item}，挑成色沉实的送来。",
+      "items": [
+        {
+          "item": "铁矿石",
+          "seasons": []
+        },
+        {
+          "item": "铜矿石",
+          "seasons": []
+        },
+        {
+          "item": "煤",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "genzo_charcoal_stock",
+      "npc": "npc.kurokawa_genzo",
+      "text": "炉火不能断，近来闷锻厚背柴刀费料得很，手头若有 {n} 份{item}便拿来铺里。",
+      "items": [
+        {
+          "item": "木炭",
+          "seasons": []
+        },
+        {
+          "item": "硬木",
+          "seasons": []
+        },
+        {
+          "item": "铁锭",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "suzune_fine_metal",
+      "npc": "npc.kurokawa_suzune",
+      "text": "那个……我想试着打一批细纹胸针和茶托，要是有 {n} 份{item}，能不能匀给我？",
+      "items": [
+        {
+          "item": "银矿石",
+          "seasons": []
+        },
+        {
+          "item": "铜锭",
+          "seasons": []
+        },
+        {
+          "item": "银锭",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "suzune_polish_supply",
+      "npc": "npc.kurokawa_suzune",
+      "text": "细金工抛光和包衬首饰盒还得添些耗材，方便的话请帮我带 {n} 份{item}到前铺。",
+      "items": [
+        {
+          "item": "蜂蜡",
+          "seasons": []
+        },
+        {
+          "item": "棉布",
+          "seasons": []
+        },
+        {
+          "item": "玻璃",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "gaku_hammer_practice",
+      "npc": "npc.katagiri_gaku",
+      "text": "交给我吧！虽说这话该是我去备料——夜里加练锻打农具粗坯还缺 {n} 份{item}！",
+      "items": [
+        {
+          "item": "铁矿石",
+          "seasons": []
+        },
+        {
+          "item": "煤",
+          "seasons": []
+        },
+        {
+          "item": "木材",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "tetsuo_cabinet_lumber",
+      "npc": "npc.morita_tetsuo",
+      "text": "尺寸对得上才能严丝合缝，这周替两户人家打立柜，工坊急用 {n} 份{item}。",
+      "items": [
+        {
+          "item": "木材",
+          "seasons": []
+        },
+        {
+          "item": "硬木",
+          "seasons": []
+        },
+        {
+          "item": "木板",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        6,
+        12,
+        18
+      ]
+    },
+    {
+      "id": "tetsuo_lacquer_joinery",
+      "npc": "npc.morita_tetsuo",
+      "text": "老旧桌椅翻新完得刷面封口，麻烦帮工坊备齐 {n} 份{item}，纹理干爽些最好。",
+      "items": [
+        {
+          "item": "生漆",
+          "seasons": []
+        },
+        {
+          "item": "蜂蜡",
+          "seasons": []
+        },
+        {
+          "item": "竹子",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "maho_pulley_rig",
+      "npc": "npc.morita_maho",
+      "text": "这不就简单了！我正在组装一套省力提篮滑轮架，还差 {n} 份{item}就能试车啦。",
+      "items": [
+        {
+          "item": "钉子",
+          "seasons": []
+        },
+        {
+          "item": "绳子",
+          "seasons": []
+        },
+        {
+          "item": "铁锭",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "maho_folding_rack",
+      "npc": "npc.morita_maho",
+      "text": "机关卡槽得用韧性足的材料才不会卡壳，谁手头有 {n} 份{item}快送到工坊台面来！",
+      "items": [
+        {
+          "item": "竹篾",
+          "seasons": []
+        },
+        {
+          "item": "木板",
+          "seasons": []
+        },
+        {
+          "item": "铜锭",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "shogo_daily_broth",
+      "npc": "npc.hanai_shogo",
+      "text": "趁热吃才痛快！今日食堂大锅炖汤想吊出鲜甜底味，后厨正缺 {n} 份{item}。",
+      "items": [
+        {
+          "item": "洋葱",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "玉米",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "大根",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "白菜",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "shogo_evening_skillet",
+      "npc": "npc.hanai_shogo",
+      "text": "晚市熟客多，铁板烧和下饭钵菜得备足料，谁地里刚收了 {n} 份{item}尽管送来。",
+      "items": [
+        {
+          "item": "芦笋",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "茄子",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "青椒",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "莲藕",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "大葱",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "yui_seasonal_compote",
+      "npc": "npc.hanai_yui",
+      "text": "我记一下！下午茶小黑板想推出时令果香甜盘，正需要 {n} 份新鲜的{item}试配方。",
+      "items": [
+        {
+          "item": "梅子",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "蓝莓",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "桃子",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "葡萄",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "金橘",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "yui_custard_pastry",
+      "npc": "npc.hanai_yui",
+      "text": "烤箱预热好啦，做酥皮点心和奶香布丁底还得添 {n} 份{item}，送到后厨就行。",
+      "items": [
+        {
+          "item": "鸡蛋",
+          "seasons": []
+        },
+        {
+          "item": "牛奶",
+          "seasons": []
+        },
+        {
+          "item": "面粉",
+          "seasons": []
+        },
+        {
+          "item": "蜂蜜",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "kosuke_dry_goods_crate",
+      "npc": "npc.matsubara_kosuke",
+      "text": "算下来这样最划算，城里客商托我收整箱耐放的山产，还差 {n} 份{item}凑齐一车。",
+      "items": [
+        {
+          "item": "干香菇",
+          "seasons": []
+        },
+        {
+          "item": "萝卜干",
+          "seasons": []
+        },
+        {
+          "item": "绿茶叶",
+          "seasons": []
+        },
+        {
+          "item": "竹笋",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "舞茸",
+          "seasons": [
+            "autumn"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "kosuke_shop_packing",
+      "npc": "npc.matsubara_kosuke",
+      "text": "杂货铺每逢换季分装零散干货最费耗材，烦请送 {n} 份{item}过来补上库房空缺。",
+      "items": [
+        {
+          "item": "纤维",
+          "seasons": []
+        },
+        {
+          "item": "稻草",
+          "seasons": []
+        },
+        {
+          "item": "绳子",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "rio_parcel_liner",
+      "npc": "npc.matsubara_rio",
+      "text": "账面已经核过了，给外村邮寄易碎瓶罐得垫厚实内衬，柜台还缺 {n} 份{item}。",
+      "items": [
+        {
+          "item": "和纸",
+          "seasons": []
+        },
+        {
+          "item": "棉布",
+          "seasons": []
+        },
+        {
+          "item": "竹篾",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "shugo_throat_tisane",
+      "npc": "npc.mizusawa_shugo",
+      "text": "来，深呼吸——换季大伙容易嗓子干痒，诊所熬润燥茶饮还得备 {n} 份{item}。",
+      "items": [
+        {
+          "item": "艾草",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "紫苏",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "生姜",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "柚子",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "shugo_poultice_base",
+      "npc": "npc.mizusawa_shugo",
+      "text": "山上干活磕碰的人不少，调配外敷舒筋软膏和药包还少 {n} 份{item}，劳驾送诊室。",
+      "items": [
+        {
+          "item": "蜂蜡",
+          "seasons": []
+        },
+        {
+          "item": "菜籽油",
+          "seasons": []
+        },
+        {
+          "item": "蜂蜜",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "toru_gear_overhaul",
+      "npc": "npc.mizusawa_toru",
+      "text": "让我听听响……几台送修的旧水泵和座钟磨损严重，替换零件要用到 {n} 份{item}。",
+      "items": [
+        {
+          "item": "铜锭",
+          "seasons": []
+        },
+        {
+          "item": "铁锭",
+          "seasons": []
+        },
+        {
+          "item": "玻璃",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "toru_casing_seal",
+      "npc": "npc.mizusawa_toru",
+      "text": "海风潮气重，给修好的收音机和灯具做密封防潮处理，工作台还缺 {n} 份{item}。",
+      "items": [
+        {
+          "item": "生漆",
+          "seasons": []
+        },
+        {
+          "item": "硬木",
+          "seasons": []
+        },
+        {
+          "item": "铜矿石",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "shokichi_net_mending",
+      "npc": "npc.hamano_shokichi",
+      "text": "潮水不等人，趁没起大风得把几张近海刺网和浮木修好，手头紧缺 {n} 份{item}。",
+      "items": [
+        {
+          "item": "藤",
+          "seasons": []
+        },
+        {
+          "item": "竹子",
+          "seasons": []
+        },
+        {
+          "item": "木材",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "shokichi_galley_pickle",
+      "npc": "npc.hamano_shokichi",
+      "text": "清早出船海风冷，船舱里得备一坛爽口耐放的咸菜，谁有 {n} 份{item}拿来港里换。",
+      "items": [
+        {
+          "item": "卷心菜",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "黄瓜",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "牛蒡",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "菠菜",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "minato_pier_anchor",
+      "npc": "npc.hamano_minato",
+      "text": "今天潮象平缓，正好把码头松动的系缆桩和防浪板加固一轮，需补齐 {n} 份{item}。",
+      "items": [
+        {
+          "item": "石头",
+          "seasons": []
+        },
+        {
+          "item": "硬木",
+          "seasons": []
+        },
+        {
+          "item": "钉子",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "seiichi_trail_marker",
+      "npc": "npc.hayase_seiichi",
+      "text": "山有山的脾气，雨后林道几处护栏和路标桩松了，巡山修缮得备 {n} 份{item}。",
+      "items": [
+        {
+          "item": "木材",
+          "seasons": []
+        },
+        {
+          "item": "石头",
+          "seasons": []
+        },
+        {
+          "item": "绳子",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        6,
+        12,
+        18
+      ]
+    },
+    {
+      "id": "seiichi_birdbox_lining",
+      "npc": "npc.hayase_seiichi",
+      "text": "林间几只人工育鸟箱该换防潮顶板和内垫了，劳驾顺路替护林屋捎 {n} 份{item}。",
+      "items": [
+        {
+          "item": "稻草",
+          "seasons": []
+        },
+        {
+          "item": "木板",
+          "seasons": []
+        },
+        {
+          "item": "竹篾",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "azusa_seedling_pots",
+      "npc": "npc.hayase_azusa",
+      "text": "土是不会骗人的，这批新繁育的树苗该分盆移栽了，苗圃正缺 {n} 份{item}拌底材。",
+      "items": [
+        {
+          "item": "黏土",
+          "seasons": []
+        },
+        {
+          "item": "沙子",
+          "seasons": []
+        },
+        {
+          "item": "木炭",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "azusa_wild_specimen",
+      "npc": "npc.hayase_azusa",
+      "text": "为了对比不同坡向的挂果与菌丝长势，我想收集 {n} 份刚采下的{item}留作母本。",
+      "items": [
+        {
+          "item": "香菇",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "山椒",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "松茸",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "山葵",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "jin_barn_bedding",
+      "npc": "npc.tadokoro_jin",
+      "text": "看这身膘！要想牛羊睡得舒坦长得壮，畜舍换铺底垫草和修补槽架还得 {n} 份{item}。",
+      "items": [
+        {
+          "item": "稻草",
+          "seasons": []
+        },
+        {
+          "item": "木材",
+          "seasons": []
+        },
+        {
+          "item": "纤维",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        6,
+        12,
+        18
+      ]
+    },
+    {
+      "id": "jin_fodder_treat",
+      "npc": "npc.tadokoro_jin",
+      "text": "牧场里几头母牛近来胃口大开，想切些脆甜多汁的根茎拌草料，求购 {n} 份{item}。",
+      "items": [
+        {
+          "item": "芜菁",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "胡萝卜",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "日本南瓜",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "西兰花",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "sumie_dairy_seasoning",
+      "npc": "npc.tadokoro_sumie",
+      "text": "慢点吃，管够——分拣台试制风味奶酪与鲜果酸奶，手边还差 {n} 份{item}调味。",
+      "items": [
+        {
+          "item": "盐",
+          "seasons": []
+        },
+        {
+          "item": "糖",
+          "seasons": []
+        },
+        {
+          "item": "草莓",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "夏橙",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "温州蜜柑",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "saya_plant_dyestuff",
+      "npc": "npc.oribe_saya",
+      "text": "颜色在等风来，这缸四季草木染液想试出温润的深浅层次，需要 {n} 份{item}入锅。",
+      "items": [
+        {
+          "item": "艾草",
+          "seasons": [
+            "spring"
+          ]
+        },
+        {
+          "item": "野木莓",
+          "seasons": [
+            "summer"
+          ]
+        },
+        {
+          "item": "柿子",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "酸橘",
+          "seasons": [
+            "autumn"
+          ]
+        },
+        {
+          "item": "紫菜",
+          "seasons": [
+            "winter"
+          ]
+        }
+      ],
+      "amounts": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "saya_mordant_cloth",
+      "npc": "npc.oribe_saya",
+      "text": "染坊新开一轮浸染与固色，晾晒架和胚布都得添补，烦请带 {n} 份{item}到染缸前。",
+      "items": [
+        {
+          "item": "蚕茧",
+          "seasons": []
+        },
+        {
+          "item": "生丝",
+          "seasons": []
+        },
+        {
+          "item": "竹子",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "anzu_cloth_bale",
+      "npc": "npc.oribe_anzu",
+      "text": "按单子来！外村订的几匹染布明天要装车发走，打包捆扎还缺 {n} 份{item}救急。",
+      "items": [
+        {
+          "item": "绳子",
+          "seasons": []
+        },
+        {
+          "item": "和纸",
+          "seasons": []
+        },
+        {
+          "item": "木板",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "iwao_hull_planking",
+      "npc": "npc.urata_iwao",
+      "text": "木头在水里不说谎，船架上那条旧舢板龙骨得换硬实料，修船屋要收 {n} 份{item}。",
+      "items": [
+        {
+          "item": "硬木",
+          "seasons": []
+        },
+        {
+          "item": "木板",
+          "seasons": []
+        },
+        {
+          "item": "钉子",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "iwao_caulking_pitch",
+      "npc": "npc.urata_iwao",
+      "text": "船底板缝得趁晴天刮漆填密，不然下海准渗水，谁有 {n} 份{item}请送到船架前。",
+      "items": [
+        {
+          "item": "生漆",
+          "seasons": []
+        },
+        {
+          "item": "蜂蜡",
+          "seasons": []
+        },
+        {
+          "item": "纤维",
+          "seasons": []
+        }
+      ],
+      "amounts": [
+        3,
+        6,
+        9
+      ]
+    }
+  ]
+}

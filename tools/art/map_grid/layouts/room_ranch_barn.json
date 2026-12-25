@@ -1,0 +1,440 @@
+{
+ "id": "room_ranch_barn",
+ "title": "田所牧场大畜舍",
+ "size": [
+  28,
+  16
+ ],
+ "farm": false,
+ "start": [
+  14,
+  14
+ ],
+ "rows": [
+  "############################",
+  "############################",
+  "############################",
+  "#LLLLLL#LLLLLLLLLLLLLLLL_LL#",
+  "#LL____#_________________LL#",
+  "#______#__________________L#",
+  "#______#___________________#",
+  "#L_____#___________________#",
+  "#________________________LL#",
+  "#L_________________________#",
+  "#________________________LL#",
+  "#______#__LL_______________#",
+  "#LL____#___________________#",
+  "#___LLL#____L___L_________L#",
+  "#______#LLLL_____LLLLLLLLLL#",
+  "##############o#############"
+ ],
+ "codes": {
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    14,
+    15
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "tadokoro_ranch",
+   "text": "出门",
+   "arrive": [
+    14.5,
+    14.5
+   ],
+   "point": "大畜舍门口",
+   "arrive_name": "进门"
+  }
+ ],
+ "spots": {},
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_A",
+   "name": "饲料准备间",
+   "rect": [
+    1,
+    3,
+    6,
+    12
+   ],
+   "wall": "wall_barn",
+   "floor": "floor_doma",
+   "beam": 0
+  },
+  {
+   "key": "0_B",
+   "name": "大畜栏主厅",
+   "rect": [
+    8,
+    3,
+    19,
+    12
+   ],
+   "wall": "wall_barn",
+   "floor": "floor_straw",
+   "beam": 0
+  }
+ ],
+ "gaps": [
+  [
+   7,
+   8
+  ],
+  [
+   7,
+   9
+  ],
+  [
+   7,
+   10
+  ]
+ ],
+ "furniture": [
+  [
+   "f",
+   "upgrade/barn_feed_bin",
+   1,
+   3,
+   2,
+   2
+  ],
+  [
+   "f",
+   "iv/feed_jar_shelf",
+   3,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/cheese_aging_rack",
+   5,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/milk_cans",
+   1,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/saddle_rack",
+   1,
+   9,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/egg_grading_table",
+   1,
+   12,
+   2,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_buckets",
+   4,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/broom_rack",
+   5,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/rope_coil",
+   6,
+   13,
+   1,
+   1
+  ],
+  [
+   "w",
+   "iv/tool_board_saws",
+   2.0,
+   2.0
+  ],
+  [
+   "w",
+   "window_narrow",
+   3.6,
+   2.3
+  ],
+  [
+   "w",
+   "iv/lamp_wall_ship",
+   4.6,
+   1.9
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   8,
+   3,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   12,
+   3,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   16,
+   3,
+   4,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   20,
+   3,
+   4,
+   1
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   12.0,
+   6.2
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   16.0,
+   6.2
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   20.0,
+   6.2
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   24.0,
+   6.2
+  ],
+  [
+   "f",
+   "upgrade/barn_hay",
+   25,
+   3,
+   2,
+   2
+  ],
+  [
+   "f",
+   "iv/hay_bale",
+   26,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/quench_trough",
+   25,
+   8,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/hay_bale",
+   25,
+   10,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/hay_bale",
+   26,
+   10,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   8,
+   14,
+   4,
+   1
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   12.0,
+   13.8
+  ],
+  [
+   "f",
+   "iv/quench_trough",
+   10,
+   11,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/broom_dustpan",
+   12,
+   13,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_buckets",
+   16,
+   13,
+   1,
+   1
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   17.0,
+   13.8
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   17,
+   14,
+   4,
+   1
+  ],
+  [
+   "p",
+   "upgrade/barn_stall_fence",
+   21.0,
+   13.8
+  ],
+  [
+   "f",
+   "upgrade/barn_trough_4",
+   21,
+   14,
+   4,
+   1
+  ],
+  [
+   "f",
+   "iv/hay_bale",
+   25,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "upgrade/barn_tool_rack",
+   26,
+   13,
+   1,
+   2
+  ],
+  [
+   "w",
+   "window_shoji",
+   10.0,
+   2.2
+  ],
+  [
+   "w",
+   "iv/lamp_wall_ship",
+   14.0,
+   2.0
+  ],
+  [
+   "w",
+   "window_shoji",
+   18.0,
+   2.2
+  ],
+  [
+   "w",
+   "window_shoji",
+   22.0,
+   2.2
+  ],
+  [
+   "w",
+   "iv/lamp_wall_ship",
+   25.5,
+   2.0
+  ]
+ ]
+}

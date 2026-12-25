@@ -1,0 +1,212 @@
+{
+ "note": "纺织娘（第三版名单 054）的斗虫骨架，手工逐件看图定：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 196,186）。整只图的触角极长、绕成大圈垂到身体两侧，部件触角是一道浅弧，绕不出圈，只能朝外上方伸出去表示长。前翅部件比整只图胖一倍（整只图每片约 64 宽，部件按比例约 90 宽），两片在中线叠一部分。整只图腹末有两根细长的尾须（或后翅尖），部件表没画，没挂。部件的腿是弯膝画的，前足用 flip_y 让膝朝外。",
+ "motion": "hopper",
+ "whole_origin": [
+  196,
+  186
+ ],
+ "body": 337,
+ "front": 96,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -40,
+  20,
+  71
+ ],
+ "belly_joints": [
+  [
+   35,
+   -31
+  ],
+  [
+   37,
+   9
+  ],
+  [
+   32,
+   43
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_054_rig_thorax.png",
+   "pivot": [
+    81,
+    95
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_054_rig_head.png",
+   "pivot": [
+    63,
+    88
+   ],
+   "scale": 0.63,
+   "at": [
+    0,
+    -43
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_054_rig_antenna.png",
+   "pivot": [
+    8,
+    62
+   ],
+   "tip": [
+    440,
+    50
+   ],
+   "scale": 0.55,
+   "rot": -30,
+   "at": [
+    19,
+    -54
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_054_rig_abdomen.png",
+   "pivot": [
+    67,
+    5
+   ],
+   "scale": 0.81,
+   "at": [
+    0,
+    -2
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_054_rig_elytron.png",
+   "pivot": [
+    70,
+    8
+   ],
+   "scale": 0.72,
+   "rot": -5,
+   "at": [
+    9,
+    -8
+   ],
+   "flip": true
+  },
+  "hindwing": {
+   "file": "insect_v3_054_rig_hindwing.png",
+   "pivot": [
+    25,
+    18
+   ],
+   "scale": 0.55,
+   "rot": 40,
+   "at": [
+    12,
+    -2
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_054_rig_leg_front.png",
+   "pivot": [
+    10,
+    72
+   ],
+   "knee": [
+    80,
+    8
+   ],
+   "tip": [
+    184,
+    80
+   ],
+   "scale": 0.5,
+   "flip_y": true,
+   "at": [
+    38,
+    -34
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_054_rig_leg_mid.png",
+   "pivot": [
+    12,
+    65
+   ],
+   "knee": [
+    100,
+    8
+   ],
+   "tip": [
+    262,
+    115
+   ],
+   "scale": 0.52,
+   "at": [
+    50,
+    4
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_054_rig_leg_hind.png",
+   "pivot": [
+    12,
+    85
+   ],
+   "knee": [
+    200,
+    14
+   ],
+   "tip": [
+    410,
+    125
+   ],
+   "scale": 0.6,
+   "at": [
+    46,
+    28
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_054_rig_head_belly.png",
+   "pivot": [
+    78,
+    25
+   ],
+   "scale": 0.55,
+   "flip_y": true
+  },
+  "thorax_belly": {
+   "file": "insect_v3_054_rig_thorax_belly.png",
+   "pivot": [
+    103,
+    8
+   ],
+   "scale": 0.45,
+   "at": [
+    0,
+    -50
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_054_rig_abdomen_belly.png",
+   "pivot": [
+    82,
+    8
+   ],
+   "scale": 0.655,
+   "at": [
+    0,
+    62
+   ]
+  }
+ },
+ "v3_name": "纺织娘"
+}

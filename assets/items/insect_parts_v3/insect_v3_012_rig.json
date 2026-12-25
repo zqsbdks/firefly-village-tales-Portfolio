@@ -1,0 +1,236 @@
+{
+ "note": "长臂天牛（第三版名单 012）手工骨架：单位是整只图像素，原点在前胸背板后缘中点（整只图 211,196）。部件表没有单独的大颚，整只图头前有一对小弯颚：手工用取图框从头部腹面图左上切一只（[22,0,48,60]），翻转后摆在右侧、左侧镜像。前胸背板按下沿轮廓手工裁掉下面带侧瘤的中胸（另存 insect_012_rig_pronotum.png）。鞘翅部件是左侧那片（合缝直边在右），右侧镜像。整只图的眼睛大、两眼间距小，头按两眼间距取 0.62，并沿头前缘弧线手工裁掉头顶那对小刺，切口补深色描边（另存 insect_012_rig_head_trim.png；11-11 大图复查时发现原来矩形取图框在头顶和前胸下沿都留下直边）。整只图触角是先上后下的大弧，部件是一条平缓的弧，按弦的方向往上多转一点。鞘翅部件比整只图胖、尾端更圆，取 0.72 时宽约多 4%、长约短 5%。后足部件画得比中足小，缩放取 0.95 才和整只图一样长；后足膝比整只图靠外约 20 像素；后足部件根部画了一个扁圆的基节，仰面时坐在胸腹面的足窝上。",
+ "motion": "beetle",
+ "whole_origin": [
+  211,
+  196
+ ],
+ "body": 328,
+ "front": 130,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -28,
+  27,
+  42
+ ],
+ "belly_joints": [
+  [
+   26,
+   -24
+  ],
+  [
+   26,
+   21
+  ],
+  [
+   21,
+   58
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_012_rig_pronotum.png",
+   "pivot": [
+    86,
+    97
+   ],
+   "scale": 0.72,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_012_rig_head_trim.png",
+   "pivot": [
+    66,
+    92
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    -57
+   ]
+  },
+  "mandible": {
+   "file": "insect_v3_012_rig_head_belly.png",
+   "region": [
+    22,
+    0,
+    48,
+    60
+   ],
+   "pivot": [
+    13,
+    55
+   ],
+   "tip": [
+    38,
+    5
+   ],
+   "scale": 0.55,
+   "flip": true,
+   "rot": 25,
+   "open": 25,
+   "at": [
+    24,
+    -37
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_012_rig_antenna.png",
+   "pivot": [
+    15,
+    55
+   ],
+   "tip": [
+    398,
+    60
+   ],
+   "scale": 0.5,
+   "rot": -26,
+   "at": [
+    25,
+    -47
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_012_rig_abdomen.png",
+   "pivot": [
+    60,
+    5
+   ],
+   "scale": 0.75,
+   "at": [
+    0,
+    -5
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_012_rig_elytron.png",
+   "pivot": [
+    88,
+    8
+   ],
+   "scale": 0.72,
+   "flip": true,
+   "at": [
+    0,
+    2
+   ],
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_012_rig_hindwing.png",
+   "pivot": [
+    20,
+    16
+   ],
+   "scale": 0.7,
+   "rot": 12,
+   "at": [
+    6,
+    8
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_012_rig_leg_front.png",
+   "pivot": [
+    15,
+    75
+   ],
+   "knee": [
+    228,
+    15
+   ],
+   "tip": [
+    482,
+    195
+   ],
+   "scale": 0.41,
+   "flip_y": true,
+   "at": [
+    36,
+    -38
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_012_rig_leg_mid.png",
+   "pivot": [
+    12,
+    48
+   ],
+   "knee": [
+    118,
+    10
+   ],
+   "tip": [
+    278,
+    118
+   ],
+   "scale": 0.71,
+   "at": [
+    40,
+    0
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_012_rig_leg_hind.png",
+   "pivot": [
+    12,
+    50
+   ],
+   "knee": [
+    105,
+    8
+   ],
+   "tip": [
+    240,
+    118
+   ],
+   "scale": 0.95,
+   "at": [
+    30,
+    60
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_012_rig_head_belly.png",
+   "pivot": [
+    78,
+    135
+   ],
+   "scale": 0.6
+  },
+  "thorax_belly": {
+   "file": "insect_v3_012_rig_thorax_belly.png",
+   "pivot": [
+    92,
+    8
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    -50
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_012_rig_abdomen_belly.png",
+   "pivot": [
+    86,
+    5
+   ],
+   "scale": 0.5,
+   "at": [
+    0,
+    90
+   ]
+  }
+ },
+ "v3_name": "长臂天牛"
+}

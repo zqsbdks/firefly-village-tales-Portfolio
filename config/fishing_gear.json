@@ -1,0 +1,401 @@
+{
+ "schema": "fishing_gear",
+ "note": "渔具表（2026-11-15 规则表统一第二轮，原 runtime/game_fishing.gd 的 ROD_ROWS、BAIT_ROWS、TACKLE_ROWS、CHARM_ROWS 等，改成带字段名的写法；读表模块 runtime/game_fishing.gd，经 runtime/rule_tables.gd）。竿、饵、浮漂钓具、竿饰写物品运行编号（当时按名字查到的），name 是说明里用的名字；效果数值开发定·暂定（docs/systems/战斗与钓鱼数值.md）。bite_*、tackle_v2 按饵和钓具的名字查（抛竿记录里记的是名字），fish_pool 按鱼名。钓鱼手感数值在 config/fishing_feel.json。",
+ "sections": {
+  "rods": "钓竿（滨野渔具摊按钓鱼等级买）：level 相当于原来几级钓竿、bait 能不能挂饵、tackle 能不能装浮漂钓具、tension 张力涨得再乘几、charm 有没有竿饰格。",
+  "baits": "饵（从便宜到贵）：wait 等待咬钩乘几、waters 哪几种水更容易上大鱼、big 尺寸二抽取大的机会、style 更爱咬的性格、factor 这种性格的权重乘几、uses 一件能用几竿。",
+  "tackles": "浮漂钓具：field 改哪个操作数值（precision.<字段>；末尾带 + 的是加几）、value 乘几或加几、uses 一件能用几竿。",
+  "charms": "竿饰（碳素竿竿梢，管运气，不消耗）：effect treasure 宝箱、rare 三星以上、quality 品质升一档、double 一竿两条、size 尺寸偏大、legend 五星鱼、junk 杂物；value 数值。",
+  "plain": "开局的竹竿和最普通的饵（蚯蚓）。",
+  "bite_bait_wait": "bite 2 起挂饵后等待咬钩乘几（按饵名；沙蚕分海里和别处、萤石粉团分夜里和白天）；没写的按 fishing_feel.json 的 bait_default_wait。",
+  "bite_bait_hook": "bite 2 起提竿时间乘几（按饵名）。",
+  "bite_bait_style": "bite 2 起这种饵让哪种性格的鱼上钩机会乘几（按饵名）。",
+  "tackle_v2": "bite 2 起改了效果的老钓具（按名字；旧记录照原来的核对）。",
+  "tackle_bite6_extra": "bite 6 起有的钓具另多的效果（按名字，[[字段, 乘几], …]，写法同 tackles.field；signature.<字段> 只对有招牌动作的鱼）：鹿角钩把招牌动作之后的破绽也拉长三成（原来只管累了的空当）。",
+  "junk": "钓到杂物（主管 2026-11-10 定，暂定）：chance 每次上钩是杂物的机会、rod_cut 鱼竿每高一级少几成、rule_version、sea 海里的、fresh 淡水的、both 两边都有的（物品编号）。",
+  "fish_pool": "鱼池版本（2026-11-12）：version 当前版本；added 各版本新加的 {鱼名: [水域]}，旧记录按当时的鱼池重算。"
+ },
+ "rods": [
+  {
+   "id": "rod",
+   "name": "竹竿",
+   "level": 0,
+   "bait": false,
+   "tackle": false,
+   "tension": 1.0,
+   "charm": false
+  },
+  {
+   "id": "tool_06_2",
+   "name": "和竿",
+   "level": 2,
+   "bait": true,
+   "tackle": false,
+   "tension": 1.0,
+   "charm": false
+  },
+  {
+   "id": "tool_06_3",
+   "name": "玻璃钢竿",
+   "level": 4,
+   "bait": true,
+   "tackle": true,
+   "tension": 0.9,
+   "charm": false
+  },
+  {
+   "id": "tool_06_4",
+   "name": "碳素竿",
+   "level": 6,
+   "bait": true,
+   "tackle": true,
+   "tension": 1.0,
+   "charm": true
+  }
+ ],
+ "baits": [
+  {
+   "id": "bait_rice_bran",
+   "name": "米糠团",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "cunning",
+   "factor": 2,
+   "uses": 1
+  },
+  {
+   "id": "bait",
+   "name": "蚯蚓",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "farm_02_4",
+   "name": "面团饵",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "farm_02_3",
+   "name": "红虫",
+   "wait": 0.5,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "farm_02_5",
+   "name": "蚕蛹饵",
+   "wait": 0.6,
+   "waters": [
+    "pond",
+    "lake"
+   ],
+   "big": 0.15,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "bait_lugworm",
+   "name": "沙蚕",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "bait_glow_paste",
+   "name": "萤石粉团",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "bait_hamano_secret",
+   "name": "滨野家的秘方饵",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "farm_03_1",
+   "name": "毛钩",
+   "wait": 0.8,
+   "waters": [
+    "stream",
+    "river"
+   ],
+   "big": 0.3,
+   "style": "",
+   "factor": 1,
+   "uses": 30
+  },
+  {
+   "id": "farm_03_5",
+   "name": "拟饵小鱼",
+   "wait": 0.8,
+   "waters": [],
+   "big": 0.0,
+   "style": "rush",
+   "factor": 2,
+   "uses": 30
+  },
+  {
+   "id": "herring_roe_bait",
+   "name": "鲱鱼籽团",
+   "wait": 0.6,
+   "waters": [
+    "sea"
+   ],
+   "big": 0.2,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  },
+  {
+   "id": "coconut_fiber_bait",
+   "name": "椰丝团",
+   "wait": 0.6,
+   "waters": [],
+   "big": 0.0,
+   "style": "",
+   "factor": 1,
+   "uses": 1
+  }
+ ],
+ "tackles": [
+  {
+   "id": "tackle_bamboo_float",
+   "name": "竹节浮子",
+   "field": "precision.turn_seconds+",
+   "value": 0.15,
+   "note": "鱼转身前的预兆长 0.15 秒",
+   "uses": 30
+  },
+  {
+   "id": "farm_03_4",
+   "name": "铅坠",
+   "field": "escape_speed",
+   "value": 0.9,
+   "note": "鱼往远处冲得慢一成",
+   "uses": 30
+  },
+  {
+   "id": "farm_03_3",
+   "name": "玉浮漂",
+   "field": "hook_window",
+   "value": 1.2,
+   "note": "鱼猛冲时冲得慢两成",
+   "uses": 30
+  },
+  {
+   "id": "tackle_paulownia_float",
+   "name": "桐木浮子",
+   "field": "release_rate",
+   "value": 1.2,
+   "note": "松线时张力降得快两成",
+   "uses": 30
+  },
+  {
+   "id": "farm_03_2",
+   "name": "羽根浮漂",
+   "field": "tease_count",
+   "value": -1.0,
+   "note": "鱼少试探一次",
+   "uses": 30
+  },
+  {
+   "id": "farm_04_1",
+   "name": "倒刺鱼钩",
+   "field": "tension_gain",
+   "value": 0.9,
+   "note": "张力涨得慢一成",
+   "uses": 30
+  },
+  {
+   "id": "tackle_antler_hook",
+   "name": "鹿角钩",
+   "field": "precision.fatigue_seconds",
+   "value": 1.3,
+   "note": "鱼累了喘气的时间、招牌动作后的破绽长三成",
+   "uses": 30
+  }
+ ],
+ "charms": [
+  {
+   "id": "charm_rattan_fish",
+   "name": "藤编小鱼",
+   "effect": "size",
+   "value": 0.2,
+   "note": "钓上来的鱼尺寸更容易偏大"
+  },
+  {
+   "id": "charm_pure_water",
+   "name": "净水符",
+   "effect": "junk",
+   "value": 0.5,
+   "note": "钓到杂物的机会减半"
+  },
+  {
+   "id": "charm_red_white_tassel",
+   "name": "红白穗子",
+   "effect": "quality",
+   "value": 0.2,
+   "note": "钓上来的鱼两成机会品质升一档"
+  },
+  {
+   "id": "charm_firefly_omamori",
+   "name": "流萤御守",
+   "effect": "rare",
+   "value": 1.5,
+   "note": "三星以上的鱼上钩机会 ×1.5"
+  },
+  {
+   "id": "charm_twin_carp_knot",
+   "name": "双鲤结",
+   "effect": "double",
+   "value": 0.1,
+   "note": "一成机会一竿钓上两条"
+  },
+  {
+   "id": "charm_lucky_bell",
+   "name": "招财铃",
+   "effect": "treasure",
+   "value": 1.5,
+   "note": "宝箱出现的机会 ×1.5"
+  },
+  {
+   "id": "charm_dragon_scale",
+   "name": "龙神鳞",
+   "effect": "legend",
+   "value": 2.0,
+   "note": "五星鱼上钩机会 ×2（每种仍只能钓一次）"
+  },
+  {
+   "id": "compass_pendant",
+   "name": "罗盘坠",
+   "effect": "uncaught",
+   "value": 1.5,
+   "note": "还没钓到过的鱼上钩权重 ×1.5"
+  },
+  {
+   "id": "cowrie_charm",
+   "name": "子安贝串",
+   "effect": "treasure_bonus",
+   "value": 1,
+   "note": "宝箱钓起时额外多给 1 件宝藏"
+  }
+ ],
+ "plain": {
+  "rod": "rod",
+  "bait": "bait"
+ },
+ "bite_bait_wait": {
+  "红虫": 0.4,
+  "毛钩": 0.7,
+  "拟饵小鱼": 0.7,
+  "沙蚕": {
+   "sea": 0.35,
+   "other": 0.6
+  },
+  "萤石粉团": {
+   "night": 0.35,
+   "day": 0.6
+  },
+  "椰丝团": {
+   "wet": 0.35,
+   "other": 0.6
+  }
+ },
+ "bite_bait_hook": {
+  "滨野家的秘方饵": 1.3
+ },
+ "bite_bait_style": {
+  "面团饵": [
+   "endurance",
+   2
+  ]
+ },
+ "tackle_v2": {
+  "玉浮漂": [
+   "precision.skill_swim_scale",
+   0.8
+  ]
+ },
+ "tackle_bite6_extra": {
+  "鹿角钩": [
+   [
+    "signature.opening_seconds",
+    1.3
+   ]
+  ]
+ },
+ "junk": {
+  "chance": 0.05,
+  "rod_cut": 0.1,
+  "rule_version": 1,
+  "sea": [
+   "farm_06_1",
+   "farm_07_1"
+  ],
+  "fresh": [
+   "farm_05_5"
+  ],
+  "both": [
+   "farm_06_2",
+   "farm_06_3",
+   "farm_06_4",
+   "farm_07_2",
+   "wind_junk"
+  ]
+ },
+ "fish_pool": {
+  "version": 2,
+  "added": {
+   "2": {
+    "鲤鱼": [
+     "underground",
+     "hotspring"
+    ],
+    "泥鳅": [
+     "underground"
+    ],
+    "金鱼": [
+     "hotspring"
+    ]
+   }
+  }
+ },
+ "world_rod_art": {
+  "竹竿": "bamboo",
+  "和竿": "wa",
+  "玻璃钢竿": "glass",
+  "碳素竿": "carbon"
+ },
+ "activity_rod_art": {
+  "竹竿": "bamboo",
+  "和竿": "wazao",
+  "玻璃钢竿": "glass",
+  "碳素竿": "carbon"
+ }
+}

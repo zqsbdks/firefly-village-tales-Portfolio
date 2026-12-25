@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "status": "开发定（用户 2026-11-09 授权）",
+  "source": "docs/design_source/npc_v4_1/dialogue_selection_config_v1.json",
+  "ordinary_talk_max_unique_slots_per_day": 3,
+  "repeat_slot3_after_third": true,
+  "recent_main_dialogue_cooldown_game_days": 28,
+  "exhausted_pool_policy": "least_recently_said_without_relaxing_conditions",
+  "ordinary_category_initial_weights": {"base": 30, "season": 25, "weather": 25, "relationship": 20},
+  "time_bands": {"morning": [0, 720], "afternoon": [720, 1080], "evening": [1080, 1560]},
+  "festival_phase_days": 1,
+  "never_relax_hard_story_relationship_conditions": true
+}

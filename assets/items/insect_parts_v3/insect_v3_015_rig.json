@@ -1,0 +1,217 @@
+{
+ "note": "象鼻虫（第三版名单 015）手工骨架：单位是整只参考图的像素，原点在前胸背板后缘中点（整只图的 168,200）。口吻和头画在一起，一件当头；触角接在口吻中段。胸用取图框只留前胸背板。body 从复眼前的头壳量到腹末（不算口吻），front 量到口吻尖。部件图里的腿比整只图大一倍左右，缩放逐件对整只图定。",
+ "motion": "beetle",
+ "whole_origin": [
+  168,
+  200
+ ],
+ "body": 272,
+ "front": 195,
+ "fx_scale": 7,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -10,
+  17,
+  48
+ ],
+ "belly_joints": [
+  [
+   74,
+   -24
+  ],
+  [
+   77,
+   44
+  ],
+  [
+   57,
+   102
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_015_rig_thorax_pn.png",
+   "region": [
+    0,
+    0,
+    182,
+    118
+   ],
+   "pivot": [
+    91,
+    97
+   ],
+   "scale": 0.58,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_015_rig_head.png",
+   "pivot": [
+    63,
+    215
+   ],
+   "scale": 0.67,
+   "at": [
+    0,
+    -52
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_015_rig_antenna.png",
+   "pivot": [
+    8,
+    40
+   ],
+   "tip": [
+    212,
+    10
+   ],
+   "scale": 0.49,
+   "rot": -31,
+   "at": [
+    10,
+    -62
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_015_rig_abdomen.png",
+   "pivot": [
+    67,
+    3
+   ],
+   "scale": 0.9,
+   "at": [
+    0,
+    2
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_015_rig_elytron.png",
+   "pivot": [
+    113,
+    4
+   ],
+   "scale": 0.76,
+   "at": [
+    1,
+    -2
+   ],
+   "flip": true,
+   "open": 50
+  },
+  "hindwing": {
+   "file": "insect_v3_015_rig_hindwing.png",
+   "pivot": [
+    10,
+    12
+   ],
+   "scale": 0.8,
+   "rot": 36,
+   "at": [
+    10,
+    -2
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_015_rig_leg_front.png",
+   "pivot": [
+    16,
+    46
+   ],
+   "knee": [
+    131,
+    11
+   ],
+   "tip": [
+    264,
+    120
+   ],
+   "scale": 0.52,
+   "flip_y": true,
+   "at": [
+    11,
+    -19
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_015_rig_leg_mid.png",
+   "pivot": [
+    14,
+    39
+   ],
+   "knee": [
+    118,
+    11
+   ],
+   "tip": [
+    261,
+    112
+   ],
+   "scale": 0.64,
+   "at": [
+    22,
+    10
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_015_rig_leg_hind.png",
+   "pivot": [
+    17,
+    51
+   ],
+   "knee": [
+    173,
+    19
+   ],
+   "tip": [
+    357,
+    134
+   ],
+   "scale": 0.52,
+   "at": [
+    34,
+    57
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_015_rig_head_belly.png",
+   "pivot": [
+    71,
+    215
+   ],
+   "scale": 0.67
+  },
+  "thorax_belly": {
+   "file": "insect_v3_015_rig_thorax_belly.png",
+   "pivot": [
+    114,
+    3
+   ],
+   "scale": 0.7,
+   "at": [
+    0,
+    -58
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_015_rig_abdomen_belly.png",
+   "pivot": [
+    100,
+    4
+   ],
+   "scale": 0.62,
+   "at": [
+    0,
+    28
+   ]
+  }
+ },
+ "v3_name": "象鼻虫"
+}

@@ -1,0 +1,63 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="res://tools/art/map_format/tilesets/rooms_icons.res" id="1_hm2bs"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nsd4f"]
+texture = ExtResource("1_hm2bs")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/custom_data_0 = "wall_1"
+0:0/0/custom_data_1 = "墙纸区 1"
+1:0/0 = 0
+1:0/0/custom_data_0 = "wall_2"
+1:0/0/custom_data_1 = "墙纸区 2"
+2:0/0 = 0
+2:0/0/custom_data_0 = "wall_3"
+2:0/0/custom_data_1 = "墙纸区 3"
+3:0/0 = 0
+3:0/0/custom_data_0 = "wall_4"
+3:0/0/custom_data_1 = "墙纸区 4"
+4:0/0 = 0
+4:0/0/custom_data_0 = "floor_1"
+4:0/0/custom_data_1 = "地板区 1"
+5:0/0 = 0
+5:0/0/custom_data_0 = "floor_2"
+5:0/0/custom_data_1 = "地板区 2"
+6:0/0 = 0
+6:0/0/custom_data_0 = "floor_3"
+6:0/0/custom_data_1 = "地板区 3"
+7:0/0 = 0
+7:0/0/custom_data_0 = "floor_4"
+7:0/0/custom_data_1 = "地板区 4"
+0:1/0 = 0
+0:1/0/custom_data_0 = "wall_5"
+0:1/0/custom_data_1 = "墙纸区 5"
+1:1/0 = 0
+1:1/0/custom_data_0 = "wall_6"
+1:1/0/custom_data_1 = "墙纸区 6"
+2:1/0 = 0
+2:1/0/custom_data_0 = "wall_7"
+2:1/0/custom_data_1 = "墙纸区 7"
+3:1/0 = 0
+3:1/0/custom_data_0 = "wall_8"
+3:1/0/custom_data_1 = "墙纸区 8"
+4:1/0 = 0
+4:1/0/custom_data_0 = "floor_5"
+4:1/0/custom_data_1 = "地板区 5"
+5:1/0 = 0
+5:1/0/custom_data_0 = "floor_6"
+5:1/0/custom_data_1 = "地板区 6"
+6:1/0 = 0
+6:1/0/custom_data_0 = "floor_7"
+6:1/0/custom_data_1 = "地板区 7"
+7:1/0 = 0
+7:1/0/custom_data_0 = "floor_8"
+7:1/0/custom_data_1 = "地板区 8"
+
+[resource]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "id"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "name"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_nsd4f")

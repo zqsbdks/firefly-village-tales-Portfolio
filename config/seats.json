@@ -1,0 +1,4843 @@
+{
+ "_说明": "由 tools/data/build_seats.py 生成，别手改。家具地图图上的座位：at 是坐点（源像素，图左上角为 0,0），h 是坐点离图底边多高（世界单位），front 是画在人前面的那几块（源像素矩形）；back 是有没有靠背（没有的人画在凳子前面、没有前挡）。pose：chair 坐椅子、floor 坐地上、lie 躺、bath 泡汤；face：dir 跟家具朝向、any 跟人、其余固定；fixed 是靠墙放、不拉出来的椅凳。",
+ "families": {
+  "f01_02": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      60,
+      48
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        24
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f01_02_down_map.png"
+    },
+    "up": {
+     "size": [
+      61,
+      42
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        10
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       10,
+       61,
+       32
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f01_02_up_map.png"
+    },
+    "left": {
+     "size": [
+      49,
+      55
+     ],
+     "seats": [
+      {
+       "at": [
+        26,
+        26
+       ],
+       "h": 7.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f01_02_left_map.png"
+    },
+    "right": {
+     "size": [
+      49,
+      55
+     ],
+     "seats": [
+      {
+       "at": [
+        23,
+        26
+       ],
+       "h": 7.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f01_02_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f02_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      72,
+      101
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        60
+       ],
+       "h": 10.25
+      }
+     ],
+     "front": [
+      [
+       2,
+       40,
+       18,
+       28
+      ],
+      [
+       52,
+       40,
+       18,
+       28
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      71,
+      99
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        50
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       71,
+       99
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      67,
+      101
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        56
+       ],
+       "h": 11.25
+      }
+     ],
+     "front": [
+      [
+       2,
+       44,
+       50,
+       20
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      67,
+      101
+     ],
+     "seats": [
+      {
+       "at": [
+        37,
+        56
+       ],
+       "h": 11.25
+      }
+     ],
+     "front": [
+      [
+       15,
+       44,
+       50,
+       20
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f03_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      56,
+      82
+     ],
+     "seats": [
+      {
+       "at": [
+        28,
+        42
+       ],
+       "h": 10.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f03_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      56,
+      75
+     ],
+     "seats": [
+      {
+       "at": [
+        28,
+        32
+       ],
+       "h": 10.75
+      }
+     ],
+     "front": [
+      [
+       4,
+       0,
+       48,
+       22
+      ],
+      [
+       6,
+       22,
+       10,
+       26
+      ],
+      [
+       40,
+       22,
+       10,
+       26
+      ],
+      [
+       0,
+       46,
+       56,
+       29
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f03_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      53,
+      83
+     ],
+     "seats": [
+      {
+       "at": [
+        26,
+        42
+       ],
+       "h": 10.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f03_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      53,
+      83
+     ],
+     "seats": [
+      {
+       "at": [
+        27,
+        42
+       ],
+       "h": 10.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f03_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f04_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      72,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        44
+       ],
+       "h": 7.5
+      }
+     ],
+     "front": [
+      [
+       2,
+       26,
+       16,
+       36
+      ],
+      [
+       54,
+       26,
+       18,
+       36
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      74,
+      66
+     ],
+     "seats": [
+      {
+       "at": [
+        37,
+        30
+       ],
+       "h": 9.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       74,
+       66
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      69,
+      76
+     ],
+     "seats": [
+      {
+       "at": [
+        22,
+        44
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [
+      [
+       24,
+       28,
+       45,
+       34
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      69,
+      76
+     ],
+     "seats": [
+      {
+       "at": [
+        47,
+        44
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       28,
+       45,
+       34
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f05_02": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      56,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        28,
+        46
+       ],
+       "h": 7.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f05_02_down_map.png"
+    },
+    "up": {
+     "size": [
+      57,
+      68
+     ],
+     "seats": [
+      {
+       "at": [
+        28,
+        40
+       ],
+       "h": 7.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       57,
+       68
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f05_02_up_map.png"
+    },
+    "left": {
+     "size": [
+      53,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        22,
+        42
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f05_02_left_map.png"
+    },
+    "right": {
+     "size": [
+      53,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        31,
+        42
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f05_02_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f06_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      72,
+      94
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        52
+       ],
+       "h": 10.5
+      }
+     ],
+     "front": [
+      [
+       2,
+       24,
+       16,
+       68
+      ],
+      [
+       54,
+       24,
+       18,
+       68
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      75,
+      77
+     ],
+     "seats": [
+      {
+       "at": [
+        37,
+        40
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       75,
+       77
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      71,
+      93
+     ],
+     "seats": [
+      {
+       "at": [
+        24,
+        50
+       ],
+       "h": 10.75
+      }
+     ],
+     "front": [
+      [
+       4,
+       34,
+       34,
+       12
+      ],
+      [
+       22,
+       56,
+       42,
+       37
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      71,
+      93
+     ],
+     "seats": [
+      {
+       "at": [
+        47,
+        50
+       ],
+       "h": 10.75
+      }
+     ],
+     "front": [
+      [
+       33,
+       34,
+       34,
+       12
+      ],
+      [
+       7,
+       56,
+       42,
+       37
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f07_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      56,
+      79
+     ],
+     "seats": [
+      {
+       "at": [
+        28,
+        42
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f07_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      60,
+      75
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        38
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [
+      [
+       4,
+       0,
+       52,
+       26
+      ],
+      [
+       6,
+       26,
+       10,
+       24
+      ],
+      [
+       44,
+       26,
+       10,
+       24
+      ],
+      [
+       0,
+       50,
+       60,
+       25
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f07_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      55,
+      78
+     ],
+     "seats": [
+      {
+       "at": [
+        24,
+        44
+       ],
+       "h": 8.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f07_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      55,
+      78
+     ],
+     "seats": [
+      {
+       "at": [
+        31,
+        44
+       ],
+       "h": 8.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f07_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f08_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      72,
+      82
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        56
+       ],
+       "h": 6.5
+      }
+     ],
+     "front": [
+      [
+       2,
+       30,
+       16,
+       46
+      ],
+      [
+       54,
+       30,
+       18,
+       46
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      71,
+      69
+     ],
+     "seats": [
+      {
+       "at": [
+        35,
+        40
+       ],
+       "h": 7.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       71,
+       69
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      74,
+      87
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        58
+       ],
+       "h": 7.25
+      }
+     ],
+     "front": [
+      [
+       2,
+       48,
+       58,
+       14
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      74,
+      87
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        58
+       ],
+       "h": 7.25
+      }
+     ],
+     "front": [
+      [
+       14,
+       48,
+       58,
+       14
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f09_01": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      72,
+      68
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        40
+       ],
+       "h": 7.0
+      }
+     ],
+     "front": [
+      [
+       2,
+       14,
+       16,
+       50
+      ],
+      [
+       54,
+       14,
+       18,
+       50
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_01_down_map.png"
+    },
+    "up": {
+     "size": [
+      70,
+      62
+     ],
+     "seats": [
+      {
+       "at": [
+        35,
+        30
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       70,
+       62
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_01_up_map.png"
+    },
+    "left": {
+     "size": [
+      61,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        20,
+        32
+       ],
+       "h": 10.5
+      }
+     ],
+     "front": [
+      [
+       2,
+       34,
+       50,
+       34
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_01_left_map.png"
+    },
+    "right": {
+     "size": [
+      61,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        41,
+        32
+       ],
+       "h": 10.5
+      }
+     ],
+     "front": [
+      [
+       9,
+       34,
+       50,
+       34
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_01_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f09_05": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      60,
+      78
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        40
+       ],
+       "h": 9.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f09_05_down_map.png"
+    },
+    "up": {
+     "size": [
+      60,
+      72
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        32
+       ],
+       "h": 10.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       60,
+       72
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_05_up_map.png"
+    },
+    "left": {
+     "size": [
+      57,
+      77
+     ],
+     "seats": [
+      {
+       "at": [
+        24,
+        40
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f09_05_left_map.png"
+    },
+    "right": {
+     "size": [
+      57,
+      77
+     ],
+     "seats": [
+      {
+       "at": [
+        33,
+        40
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f09_05_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f07_05": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      107
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        62
+       ],
+       "h": 11.25
+      },
+      {
+       "at": [
+        92,
+        62
+       ],
+       "h": 11.25
+      }
+     ],
+     "front": [
+      [
+       2,
+       12,
+       18,
+       86
+      ],
+      [
+       116,
+       12,
+       20,
+       86
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f07_05_down_map.png"
+    },
+    "up": {
+     "size": [
+      135,
+      100
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        40
+       ],
+       "h": 15.0
+      },
+      {
+       "at": [
+        91,
+        40
+       ],
+       "h": 15.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       135,
+       100
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f07_05_up_map.png"
+    },
+    "left": {
+     "size": [
+      87,
+      126
+     ],
+     "seats": [
+      {
+       "at": [
+        24,
+        52
+       ],
+       "h": 18.5
+      },
+      {
+       "at": [
+        26,
+        76
+       ],
+       "h": 12.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       86,
+       87,
+       40
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f07_05_left_map.png"
+    },
+    "right": {
+     "size": [
+      87,
+      125
+     ],
+     "seats": [
+      {
+       "at": [
+        63,
+        52
+       ],
+       "h": 18.25
+      },
+      {
+       "at": [
+        61,
+        76
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       86,
+       87,
+       39
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f07_05_right_map.png"
+    }
+   },
+   "back": true
+  },
+  "f02_04": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      120,
+      59
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        18
+       ],
+       "h": 10.25
+      },
+      {
+       "at": [
+        88,
+        18
+       ],
+       "h": 10.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/style_variety/f02_04_down_map.png"
+    }
+   },
+   "back": false
+  },
+  "furn_02_3": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      44,
+      67
+     ],
+     "seats": [
+      {
+       "at": [
+        22,
+        36
+       ],
+       "h": 7.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/items/furniture/furn_02_3_map.png"
+    }
+   },
+   "back": true
+  },
+  "furn_01_4": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      52,
+      64
+     ],
+     "seats": [
+      {
+       "at": [
+        24,
+        38
+       ],
+       "h": 6.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       18,
+       10,
+       44
+      ],
+      [
+       40,
+       18,
+       12,
+       44
+      ]
+     ],
+     "art": "res://assets/items/furniture/furn_01_4_map.png"
+    }
+   },
+   "back": true
+  },
+  "furn_01_5": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      80,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        40,
+        30
+       ],
+       "h": 5.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/items/furniture/furn_01_5_map.png"
+    }
+   },
+   "back": true
+  },
+  "furn_02_1": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      120,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        50
+       ],
+       "h": 6.0
+      },
+      {
+       "at": [
+        84,
+        50
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       20,
+       20,
+       50
+      ],
+      [
+       100,
+       20,
+       20,
+       50
+      ]
+     ],
+     "art": "res://assets/items/furniture/furn_02_1_map.png"
+    }
+   },
+   "back": true
+  },
+  "furn_19_1": {
+   "pose": "chair",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      36,
+      37
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        10
+       ],
+       "h": 6.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/items/furniture/furn_19_1_map.png"
+    }
+   },
+   "back": false
+  },
+  "furn_01_3": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      40,
+      29
+     ],
+     "seats": [
+      {
+       "at": [
+        20,
+        14
+       ],
+       "h": 3.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/items/furniture/furn_01_3_map.png"
+    }
+   }
+  },
+  "decor_03_4": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      80,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        40,
+        32
+       ],
+       "h": 5.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       16,
+       14,
+       22
+      ],
+      [
+       66,
+       16,
+       14,
+       22
+      ]
+     ],
+     "art": "res://assets/items/decor/decor_03_4_map.png"
+    }
+   },
+   "back": true
+  },
+  "ii_keep_01_4": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      60,
+      54
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        32
+       ],
+       "h": 5.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/items/placed/ii_keep_01_4_map.png"
+    }
+   },
+   "back": true
+  },
+  "decor_07_5": {
+   "pose": "chair",
+   "face": "left",
+   "dirs": {
+    "down": {
+     "size": [
+      80,
+      54
+     ],
+     "seats": [
+      {
+       "at": [
+        62,
+        30
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/items/decor/decor_07_5_map.png"
+    }
+   },
+   "back": false
+  },
+  "park_bench": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      160,
+      83
+     ],
+     "seats": [
+      {
+       "at": [
+        57,
+        56
+       ],
+       "h": 6.75
+      },
+      {
+       "at": [
+        103,
+        56
+       ],
+       "h": 6.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       31,
+       24,
+       52
+      ],
+      [
+       136,
+       31,
+       24,
+       52
+      ]
+     ],
+     "art": "res://assets/map_shop_street/spring/park_bench.png"
+    }
+   },
+   "back": true
+  },
+  "bench_log": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      160,
+      54
+     ],
+     "seats": [
+      {
+       "at": [
+        46,
+        24
+       ],
+       "h": 7.5
+      },
+      {
+       "at": [
+        114,
+        24
+       ],
+       "h": 7.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_shop_street/spring/bench_log.png"
+    }
+   },
+   "back": false
+  },
+  "park_bench_h100": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      141,
+      100
+     ],
+     "seats": [
+      {
+       "at": [
+        50,
+        64
+       ],
+       "h": 9.0
+      },
+      {
+       "at": [
+        92,
+        64
+       ],
+       "h": 9.0
+      }
+     ],
+     "front": [
+      [
+       2,
+       38,
+       22,
+       62
+      ],
+      [
+       116,
+       38,
+       24,
+       62
+      ]
+     ],
+     "art": "res://assets/map_village_c/spring/park_bench_h100.png"
+    }
+   },
+   "back": true
+  },
+  "f01_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      127
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        32
+       ],
+       "h": 23.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       42,
+       136,
+       85
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f01_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      137,
+      114
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        56
+       ],
+       "h": 14.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       137,
+       48
+      ],
+      [
+       0,
+       62,
+       137,
+       52
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f01_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      147,
+      99
+     ],
+     "seats": [
+      {
+       "at": [
+        128,
+        38
+       ],
+       "h": 15.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       14,
+       118,
+       85
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f01_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      147,
+      99
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        38
+       ],
+       "h": 15.25
+      }
+     ],
+     "front": [
+      [
+       29,
+       14,
+       118,
+       85
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f01_04_right_map.png"
+    }
+   }
+  },
+  "f02_05": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      180
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        52
+       ],
+       "h": 32.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       72,
+       136,
+       108
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_05_down_map.png"
+    },
+    "up": {
+     "size": [
+      134,
+      161
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        92
+       ],
+       "h": 17.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       134,
+       161
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_05_up_map.png"
+    },
+    "left": {
+     "size": [
+      180,
+      134
+     ],
+     "seats": [
+      {
+       "at": [
+        146,
+        56
+       ],
+       "h": 19.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       26,
+       130,
+       108
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_05_left_map.png"
+    },
+    "right": {
+     "size": [
+      180,
+      134
+     ],
+     "seats": [
+      {
+       "at": [
+        34,
+        56
+       ],
+       "h": 19.5
+      }
+     ],
+     "front": [
+      [
+       50,
+       26,
+       130,
+       108
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f02_05_right_map.png"
+    }
+   }
+  },
+  "f03_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      183
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        46
+       ],
+       "h": 34.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       68,
+       136,
+       115
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f03_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      138,
+      162
+     ],
+     "seats": [
+      {
+       "at": [
+        69,
+        80
+       ],
+       "h": 20.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       138,
+       162
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f03_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      183,
+      142
+     ],
+     "seats": [
+      {
+       "at": [
+        150,
+        60
+       ],
+       "h": 20.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       30,
+       134,
+       112
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f03_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      183,
+      142
+     ],
+     "seats": [
+      {
+       "at": [
+        33,
+        60
+       ],
+       "h": 20.5
+      }
+     ],
+     "front": [
+      [
+       49,
+       30,
+       134,
+       112
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f03_04_right_map.png"
+    }
+   }
+  },
+  "f04_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      147
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        42
+       ],
+       "h": 26.25
+      },
+      {
+       "at": [
+        92,
+        42
+       ],
+       "h": 26.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       56,
+       136,
+       91
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      140,
+      130
+     ],
+     "seats": [
+      {
+       "at": [
+        48,
+        50
+       ],
+       "h": 20.0
+      },
+      {
+       "at": [
+        92,
+        50
+       ],
+       "h": 20.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       140,
+       40
+      ],
+      [
+       0,
+       58,
+       140,
+       72
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      155,
+      117
+     ],
+     "seats": [
+      {
+       "at": [
+        126,
+        36
+       ],
+       "h": 20.25
+      },
+      {
+       "at": [
+        126,
+        56
+       ],
+       "h": 15.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       20,
+       114,
+       97
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      154,
+      117
+     ],
+     "seats": [
+      {
+       "at": [
+        29,
+        36
+       ],
+       "h": 20.25
+      },
+      {
+       "at": [
+        29,
+        56
+       ],
+       "h": 15.25
+      }
+     ],
+     "front": [
+      [
+       41,
+       20,
+       113,
+       97
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f04_04_right_map.png"
+    }
+   }
+  },
+  "f05_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      182
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        48
+       ],
+       "h": 33.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       70,
+       136,
+       112
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f05_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      136,
+      175
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        100
+       ],
+       "h": 18.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       136,
+       175
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f05_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      177,
+      140
+     ],
+     "seats": [
+      {
+       "at": [
+        158,
+        60
+       ],
+       "h": 20.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       30,
+       140,
+       110
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f05_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      176,
+      140
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        60
+       ],
+       "h": 20.0
+      }
+     ],
+     "front": [
+      [
+       37,
+       30,
+       139,
+       110
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f05_04_right_map.png"
+    }
+   }
+  },
+  "f06_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      175
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        60
+       ],
+       "h": 28.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       78,
+       136,
+       97
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      134,
+      160
+     ],
+     "seats": [
+      {
+       "at": [
+        67,
+        64
+       ],
+       "h": 24.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       134,
+       160
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      175,
+      138
+     ],
+     "seats": [
+      {
+       "at": [
+        148,
+        58
+       ],
+       "h": 20.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       30,
+       128,
+       108
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      175,
+      138
+     ],
+     "seats": [
+      {
+       "at": [
+        27,
+        58
+       ],
+       "h": 20.0
+      }
+     ],
+     "front": [
+      [
+       47,
+       30,
+       128,
+       108
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f06_04_right_map.png"
+    }
+   }
+  },
+  "f08_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      163
+     ],
+     "seats": [
+      {
+       "at": [
+        68,
+        46
+       ],
+       "h": 29.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       64,
+       136,
+       99
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      138,
+      145
+     ],
+     "seats": [
+      {
+       "at": [
+        69,
+        50
+       ],
+       "h": 23.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       138,
+       145
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      169,
+      133
+     ],
+     "seats": [
+      {
+       "at": [
+        148,
+        52
+       ],
+       "h": 20.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       30,
+       128,
+       103
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      169,
+      133
+     ],
+     "seats": [
+      {
+       "at": [
+        21,
+        52
+       ],
+       "h": 20.25
+      }
+     ],
+     "front": [
+      [
+       41,
+       30,
+       128,
+       103
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f08_04_right_map.png"
+    }
+   }
+  },
+  "f09_04": {
+   "pose": "lie",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      136,
+      120
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        36
+       ],
+       "h": 21.0
+      },
+      {
+       "at": [
+        96,
+        36
+       ],
+       "h": 21.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       50,
+       136,
+       70
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_04_down_map.png"
+    },
+    "up": {
+     "size": [
+      137,
+      111
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        56
+       ],
+       "h": 13.75
+      },
+      {
+       "at": [
+        96,
+        56
+       ],
+       "h": 13.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       137,
+       46
+      ],
+      [
+       0,
+       62,
+       137,
+       49
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_04_up_map.png"
+    },
+    "left": {
+     "size": [
+      145,
+      108
+     ],
+     "seats": [
+      {
+       "at": [
+        124,
+        38
+       ],
+       "h": 17.5
+      },
+      {
+       "at": [
+        124,
+        66
+       ],
+       "h": 10.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       16,
+       112,
+       92
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_04_left_map.png"
+    },
+    "right": {
+     "size": [
+      145,
+      108
+     ],
+     "seats": [
+      {
+       "at": [
+        21,
+        38
+       ],
+       "h": 17.5
+      },
+      {
+       "at": [
+        21,
+        66
+       ],
+       "h": 10.5
+      }
+     ],
+     "front": [
+      [
+       33,
+       16,
+       112,
+       92
+      ]
+     ],
+     "art": "res://assets/map_interior/style_variety/f09_04_right_map.png"
+    }
+   }
+  },
+  "furn_08_1": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      154
+     ],
+     "seats": [
+      {
+       "at": [
+        66,
+        46
+       ],
+       "h": 27.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       64,
+       128,
+       90
+      ]
+     ],
+     "art": "res://assets/items/furniture/furn_08_1_map.png"
+    }
+   }
+  },
+  "furn_08_2": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      243
+     ],
+     "seats": [
+      {
+       "at": [
+        63,
+        22
+       ],
+       "h": 55.25
+      },
+      {
+       "at": [
+        60,
+        132
+       ],
+       "h": 27.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       42,
+       128,
+       58
+      ],
+      [
+       0,
+       150,
+       128,
+       93
+      ]
+     ],
+     "art": "res://assets/items/furniture/furn_08_2_map.png"
+    }
+   }
+  },
+  "bed_iron_white": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      218
+     ],
+     "seats": [
+      {
+       "at": [
+        64,
+        57
+       ],
+       "h": 40.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       80,
+       128,
+       138
+      ]
+     ],
+     "art": "res://assets/map_interior/iv/bed_iron_white.png"
+    }
+   }
+  },
+  "bed_wood_headshelf": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      218
+     ],
+     "seats": [
+      {
+       "at": [
+        64,
+        85
+       ],
+       "h": 33.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       103,
+       128,
+       115
+      ]
+     ],
+     "art": "res://assets/map_interior/iv/bed_wood_headshelf.png"
+    }
+   }
+  },
+  "f_bed": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      218
+     ],
+     "seats": [
+      {
+       "at": [
+        62,
+        47
+       ],
+       "h": 42.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       73,
+       128,
+       145
+      ]
+     ],
+     "art": "res://assets/map_interior/f_bed.png"
+    }
+   }
+  },
+  "ni_g_bedroom_1_1": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      123,
+      97
+     ],
+     "seats": [
+      {
+       "at": [
+        40,
+        14
+       ],
+       "h": 20.75
+      },
+      {
+       "at": [
+        82,
+        14
+       ],
+       "h": 20.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       26,
+       123,
+       71
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_g_bedroom_1_1.png"
+    }
+   }
+  },
+  "ni_g_bedroom_1_4": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      61,
+      89
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        12
+       ],
+       "h": 19.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       24,
+       61,
+       65
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_g_bedroom_1_4.png"
+    }
+   }
+  },
+  "ni_f04_grocery_1_2": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      123,
+      115
+     ],
+     "seats": [
+      {
+       "at": [
+        62,
+        24
+       ],
+       "h": 22.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       40,
+       123,
+       75
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_f04_grocery_1_2.png"
+    }
+   }
+  },
+  "ni_f07_kashiwagi_1_5": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      123,
+      116
+     ],
+     "seats": [
+      {
+       "at": [
+        62,
+        26
+       ],
+       "h": 22.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       40,
+       123,
+       76
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_f07_kashiwagi_1_5.png"
+    }
+   }
+  },
+  "ni_f20_nomura_1_2": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      123,
+      137
+     ],
+     "seats": [
+      {
+       "at": [
+        62,
+        31
+       ],
+       "h": 26.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       46,
+       123,
+       91
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_f20_nomura_1_2.png"
+    }
+   }
+  },
+  "ni_x_shop_1_7": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      123,
+      64
+     ],
+     "seats": [
+      {
+       "at": [
+        26,
+        16
+       ],
+       "h": 12.0,
+       "face": "right"
+      }
+     ],
+     "front": [
+      [
+       39,
+       4,
+       84,
+       60
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_x_shop_1_7.png"
+    }
+   }
+  },
+  "ni_f11_forester_1_3": {
+   "pose": "lie",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      123,
+      124
+     ],
+     "seats": [
+      {
+       "at": [
+        37,
+        64
+       ],
+       "h": 15.0,
+       "face": "right"
+      }
+     ],
+     "front": [
+      [
+       50,
+       58,
+       73,
+       66
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_f11_forester_1_3.png"
+    }
+   }
+  },
+  "school_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      35,
+      51
+     ],
+     "seats": [
+      {
+       "at": [
+        17,
+        28
+       ],
+       "h": 5.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/school_chair_down.png"
+    },
+    "up": {
+     "size": [
+      33,
+      50
+     ],
+     "seats": [
+      {
+       "at": [
+        16,
+        26
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       33,
+       50
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/school_chair_up.png"
+    },
+    "left": {
+     "size": [
+      32,
+      52
+     ],
+     "seats": [
+      {
+       "at": [
+        13,
+        28
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/school_chair_left.png"
+    },
+    "right": {
+     "size": [
+      32,
+      52
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        28
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/school_chair_right.png"
+    }
+   },
+   "back": true
+  },
+  "office_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      50,
+      73
+     ],
+     "seats": [
+      {
+       "at": [
+        25,
+        42
+       ],
+       "h": 7.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/office_chair_down.png"
+    },
+    "up": {
+     "size": [
+      50,
+      72
+     ],
+     "seats": [
+      {
+       "at": [
+        25,
+        35
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       50,
+       72
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/office_chair_up.png"
+    },
+    "left": {
+     "size": [
+      47,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        20,
+        40
+       ],
+       "h": 8.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/office_chair_left.png"
+    },
+    "right": {
+     "size": [
+      47,
+      74
+     ],
+     "seats": [
+      {
+       "at": [
+        27,
+        40
+       ],
+       "h": 8.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/office_chair_right.png"
+    }
+   },
+   "back": true
+  },
+  "wood_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      38,
+      61
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        35
+       ],
+       "h": 6.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/wood_chair_down.png"
+    },
+    "up": {
+     "size": [
+      36,
+      61
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        29
+       ],
+       "h": 8.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       36,
+       61
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/wood_chair_up.png"
+    },
+    "left": {
+     "size": [
+      36,
+      63
+     ],
+     "seats": [
+      {
+       "at": [
+        14,
+        36
+       ],
+       "h": 6.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/wood_chair_left.png"
+    },
+    "right": {
+     "size": [
+      35,
+      63
+     ],
+     "seats": [
+      {
+       "at": [
+        22,
+        36
+       ],
+       "h": 6.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/wood_chair_right.png"
+    }
+   },
+   "back": true
+  },
+  "rattan_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      46,
+      57
+     ],
+     "seats": [
+      {
+       "at": [
+        23,
+        33
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       22,
+       9,
+       20
+      ],
+      [
+       37,
+       22,
+       9,
+       20
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/rattan_chair_down.png"
+    },
+    "up": {
+     "size": [
+      42,
+      56
+     ],
+     "seats": [
+      {
+       "at": [
+        21,
+        27
+       ],
+       "h": 7.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       42,
+       56
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/rattan_chair_up.png"
+    },
+    "left": {
+     "size": [
+      41,
+      56
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        33
+       ],
+       "h": 5.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/rattan_chair_left.png"
+    },
+    "right": {
+     "size": [
+      41,
+      56
+     ],
+     "seats": [
+      {
+       "at": [
+        23,
+        33
+       ],
+       "h": 5.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/rattan_chair_right.png"
+    }
+   },
+   "back": true,
+   "fixed": true
+  },
+  "armchair_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      48,
+      54
+     ],
+     "seats": [
+      {
+       "at": [
+        24,
+        36
+       ],
+       "h": 4.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       20,
+       9,
+       22
+      ],
+      [
+       39,
+       20,
+       9,
+       22
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/armchair_chair_down.png"
+    },
+    "up": {
+     "size": [
+      46,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        23,
+        25
+       ],
+       "h": 7.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       46,
+       53
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/armchair_chair_up.png"
+    },
+    "left": {
+     "size": [
+      40,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        36
+       ],
+       "h": 4.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/armchair_chair_left.png"
+    },
+    "right": {
+     "size": [
+      41,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        22,
+        36
+       ],
+       "h": 4.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/armchair_chair_right.png"
+    }
+   },
+   "back": true,
+   "fixed": true
+  },
+  "rocking_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      36,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        35
+       ],
+       "h": 4.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       24,
+       7,
+       14
+      ],
+      [
+       29,
+       24,
+       7,
+       14
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/rocking_chair_down.png"
+    },
+    "up": {
+     "size": [
+      36,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        25
+       ],
+       "h": 7.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       36,
+       53
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/rocking_chair_up.png"
+    },
+    "left": {
+     "size": [
+      35,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        15,
+        35
+       ],
+       "h": 4.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/rocking_chair_left.png"
+    },
+    "right": {
+     "size": [
+      35,
+      53
+     ],
+     "seats": [
+      {
+       "at": [
+        20,
+        35
+       ],
+       "h": 4.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/rocking_chair_right.png"
+    }
+   },
+   "back": true,
+   "fixed": true
+  },
+  "mayor_chair": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      60,
+      73
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        48
+       ],
+       "h": 6.25
+      }
+     ],
+     "front": [
+      [
+       0,
+       28,
+       12,
+       30
+      ],
+      [
+       48,
+       28,
+       12,
+       30
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/mayor_chair_down.png"
+    },
+    "up": {
+     "size": [
+      60,
+      73
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        35
+       ],
+       "h": 9.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       60,
+       73
+      ]
+     ],
+     "art": "res://assets/map_interior/seating/mayor_chair_up.png"
+    },
+    "left": {
+     "size": [
+      52,
+      73
+     ],
+     "seats": [
+      {
+       "at": [
+        22,
+        48
+       ],
+       "h": 6.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/mayor_chair_left.png"
+    },
+    "right": {
+     "size": [
+      52,
+      73
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        48
+       ],
+       "h": 6.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/mayor_chair_right.png"
+    }
+   },
+   "back": true,
+   "fixed": true
+  },
+  "restaurant_stool": {
+   "pose": "chair",
+   "face": "up",
+   "dirs": {
+    "down": {
+     "size": [
+      41,
+      51
+     ],
+     "seats": [
+      {
+       "at": [
+        20,
+        16
+       ],
+       "h": 8.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/restaurant_stool.png"
+    }
+   },
+   "back": false
+  },
+  "restaurant_bar_stool": {
+   "pose": "chair",
+   "face": "up",
+   "dirs": {
+    "down": {
+     "size": [
+      32,
+      60
+     ],
+     "seats": [
+      {
+       "at": [
+        16,
+        9
+       ],
+       "h": 12.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/restaurant_bar_stool.png"
+    }
+   },
+   "back": false
+  },
+  "lab_stool": {
+   "pose": "chair",
+   "face": "up",
+   "dirs": {
+    "down": {
+     "size": [
+      46,
+      49
+     ],
+     "seats": [
+      {
+       "at": [
+        23,
+        10
+       ],
+       "h": 9.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/lab_stool.png"
+    }
+   },
+   "back": false
+  },
+  "ranch_stool": {
+   "pose": "chair",
+   "face": "up",
+   "dirs": {
+    "down": {
+     "size": [
+      34,
+      29
+     ],
+     "seats": [
+      {
+       "at": [
+        17,
+        8
+       ],
+       "h": 5.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/ranch_stool.png"
+    }
+   },
+   "back": false
+  },
+  "kuze_board_stool": {
+   "pose": "chair",
+   "face": "right",
+   "dirs": {
+    "down": {
+     "size": [
+      30,
+      32
+     ],
+     "seats": [
+      {
+       "at": [
+        15,
+        10
+       ],
+       "h": 5.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/kuze_board_stool.png"
+    }
+   },
+   "back": false
+  },
+  "grocery_stool": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      32,
+      32
+     ],
+     "seats": [
+      {
+       "at": [
+        16,
+        10
+       ],
+       "h": 5.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/grocery_stool.png"
+    }
+   },
+   "back": false,
+   "fixed": true
+  },
+  "tatami_cushion": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      50,
+      34
+     ],
+     "seats": [
+      {
+       "at": [
+        25,
+        14
+       ],
+       "h": 5.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/tatami_cushion.png"
+    }
+   }
+  },
+  "f_cushion": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      40,
+      29
+     ],
+     "seats": [
+      {
+       "at": [
+        20,
+        14
+       ],
+       "h": 3.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/f_cushion.png"
+    }
+   }
+  },
+  "tower_bench": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      192,
+      55
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        28
+       ],
+       "h": 6.75
+      },
+      {
+       "at": [
+        96,
+        28
+       ],
+       "h": 6.75
+      },
+      {
+       "at": [
+        160,
+        28
+       ],
+       "h": 6.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/tower/bench.png"
+    }
+   },
+   "back": false
+  },
+  "tower_cushions": {
+   "pose": "floor",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      192,
+      50
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        26
+       ],
+       "h": 6.0
+      },
+      {
+       "at": [
+        96,
+        26
+       ],
+       "h": 6.0
+      },
+      {
+       "at": [
+        160,
+        26
+       ],
+       "h": 6.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/tower/cushions.png"
+    }
+   }
+  },
+  "museum_bench": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      58
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        28
+       ],
+       "h": 7.5
+      },
+      {
+       "at": [
+        92,
+        28
+       ],
+       "h": 7.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/museum/museum_bench.png"
+    }
+   },
+   "back": false
+  },
+  "onsen_lobby_bench": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      64,
+      96
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        48
+       ],
+       "h": 12.0
+      },
+      {
+       "at": [
+        32,
+        76
+       ],
+       "h": 5.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/onsen_lobby_bench.png"
+    }
+   },
+   "back": false
+  },
+  "onsen_bench": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      128,
+      89
+     ],
+     "seats": [
+      {
+       "at": [
+        36,
+        52
+       ],
+       "h": 9.25
+      },
+      {
+       "at": [
+        92,
+        52
+       ],
+       "h": 9.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_world/spring/onsen/onsen_bench.png"
+    }
+   },
+   "back": false
+  },
+  "festival_bench": {
+   "pose": "chair",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      160,
+      58
+     ],
+     "seats": [
+      {
+       "at": [
+        44,
+        10
+       ],
+       "h": 12.0
+      },
+      {
+       "at": [
+        116,
+        10
+       ],
+       "h": 12.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/minigames/festival/decor/bench.png"
+    }
+   },
+   "back": false
+  },
+  "festival_banquet_table": {
+   "pose": "floor",
+   "face": "down",
+   "dirs": {
+    "down": {
+     "size": [
+      256,
+      95
+     ],
+     "seats": [
+      {
+       "at": [
+        40,
+        24
+       ],
+       "h": 17.75,
+       "face": "down"
+      },
+      {
+       "at": [
+        88,
+        24
+       ],
+       "h": 17.75,
+       "face": "down"
+      },
+      {
+       "at": [
+        168,
+        24
+       ],
+       "h": 17.75,
+       "face": "down"
+      },
+      {
+       "at": [
+        216,
+        24
+       ],
+       "h": 17.75,
+       "face": "down"
+      },
+      {
+       "at": [
+        40,
+        72
+       ],
+       "h": 5.75,
+       "face": "up"
+      },
+      {
+       "at": [
+        88,
+        72
+       ],
+       "h": 5.75,
+       "face": "up"
+      },
+      {
+       "at": [
+        168,
+        72
+       ],
+       "h": 5.75,
+       "face": "up"
+      },
+      {
+       "at": [
+        216,
+        72
+       ],
+       "h": 5.75,
+       "face": "up"
+      }
+     ],
+     "front": [],
+     "art": "res://assets/minigames/festival/decor/banquet_table.png"
+    }
+   }
+  },
+  "banquet_cushion": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      58,
+      38
+     ],
+     "seats": [
+      {
+       "at": [
+        29,
+        18
+       ],
+       "h": 5.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/banquet_cushion.png"
+    }
+   }
+  },
+  "dresser_stool": {
+   "pose": "chair",
+   "face": "up",
+   "dirs": {
+    "down": {
+     "size": [
+      36,
+      27
+     ],
+     "seats": [
+      {
+       "at": [
+        18,
+        9
+       ],
+       "h": 4.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/dresser_stool.png"
+    }
+   },
+   "back": false
+  },
+  "piano_stool": {
+   "pose": "chair",
+   "face": "up",
+   "dirs": {
+    "down": {
+     "size": [
+      62,
+      48
+     ],
+     "seats": [
+      {
+       "at": [
+        31,
+        10
+       ],
+       "h": 9.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/seating/piano_stool.png"
+    }
+   },
+   "back": false
+  },
+  "ni_x_home_1_1": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      184,
+      110
+     ],
+     "seats": [
+      {
+       "at": [
+        52,
+        58
+       ],
+       "h": 13.0
+      },
+      {
+       "at": [
+        132,
+        58
+       ],
+       "h": 13.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       34,
+       24,
+       70
+      ],
+      [
+       160,
+       34,
+       24,
+       70
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_x_home_1_1.png"
+    },
+    "up": {
+     "size": [
+      184,
+      95
+     ],
+     "seats": [
+      {
+       "at": [
+        52,
+        43
+       ],
+       "h": 13.0
+      },
+      {
+       "at": [
+        132,
+        43
+       ],
+       "h": 13.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       184,
+       95
+      ]
+     ],
+     "art": "res://assets/map_interior/npc/ni_x_home_1_1_up.png"
+    },
+    "left": {
+     "size": [
+      76,
+      196
+     ],
+     "seats": [
+      {
+       "at": [
+        30,
+        84
+       ],
+       "h": 28.0
+      },
+      {
+       "at": [
+        30,
+        140
+       ],
+       "h": 14.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/npc/ni_x_home_1_1_left.png"
+    },
+    "right": {
+     "size": [
+      76,
+      196
+     ],
+     "seats": [
+      {
+       "at": [
+        46,
+        84
+       ],
+       "h": 28.0
+      },
+      {
+       "at": [
+        46,
+        140
+       ],
+       "h": 14.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/npc/ni_x_home_1_1_right.png"
+    }
+   },
+   "back": true
+  },
+  "chair_ladder": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        55
+       ],
+       "h": 11.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_ladder_down.png"
+    },
+    "up": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        44
+       ],
+       "h": 14.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       64,
+       102
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/chair_ladder_up.png"
+    },
+    "left": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        29,
+        53
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_ladder_left.png"
+    },
+    "right": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        35,
+        53
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_ladder_right.png"
+    }
+   },
+   "back": true
+  },
+  "chair_cushion": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        56
+       ],
+       "h": 11.5
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_cushion_down.png"
+    },
+    "up": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        46
+       ],
+       "h": 14.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       64,
+       102
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/chair_cushion_up.png"
+    },
+    "left": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        29,
+        55
+       ],
+       "h": 11.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_cushion_left.png"
+    },
+    "right": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        35,
+        55
+       ],
+       "h": 11.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_cushion_right.png"
+    }
+   },
+   "back": true
+  },
+  "armchair_new": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      102,
+      115
+     ],
+     "seats": [
+      {
+       "at": [
+        51,
+        72
+       ],
+       "h": 10.75
+      }
+     ],
+     "front": [
+      [
+       0,
+       33,
+       18,
+       39
+      ],
+      [
+       84,
+       33,
+       18,
+       39
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/armchair_new_down.png"
+    },
+    "up": {
+     "size": [
+      102,
+      115
+     ],
+     "seats": [
+      {
+       "at": [
+        51,
+        53
+       ],
+       "h": 15.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       102,
+       115
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/armchair_new_up.png"
+    },
+    "left": {
+     "size": [
+      102,
+      115
+     ],
+     "seats": [
+      {
+       "at": [
+        46,
+        70
+       ],
+       "h": 11.25
+      }
+     ],
+     "front": [
+      [
+       7,
+       54,
+       68,
+       15
+      ],
+      [
+       11,
+       68,
+       13,
+       41
+      ],
+      [
+       71,
+       67,
+       13,
+       44
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/armchair_new_left.png"
+    },
+    "right": {
+     "size": [
+      102,
+      115
+     ],
+     "seats": [
+      {
+       "at": [
+        56,
+        70
+       ],
+       "h": 11.25
+      }
+     ],
+     "front": [
+      [
+       27,
+       54,
+       68,
+       15
+      ],
+      [
+       78,
+       68,
+       13,
+       41
+      ],
+      [
+       17,
+       67,
+       13,
+       44
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/armchair_new_right.png"
+    }
+   },
+   "back": true,
+   "fixed": true
+  },
+  "sofa3_new": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      192,
+      128
+     ],
+     "seats": [
+      {
+       "at": [
+        40,
+        88
+       ],
+       "h": 10.0
+      },
+      {
+       "at": [
+        96,
+        88
+       ],
+       "h": 10.0
+      },
+      {
+       "at": [
+        152,
+        88
+       ],
+       "h": 10.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       51,
+       17,
+       35
+      ],
+      [
+       175,
+       51,
+       17,
+       35
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/sofa3_new_down.png"
+    },
+    "up": {
+     "size": [
+      192,
+      128
+     ],
+     "seats": [
+      {
+       "at": [
+        40,
+        58
+       ],
+       "h": 17.5
+      },
+      {
+       "at": [
+        96,
+        58
+       ],
+       "h": 17.5
+      },
+      {
+       "at": [
+        152,
+        58
+       ],
+       "h": 17.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       28,
+       192,
+       100
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/sofa3_new_up.png"
+    },
+    "left": {
+     "size": [
+      102,
+      128
+     ],
+     "seats": [
+      {
+       "at": [
+        50,
+        47
+       ],
+       "h": 20.25
+      },
+      {
+       "at": [
+        50,
+        68
+       ],
+       "h": 15.0
+      },
+      {
+       "at": [
+        50,
+        87
+       ],
+       "h": 10.25
+      }
+     ],
+     "front": [
+      [
+       5,
+       60,
+       84,
+       17
+      ],
+      [
+       9,
+       74,
+       12,
+       51
+      ],
+      [
+       85,
+       47,
+       14,
+       78
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/sofa3_new_left.png"
+    },
+    "right": {
+     "size": [
+      102,
+      128
+     ],
+     "seats": [
+      {
+       "at": [
+        52,
+        47
+       ],
+       "h": 20.25
+      },
+      {
+       "at": [
+        52,
+        68
+       ],
+       "h": 15.0
+      },
+      {
+       "at": [
+        52,
+        87
+       ],
+       "h": 10.25
+      }
+     ],
+     "front": [
+      [
+       13,
+       60,
+       84,
+       17
+      ],
+      [
+       81,
+       74,
+       12,
+       51
+      ],
+      [
+       3,
+       47,
+       14,
+       78
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/sofa3_new_right.png"
+    }
+   },
+   "back": true,
+   "fixed": true
+  },
+  "chair_rattan": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      64,
+      95
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        51
+       ],
+       "h": 11.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_rattan_down.png"
+    },
+    "up": {
+     "size": [
+      64,
+      98
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        42
+       ],
+       "h": 14.0
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       64,
+       98
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/chair_rattan_up.png"
+    },
+    "left": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        29,
+        53
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_rattan_left.png"
+    },
+    "right": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        35,
+        53
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_rattan_right.png"
+    }
+   },
+   "back": true
+  },
+  "chair_roundback": {
+   "pose": "chair",
+   "face": "dir",
+   "dirs": {
+    "down": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        55
+       ],
+       "h": 11.75
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_roundback_down.png"
+    },
+    "up": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        32,
+        44
+       ],
+       "h": 14.5
+      }
+     ],
+     "front": [
+      [
+       0,
+       0,
+       64,
+       102
+      ]
+     ],
+     "art": "res://assets/map_interior/extra/furniture/chair_roundback_up.png"
+    },
+    "left": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        29,
+        53
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_roundback_left.png"
+    },
+    "right": {
+     "size": [
+      64,
+      102
+     ],
+     "seats": [
+      {
+       "at": [
+        35,
+        53
+       ],
+       "h": 12.25
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/extra/furniture/chair_roundback_right.png"
+    }
+   },
+   "back": true
+  },
+  "f_cushion_vermilion": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      38,
+      32
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        16
+       ],
+       "h": 4.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/f_cushion_vermilion.png"
+    }
+   }
+  },
+  "f_cushion_brown": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      38,
+      32
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        16
+       ],
+       "h": 4.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/f_cushion_brown.png"
+    }
+   }
+  },
+  "f_cushion_check": {
+   "pose": "floor",
+   "face": "any",
+   "dirs": {
+    "down": {
+     "size": [
+      38,
+      32
+     ],
+     "seats": [
+      {
+       "at": [
+        19,
+        16
+       ],
+       "h": 4.0
+      }
+     ],
+     "front": [],
+     "art": "res://assets/map_interior/f_cushion_check.png"
+    }
+   }
+  }
+ }
+}

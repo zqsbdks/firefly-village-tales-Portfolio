@@ -1,0 +1,935 @@
+{
+ "id": "room_kashiwagi",
+ "title": "柏木家",
+ "size": [
+  32,
+  23
+ ],
+ "farm": false,
+ "start": [
+  18,
+  21
+ ],
+ "rows": [
+  "################################",
+  "################################",
+  "################################",
+  "###LL______#____LLLL__LLL_LL####",
+  "#_L_____LL_#_LL_____________####",
+  "#__________#__LL___LLL______L_L#",
+  "#__________#___________________#",
+  "#___LL_____#________LLL____LL__#",
+  "#___L______________________L___#",
+  "#__________#___________________#",
+  "#_LL____LL_#_L_______________L_#",
+  "#_________L#___________________#",
+  "#######_########_########_######",
+  "#######_########_########_######",
+  "#######_########_########_######",
+  "#_LL____LL___#_________#___LL__#",
+  "#___________L#_LLoo____#_L_____#",
+  "#L___________#L________#_____L_#",
+  "####__L______________L_#_______#",
+  "####_LLLLL___#L________#_____###",
+  "####____L____#_________#L____###",
+  "####LL_____LL#________L#L___L###",
+  "##################o#############"
+ ],
+ "codes": {
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    18,
+    22
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "sakurazaka",
+   "text": "出门",
+   "arrive": [
+    18.5,
+    21.5
+   ],
+   "point": "柏木家门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    17,
+    16
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_kashiwagi_2f",
+   "text": "上楼",
+   "arrive": [
+    18.0,
+    17.5
+   ],
+   "point": "楼梯上",
+   "arrive_name": "楼梯下"
+  }
+ ],
+ "spots": {
+  "家里": [
+   21.5,
+   9.5
+  ],
+  "灶台前": [
+   3.5,
+   16.5
+  ],
+  "饭桌": [
+   6.5,
+   20.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_B",
+   "name": "书房",
+   "rect": [
+    3,
+    3,
+    8,
+    1
+   ],
+   "wall": "wall_gingham_ws",
+   "floor": "floor_pine",
+   "beam": 0
+  },
+  {
+   "key": "0_B",
+   "name": "书房",
+   "rect": [
+    1,
+    4,
+    2,
+    8
+   ],
+   "wall": "wall_gingham_ws",
+   "floor": "floor_pine",
+   "beam": 1
+  },
+  {
+   "key": "0_B",
+   "name": "书房",
+   "rect": [
+    3,
+    4,
+    8,
+    8
+   ],
+   "wall": "wall_gingham_ws",
+   "floor": "floor_pine",
+   "beam": 4
+  },
+  {
+   "key": "0_A",
+   "name": "客厅",
+   "rect": [
+    12,
+    3,
+    16,
+    2
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_carpet",
+   "beam": 0
+  },
+  {
+   "key": "0_A",
+   "name": "客厅",
+   "rect": [
+    12,
+    5,
+    16,
+    7
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_carpet",
+   "beam": 5
+  },
+  {
+   "key": "0_A",
+   "name": "客厅",
+   "rect": [
+    28,
+    5,
+    3,
+    7
+   ],
+   "wall": "wall_tiny_floral_ws",
+   "floor": "floor_carpet",
+   "beam": 2
+  },
+  {
+   "key": "0_C",
+   "name": "厨房兼餐厅",
+   "rect": [
+    1,
+    15,
+    12,
+    3
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_tile_white",
+   "beam": 12
+  },
+  {
+   "key": "0_C",
+   "name": "厨房兼餐厅",
+   "rect": [
+    4,
+    18,
+    9,
+    4
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_tile_white",
+   "beam": 18
+  },
+  {
+   "key": "0_H",
+   "name": "门厅",
+   "rect": [
+    14,
+    15,
+    9,
+    7
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_carpet",
+   "beam": 12
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    24,
+    15,
+    7,
+    4
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_flagstone",
+   "beam": 12
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    24,
+    19,
+    5,
+    3
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_flagstone",
+   "beam": 19
+  }
+ ],
+ "gaps": [
+  [
+   11,
+   8
+  ],
+  [
+   7,
+   12
+  ],
+  [
+   7,
+   13
+  ],
+  [
+   7,
+   14
+  ],
+  [
+   16,
+   12
+  ],
+  [
+   16,
+   13
+  ],
+  [
+   16,
+   14
+  ],
+  [
+   25,
+   12
+  ],
+  [
+   25,
+   13
+  ],
+  [
+   25,
+   14
+  ],
+  [
+   13,
+   18
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "上楼",
+   17,
+   16,
+   2,
+   1
+  ],
+  [
+   "r",
+   "iv/rug_persian_big",
+   5.0,
+   7.75
+  ],
+  [
+   "w",
+   "extra/wall_deco/clock_round",
+   2.0,
+   3.42
+  ],
+  [
+   "w",
+   "window_big",
+   4.5,
+   2.68
+  ],
+  [
+   "w",
+   "extra/furniture/lamp_wall_wa",
+   7.0,
+   2.0
+  ],
+  [
+   "w",
+   "iv/bunting_flags",
+   9.0,
+   1.6
+  ],
+  [
+   "f",
+   "iv/armchair_leather_down",
+   3,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_goldfish",
+   2,
+   4,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers_walnut",
+   8,
+   4,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/special/kashiwagi_bridge_model",
+   "extra/furniture/wide_lowcab_drawers_walnut",
+   9.0,
+   5,
+   25.06
+  ],
+  [
+   "f",
+   "extra/furniture/desk_hutch",
+   4,
+   7,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_ladder_up",
+   4,
+   8,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_green",
+   "extra/furniture/desk_hutch",
+   4.55,
+   8,
+   22.18
+  ],
+  [
+   "on",
+   "iv/lamp_banker_green",
+   "extra/furniture/desk_hutch",
+   5.45,
+   8,
+   22.18
+  ],
+  [
+   "f",
+   "extra/furniture/low_shelf_doors",
+   2,
+   10,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/book_stack_low",
+   "extra/furniture/low_shelf_doors",
+   3.0,
+   11,
+   27.84
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   10,
+   11,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_bookshelf",
+   8,
+   10,
+   2,
+   1
+  ],
+  [
+   "r",
+   "extra/furniture/rug_big_floral",
+   21.0,
+   7.75
+  ],
+  [
+   "w",
+   "extra/wall_deco/poster",
+   14.5,
+   2.42
+  ],
+  [
+   "w",
+   "extra/furniture/lamp_pendant_brass",
+   18.5,
+   1.4
+  ],
+  [
+   "w",
+   "window_big",
+   21.0,
+   2.68
+  ],
+  [
+   "w",
+   "iv/painting_lake_big",
+   25.0,
+   1.8
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers_white",
+   16,
+   3,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/photo_frame",
+   "extra/furniture/wide_lowcab_drawers_white",
+   17.0,
+   4,
+   25.06
+  ],
+  [
+   "f",
+   "iv/cabinet_records",
+   18,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/fireplace_brick",
+   22,
+   3,
+   3,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_f07_kashiwagi_1_2",
+   26,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_f07_kashiwagi_1_6",
+   13,
+   4,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/coffee_table_glass_round",
+   14,
+   5,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/sofa3_new_down",
+   19,
+   5,
+   3,
+   1
+  ],
+  [
+   "f",
+   "iv/lamp_floor_fringe",
+   28,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_corner_two",
+   30,
+   5,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/low_table_fold",
+   20,
+   7,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/cards_scattered",
+   "extra/furniture/low_table_fold",
+   20.55,
+   8,
+   17.25
+  ],
+  [
+   "on",
+   "extra/desk/toy_top",
+   "extra/furniture/low_table_fold",
+   21.45,
+   8,
+   17.25
+  ],
+  [
+   "f",
+   "extra/furniture/chair_roundback_left",
+   22,
+   7,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/piano",
+   27,
+   7,
+   2,
+   1
+  ],
+  [
+   "f",
+   "seating/piano_stool",
+   27,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/floor_lamp_new",
+   13,
+   10,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   29,
+   10,
+   1,
+   1
+  ],
+  [
+   "r",
+   "npc/ni_x17_rug07",
+   7.5,
+   19.75
+  ],
+  [
+   "w",
+   "iv/knife_strip_ladles",
+   3.0,
+   14.0
+  ],
+  [
+   "w",
+   "window_shoji",
+   5.0,
+   14.42
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_jars",
+   10.0,
+   14.68
+  ],
+  [
+   "f",
+   "iv/gas_stove_two",
+   2,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_sink",
+   8,
+   15,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_fridge",
+   12,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   1,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_down",
+   6,
+   18,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_right",
+   5,
+   19,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/long_dining_table",
+   6,
+   19,
+   3,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/soup_bowl",
+   "extra/furniture/long_dining_table",
+   7.05,
+   20,
+   29.57
+  ],
+  [
+   "on",
+   "extra/desk/fruit_bowl",
+   "extra/furniture/long_dining_table",
+   7.95,
+   20,
+   29.57
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_left",
+   9,
+   19,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_up",
+   8,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   4,
+   21,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups_iron",
+   "extra/furniture/wide_lowcab_sliding",
+   5.0,
+   22,
+   25.06
+  ],
+  [
+   "f",
+   "f_cupboard",
+   11,
+   21,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/bowl_chopsticks",
+   "f_cupboard",
+   12.0,
+   22,
+   25.06
+  ],
+  [
+   "r",
+   "extra/furniture/rug_runner_stripe",
+   18.5,
+   18.55
+  ],
+  [
+   "w",
+   "window_narrow",
+   17.5,
+   14.42
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   20.5,
+   14.42
+  ],
+  [
+   "w",
+   "iv/mailbox_inside",
+   22.0,
+   14.1
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   15,
+   16,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/small_bonsai",
+   "shoe_shelf",
+   16.0,
+   17,
+   25.06
+  ],
+  [
+   "f",
+   "f_clutter_slippers",
+   14,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab_open",
+   21,
+   18,
+   1,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/cards_scattered",
+   "extra/furniture/narrow_lowcab_open",
+   21.5,
+   19,
+   25.06
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_7",
+   14,
+   19,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_monstera",
+   22,
+   21,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   24.5,
+   14.42
+  ],
+  [
+   "w",
+   "window_narrow",
+   26.5,
+   14.42
+  ],
+  [
+   "w",
+   "iv/pothos_hanging",
+   28.5,
+   14.0
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   27,
+   15,
+   2,
+   1
+  ],
+  [
+   "on",
+   "iv/toothbrush_cup_soap",
+   "extra/furniture/wide_lowcab_sliding",
+   28.0,
+   16,
+   25.06
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   25,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_toilet",
+   29,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "towel_rack",
+   24,
+   20,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_corner_two",
+   24,
+   21,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_bedroom_1_8",
+   28,
+   21,
+   1,
+   1
+  ]
+ ]
+}

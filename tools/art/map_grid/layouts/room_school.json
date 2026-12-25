@@ -1,0 +1,866 @@
+{
+ "id": "room_school",
+ "title": "樱坂小学校",
+ "size": [
+  26,
+  22
+ ],
+ "farm": false,
+ "start": [
+  20,
+  18
+ ],
+ "rows": [
+  "##########################",
+  "##########################",
+  "##LLLL__________LL_____###",
+  "#_________LLLL_L______LLL#",
+  "#________________________#",
+  "#___L__L________L__L_____#",
+  "#________________________#",
+  "#___L__L________L__L_____#",
+  "#L_______________________#",
+  "##LL_________________LL_##",
+  "##______________LL______##",
+  "######_########_######_###",
+  "######_########_######_###",
+  "######_########_######_###",
+  "#___LL____L_#___L#__oo___#",
+  "#_LL____LL__#L___#______L#",
+  "#__L_____L__#___L#L____L_#",
+  "#L__________#L___#LL_____#",
+  "#L__________#L___#L_____L#",
+  "###L________########o#L_##",
+  "##########################",
+  "##########################"
+ ],
+ "codes": {
+  "L": {
+   "name": "家具（床、桌、柜子、炉子）",
+   "color": "b88d5e",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "o": {
+   "name": "门前格、出口格",
+   "color": "f3e4bd",
+   "ground": "grass",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "_": {
+   "name": "室内地面",
+   "color": "e2cfa8",
+   "ground": "stone",
+   "walk": true,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  },
+  "#": {
+   "name": "墙",
+   "color": "5a4636",
+   "ground": "stone",
+   "walk": false,
+   "place": false,
+   "fish": false,
+   "area": "town",
+   "till": false
+  }
+ },
+ "doors": [],
+ "exits": [
+  {
+   "at": [
+    20,
+    19
+   ],
+   "size": [
+    1,
+    1
+   ],
+   "to": "sakurazaka",
+   "text": "出门",
+   "arrive": [
+    20.5,
+    18.5
+   ],
+   "point": "小学校门口",
+   "arrive_name": "进门"
+  },
+  {
+   "at": [
+    20,
+    14
+   ],
+   "size": [
+    2,
+    1
+   ],
+   "to": "room_school_2f",
+   "text": "上楼",
+   "arrive": [
+    21.0,
+    15.5
+   ],
+   "point": "楼梯上",
+   "arrive_name": "楼梯下"
+  }
+ ],
+ "spots": {
+  "讲台": [
+   11.5,
+   2.5
+  ],
+  "讲台旁": [
+   14.5,
+   2.5
+  ],
+  "座位1": [
+   4.5,
+   6.5
+  ],
+  "座位2": [
+   7.5,
+   6.5
+  ],
+  "座位3": [
+   16.5,
+   6.5
+  ],
+  "座位4": [
+   19.5,
+   6.5
+  ],
+  "座位5": [
+   4.5,
+   8.5
+  ],
+  "座位6": [
+   7.5,
+   8.5
+  ],
+  "座位7": [
+   16.5,
+   8.5
+  ],
+  "座位8": [
+   19.5,
+   8.5
+  ],
+  "课桌": [
+   11.5,
+   5.5
+  ],
+  "教室后面": [
+   11.5,
+   8.5
+  ]
+ },
+ "labels": [],
+ "dashed": [],
+ "scale_profile": "interior_sample_scale",
+ "rooms": [
+  {
+   "key": "0_C",
+   "name": "教室",
+   "rect": [
+    2,
+    2,
+    21,
+    1
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_pine",
+   "beam": -1
+  },
+  {
+   "key": "0_C",
+   "name": "教室",
+   "rect": [
+    1,
+    3,
+    1,
+    6
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_pine",
+   "beam": 0
+  },
+  {
+   "key": "0_C",
+   "name": "教室",
+   "rect": [
+    2,
+    3,
+    21,
+    6
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_pine",
+   "beam": 3
+  },
+  {
+   "key": "0_C",
+   "name": "教室",
+   "rect": [
+    23,
+    3,
+    2,
+    6
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_pine",
+   "beam": 0
+  },
+  {
+   "key": "0_C",
+   "name": "教室",
+   "rect": [
+    2,
+    9,
+    22,
+    2
+   ],
+   "wall": "wall_plaster_wainscot",
+   "floor": "floor_pine",
+   "beam": 9
+  },
+  {
+   "key": "0_T",
+   "name": "教员室",
+   "rect": [
+    1,
+    14,
+    11,
+    5
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_oldplank",
+   "beam": 11
+  },
+  {
+   "key": "0_T",
+   "name": "教员室",
+   "rect": [
+    3,
+    19,
+    9,
+    1
+   ],
+   "wall": "wall_stripe_ws",
+   "floor": "floor_oldplank",
+   "beam": 19
+  },
+  {
+   "key": "W",
+   "name": "洗手间",
+   "rect": [
+    13,
+    14,
+    4,
+    5
+   ],
+   "wall": "wall_mosaic_tile",
+   "floor": "floor_lino",
+   "beam": 11
+  },
+  {
+   "key": "H",
+   "name": "玄关走廊",
+   "rect": [
+    18,
+    14,
+    7,
+    5
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_doma",
+   "beam": 11
+  },
+  {
+   "key": "H",
+   "name": "玄关走廊",
+   "rect": [
+    22,
+    19,
+    2,
+    1
+   ],
+   "wall": "wall_sugi_wainscot",
+   "floor": "floor_doma",
+   "beam": 19
+  }
+ ],
+ "gaps": [
+  [
+   6,
+   11
+  ],
+  [
+   6,
+   12
+  ],
+  [
+   6,
+   13
+  ],
+  [
+   15,
+   11
+  ],
+  [
+   15,
+   12
+  ],
+  [
+   15,
+   13
+  ],
+  [
+   22,
+   11
+  ],
+  [
+   22,
+   12
+  ],
+  [
+   22,
+   13
+  ]
+ ],
+ "furniture": [
+  [
+   "stair",
+   "上楼",
+   20,
+   14,
+   2,
+   1
+  ],
+  [
+   "w",
+   "window_big",
+   4.4,
+   1.22
+  ],
+  [
+   "w",
+   "iv/bulletin_board",
+   7.0,
+   0.8
+  ],
+  [
+   "w",
+   "blackboard",
+   12.0,
+   1.22
+  ],
+  [
+   "w",
+   "iv/lamp_tube_ceiling",
+   15.5,
+   0.4
+  ],
+  [
+   "w",
+   "kids_drawings",
+   17.7,
+   1.22
+  ],
+  [
+   "w",
+   "window_tall",
+   21.9,
+   1.22
+  ],
+  [
+   "f",
+   "extra/furniture/step_shelf",
+   2,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "iv/trophy_cabinet",
+   4,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "lectern",
+   10,
+   3,
+   4,
+   1
+  ],
+  [
+   "on",
+   "extra/special/school_beam_kit",
+   "lectern",
+   12.0,
+   4
+  ],
+  [
+   "f",
+   "sv:f03_01",
+   15,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/specimen_cabinet",
+   16,
+   2,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_bookshelf",
+   22,
+   3,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/podium_small",
+   23,
+   3,
+   2,
+   1
+  ],
+  [
+   "f",
+   "seating/school_desk_b",
+   4,
+   5,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   4.54688,
+   5.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_a",
+   7,
+   5,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   7.54688,
+   5.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_b",
+   16,
+   5,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   16.54688,
+   5.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_a",
+   19,
+   5,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   19.54688,
+   5.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_b",
+   4,
+   7,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   4.54688,
+   7.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_a",
+   7,
+   7,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   7.54688,
+   7.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_b",
+   16,
+   7,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   16.54688,
+   7.970000000000001
+  ],
+  [
+   "f",
+   "seating/school_desk_a",
+   19,
+   7,
+   1,
+   1,
+   0.62
+  ],
+  [
+   "p",
+   "seating/school_chair_up",
+   19.54688,
+   7.970000000000001
+  ],
+  [
+   "f",
+   "f_goldfish",
+   1,
+   8,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/step_shelf",
+   2,
+   9,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/globe",
+   "extra/furniture/step_shelf",
+   3.0,
+   10
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_sliding",
+   16,
+   10,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/book_stack_low",
+   "extra/furniture/wide_lowcab_sliding",
+   17.0,
+   11
+  ],
+  [
+   "f",
+   "extra/furniture/wide_lowcab_drawers_white",
+   21,
+   9,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/cards_scattered",
+   "extra/furniture/wide_lowcab_drawers_white",
+   22.0,
+   10
+  ],
+  [
+   "w",
+   "extra/wall_deco/calendar_grid",
+   2.5,
+   13.22
+  ],
+  [
+   "w",
+   "iv/lamp_wall_lily",
+   3.5,
+   13.0
+  ],
+  [
+   "w",
+   "window_glass",
+   5.5,
+   13.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_books",
+   9.6,
+   13.22
+  ],
+  [
+   "f",
+   "iv/blackboard_stand",
+   4,
+   14,
+   2,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_bookshelf",
+   10,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/teacher_desk",
+   2,
+   15,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/teapot_cups",
+   "seating/teacher_desk",
+   3.0,
+   16
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_up",
+   3,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "seating/teacher_desk",
+   8,
+   15,
+   2,
+   1
+  ],
+  [
+   "on",
+   "extra/desk/cards_scattered",
+   "seating/teacher_desk",
+   8.667,
+   16
+  ],
+  [
+   "on",
+   "extra/desk/pen_holder",
+   "seating/teacher_desk",
+   9.333,
+   16
+  ],
+  [
+   "f",
+   "extra/furniture/chair_rattan_up",
+   9,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_goldfish",
+   1,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_plant_bamboo",
+   1,
+   18,
+   1,
+   1
+  ],
+  [
+   "f",
+   "npc/ni_g_plants_1_1",
+   3,
+   19,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/wall_shelf_small",
+   13.9,
+   13.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   16.1,
+   13.22
+  ],
+  [
+   "f",
+   "f_plant_moneytree",
+   16,
+   14,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_toilet",
+   13,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "bath_washbasin",
+   16,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "iv/towel_basket",
+   13,
+   17,
+   1,
+   1
+  ],
+  [
+   "f",
+   "towel_rack",
+   13,
+   18,
+   1,
+   1
+  ],
+  [
+   "w",
+   "extra/wall_deco/hat_rack",
+   18.8,
+   13.22
+  ],
+  [
+   "w",
+   "window_narrow",
+   21.6,
+   13.22
+  ],
+  [
+   "w",
+   "extra/wall_deco/coat_hooks",
+   24.4,
+   13.22
+  ],
+  [
+   "f",
+   "iv/umbrella_stand_wagasa",
+   24,
+   15,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_clutter_slippers",
+   18,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_basket",
+   23,
+   16,
+   1,
+   1
+  ],
+  [
+   "f",
+   "shoe_shelf",
+   18,
+   17,
+   2,
+   1
+  ],
+  [
+   "f",
+   "f_plant_corner_two",
+   18,
+   18,
+   1,
+   1
+  ],
+  [
+   "f",
+   "extra/furniture/narrow_lowcab",
+   24,
+   18,
+   1,
+   1
+  ],
+  [
+   "f",
+   "f_rubberplant",
+   22,
+   19,
+   1,
+   1
+  ]
+ ]
+}

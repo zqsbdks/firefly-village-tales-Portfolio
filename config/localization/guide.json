@@ -1,0 +1,2936 @@
+{
+ "format": 1,
+ "domain": "guide",
+ "entries": {
+  "guide.day1_till": {
+   "zh": "你手里正握着锄头。站到农场空地上按 {use_tool} 把土翻开；平时查看、推门或是和人说话，全按 {interact}。",
+   "en": "You're holding the hoe. Face open ground on the farm and press {use_tool} to till; {interact} looks, opens doors and talks.",
+   "ja": "クワを持っています。農場の空き地に向かって {use_tool} で耕しましょう。{interact} で調べる・ドアを開ける・話す。",
+   "context": "首日便签：开局后还没翻过地（暂定：原件没有引导文字，开发写；英日初稿）；2026-11-12 用户定操作以鼠标为主，首日这条一并教右键（查看互动）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.day1_sow": {
+   "zh": "土地翻松啦。按 {key:seeds} 挑出想要的种子，再对着翻好的泥土按 {use_tool} 撒下去。",
+   "en": "Tilled! Press {key:seeds} to pick seeds, then press {use_tool} on the tilled soil to sow.",
+   "ja": "耕せました。{key:seeds} で種を選び、耕した土に {use_tool} で種をまきます。",
+   "context": "首日便签：有翻好的空地（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.day1_water": {
+   "zh": "种子落进土里了。用滚轮或数字键切到水壶，对着种下的地按 {use_tool} 浇水，往后每天浇一回才肯拔节。",
+   "en": "Planted. Switch to the watering can (wheel or number keys) and press {use_tool} on the seeds. Water once a day so they grow.",
+   "ja": "種をまきました。じょうろに持ち替えて（ホイールか数字キー）{use_tool} で水やり。毎日一回あげると育ちます。",
+   "context": "首日便签：有种下没浇的地（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.day1_ship": {
+   "zh": "藤野村长拍着胸脯教我的：种出东西或者野地捡到的货，走到家门口出货箱旁按 {interact} 塞进去，第二天一早自会有人收走结钱。",
+   "en": "You can sell this: put it in the shipping bin by your house (walk up and press {interact}). You'll be paid next morning.",
+   "ja": "これは売れます。家の前の出荷箱に入れましょう（近づいて {interact}）。翌朝お金が入ります。",
+   "context": "首日便签：背包里第一次有能出货的东西（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.day1_sleep": {
+   "zh": "忙完一天天色暗下来，回屋走到床边按 {interact} 睡一觉，力气能补满，顺带也就自动存档了。",
+   "en": "It's getting dark. Go home, walk up to your bed and press {interact} to sleep. The game saves and your stamina refills.",
+   "ja": "暗くなってきました。家に入ってベッドのそばで {interact} を押して寝ると、自動で保存され体力も回復します。",
+   "context": "首日便签：第 1 天 18 点以后（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_mail": {
+   "zh": "门口信箱旁按 {interact} 就能拆信，乡邻们隔三岔五会往这儿寄信或捎东西。",
+   "en": "You've got mail: press {interact} at the mailbox by your door. Villagers send news and gifts.",
+   "ja": "手紙が届いています。玄関の郵便受けで {interact}。村の人から知らせや贈り物が届きます。",
+   "context": "首周便签：信箱有没拆的信（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_notebook": {
+   "zh": "按 {key:menu} 就能翻开我那本手记，行囊、乡亲名册、日历、村落地图还有设置全收在里头。",
+   "en": "Press {key:menu} to open your notebook: bag, villagers, calendar, map and settings are all inside.",
+   "ja": "{key:menu} で手帳を開けます。持ち物・村人・カレンダー・地図・設定がここにあります。",
+   "context": "首周便签：第 2 天起还没打开过手账（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：教程统一改成奶奶持家手记的一页，奶奶口气教孙辈；操作说明不变，暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_villager": {
+   "zh": "藤野村长兴致勃勃教我的：走到乡亲面前按 {interact} 能聊几句，手里捧着东西再按就能送给人家。常走动、送得合对方脾气，交情慢慢就厚了。",
+   "en": "Press {interact} next to a villager to chat; press it while holding an item to give it as a gift. Talk every day and give gifts they like to grow closer.",
+   "ja": "村人の前で {interact} で話しかけます。物を手に持って押すと、その物を贈ります。毎日話したり好きな物を贈ったりすると仲良くなれます。",
+   "context": "首周便签：第一次走到村民跟前（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_insects": {
+   "zh": "榊怜司难得一口气讲透的：按住 {key:walk} 放轻脚步贴过去，跑太快虫子早吓飞了，举着捕虫网按 {interact} 扣下去。抓进捕虫笼，回家挪入虫箱；按 {key:insects} 能翻抓过的账。",
+   "en": "There are insects here! Hold {key:walk} to creep up (running scares them off), then press {interact} with the net in hand. Caught insects wait in your carry cage: go home and put them into the insect box. Press {key:insects} to see what you have.",
+   "ja": "虫がいます！{key:walk} を押したままそっと近づき（走ると逃げます）、虫取り網を持って {interact} で捕まえましょう。捕まえた虫はまず持ち歩きの虫かごに入ります。家に帰って虫箱の前で入れましょう。{key:insects} で今いる虫を見られます。",
+   "context": "首周便签：第一次走到能捉虫的草丛边（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_journal": {
+   "zh": "藤野村长叮嘱过的：按 {key:journal} 打开簿子，告示板上贴的委托和乡亲们的心愿全记在这儿，替人搭把手能得一份谢礼。",
+   "en": "Press {key:journal} to see requests: board jobs and villagers' wishes pay out when done.",
+   "ja": "{key:journal} で依頼を確認。掲示板の依頼や村人の願いをかなえるとお礼がもらえます。",
+   "context": "首周便签：第 3 天起（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_rain": {
+   "zh": "碰上下雨天，地里让雨水浇透了，今儿就不用浇水了。",
+   "en": "It's raining, so your fields water themselves today.",
+   "ja": "雨の日は畑が自然に湿るので、水やりは不要です。",
+   "context": "首周便签：第一次下雨且田里有庄稼（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_bag_full": {
+   "zh": "背包满得塞不下了：按 {key:inventory} 拾掇一番，不用的丢进出货箱换钱，或者挪进木箱。攒够钱还能去店里买大点的背包。",
+   "en": "Your bag is full. Press {key:inventory} to sort it: sell what you don't need in the shipping bin or store it in a chest. The general store sells bigger bags.",
+   "ja": "持ち物がいっぱいです。{key:inventory} で整理し、いらない物は出荷箱で売るか箱にしまいましょう。雑貨店で大きいかばんに替えられます。",
+   "context": "第一次背包满（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.prob_stamina": {
+   "zh": "体力熬干就挥不动家伙了，兜里揣点食物按 {use_tool} 吃下去，不然就回家睡一觉缓过来。",
+   "en": "You're out of stamina. Hold some food and press {use_tool} to eat it and recover; sleeping at home refills it completely.",
+   "ja": "体力がありません。食べ物を持って {use_tool} を押すと食べられて、体力が回復します。家で寝ると全快します。",
+   "context": "第一次体力不够（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_tool": {
+   "zh": "干活得选对家伙：斧头砍树、镐子敲石头、锄头翻地，滚轮或数字键换手；打不动的硬物拿去黑川铁匠铺升级。",
+   "en": "This needs a different tool: axe for trees, pickaxe for rocks, hoe for soil. Switch with the wheel or number keys. If your tool isn't strong enough, upgrade it at Kurokawa's smithy.",
+   "ja": "ここは別の道具が必要です。木は斧、石はツルハシ、土はクワ。ホイールか数字キーで持ち替えます。道具が弱ければ黒川鍛冶屋で強化を。",
+   "context": "第一次工具不对或等级不够（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_keeper": {
+   "zh": "柜台空着可买不成货，各家店主的作息都不同，过会儿再来蹲，或者去他常逛的地方找找看。",
+   "en": "The shopkeeper isn't at the counter, so you can't buy now. Shopkeepers keep their own hours. Come back later or look for them around the village.",
+   "ja": "店主がカウンターにいないので買えません。店主にも生活があります。後で来るか、よくいる場所を探してみましょう。",
+   "context": "第一次碰到店主不在柜台（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_closed": {
+   "zh": "门还闭着没开张呢，营业时间就贴在铺子窗口顶头，每家歇业的日子也不一样。",
+   "en": "The shop is closed right now. Opening hours are shown at the top of the shop window, and each shop has its own day off.",
+   "ja": "今は営業していません。営業時間は店の画面の一番上に、定休日は店ごとに違います。",
+   "context": "第一次碰到店没营业（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_season": {
+   "zh": "季候不对的种子撒下地也不发芽，按 {key:seeds} 翻包时留意上面标着的能种的季节，挑当季的播。",
+   "en": "These seeds don't grow this season. When choosing seeds ({key:seeds}), check their seasons and pick one in season.",
+   "ja": "この種は今の季節に合いません。{key:seeds} で種を選ぶとき季節を確認し、旬の種にしましょう。",
+   "context": "第一次种不合季节的种子（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_water": {
+   "zh": "孩子，地里浇水要上心：拎着水壶对准下过种的田按 {use_tool}，一日一回不能断，只有下雨天省了这趟。水壶见底就去门前水井旁按 {interact}，或是对着池塘河水按 {use_tool} 打满。",
+   "en": "Your watering can is empty. Press {interact} by the well at your door, or face a pond or river with the can and press {use_tool}, to refill.",
+   "ja": "じょうろが空です。家の前の井戸で {interact}、または池や川に向かって {use_tool} で満たしましょう。",
+   "context": "第一次水壶空了还浇水（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：奶奶亲手写的基础页，奶奶口气；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.prob_seeds": {
+   "zh": "这一批种子撒完啦，上松原杂货店补些货，要不就按 {key:seeds} 换别的种。",
+   "en": "You're out of these seeds. Buy more at Matsubara General Store, or press {key:seeds} to pick another kind.",
+   "ja": "この種がなくなりました。松原雑貨店で買うか、{key:seeds} で別の種に替えましょう。",
+   "context": "第一次种子用完还播种（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.ui.title": {
+   "zh": "奶奶的持家手记",
+   "en": "Grandma's Handbook",
+   "ja": "祖母の家事手帖",
+   "context": "教程页页眉：奶奶的持家手记（2026-11-16 用户定：所有教程都是翻开它的一页）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.footer": {
+   "zh": "过后再想看，手记菜单里能翻见这一页",
+   "en": "You can reread this in the menu",
+   "ja": "メニューからまた読めます",
+   "context": "教程页最下面一行，只在第一次弹页时出（2026-11-16 用户：原句太长）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.section": {
+   "zh": "提示与帮助",
+   "en": "Tips & Help",
+   "ja": "ヒントとヘルプ",
+   "context": "设置页左边一栏的名字（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.toggle": {
+   "zh": "新手提示",
+   "en": "Beginner tips",
+   "ja": "初心者ヒント",
+   "context": "设置页开关名（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.on": {
+   "zh": "开",
+   "en": "On",
+   "ja": "オン",
+   "context": "开关状态（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.off": {
+   "zh": "关闭（跳过全部提示）",
+   "en": "Off (skip all)",
+   "ja": "オフ（すべて省略）",
+   "context": "开关状态（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.seen": {
+   "zh": "翻过的页（{count} / {total}）",
+   "en": "Pages read ({count} / {total})",
+   "ja": "読んだページ（{count} / {total}）",
+   "context": "奶奶的手记目录上方的计数",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [
+    "count",
+    "total"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.none": {
+   "zh": "奶奶留下的手记还没翻开过哪一页，等你头回碰上新鲜事，对应那页会自己翻出来。",
+   "en": "You haven't read Grandma's Handbook yet. When you try something new, it will open to the right page.",
+   "ja": "まだ祖母の手帖を読んでいません。はじめてのことに出会うと、そのページが開きます。",
+   "context": "回看列表是空的（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.ui.reset": {
+   "zh": "重新显示提示",
+   "en": "Show tips again",
+   "ja": "ヒントをもう一度表示",
+   "context": "清掉记录的按钮（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.reset_done": {
+   "zh": "已经翻回开头，再碰到对应情形时会重新弹出提示。",
+   "en": "Reset. Tips will appear again when relevant.",
+   "ja": "リセットしました。該当する場面でまた表示されます。",
+   "context": "点了重新显示之后（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.ui.skip_note": {
+   "zh": "关了便不再自动跳提示，不过看过的仍收在“奶奶的手记”里随手可查，每个存档会分开记一次。",
+   "en": "Turn off to skip them all. Pages you've read are kept under Grandma's Handbook in your journal; each save teaches once.",
+   "ja": "オフにするとすべて飛ばします。読んだページは手記の「祖母の手帖」で読み返せます。セーブごとに一度だけ。",
+   "context": "设置·提示与帮助的说明（2026-11-16 回看搬到手记“奶奶的手记”）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.group.day1": {
+   "zh": "首日",
+   "en": "First day",
+   "ja": "初日",
+   "context": "回看列表分组（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.group.week": {
+   "zh": "首周和第一次碰到",
+   "en": "First week & first encounters",
+   "ja": "最初の週・はじめての時",
+   "context": "回看列表分组（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.group.problem": {
+   "zh": "遇到问题",
+   "en": "When you're stuck",
+   "ja": "困ったとき",
+   "context": "回看列表分组（暂定：原件没有引导文字，开发写；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.pad_search": {
+   "zh": "榊怜司特别交代的：拿手柄翻石头拨草丛得轻推摇杆慢慢挪，猛地一扯虫就惊散了；十字键稳是稳，就是走得慢半拍。",
+   "en": "Searching with a gamepad: tilt the stick gently to drag slowly. Pushing it all the way is too rough and scares the insect off. The D-pad is slow but never too rough.",
+   "ja": "パッドで石や草をどかすときは、スティックを軽く倒してゆっくり動かしましょう。倒しきると乱暴で虫が逃げます。十字キーは遅いけれど乱暴にはなりません。",
+   "context": "第一次用手柄翻石头时近景上方的提示（暂定：原件没有引导文字，开发写；英日初稿）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/investigate_view.gd:_pad_first_hint",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_fishing": {
+   "zh": "滨野庄吉嘴上念叨着“怕是要空手回”，手上倒细教了我：拎钓竿站水边按 {use_tool} 甩钩，浮漂一沉赶紧再按一下咬住。鱼朝右扯就按 {key:move_left} 牵，往左逃按 {key:move_right}，两头全松能放线，张力条快爆满时可别硬拉。",
+   "en": "You have a fishing rod now: stand by the water, hold the rod and press {use_tool} to cast; when the float sinks, press again to reel in. While reeling, press {key:move_left} when the fish swims right and {key:move_right} when it swims left; release both to give line, and ease off when the tension bar on the right is nearly full.",
+   "ja": "釣り竿が手に入りました。水辺で竿を持って {use_tool} で投げ、ウキが沈んだらもう一度押して巻き上げましょう。魚が右へ泳いだら {key:move_left}、左へ泳いだら {key:move_right}、両方離すと糸を出します。右の張力ゲージが満タンに近づいたら緩めましょう。",
+   "context": "首周便签：拿到钓竿后第一次走到水边（《开局与玩法解锁》第四节，2026-11-12）；2026-11-12 野外补左右拉的说明（用户定：第一次钓鱼时首周便签说明左右键）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_dojo": {
+   "zh": "榊怜司跟我说过：虫包里有虫就能进斗虫塔，头回先打几局试手，练习赛不伤虫。",
+   "en": "There's a bug in your bug bag now, so the battle hall will let you in. Take it for a match — practice matches don't hurt your bug.",
+   "ja": "虫かごに虫が入りました。虫相撲場に入れるようになったので、一戦してみましょう。練習試合なら虫は傷つきません。",
+   "context": "首周便签：斗虫塔第一次开放（虫包里有虫）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_cooking": {
+   "zh": "松原莉央利索地把灶台火候点清了：站到灶台旁按 {interact} 就能下厨，菜谱攒得越多，灶上能端出的菜也就越多。",
+   "en": "This is the stove: stand next to it and press {interact} to cook. The more recipes you learn, the more dishes you can make.",
+   "ja": "これはかまどです。そばで {interact} を押すと料理ができます。覚えたレシピが増えるほど作れる料理も増えます。",
+   "context": "首周便签：灶台第一次能用（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_old_mine": {
+   "zh": "黑川源藏教我的：在九曲旧矿抡镐子敲碎矿点，找往下一层去的梯子。",
+   "en": "The old Kujiku mine is open: use your pickaxe on ore spots inside and look for the ladder down to the next floor.",
+   "ja": "九曲旧鉱が開きました。中で鉱点をツルハシで叩き、下の階へのはしごを探しましょう。",
+   "context": "首周便签：九曲旧矿第一次打开（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_ranch": {
+   "zh": "田所澄江笑着带我逛了一圈牧棚：每天走到畜栏前按 {interact} 照管喂养并收东西，赶上大晴天，牛羊自个儿会出棚吃草。",
+   "en": "Your first animal! Visit the pen each day and press {interact} to care for them and collect produce; on sunny days they go out to graze.",
+   "ja": "はじめての動物です。毎日畜舎のそばで {interact} を押してお世話をし、産物を集めましょう。晴れの日は自分で外に出て草を食べます。",
+   "context": "首周便签：畜牧第一次开始（有了第一只动物）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.day1_seedbag": {
+   "zh": "床铺边搁着一只奶奶提前备下的种子袋，凑过去按 {interact} 解开，今天头一天该播的种全在里面了。",
+   "en": "First, open the seed bag: there's one next to the bed at home. Walk over and press {interact} to open it — it holds the seeds for today.",
+   "ja": "まずは種袋を開けましょう。家のベッドの横に種袋があります。近づいて {interact} で開けると、今日まく種が入っています。",
+   "context": "首日便签第一条：开场演完后出，打开床边种子袋（《开局与玩法解锁》第四节，主线会话 2026-11-12）；人可能在农场也可能在家，不写“在屋里醒来”（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.day1_farm": {
+   "zh": "好孩子，种田的法子不难，记住三步：握着锄头对空地按 {use_tool} 翻松泥土；用数字键或滚轮切出种子，照样按 {use_tool} 播进去；最后换水壶浇透。往后每天浇一回，菜苗才肯拔个儿。",
+   "en": "Three steps: face open ground with the hoe and press {use_tool} to till; switch to your seeds with the number keys or mouse wheel and press {use_tool} to sow; switch to the watering can and water once a day.",
+   "ja": "畑仕事は三つ：クワで空き地に {use_tool} で耕す。数字キーかホイールで種に持ち替えて {use_tool} でまく。じょうろに持ち替えて毎日一回水やり。",
+   "context": "首日便签：翻土、播种、浇水三条并成一条（用户：开局教程短一点）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-16 用户定：奶奶亲手写的基础页，奶奶口气；暂定）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.day1_tools": {
+   "zh": "荒芜的园子得先收拾利索：使斧头砍树，拿镐子凿碎石头，挥镰刀割开杂草，全是对着按 {use_tool}。一下弄不断就多使两下，只是挺耗力气，累了记得回屋歇口气。",
+   "en": "Axe for trees, pickaxe for rocks, sickle for weeds: face it and press {use_tool}. Tough ones take a few swings, and it's tiring work.",
+   "ja": "斧で木、つるはしで石、鎌で草。向かって {use_tool}、一回でだめなら何回か。体力を使うよ。",
+   "context": "首日便签：第一次拿起斧头、镐子或镰刀（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-16 用户定：奶奶亲手写的基础页，奶奶口气；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.till": {
+   "zh": "动手翻出了头一块田。拿锄头照着空地挥下去就行，撒下种子还得天天下壶浇。",
+   "en": "Tilled my first patch. One swing of the hoe does it; seeds need water every day.",
+   "ja": "初めて畑を耕した。空き地に向かってクワを振るだけ。種をまいたら毎日水やりが必要だ。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.harvest": {
+   "zh": "摘下第一茬果菜了，长透的庄稼站近点按一下就能兜进背包。",
+   "en": "First harvest! Ripe crops go straight into the bag.",
+   "ja": "初収穫！実った作物は目の前でボタンを押せばかばんに入る。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.ship": {
+   "zh": "把园里的收成码进了大门边的出货箱，听说隔天清早自会清点结款。",
+   "en": "Put produce in the shipping box by the door. Paid tomorrow morning.",
+   "ja": "玄関の出荷箱に作物を入れた。翌朝にお金が精算されるらしい。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.clear": {
+   "zh": "斧头砍树、镐子敲石头、镰刀割草，硬处多挥两下，累了就歇口气。",
+   "en": "Axe, pickaxe, sickle: keep at it if it doesn't give. Rest when tired.",
+   "ja": "斧で木を切り、ツルハシで石を割り、鎌で草を刈る。固いものは何度か。疲れたら休もう。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.capture": {
+   "zh": "终于扣住第一只虫！屏着气打后头摸过去，兜网一罩就到手了。",
+   "en": "Caught my first bug! Sneak up from behind and drop the net.",
+   "ja": "初めて虫を捕まえた！背後からそっと近づいて、網をかぶせれば成功だ。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.search": {
+   "zh": "石头底下、落叶堆和草窝里都藏着家伙，翻开时手脚得利索。",
+   "en": "Bugs hide under stones, in leaf piles and grass. Be quick when you lift them.",
+   "ja": "石の下、落ち葉の山、草むらにも虫が隠れている。めくったら素早く動こう。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.battle": {
+   "zh": "头一回让虫上台对阵。反正练习赛不损身子骨，多打几回才摸得透脾性。",
+   "en": "My first bug match. Practice matches don't hurt anyone, so try a few.",
+   "ja": "初めての虫相撲。練習試合なら虫は傷つかないから、何度か試してコツをつかもう。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.fish": {
+   "zh": "顺顺当当起竿一条鱼！盯住浮漂沉下去就扣住收线，鱼撒欢时千万别死拽。",
+   "en": "Landed a fish! Reel when the float dips, and don't fight it head-on.",
+   "ja": "一匹釣り上げた！ウキが沈んだらすぐ上げて、引くときは魚と力比べしすぎないこと。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.talk": {
+   "zh": "跟左邻右舍搭上腔啦，每日碰面招呼一声，一来二去自然就热络。",
+   "en": "Talked with a villager. Say hello every day and we'll get along.",
+   "ja": "村の人と話せた。毎日あいさつしていれば、少しずつ仲良くなれそうだ。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.gift": {
+   "zh": "送出头一份见面礼，瞧对方当下的眉眼神色，多半能猜出合不合心意。",
+   "en": "Gave my first gift. Their face tells you if they like it.",
+   "ja": "初めて贈り物をした。相手の表情を見れば、好みかどうかすぐ分かる。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.cook": {
+   "zh": "灶头上总算端出头一道热菜，趁热咽下能补回好大一截力气。",
+   "en": "Cooked my first dish at the stove. Good for stamina.",
+   "ja": "かまどで初めて料理を作った。食べると体力がかなり回復する。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.craft": {
+   "zh": "爷爷留的那张制作台竟还扎实好用，攒够边角料就能现打物件。",
+   "en": "Grandpa's workbench still works fine. Bring the materials and make things.",
+   "ja": "じいちゃんの作業台はまだまだ使える。材料さえそろえば何でも作れそうだ。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.upgrade": {
+   "zh": "把旧农具托给黑川师傅回炉打磨了，记着隔几天过去取件。",
+   "en": "Left a tool with Kurokawa to improve. Pick it up in a few days.",
+   "ja": "黒川さんに道具の強化を頼んだ。数日したら受け取りに行こう。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.mine": {
+   "zh": "下了趟九曲旧矿。砸石头寻向下的梯子，气力见底前早点上来。",
+   "en": "Went into the old mine. Break rocks to find the ladder down; come up before I'm worn out.",
+   "ja": "九曲旧鉱に潜った。石を砕いて下へのはしごを探し、体力が減ったら早めに引き上げよう。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.forage": {
+   "zh": "路边草丛里掐了一把野菜，换个节气进山，能采到的东西估摸也不一样。",
+   "en": "Picked wild greens by the road. Each season brings different finds.",
+   "ja": "道端で山菜を拾った。季節が変われば、山で採れるものも変わるらしい。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.fertilize": {
+   "zh": "往田里撒了层肥，蔬菜长得更精神。",
+   "en": "Fertilized the soil. The crops should do better.",
+   "ja": "畑に肥料をまいた。これで作物がもっとよく育つはず。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.breed": {
+   "zh": "拣了两只同类的虫放进饲养箱，且等着看能不能抱出小虫崽。",
+   "en": "Put two of the same bug in the breeding box. Let's see.",
+   "ja": "同じ種の虫を二匹、飼育箱に入れた。そのうち新しい命が生まれるかな。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.pet": {
+   "zh": "屋檐下多了个晃尾巴的小伴当，天天别忘了伸手顺顺它的毛。",
+   "en": "Got a little companion. Remember to give it a pat every day.",
+   "ja": "家に新しい仲間が増えた。毎日忘れずになでてあげよう。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.decor": {
+   "zh": "往屋里头添了新家具，屋里的零碎物件自个儿想挪哪儿都能搬。",
+   "en": "New furniture at home, and I can move things around myself.",
+   "ja": "家に新しい家具を置いた。部屋のものは自分で好きな場所へ動かせる。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.repair": {
+   "zh": "替惊蛰宫搭手修葺好一处残破，村里头大伙眉眼里都透着喜气。",
+   "en": "Helped restore part of the shrine. Everyone's happy.",
+   "ja": "驚蟄宮の一か所を直す手伝いをした。村のみんなもとても嬉しそうだった。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.donate": {
+   "zh": "头一回把藏品交给了博物笔记。",
+   "en": "Handed in my first find for the naturalist's notes.",
+   "ja": "最初の標本を博物ノートに納めた。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.fortune": {
+   "zh": "在惊蛰宫摇了支签，字面弯弯绕绕的，倒像在点拨明天的光景。",
+   "en": "Drew a fortune at the shrine. The verse seems to hint at tomorrow.",
+   "ja": "驚蟄宮でおみくじを引いた。書いてあった言葉、明日のことを言っているみたいだ。",
+   "context": "手记随手记：第一次做成这件事后主角自己记的一笔（带怎么做）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.skill": {
+   "zh": "刚升上第 {level} 级，脑子里记下新做法：{names}，等会儿去制作台前试试。",
+   "en": "Level {level}! I can now make: {names}. Time to check the workbench.",
+   "ja": "Lv{level}になった。新しく作れるもの：{names}。作業台で確認しよう。",
+   "context": "手记随手记：技能升级学会新配方（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [
+    "level",
+    "names"
+   ],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.diary": {
+   "zh": "翻到奶奶日记里记着{season}的那一页。",
+   "en": "Turned to the {season} page of Grandma's diary.",
+   "ja": "ばあちゃんの日記、{season}のページをめくった。",
+   "context": "手记随手记：读了奶奶日记一季（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [
+    "season"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.ui.empty": {
+   "zh": "眼下还是白纸，做过一件事就记一笔。",
+   "en": "Nothing yet. I'll jot things down as I go.",
+   "ja": "まだ何も書いていない。何かを成し遂げたら一筆残そう。",
+   "context": "随手记页：空的时候（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "notes.ui.day": {
+   "zh": "第 {day} 天",
+   "en": "Day {day}",
+   "ja": "{day} 日目",
+   "context": "随手记页：日期（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [
+    "day"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.ui.written": {
+   "zh": "已经抄进手记里啦。",
+   "en": "Noted in the journal.",
+   "ja": "手帳にメモした。",
+   "context": "记了一笔随手记时的一句提示（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.ui.written_todo": {
+   "zh": "记进手记：{what}",
+   "en": "Noted in the journal: {what}",
+   "ja": "手帳にメモ：{what}",
+   "context": "听说一件事、记进想做的事时的一句提示（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [
+    "what"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "todo.ui.title": {
+   "zh": "想做的事",
+   "en": "Things to do",
+   "ja": "やりたいこと",
+   "context": "随手记页右边：想做的事（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "todo.ui.empty": {
+   "zh": "这会儿还没记下啥念想，多在村里走动聊聊天，耳边总会听着新门道。",
+   "en": "Nothing for now. Chat with people and something will come up.",
+   "ja": "今は特になし。村の人と話していれば、いろいろ聞こえてくるはず。",
+   "context": "想做的事空的时候（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.craft_box": {
+   "zh": "爷爷留的制作台还好使，拼只木箱收纳东西。",
+   "en": "Grandpa's workbench still works. Maybe make a wooden box for storage.",
+   "ja": "じいちゃんの作業台が使える。物をしまう木箱を一つ作ってみよう。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.net": {
+   "zh": "榊怜司提过店里替我留着一张捕虫网，白天找空去斗虫用品店领回。",
+   "en": "Sakaki says he kept a bug net for me. Pick it up at the bug shop in the daytime.",
+   "ja": "榊怜司が店に虫取り網を取っておいてくれたらしい。昼間に虫用品店へもらいに行こう。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.rod": {
+   "zh": "滨野庄吉捎信说港口那渔具摊归他管，早六点开到晚六点，钓鱼没竿可不行，得空走一趟。",
+   "en": "Shokichi wrote that the tackle stall at the harbor is his, open 6 to 18. I need a rod before I can fish. Go ask him.",
+   "ja": "庄吉さんから手紙。港の釣具屋は朝6時から夕方6時までらしい。釣りを始める前に竿の相談に行こう。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.pet": {
+   "zh": "田所澄江家那窝小家伙刚断奶，喊我去牧场挑一只回家做伴。",
+   "en": "Sumie says her cat and dog just had babies. Maybe adopt one at the ranch.",
+   "ja": "澄江さんの家で子たちが乳離れしたそうだ。牧場へ一匹選びに行ってみよう。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "todo.furniture": {
+   "zh": "森田哲夫师傅说木工坊既接家具活，扩建大屋也能找他，而且家里陈设本就能随手挪。",
+   "en": "Tetsuo says the workshop makes furniture and can enlarge the house.",
+   "ja": "森田さん曰く、木工所で家具作りや増築ができるそうだ。部屋の物は自分で動かせるらしい。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.old_mine": {
+   "zh": "黑川师傅告诉我九曲旧矿封板拆开了，抄起镐子下去看看，挖着矿石拿去给他打锭。",
+   "en": "Kurokawa says the old mine is open again. Bring a pickaxe.",
+   "ja": "黒川さん曰く、九曲旧鉱の板が外れたそうだ。ツルハシを持って行き、鉱石を掘ったら渡そう。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.barn": {
+   "zh": "澄江姨说等攒够料，可以在农场东北角空地建起一座牧棚，里头能养鸡养牛。",
+   "en": "Sumie says the old barn can be fixed up; then I can keep chickens and cows.",
+   "ja": "澄江さんによると、うちの古い動物小屋は骨組みが丈夫で、直せばニワトリやウシが飼えるらしい。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.bug_tools": {
+   "zh": "榊怜司讲光抡网捉不全，翻石头、扒落叶，入夜点诱虫灯又是另一拨。",
+   "en": "Sakaki says bugs hide under stones and leaves, and come to lamps at night.",
+   "ja": "榊さん曰く、網だけでは全部捕れない。石起こしや落ち葉探し、夜の誘虫灯で別の虫が来るそうだ。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.breeding": {
+   "zh": "榊怜司说同种两只养得投脾气了就能配成对，先得打出一只饲养箱才行。",
+   "en": "Sakaki says two of the same kind can pair up. Need a breeding box first.",
+   "ja": "榊さん曰く、同種二匹をよく育てればつがいになるそうだ。まず飼育箱を作ろう。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "todo.fertilize": {
+   "zh": "松原莉央说施了肥菜长得精神，杂货店能买肥料，自己堆肥也成。",
+   "en": "Rio says fertilizer helps; the shop sells it, or I can compost.",
+   "ja": "莉央さんによると、肥料を使うと作物がよく育つらしい。雑貨店で買うか、自分で作ってもいいそうだ。",
+   "context": "手记想做的事：听村民说了才记下（村民那句台词归村民会话）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "fortune.ui.prompt": {
+   "zh": "抽签",
+   "en": "Draw a fortune",
+   "ja": "おみくじ",
+   "context": "惊蛰宫社务所门前的互动提示（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.ui.title": {
+   "zh": "惊蛰宫的签",
+   "en": "Shrine fortune",
+   "ja": "啓蟄宮のおみくじ",
+   "context": "抽签窗口标题（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.luck.great": {
+   "zh": "上上大吉。今日诸事顺遂，心里拿定的主意尽管动手去做。",
+   "en": "Great luck. Everything goes your way today.",
+   "ja": "大吉。今日は追い風、やりたいことに思い切って挑もう。",
+   "context": "签：吉凶一句（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "fortune.luck.good": {
+   "zh": "吉签。莫慌莫躁，好光景自会寻着门路走过来。",
+   "en": "Good luck. Take it easy and it comes.",
+   "ja": "吉。焦らず進めば、いいことが向こうからやってくる。",
+   "context": "签：吉凶一句（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.luck.middle": {
+   "zh": "中吉。多往远处迈几步，兴许能碰着意外的欢喜。",
+   "en": "Fair luck. Wander a bit further.",
+   "ja": "中吉。少し遠くまで足を延ばせば、収穫がありそうだ。",
+   "context": "签：吉凶一句（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.luck.small": {
+   "zh": "小吉。脚踏实地把眼前小事理顺，福气就藏在里头。",
+   "en": "Small luck. Small things done well are a blessing.",
+   "ja": "小吉。身近なことを丁寧にこなせば、福はその中にある。",
+   "context": "签：吉凶一句（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "fortune.luck.late": {
+   "zh": "末吉。开头微嫌吃力，咬牙走过去便一路舒坦了。",
+   "en": "Late luck. Hard first, easy later.",
+   "ja": "末吉。始めは少し難儀でも、あとから開ける。気落ちせずに。",
+   "context": "签：吉凶一句（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "fortune.verse_1": {
+   "zh": "青石底有微客，俯身宜轻缓。",
+   "en": "A guest under the stone. Greet it gently.",
+   "ja": "石の下に客あり、そっと迎えよ。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_2": {
+   "zh": "浮子才微点，且耐它沉下水面。",
+   "en": "A twitch at the float. Wait for it to sink.",
+   "ja": "ウキがわずかに動いても、沈むまで待て。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_3": {
+   "zh": "古木摇风沙沙响，且低头听树下声。",
+   "en": "Old trees hear the wind. Shake one and listen below.",
+   "ja": "老木は風を聴く。揺らせば下に音あり。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_4": {
+   "zh": "夜半悬孤灯，薄翅自循光影来。",
+   "en": "Light a lamp at night. Wings will find it.",
+   "ja": "夜に灯りを一つともせば、翅が自ら寄ってくる。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_5": {
+   "zh": "阡陌勤踩踏，新苗皆记脚步声。",
+   "en": "Walk your rows again. The sprouts remember.",
+   "ja": "畑を何度も歩けば、苗もちゃんと覚えている。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_6": {
+   "zh": "故人遗旧迹，抽屉底角试寻看。",
+   "en": "Old keepsakes hide deep in drawers.",
+   "ja": "古き人の遺せし物、引き出しの奥を探ってみよ。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_7": {
+   "zh": "朝东的小径，今日走得通畅。",
+   "en": "The east road is clear today.",
+   "ja": "東へ続く道、今日はよく通じる。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_8": {
+   "zh": "赠物不论贵重，正合脾气最难得。",
+   "en": "A thoughtful gift beats a costly one.",
+   "ja": "贈り物は値にあらず、心にかなえばそれでよし。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_9": {
+   "zh": "先提壶浇园，而后出门行路。",
+   "en": "Water before you go.",
+   "ja": "まずは水やり、出かけるのはそれから。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_10": {
+   "zh": "挎一篮鲜蔬野菜，捎回满袖山风。",
+   "en": "Wild greens, a basket of spring.",
+   "ja": "一かごの山菜に、山半分の春色。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_11": {
+   "zh": "炉红好锻铁，日早好下镐。",
+   "en": "Strike iron hot. Swing the pick early.",
+   "ja": "鉄は熱いうちに打ち、ツルハシは早いうちに振れ。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_12": {
+   "zh": "枯叶积厚处，往往躲着小生灵。",
+   "en": "Little things hide under thick leaf litter.",
+   "ja": "落ち葉の厚いところに、小さなものが潜む。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_13": {
+   "zh": "街坊屋檐下，无妨驻足多话半晌。",
+   "en": "Linger at a neighbor's door.",
+   "ja": "隣家の軒先、少し立ち止まってみるのもよい。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_14": {
+   "zh": "雨歇土松润，此时挥锄最省筋骨。",
+   "en": "After rain, the soil turns easily.",
+   "ja": "雨上がりの土は柔らかく、耕すのも軽い。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_15": {
+   "zh": "布网须绕其后，莫正撞去惊散。",
+   "en": "Drop your net from behind.",
+   "ja": "網は背後から落とせ、正面から迫るべからず。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_16": {
+   "zh": "灶头烟火一旺，满屋都是踏实香。",
+   "en": "Light the stove. Good scents fill the house.",
+   "ja": "かまどに火が入れば、家じゅうに香りが満ちる。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_17": {
+   "zh": "过桥望去，有人正候着搭一声腔。",
+   "en": "Across the bridge, someone's waiting for a word.",
+   "ja": "橋の向こうで、誰かが声を待っている。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_18": {
+   "zh": "步子放慢半分，眼底风景多收两分。",
+   "en": "Walk slower today. See more.",
+   "ja": "今日はゆっくり歩こう、見えるものが増えるはず。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_19": {
+   "zh": "遇事多问一嘴，窄路也能走宽些。",
+   "en": "Ask once more and the road widens.",
+   "ja": "ひと声たずねれば、道もひと筋広がる。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_20": {
+   "zh": "石阶攀到尽处，风来恰好吹面。",
+   "en": "At the top step, wind and a view.",
+   "ja": "石段の尽きるところに、風と景色あり。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_21": {
+   "zh": "水畔深草里，虫鸣声格外密些。",
+   "en": "Bugs sing loudest in riverside grass.",
+   "ja": "水辺の草深きところ、虫の声もひとしお濃い。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_22": {
+   "zh": "留三分余粮，花一分用度，心里笃定。",
+   "en": "Save a little, spend a little, worry less.",
+   "ja": "少し貯めて、少し使う。そうすれば心も落ち着く。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_23": {
+   "zh": "单只未成双，再候另一羽飞来。",
+   "en": "Wait for two to make a pair.",
+   "ja": "一匹ではつがいにならず、もう一匹を待て。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_24": {
+   "zh": "深井有甘泉，白发老人胸藏旧事。",
+   "en": "Old wells hold water. Elders hold tales.",
+   "ja": "古井戸に水あり、古き人に言葉あり。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_25": {
+   "zh": "暮云染作晚霞红，明朝宜出远门。",
+   "en": "Red sunset, good roads tomorrow.",
+   "ja": "夕焼けが赤ければ、明日は出かける日和。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_26": {
+   "zh": "陈年手记时时翻，字缝间会吐露往事。",
+   "en": "Open your journal and old days speak.",
+   "ja": "手帳を折々めくれば、昔のことが語りだす。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_27": {
+   "zh": "草虫各有性情，顺着脾气便好相处。",
+   "en": "Every bug has a temper. Work with it.",
+   "ja": "虫にも虫の気性がある、逆らわず付き合え。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_28": {
+   "zh": "久坐不见鱼咬钩，换一湾流水再下竿。",
+   "en": "No bites? Try another spot.",
+   "ja": "魚がかからないときは、水辺を変えてみよう。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_29": {
+   "zh": "筋骨乏了只管归家，热被窝最解疲惫。",
+   "en": "Go home when tired. Bed beats any fortune.",
+   "ja": "疲れたら家へ帰ろう。おみくじより布団がよく効く。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.verse_30": {
+   "zh": "神前敛心行一礼，念头顿觉清朗许多。",
+   "en": "Bow at the shrine. Clear your mind.",
+   "ja": "神前に一礼すれば、心もすっと澄みわたる。",
+   "context": "签诗：一句不直说的提示（村民会话润色）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.sun": {
+   "zh": "明日云散天晴，挂出衣物能晒透。",
+   "en": "Sun tomorrow. The laundry will dry.",
+   "ja": "明日は晴れ、洗濯物もよく乾く。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.rain": {
+   "zh": "明日雨丝连绵，田埂免劳提壶。",
+   "en": "Rain tomorrow. Skip watering.",
+   "ja": "明日は雨、畑の水やりはいらない。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.storm": {
+   "zh": "明日雷声伴雨至，办完事早早收身归家。",
+   "en": "Thunder tomorrow. Get home early.",
+   "ja": "明日は雷雨、早めに家へ帰ろう。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.snow": {
+   "zh": "明日天飘瑞雪，踏白出门须留神脚下。",
+   "en": "Snow tomorrow. Walk slowly.",
+   "ja": "明日は雪、足元に気をつけて。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.hail": {
+   "zh": "明日高天坠冰粒，趁早护妥园里菜畦。",
+   "en": "Hail tomorrow. Guard the fields.",
+   "ja": "明日は空から石が降る、畑を守れ。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.wind": {
+   "zh": "明日疾风穿林过，吹落满山枝叶。",
+   "en": "Strong wind tomorrow. The hills will shed leaves.",
+   "ja": "明日は強風、山じゅうに落ち葉が舞う。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）（村民会话润色 2026-11-13）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "fortune.weather.fog": {
+   "zh": "明日晨间起浓雾，水岸草虫最活跃。",
+   "en": "Fog tomorrow. Bugs by the water.",
+   "ja": "明日は霧、水辺に虫が多い。",
+   "context": "签：明天天气的暗示（按天气预报）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.ui.title": {
+   "zh": "奶奶的手记日记 · {season}",
+   "en": "Grandma's diary: {season}",
+   "ja": "おばあちゃんの日記・{season}",
+   "context": "奶奶日记弹窗标题（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [
+    "season"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.season.spring": {
+   "zh": "春",
+   "en": "spring",
+   "ja": "春",
+   "context": "季节名（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.season.summer": {
+   "zh": "夏",
+   "en": "summer",
+   "ja": "夏",
+   "context": "季节名（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.season.autumn": {
+   "zh": "秋",
+   "en": "autumn",
+   "ja": "秋",
+   "context": "季节名（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.season.winter": {
+   "zh": "冬",
+   "en": "winter",
+   "ja": "冬",
+   "context": "季节名（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.draft.spring": {
+   "zh": "开春了。芜菁、土豆、萝卜都好种，地要先翻松。樱花开的时候，山坡上的野菜冒得最多。虫子刚醒，草丛边、石头底下都有。月中村里过节，记得去。",
+   "en": "Spring. Loosen the soil for turnips, potatoes and radishes. When the cherries bloom, slopes fill with greens. Bugs wake by grass and stones. Remember the mid-month festival.",
+   "ja": "春が来た。カブ、じゃがいも、ダイコンは育てやすく、まず土をよく耕すこと。桜のころは山斜面の山菜が一番芽吹く。虫も目を覚まし、草むらや石の下にいる。月の半ばの村祭り、忘れずに顔を出そう。",
+   "context": "奶奶日记占位：一季的农事（主线会话按祖父母线写好后替换）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.draft.summer": {
+   "zh": "天热了，早晚浇水，中午别下地。番茄、玉米这时候长得最快。夜里水边亮起萤火虫，林子里甲虫多了起来。夏天的斗虫大会，孩子们盼了一整年。",
+   "en": "Summer heat. Water at dawn and dusk, rest at noon. Tomatoes and corn race up. Fireflies glow by water and beetles fill the woods. The kids have waited all year for the Bug Tournament.",
+   "ja": "暑くなった。水やりは朝晩にして、昼の畑仕事は避けること。トマトやトウモロコシがぐんぐん伸びる季節だ。夜の水辺には蛍が舞い、林には甲虫が増えてくる。夏の虫相撲大会は、子どもたちが一年じゅう楽しみにしている。",
+   "context": "奶奶日记占位：一季的农事（主线会话按祖父母线写好后替换）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.draft.autumn": {
+   "zh": "收的季节。南瓜、红薯慢慢长，霜前收完。山里栗子、柿子熟了，捡回来能做好吃的。蟋蟀叫得最响的时候，也是钓鱼大会快到了。",
+   "en": "Harvest time. Bring in the pumpkins and sweet potatoes before frost. Gather chestnuts and persimmons in the hills. When crickets sing loudest, the Fishing Tournament is near.",
+   "ja": "実りの季節。カボチャやサツマイモはじっくり育てて、霜が降りる前に収穫しよう。山では栗や柿が熟れ、拾ってくれば美味しい料理になる。コオロギの声が一番響くころには、釣り大会も近い。",
+   "context": "奶奶日记占位：一季的农事（主线会话按祖父母线写好后替换）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "diary.draft.winter": {
+   "zh": "地里歇着，人也歇歇。修修工具，下矿攒点石头和矿石。雪天别走远，炉子边做点手工。年底大家聚在一起，热热闹闹的。",
+   "en": "Rest with the fields. Mend tools and mine stone and ore. Craft by the hearth when snow falls. We'll all get together at year's end.",
+   "ja": "畑が休む季節は、人もひと休み。道具を直し、鉱山で石や鉱石をためておこう。雪の日は遠くへ行かず、暖炉のそばで手仕事でも。年の瀬はみんなで集まって賑やかに過ごす。",
+   "context": "奶奶日记占位：一季的农事（主线会话按祖父母线写好后替换）（2026-11-13 教程与引导第二步，开发写·暂定，口吻轻松；英日初稿）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.lore": {
+   "zh": "翻阅了《{title}》，已收入图鉴的文书一栏，往后随时能回看。",
+   "en": "Read \"{title}\". It's in the codex under documents.",
+   "ja": "『{title}』を読んだ。図鑑・文書にしまったから、読み返すときはそこを見よう。",
+   "context": "手记随手记：第一次读到一份文书（爷爷的残页、石刻、信件）（2026-11-13 教程与引导，开发写·暂定）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [
+    "title"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.grandpa_page": {
+   "zh": "干活时在土里草间拾着一页爷爷的手稿，顺手夹进了本子。瞧这样子，爷爷好些门道全记在散页上。",
+   "en": "Found a loose page of Grandpa's notes while working. He seems to have written his tricks on these.",
+   "ja": "作業中にじいちゃんのノートの一枚を拾い、手帳に挟んだ。どうやらコツをこういう紙片に書き残していたらしい。",
+   "context": "手记随手记：第一次干活捡到爷爷的散页（2026-11-13 教程与引导，开发写·暂定）",
+   "source": "ui/clear_farm/journal_notes.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.week_stamina": {
+   "zh": "累得撑不住时，抓点食物按 {use_tool} 吃下去便能顶起体力，夜里回家睡一觉就会回满。",
+   "en": "You're almost out of stamina. Hold some food and press {use_tool} to eat it and recover; sleeping at home refills it completely.",
+   "ja": "体力がもうすぐなくなります。食べ物を持って {use_tool} を押すと食べられて、体力が回復します。家で寝ると全快します。",
+   "context": "体力第一次低于上限两成时的便签，只出一次（2026-11-13 主管定，28 天试玩；{use_tool} 换成当前键位）（2026-11-16 用户定：主角学到后接着写在奶奶手记后面的空白页，第一人称，开头写跟谁学的；暂定）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd:text",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "board.tower.prompt": {
+   "zh": "看告示",
+   "en": "Read the notice",
+   "ja": "お知らせを見る",
+   "context": "斗虫塔门口告示木牌的互动提示（2026-11-13 教程与引导·公告，开发写·暂定）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "board.tower.title": {
+   "zh": "斗虫塔告示",
+   "en": "Bug Tower notice",
+   "ja": "闘虫塔のお知らせ",
+   "context": "斗虫塔门口告示木牌的标题（2026-11-13 教程与引导·公告，开发写·暂定）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "board.tower.text": {
+   "zh": "每日 {open} 至 {close} 开馆迎客，{closed}歇馆，逢年过节同休。\n\n每逢{arena_day} {arena_open}～{arena_close} 摆擂比武，段位达到第 {tier} 段即可报名登台。\n\n切记先将出战虫放进虫包。",
+   "en": "Open {open}–{close} daily; closed {closed} and on festivals.\n\nArena matches every {arena_day}, {arena_open}–{arena_close}. Rank {tier} or higher may enter.\n\nBugs must be in your bug bag to fight.",
+   "ja": "毎日 {open}〜{close} 営業、{closed}定休（祭日も休み）。\n\n毎週{arena_day} {arena_open}〜{arena_close} に勝ち抜き戦。第{tier}段から参加可能。\n\n出場する虫は先に虫バッグへ。",
+   "context": "斗虫塔门口告示的正文，时间按 dojo_config.gd 拼（2026-11-13 教程与引导·公告，开发写·暂定）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [
+    "open",
+    "close",
+    "closed",
+    "arena_day",
+    "arena_open",
+    "arena_close",
+    "tier"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "notes.tower_board": {
+   "zh": "斗虫塔大门边立着张牌子：逢周六夜里开擂台赛，打够段位就能上去报名。",
+   "en": "The notice at the Bug Tower says there are arena matches on Saturday nights.",
+   "ja": "虫相撲タワーの前に看板が出ていた。土曜の夜に勝ち抜き戦があり、段位が足りれば参加できるらしい。",
+   "context": "手记随手记：第一次读斗虫塔告示（2026-11-13 教程与引导·公告，开发写·暂定）",
+   "source": "ui/clear_farm/farm.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.day1_seedbag": {
+   "zh": "种子袋",
+   "en": "Seed bag",
+   "ja": "種袋",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.day1_farm": {
+   "zh": "种地",
+   "en": "Planting",
+   "ja": "畑仕事",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.day1_tools": {
+   "zh": "清理农场",
+   "en": "Clearing the farm",
+   "ja": "畑の片づけ",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.day1_ship": {
+   "zh": "出货箱",
+   "en": "Shipping bin",
+   "ja": "出荷箱",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.day1_sleep": {
+   "zh": "天黑了回家睡",
+   "en": "Home to bed",
+   "ja": "日が暮れたら寝る",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_mail": {
+   "zh": "信箱",
+   "en": "Mailbox",
+   "ja": "郵便受け",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_notebook": {
+   "zh": "手记",
+   "en": "Journal",
+   "ja": "手記",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_villager": {
+   "zh": "和村里人来往",
+   "en": "Getting to know folks",
+   "ja": "村の人とのつきあい",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_insects": {
+   "zh": "捉虫",
+   "en": "Catching bugs",
+   "ja": "虫とり",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_journal": {
+   "zh": "委托和心愿",
+   "en": "Requests and wishes",
+   "ja": "依頼と願いごと",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_rain": {
+   "zh": "下雨天",
+   "en": "Rainy days",
+   "ja": "雨の日",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.pad_search": {
+   "zh": "手柄翻找",
+   "en": "Searching with a controller",
+   "ja": "コントローラーで探す",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_fishing": {
+   "zh": "钓鱼",
+   "en": "Fishing",
+   "ja": "釣り",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_stamina": {
+   "zh": "累了吃点东西",
+   "en": "Eat when tired",
+   "ja": "疲れたら食べる",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_dojo": {
+   "zh": "斗虫塔",
+   "en": "Bug Tower",
+   "ja": "虫相撲の塔",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_cooking": {
+   "zh": "灶台",
+   "en": "Stove",
+   "ja": "かまど",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_old_mine": {
+   "zh": "九曲旧矿",
+   "en": "Kyokyoku Old Mine",
+   "ja": "九曲の旧鉱山",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.week_ranch": {
+   "zh": "养牲口",
+   "en": "Raising animals",
+   "ja": "家畜の世話",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_bag_full": {
+   "zh": "背包满了",
+   "en": "Bag is full",
+   "ja": "かばんがいっぱい",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_stamina": {
+   "zh": "力气用光了",
+   "en": "Out of stamina",
+   "ja": "体力切れ",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_tool": {
+   "zh": "换个工具",
+   "en": "Use another tool",
+   "ja": "道具を替える",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_keeper": {
+   "zh": "店主不在",
+   "en": "Shopkeeper away",
+   "ja": "店主がいない",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_closed": {
+   "zh": "店没开门",
+   "en": "Shop closed",
+   "ja": "店が閉まっている",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_season": {
+   "zh": "种子不合季节",
+   "en": "Out-of-season seeds",
+   "ja": "季節外れの種",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_water": {
+   "zh": "浇水",
+   "en": "Watering",
+   "ja": "水やり",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.prob_seeds": {
+   "zh": "种子用完了",
+   "en": "Out of seeds",
+   "ja": "種切れ",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.open_handbook": {
+   "zh": "翻开奶奶的手记",
+   "en": "Open Grandma's Handbook",
+   "ja": "祖母の手帖を開く",
+   "context": "设置·提示与帮助里的按钮：翻到手记“奶奶的手记”页（2026-11-16）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.last_pages": {
+   "zh": "最后几页",
+   "en": "The last pages",
+   "ja": "最後の数ページ",
+   "context": "奶奶的手记目录里巫女日记那一组的小标题（修惊蛰宫拜殿时翻到，2026-11-16）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.last_locked": {
+   "zh": "末尾几张纸页似乎黏连在一块儿，暂时揭不开。",
+   "en": "The last few pages are stuck together.",
+   "ja": "最後の数ページがくっついて開かない。",
+   "context": "还没修好拜殿时，奶奶的手记最后几页的说明（2026-11-16 暂定）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.day1_seedbag": {
+   "zh": "种子袋",
+   "en": "seed bag",
+   "ja": "種袋",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.day1_farm": {
+   "zh": "每天浇一回",
+   "en": "hoe|watering can|water once a day",
+   "ja": "クワ|じょうろ|毎日一回水やり",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.kw.day1_tools": {
+   "zh": "斧头|镐子|镰刀",
+   "en": "Axe|pickaxe|sickle",
+   "ja": "斧|つるはし|鎌",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.day1_ship": {
+   "zh": "出货箱|第二天一早",
+   "en": "shipping bin|next morning",
+   "ja": "出荷箱|翌朝",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.day1_sleep": {
+   "zh": "床边|自动存档",
+   "en": "bed|saves",
+   "ja": "ベッドのそば|自動で保存",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_mail": {
+   "zh": "信箱",
+   "en": "mailbox",
+   "ja": "郵便受け",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_villager": {
+   "zh": "聊几句|送给人家",
+   "en": "chat|give it as a gift",
+   "ja": "話しかけます|物を贈ります",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_insects": {
+   "zh": "捕虫网|虫箱",
+   "en": "net|insect box",
+   "ja": "虫取り網|虫箱",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_journal": {
+   "zh": "委托|心愿",
+   "en": "requests|wishes",
+   "ja": "依頼|願い",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_rain": {
+   "zh": "不用浇水",
+   "en": "water themselves",
+   "ja": "水やりは不要",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.pad_search": {
+   "zh": "轻推摇杆",
+   "en": "tilt the stick gently",
+   "ja": "スティックを軽く倒して",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_fishing": {
+   "zh": "浮漂一沉|张力条",
+   "en": "float sinks|tension bar",
+   "ja": "ウキが沈んだら|張力ゲージ",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_stamina": {
+   "zh": "食物|睡一觉",
+   "en": "food|sleeping",
+   "ja": "食べ物|家で寝ると",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_dojo": {
+   "zh": "练习赛不伤虫",
+   "en": "battle hall|practice matches don't hurt your bug",
+   "ja": "虫相撲場|練習試合なら虫は傷つきません",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.kw.week_cooking": {
+   "zh": "灶台|菜谱",
+   "en": "stove|recipes",
+   "ja": "かまど|レシピ",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_old_mine": {
+   "zh": "镐子|梯子",
+   "en": "pickaxe|ladder",
+   "ja": "ツルハシ|はしご",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_ranch": {
+   "zh": "畜栏|出棚吃草",
+   "en": "pen|go out to graze",
+   "ja": "畜舎|外に出て草を食べます",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.prob_bag_full": {
+   "zh": "出货箱|大点的背包",
+   "en": "shipping bin|bigger bags",
+   "ja": "出荷箱|大きいかばん",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.prob_stamina": {
+   "zh": "食物|睡一觉",
+   "en": "food|sleeping",
+   "ja": "食べ物|家で寝ると",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.prob_tool": {
+   "zh": "黑川铁匠铺",
+   "en": "axe|pickaxe|hoe|Kurokawa's smithy",
+   "ja": "斧|ツルハシ|クワ|黒川鍛冶屋",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.kw.prob_keeper": {
+   "zh": "作息",
+   "en": "own hours",
+   "ja": "生活",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.prob_closed": {
+   "zh": "营业时间",
+   "en": "Opening hours",
+   "ja": "営業時間",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.prob_season": {
+   "zh": "能种的季节",
+   "en": "check their seasons",
+   "ja": "季節",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.prob_water": {
+   "zh": "下雨天",
+   "en": "watering can|well|refill",
+   "ja": "井戸",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.kw.prob_seeds": {
+   "zh": "松原杂货店",
+   "en": "Matsubara General Store",
+   "ja": "松原雑貨店",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.mine_head": {
+   "zh": "我记的",
+   "en": "My notes",
+   "ja": "わたしのメモ",
+   "context": "主角续写那页的页眉中段（奶奶的持家手记 · 我记的 · 页名，2026-11-16）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.farm": {
+   "zh": "农活",
+   "en": "Farm work",
+   "ja": "畑仕事",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.clear": {
+   "zh": "清理农场",
+   "en": "Clearing the farm",
+   "ja": "畑の片づけ",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.wild": {
+   "zh": "野外",
+   "en": "Outdoors",
+   "ja": "野山",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.fish": {
+   "zh": "钓鱼",
+   "en": "Fishing",
+   "ja": "釣り",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.bugs": {
+   "zh": "虫子",
+   "en": "Bugs",
+   "ja": "虫",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.battle": {
+   "zh": "斗虫",
+   "en": "Bug matches",
+   "ja": "虫相撲",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.kitchen": {
+   "zh": "厨房与手工",
+   "en": "Kitchen & crafts",
+   "ja": "台所と手仕事",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.village": {
+   "zh": "村里",
+   "en": "The village",
+   "ja": "村のこと",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.cat.controls": {
+   "zh": "操作",
+   "en": "Controls",
+   "ja": "操作",
+   "context": "奶奶的手记目录分类（2026-11-16 用户定：按内容分，覆盖按时机分；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.path_cage": {
+   "zh": "捕虫笼满格收成啦，迈步走到虫箱旁按 {interact} 揭开盖子装进去。",
+   "en": "Your carry cage has bugs in it: walk up to the insect box and press {interact} to open it, then put them in.",
+   "ja": "虫かごに虫が入っています。虫箱の前で {interact} を押して開け、中に入れましょう。",
+   "context": "捉虫到练习赛一路·第 1 步：捕虫笼里有虫、走进放着虫箱的屋子（2026-11-16 主管定，开发写；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_insect_path_step",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.path_cage_box": {
+   "zh": "点右下角那个虫笼入箱小图标，一键就把笼里捉的虫倒进虫箱了。",
+   "en": "Select the cage-to-box icon at the lower right to move your insects into the box.",
+   "ja": "右下の虫かごから虫箱へ移すアイコンを選び、虫を入れましょう。",
+   "context": "捉虫到练习赛一路·第 1 步：虫箱打开着、笼里还有虫（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_insect_path_step",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.path_detail": {
+   "zh": "点中一只虫瞧详情，能取名字、喂食再放进虫包。",
+   "en": "Click a bug to see its details: you can name it, feed it, or put it in your bug bag.",
+   "ja": "虫をクリックすると詳細が見られます。名前を付けたり、餌をあげたり、虫袋に入れたりできます。",
+   "context": "捉虫到练习赛一路·第 2 步：虫箱里有虫了（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_insect_path_step",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.path_bag": {
+   "zh": "点一下收进虫包，大大小小比试可全靠虫包里的虫上场。",
+   "en": "Click “Put in bag”: only bugs in your bug bag can battle.",
+   "ja": "「虫袋に入れる」を押しましょう。虫袋の虫だけが虫相撲に出られます。",
+   "context": "捉虫到练习赛一路·第 3 步：虫子详情开着、虫包还空着（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_insect_path_step",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.path_practice": {
+   "zh": "既然虫包里备妥了，就点开练习赛过几招吧，不伤筋动骨也不押钱。",
+   "en": "There is a bug in your bag now. Click “Practice” to try a match: it won't hurt your bug, and there is no prize.",
+   "ja": "虫袋に虫が入りました。「練習試合」を押して一戦してみましょう。虫は傷つかず、賞金もありません。",
+   "context": "捉虫到练习赛一路·第 4 步：虫包里有虫、虫子详情开着（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/farm.gd:_insect_path_step",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.battle_first": {
+   "zh": "榊怜司提点我的诀窍：交手时用草茎挑拨给自家虫壮胆，眼看不对赶忙变阵；实在扛不住就果断收回来，留得力气认输不寒碜。",
+   "en": "Don't fret at your first match. Tease it with a grass stem to lift its spirit; switch tactics if things go badly; if it's struggling, call it back. Conceding is no shame. The bug matters more than winning.",
+   "ja": "はじめての虫相撲、あわてなくていい。草の茎でくすぐれば元気が出る。うまくいかなければ戦い方を変えて、つらそうなら呼び戻しなさい。降参したっていい。勝ち負けより虫が大事だよ。",
+   "context": "第一次斗虫那页（斗虫画面 battle_coach.gd 讲完记成看过，收进奶奶的手记“斗虫”类；主角后补，跟榊怜司学的；2026-11-16 合并时由 week_battle 并入）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.battle_first": {
+   "zh": "第一次斗虫",
+   "en": "Your first bug match",
+   "ja": "はじめての虫相撲",
+   "context": "奶奶的持家手记里这一页的页名（手账“奶奶的手记”目录里列的，2026-11-16，暂定；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.battle_first": {
+   "zh": "收回来",
+   "en": "grass stem|switch tactics|call it back",
+   "ja": "草の茎|戦い方を変えて|呼び戻しなさい",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-16；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.path_cage": {
+   "zh": "收虫进虫箱",
+   "en": "Moving bugs to the box",
+   "ja": "虫箱に入れる",
+   "context": "奶奶的手记里这一页的页名（捉虫到练习赛一路，主角后补，2026-11-16；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.path_detail": {
+   "zh": "看虫的详情",
+   "en": "Bug details",
+   "ja": "虫のくわしい様子",
+   "context": "奶奶的手记里这一页的页名（捉虫到练习赛一路，主角后补，2026-11-16；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.path_bag": {
+   "zh": "放进虫包",
+   "en": "Into the bug pouch",
+   "ja": "虫袋に入れる",
+   "context": "奶奶的手记里这一页的页名（捉虫到练习赛一路，主角后补，2026-11-16；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.page.path_practice": {
+   "zh": "练习赛",
+   "en": "Practice match",
+   "ja": "練習試合",
+   "context": "奶奶的手记里这一页的页名（捉虫到练习赛一路，主角后补，2026-11-16；英日初稿）",
+   "source": "ui/clear_farm/notebook.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.path_cage": {
+   "zh": "虫箱",
+   "en": "insect box",
+   "ja": "虫箱",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开（2026-11-16）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.path_detail": {
+   "zh": "取名字|喂食",
+   "en": "name it|feed it",
+   "ja": "名前を付けたり|餌をあげたり",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开（2026-11-16）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.path_bag": {
+   "zh": "虫包",
+   "en": "bug bag",
+   "ja": "虫袋",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开（2026-11-16）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.path_practice": {
+   "zh": "练习赛",
+   "en": "Practice",
+   "ja": "練習試合",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开（2026-11-16）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.ui.learned_from": {
+   "zh": "跟{who}学的：",
+   "en": "Learned from {who}: ",
+   "ja": "{who}さんに教わった：",
+   "context": "主角后补的页开头（原文没写跟谁学的时自动加，2026-11-16）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [
+    "who"
+   ],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.week_forage": {
+   "zh": "野地草坪和老树脚下的野果山菜，连同风吹落的东西，走近按 {interact} 拾进包里；随着换季，地上的物产也跟着变样。",
+   "en": "Wild herbs, berries, and wind-blown drops appear outdoors: walk up and press {interact} to gather them. Each season brings different finds.",
+   "ja": "野原や木の下の山菜・木の実、風で落ちた物は、近づいて {interact} で拾えます。季節ごとに見つかる物も変わります。",
+   "context": "首次采集手记页（2026-11-18 补齐；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.week_forage": {
+   "zh": "山野采集",
+   "en": "Foraging",
+   "ja": "山菜と採集",
+   "context": "奶奶的持家手记页名：山野采集（2026-11-18 补齐；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_forage": {
+   "zh": "风吹落的东西",
+   "en": "Wild herbs, berries|wind-blown drops",
+   "ja": "山菜・木の実|風で落ちた物",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-18；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_trees": {
+   "zh": "果树苗跟野树种子都能往农场空地栽，举着按 {use_tool} 种下；果树苗周围八格切记空开，往后按季挂果，省得天天浇水。",
+   "en": "Fruit tree saplings and wild tree seeds can be planted on open farm ground with {use_tool}. Keep the 8 tiles around a fruit tree clear; once grown, they bear fruit in season without daily watering.",
+   "ja": "果樹の苗も野木の種も農場の空き地に {use_tool} で植えられます。果樹は周囲8マスを空けておくと、育ったあと季節ごとに実がなり、毎日の水やりは不要です。",
+   "context": "首次种树手记页（2026-11-18 补齐；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.week_trees": {
+   "zh": "种果树与野树",
+   "en": "Planting Trees",
+   "ja": "果樹と野木",
+   "context": "奶奶的持家手记页名：种果树与野树（2026-11-18 补齐；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_trees": {
+   "zh": "周围八格",
+   "en": "Fruit tree saplings|wild tree seeds|8 tiles",
+   "ja": "果樹の苗|野木の種|周囲8マス",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-18；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_pet": {
+   "zh": "抱回来的小宠物就在门前小窝边晃悠，天天按 {interact} 揉揉背、倒点食，拿玩具逗它耍还能学新把式。",
+   "en": "Your adopted pet stays by its bed outside your house. Press {interact} each day to pet and feed it, or play with toys to train new skills.",
+   "ja": "迎えたペットは家の前の寝床にいます。毎日 {interact} でなでたり餌をあげたり、おもちゃで遊ぶと特技も伸びます。",
+   "context": "首次领养宠物后手记页（2026-11-18 补齐；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.week_pet": {
+   "zh": "照料宠物",
+   "en": "Caring for Pets",
+   "ja": "ペットの世話",
+   "context": "奶奶的持家手记页名：照料宠物（2026-11-18 补齐；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_pet": {
+   "zh": "玩具",
+   "en": "bed|pet|feed|toys",
+   "ja": "寝床|なでたり|餌をあげたり|おもちゃ",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-18；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_decor": {
+   "zh": "捧着家具摆设在屋里头或农场空地按 {use_tool} 放稳，以后想收起来或挪位子，对着再按 {interact} 就行。",
+   "en": "Hold a piece of furniture or decor and press {use_tool} to place it at home or on open farm ground. Press {interact} on placed decor to move or pick it up.",
+   "ja": "家具や飾りを手に持って、家の中や農場の空き地で {use_tool} を押すと置けます。動かしたり片付けたりするときは {interact} を押します。",
+   "context": "首次获得家具手记页（2026-11-18 补齐；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.week_decor": {
+   "zh": "布置家里",
+   "en": "Home Decor",
+   "ja": "模様替え",
+   "context": "奶奶的持家手记页名：布置家里（2026-11-18 补齐；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_decor": {
+   "zh": "挪位子",
+   "en": "furniture|place it|move",
+   "ja": "家具|置けます|動かしたり",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-18；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_greenhouse": {
+   "zh": "温室玻璃搭修整齐之后，里头春夏秋冬什么季候的菜都能栽，风吹雹打全挨不着；只是雨水飘不进来，天天浇水可别省。",
+   "en": "Inside the repaired greenhouse, crops from any season grow all year round, safe from rain and hail. Rain does not reach inside, so water daily.",
+   "ja": "修理した温室の中は季節を問わず一年中どの作物も育ち、雨や雹も当たりません。雨は降らないので毎日の水やりを忘れずに。",
+   "context": "首次进入温室手记页（2026-11-18 补齐；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.week_greenhouse": {
+   "zh": "旧温室",
+   "en": "The Greenhouse",
+   "ja": "温室",
+   "context": "奶奶的持家手记页名：旧温室（2026-11-18 补齐；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_greenhouse": {
+   "zh": "浇水",
+   "en": "all year round|rain and hail|water daily",
+   "ja": "一年中|雨や雹|水やり",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-18；英日待正文定稿后再填）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.week_museum": {
+   "zh": "村里博物馆里，凡是没有捐过的鱼虫、菜蔬、矿石或古董全都能捐给佐伯史郎摆出来，凑满博物笔记的条目还能领钥匙与稀罕种子。",
+   "en": "Donate new fish, bugs, crops, minerals, and relics at the museum desk for Shiro Saeki to display. Completing naturalist chapters also earns keys and seeds.",
+   "ja": "博物館では未寄贈の魚・虫・作物・鉱石・遺物を佐伯史郎に寄贈できます。博物ノートの章をそろえると鍵や種ももらえます。",
+   "context": "首次进入博物馆手记页（2026-11-18 补齐；英日初稿）（2026-11-19 中文活人感改写，英日待重译）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "missing",
+    "ja": "missing"
+   }
+  },
+  "guide.page.week_museum": {
+   "zh": "博物馆与收藏",
+   "en": "Museum & Collections",
+   "ja": "博物館と収集",
+   "context": "奶奶的持家手记页名：博物馆与收藏（2026-11-18 补齐；英日初稿）",
+   "source": "ui/clear_farm/guide.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.kw.week_museum": {
+   "zh": "捐给佐伯史郎|博物笔记",
+   "en": "Shiro Saeki|naturalist chapters",
+   "ja": "佐伯史郎に寄贈|博物ノート",
+   "context": "奶奶手记这一页用红笔划出的关键词，| 隔开，必须和正文里的字一模一样（2026-11-18；英日待正文定稿后再填）",
+   "source": "ui/clear_farm/grandma_page.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  },
+  "guide.put_all": {
+   "zh": "把笼里的虫统统倒进眼前虫箱",
+   "en": "Move caged insects into this box",
+   "ja": "虫かごの虫をこの虫箱に移す",
+   "context": "入箱图标的悬停说明与读屏名称",
+   "source": "ui/clear_farm/insect_box_view.gd",
+   "placeholders": [],
+   "status": {
+    "en": "draft",
+    "ja": "draft"
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "说明": "四季白天曲的循环点（秒，对 32 kHz 重采样后的整曲）：从 s 到 e 是一圈，e 之后 xfade 秒和 s 之后 xfade 秒等功率交叉淡化接成无缝循环。find_loops.mjs 找的（拍子格子上、整数小节、s 和 e 后面几秒的频带和低频波形最像）。",
+ "来源": "ACE-Step 1.5 本地生成（MIT 许可模型），生成脚本 F:/AI-Tools/ace_seasons.py，整曲在 F:/AI-Tools/ace_out/seasons/<季>/*.wav（120 秒、48 kHz、浮点立体声，不进仓库）",
+ "xfade": 2.5,
+ "lufs": -19.5,
+ "春": { "id": "spring_a", "s": 48.56, "e": 99.091, "bars": 20, "bpm": 95.0 },
+ "夏": { "id": "summer_a", "s": 24.86, "e": 70.574, "bars": 20, "bpm": 105.0 },
+ "秋": { "id": "autumn_a", "s": 21.97, "e": 75.891, "bars": 20, "bpm": 89.0 },
+ "冬": { "id": "winter_a", "s": 47.73, "e": 98.276, "bars": 16, "bpm": 76.0 }
+}

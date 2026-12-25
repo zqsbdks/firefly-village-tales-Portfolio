@@ -1,0 +1,1899 @@
+{
+ "schema": "game_rules",
+ "note": "游戏汇总规则（2026-11-15 规则表统一第二轮，原 runtime/game_config.gd 里按名字写的各节，键名和代码里一样；读表模块 runtime/game_config.gd，经 runtime/rule_tables.gd）。要交、奖励、花费按物品运行编号写；虫种、村民按中文名写（同斗虫表）；按名字比对的几张单子（不能喂虫的、算花蜜的、算水果的、攀爬作物、甜的原料）照旧写物品名。",
+ "sections": {
+  "INSECT_FOOD_RULES": "什么能喂虫、练哪一项、给多少经验（用户 2026-11-01，暂定）：by_category 按物品类别 [练的项, 经验]；attack_feed 这几样练攻击；extra 另外几样；affection 好感；jelly_xp 属性果冻的经验。",
+  "NOT_INSECT_FOOD": "不能喂虫的（毛、茧、蜡、油、碗、布、调味料；按物品名）。",
+  "STAT_JELLIES": "四种属性果冻各加哪一项（物品编号 → 属性）。",
+  "ATTR_JELLIES": "耐力果冻、灵巧果冻各加哪一项（用户 2026-11-09）。",
+  "JELLY_POINTS": "一份属性果冻加几点。",
+  "NECTAR_NAMES": "算花蜜的（按物品名；花另按类别）。",
+  "INSECT_MEAT": "虫肉的物品编号（吃肉的虫吃）。",
+  "FEED_ATTRS": "喂食能加的六项。",
+  "FEED_MAIN": "每类食物的两项主属性（按编号哈希挑一项）。",
+  "FEED_POINTS": "喂一份按品质（普通、银、金、紫）加的点数。",
+  "FRUITY_FORAGE": "算水果的野生物产（按物品名）。",
+  "WILD_FOODS": "能生吃的野生物产回多少体力 [物品编号, 体力]（开发定，用户 2026-11-09 授权；生命回一半，体力再乘 balance.json 的 food_scale）。",
+  "ANIMAL_TOOLS": "算畜牧工具的物品（存档里的 survival_items）。",
+  "FERTILIZERS": "肥料效果：quality 品质概率（普通、银、金、紫）、bonus_chance 多收一个、mutation_chance 变异作物（游戏档案 §3）。",
+  "FERTILIZER_ITEMS": "每种肥料对应的物品编号。",
+  "NATURALIST_CHAPTERS": "博物笔记各章（档案 §17）：要集的四样、给的钱、奖励、解锁。",
+  "SEASON_ORDERS": "季节大订单（档案 §17）：每季两单，要交的、给的钱和奖励。",
+  "EXTRA_MACHINES": "物品表 machines 以外的设备：饲养箱、融合台、养蛊瓮（放虫不放物品）。",
+  "SPRINKLERS": "洒水器：craft 按哪件东西的合成配方算材料，range 浇哪几格 [dx, dy]（档案 §6/§7）。",
+  "CHESTS": "储物箱有几格（开发定）。",
+  "PEN_FEED": "畜栏放进草槽的饲料（物品编号；畜栏窗口的干草图标和数量按它读，放干草的命令也是这样东西）。",
+  "OLD_BED_FOOTPRINTS": "床按比例尺加长以前的占地（2026-11-21 加长，主管定）：物品编号 → [宽, 高] 格。只给读旧档用——旧档里按旧占地摆的床，加长后出了屋、压到别的家具或堵路就收回背包（game_session.gd 的 _settle_long_beds）；以后改床的占地不要改这里。",
+  "CHEST_STACK": "箱子一格最多叠几个、一键堆叠（用户 2026-11-16 要，主管定；slot_max 开发定·暂定）：same_kind 同种同品质算同一种；存东西和一键堆叠都先叠到同种没满的格，满了另开一格，箱子满了放不下的留在背包；一键堆叠只放箱子里已经有的那几种，skip 里的不动（工具、手上正举着的那一种）；flash_seconds 放进去的格子闪多久。",
+  "FARM_EQUIPMENT": "农用设备（摆在农场空地上，作用见 EQUIPMENT_EFFECTS）。",
+  "CHARMS": "护身符当天的效果（主管 2026-11-11 定，暂定）。",
+  "CLIMBING_CROPS": "攀爬作物（竹架只管这些；按物品名）。",
+  "EQUIPMENT_EFFECTS": "农用设备的作用（主管 2026-11-11 定，暂定）：radius 方形半径、bonus 多收、silver 银星以上、climbing 只管攀爬作物、head_start、refill、shelter。",
+  "EXTRA_CRAFT": "物品表 craft 以外的合成：星石戒指（档案 §17）、再生液（用户 2026-11-01）。",
+  "EXTRA_DECOR": "物品表以外的摆设：虫子标本框、三年评价纪念品、自己家的储物箱和制作台。",
+  "DECOR_SIZE_WORDS": "旧家具（物品表没写占地的）按名字里的字定占地 [宽, 深]，别的 1×1。",
+  "DECOR_RUG_IDS": "没有摆放层时按编号认地毯的。",
+  "BED_PREFIX": "编号这样开头的是床。",
+  "DECOR_WALL_IDS": "上一批家具里该挂墙的（2026-11-10，暂定）。",
+  "PET_TOYS": "宠物训练玩具 [名字, 价格]（开发定）；名字空着的照物品表的名字和 buy（buy 没写用这里的价格）。",
+  "UNLOCKS": "玩法随惊蛰宫修复开放：玩法 → 要先修好的那一处（用户 2026-11-02，暂定）。",
+  "UNLOCK_NAMES": "这些玩法的名字。",
+  "NPC_GIFTS": "见面礼（2026-11-12）：第一次在店里见到店主时送的虫、东西、虫包和台词。",
+  "TRAINER_TIERS": "训练师、斗虫大会的难度档。",
+  "TRAINER_LEAN": "训练师的出招倾向（开发定）。",
+  "TRAINERS": "斗虫馆训练师、试炼之窟考验者、斗虫大会（档案 §15、§18、§12）：队伍 [虫名, 等级]、奖金、奖品。",
+  "TOOL_ORES": "第 1～6 级工具的锭用哪种矿石炼（物品编号）。",
+  "SWING_STAMINA": "挥一下扣多少体力（空挥）。",
+  "CHARGE_STAMINA": "蓄力每多一档再扣多少。",
+  "COOKWARE": "厨具要的房子等级（游戏档案 §8）。",
+  "COOKWARE_WORDS": "按菜名里的字挑厨具。",
+  "SWEET_WORDS": "原料里有这些（按物品名）的算甜的。",
+  "PROTEIN_WORDS": "菜名里有这些字的算有蛋白（镐子力气 +1）。",
+  "HOUSE_UPGRADES": "森田木工房房子升级 1～3 级的花费（档案 §10）。",
+  "GIFT_ITEMS": "不在礼物类别里、也能送的几样。",
+  "PRACTICE_QUESTS": "两个练习委托（不是村民委托）。",
+  "TEMPLE_BASE_ITEMS": "惊蛰宫每处修复都要的三样，数量写在 TEMPLE_REGIONS 第 3～5 项。",
+  "TEMPLE_REGIONS": "惊蛰宫 11 处修复（档案 S1:74-84）：[编号, 名字, 木材, 石头, 纤维, 另要的东西, 钱, 要打到试炼之窟第几层]。",
+  "ALTARS": "惊蛰宫祭坛（档案 §19）：[编号, 名字, 要供的虫, 祝福]。",
+  "ALTAR_RENAMES": "祭坛名单改过的虫：{祭坛编号: {旧虫名: 同一位置的新虫名}}，旧档读档时照这里换供奉记录（2026-11-15 系统-03；以后改祭坛名单在这里加一行）。",
+  "GREENHOUSE_COST": "旧温室修复花费（原在 runtime/game_session.gd）。",
+  "SPECIMEN_FRAME": "凑齐一种远古虫的整套含虫碎块后给的标本框（物品编号，原在会话里）。"
+ },
+ "float_fields": {},
+ "INSECT_FOOD_RULES": {
+  "by_category": {
+   "crop": [
+    {
+     "血量": 1
+    },
+    5
+   ],
+   "forage": [
+    {
+     "血量": 1
+    },
+    5
+   ],
+   "fruit": [
+    {
+     "速度": 1
+    },
+    5
+   ],
+   "fish": [
+    {
+     "攻击": 1
+    },
+    8
+   ],
+   "animal_product": [
+    {
+     "防御": 1
+    },
+    5
+   ],
+   "processed_good": [
+    {
+     "耐久": 1
+    },
+    8
+   ],
+   "food": [
+    {
+     "耐久": 1,
+     "敏捷": 1
+    },
+    15
+   ]
+  },
+  "attack_feed": [
+   "leaf_feed",
+   "insect_jelly"
+  ],
+  "attack_feed_kind": [
+   {
+    "攻击": 1
+   },
+   5
+  ],
+  "extra": {
+   "insect_honey": [
+    {
+     "敏捷": 1
+    },
+    5
+   ],
+   "farm_05_3": [
+    {
+     "耐久": 1
+    },
+    3
+   ],
+   "pine_resin_candy": [
+    {
+     "防御": 1
+    },
+    6
+   ],
+   "pear_honey": [
+    {
+     "血量": 1
+    },
+    6
+   ],
+   "coconut_syrup": [
+    {
+     "耐久": 1
+    },
+    8
+   ],
+   "roasted_banana": [
+    {
+     "速度": 1
+    },
+    8
+   ]
+  },
+  "affection": 2,
+  "jelly_xp": 5
+ },
+ "NOT_INSECT_FOOD": [
+  "羊毛",
+  "兔毛",
+  "蚕茧",
+  "蜂蜡",
+  "陶碗",
+  "生丝",
+  "绸布",
+  "菜籽油",
+  "香油",
+  "盐",
+  "醋",
+  "酱油",
+  "味醂"
+ ],
+ "STAT_JELLIES": {
+  "power_jelly": "攻击",
+  "guard_jelly": "防御",
+  "swift_jelly": "速度",
+  "life_jelly": "血量"
+ },
+ "ATTR_JELLIES": {
+  "stamina_jelly": "耐久",
+  "agile_jelly": "敏捷"
+ },
+ "JELLY_POINTS": 4,
+ "NECTAR_NAMES": [
+  "蜂蜜"
+ ],
+ "INSECT_MEAT": "insect_meat",
+ "FEED_ATTRS": [
+  "血量",
+  "攻击",
+  "防御",
+  "耐久",
+  "速度",
+  "敏捷"
+ ],
+ "FEED_MAIN": {
+  "蔬菜": [
+   "血量",
+   "防御"
+  ],
+  "水果": [
+   "速度",
+   "敏捷"
+  ],
+  "鱼": [
+   "攻击",
+   "耐久"
+  ],
+  "花蜜": [
+   "耐久",
+   "速度"
+  ],
+  "虫肉": [
+   "攻击",
+   "血量"
+  ]
+ },
+ "FEED_POINTS": [
+  2,
+  3,
+  4,
+  5
+ ],
+ "FRUITY_FORAGE": [
+  "野木莓",
+  "野葡萄"
+ ],
+ "WILD_FOODS": [
+  [
+   "wild_onion",
+   12
+  ],
+  [
+   "wild_berry",
+   15
+  ],
+  [
+   "mushroom",
+   20
+  ],
+  [
+   "forage_01_1",
+   10
+  ],
+  [
+   "forage_01_2",
+   15
+  ],
+  [
+   "forage_01_3",
+   18
+  ],
+  [
+   "wild_onion",
+   10
+  ],
+  [
+   "forage_01_5",
+   8
+  ],
+  [
+   "forage_02_1",
+   8
+  ],
+  [
+   "forage_02_2",
+   5
+  ],
+  [
+   "wild_berry",
+   15
+  ],
+  [
+   "forage_02_4",
+   5
+  ],
+  [
+   "forage_02_5",
+   10
+  ],
+  [
+   "forage_03_1",
+   45
+  ],
+  [
+   "mushroom",
+   20
+  ],
+  [
+   "forage_03_3",
+   18
+  ],
+  [
+   "forage_03_4",
+   30
+  ],
+  [
+   "forage_03_5",
+   15
+  ],
+  [
+   "forage_04_1",
+   12
+  ],
+  [
+   "forage_04_2",
+   15
+  ],
+  [
+   "forage_04_3",
+   10
+  ],
+  [
+   "forage_04_4",
+   8
+  ],
+  [
+   "forage_04_5",
+   15
+  ],
+  [
+   "forage_05_1",
+   8
+  ],
+  [
+   "forage_05_2",
+   8
+  ],
+  [
+   "forage_06_5",
+   8
+  ]
+ ],
+ "ANIMAL_TOOLS": [
+  "milker",
+  "shears",
+  "pet_toy"
+ ],
+ "FERTILIZERS": {
+  "none": {
+   "quality": [
+    0.845,
+    0.12,
+    0.03,
+    0.005
+   ],
+   "bonus_chance": 0.2,
+   "mutation_chance": 0.01
+  },
+  "ash": {
+   "quality": [
+    0.7,
+    0.22,
+    0.07,
+    0.01
+   ],
+   "bonus_chance": 0.25,
+   "mutation_chance": 0.01
+  },
+  "normal": {
+   "quality": [
+    0.53,
+    0.35,
+    0.1,
+    0.02
+   ],
+   "bonus_chance": 0.2,
+   "mutation_chance": 0.01
+  },
+  "bran": {
+   "quality": [
+    0.53,
+    0.35,
+    0.1,
+    0.02
+   ],
+   "bonus_chance": 0.4,
+   "mutation_chance": 0.01
+  },
+  "advanced": {
+   "quality": [
+    0.24,
+    0.4,
+    0.3,
+    0.06
+   ],
+   "bonus_chance": 0.2,
+   "mutation_chance": 0.01
+  },
+  "strange": {
+   "quality": [
+    0.845,
+    0.12,
+    0.03,
+    0.005
+   ],
+   "bonus_chance": 0.2,
+   "mutation_chance": 0.1
+  },
+  "harvest": {
+   "quality": [
+    0.845,
+    0.12,
+    0.03,
+    0.005
+   ],
+   "bonus_chance": 0.6,
+   "mutation_chance": 0.01
+  }
+ },
+ "FERTILIZER_ITEMS": {
+  "ash": "farm_01_1",
+  "normal": "fertilizer_normal",
+  "bran": "farm_01_5",
+  "advanced": "fertilizer_advanced",
+  "strange": "fertilizer_strange",
+  "harvest": "fertilizer_harvest"
+ },
+ "NATURALIST_CHAPTERS": {
+  "spring": {
+   "name": "春之章",
+   "items": [
+    "turnip",
+    "potato",
+    "strawberry",
+    "veg_01_1"
+   ],
+   "money": 0,
+   "reward": {
+    "sprinkler": 4
+   },
+   "unlock": ""
+  },
+  "summer": {
+   "name": "夏之章",
+   "items": [
+    "tomato",
+    "corn",
+    "watermelon",
+    "rice"
+   ],
+   "money": 0,
+   "reward": {
+    "advanced_sprinkler": 2
+   },
+   "unlock": ""
+  },
+  "autumn": {
+   "name": "秋之章",
+   "items": [
+    "pumpkin",
+    "sweet_potato",
+    "daikon",
+    "fruitveg_02_3"
+   ],
+   "money": 0,
+   "reward": {
+    "cabbage_seed": 5,
+    "spinach_seed": 5
+   },
+   "unlock": "winter_seeds"
+  },
+  "winter": {
+   "name": "冬之章",
+   "items": [
+    "cabbage",
+    "spinach",
+    "veg_08_5",
+    "veg_09_4"
+   ],
+   "money": 5000,
+   "reward": {},
+   "unlock": ""
+  },
+  "wild": {
+   "name": "山野之章",
+   "items": [
+    "wild_onion",
+    "wild_berry",
+    "mushroom",
+    "forage_03_1"
+   ],
+   "money": 0,
+   "reward": {},
+   "unlock": "greenhouse_key"
+  }
+ },
+ "SEASON_ORDERS": {
+  "spring": [
+   {
+    "id": "spring_feast",
+    "name": "春耕宴",
+    "client": "藤野宗平",
+    "items": {
+     "turnip": 25,
+     "potato": 15,
+     "wild_onion": 8
+    },
+    "money": 2500,
+    "reward": {
+     "advanced_sprinkler": 2
+    },
+    "stamina": 0
+   },
+   {
+    "id": "jam_order",
+    "name": "草莓酱订单",
+    "client": "松原莉央",
+    "items": {
+     "strawberry": 30,
+     "egg": 10
+    },
+    "money": 3000,
+    "reward": {
+     "berry_jam": 5
+    },
+    "stamina": 0
+   }
+  ],
+  "summer": [
+   {
+    "id": "cold_drinks",
+    "name": "夏日冰饮摊",
+    "client": "松原莉央",
+    "items": {
+     "melon": 10,
+     "wild_berry": 20,
+     "milk": 5
+    },
+    "money": 3000,
+    "reward": {
+     "shaved_ice": 5
+    },
+    "stamina": 0
+   },
+   {
+    "id": "ranch_stores",
+    "name": "牧场越夏储粮",
+    "client": "田所澄江",
+    "items": {
+     "corn": 30,
+     "tomato": 20
+    },
+    "money": 2800,
+    "reward": {
+     "hay": 60
+    },
+    "stamina": 0
+   }
+  ],
+  "autumn": [
+   {
+    "id": "harvest_granary",
+    "name": "丰收粮仓",
+    "client": "藤野宗平",
+    "items": {
+     "pumpkin": 12,
+     "rice": 30,
+     "sweet_potato": 20
+    },
+    "money": 4000,
+    "reward": {},
+    "stamina": 0
+   },
+   {
+    "id": "pickled_goods",
+    "name": "滨野庄吉的腌货",
+    "client": "滨野庄吉",
+    "items": {
+     "mushroom": 15,
+     "fish": 5,
+     "daikon": 15
+    },
+    "money": 3000,
+    "reward": {
+     "bait": 30
+    },
+    "stamina": 0
+   }
+  ],
+  "winter": [
+   {
+    "id": "winter_forging",
+    "name": "冬季锻造",
+    "client": "黑川源藏",
+    "items": {
+     "coal": 25,
+     "copper_ore": 30,
+     "iron_ore": 20
+    },
+    "money": 3500,
+    "reward": {
+     "gold_ore": 5
+    },
+    "stamina": 0
+   },
+   {
+    "id": "village_firewood",
+    "name": "全村的柴火",
+    "client": "森田哲夫",
+    "items": {
+     "wood": 120,
+     "stone": 60,
+     "forage_04_5": 5
+    },
+    "money": 3000,
+    "reward": {
+     "chest": 2
+    },
+    "stamina": 0
+   }
+  ]
+ },
+ "EXTRA_MACHINES": {
+  "breeding_box": {
+   "days": 3,
+   "cost": {
+    "wood": 30,
+    "stone": 10,
+    "fiber": 10
+   },
+   "inputs": {
+    "rare_egg": [
+     "hatched_insect",
+     1
+    ]
+   }
+  },
+  "fusion_table": {
+   "days": 1,
+   "cost": {
+    "wood": 30,
+    "stone": 20,
+    "amber": 1
+   },
+   "inputs": {}
+  },
+  "gu_jar": {
+   "days": 3,
+   "cost": {
+    "stone": 20,
+    "wood": 10,
+    "amber": 1
+   },
+   "inputs": {}
+  }
+ },
+ "SPRINKLERS": {
+  "sprinkler": {
+   "craft": "sprinkler",
+   "range": [
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  "advanced_sprinkler": {
+   "craft": "advanced_sprinkler",
+   "range": [
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "equip_01_4": {
+   "craft": "equip_01_4",
+   "range": [
+    [
+     -2,
+     -2
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     0,
+     -2
+    ],
+    [
+     1,
+     -2
+    ],
+    [
+     2,
+     -2
+    ],
+    [
+     -2,
+     -1
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     2,
+     -1
+    ],
+    [
+     -2,
+     0
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     -2,
+     1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     -2,
+     2
+    ],
+    [
+     -1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  }
+ },
+ "CHESTS": {
+  "chest": 24,
+  "equip_03_2": 24,
+  "equip_03_3": 36,
+  "equip_03_4": 48
+ },
+ "PEN_FEED": "hay",
+ "CHEST_STACK": {
+  "slot_max": 999,
+  "same_kind": [
+   "id",
+   "quality"
+  ],
+  "skip": [
+   "tools",
+   "held"
+  ],
+  "flash_seconds": 0.6
+ },
+ "FARM_EQUIPMENT": [
+  "decor_scarecrow",
+  "equip_02_1",
+  "equip_02_2",
+  "equip_02_3",
+  "equip_02_4",
+  "equip_02_5",
+  "equip_04_1",
+  "equip_04_2"
+ ],
+ "CHARMS": {
+  "petmisc_03_2": {
+   "harvest": 0.1,
+   "forage": 0.1,
+   "note": "今天收获和采集多一个的概率各 +10%。"
+  },
+  "petmisc_03_3": {
+   "harvest": 0.2,
+   "silver": 0.1,
+   "note": "今天收获时多收一个的概率 +20%、银星以上 +10%。"
+  },
+  "petmisc_03_4": {
+   "fishing": 0.2,
+   "note": "今天钓鱼收线时张力涨得慢两成。"
+  },
+  "petmisc_03_5": {
+   "capture": 0.15,
+   "note": "今天捕虫成功率 +15%。"
+  }
+ },
+ "CLIMBING_CROPS": [
+  "苦瓜",
+  "黄瓜",
+  "四季豆",
+  "豌豆",
+  "豇豆",
+  "葡萄",
+  "猕猴桃",
+  "牵牛花",
+  "番茄",
+  "山药",
+  "网纹甜瓜",
+  "百香果"
+ ],
+ "EQUIPMENT_EFFECTS": {
+  "decor_scarecrow": {
+   "radius": 6,
+   "bonus": 0.1,
+   "note": "周围 6 格（13×13）的作物收获时多收一个的概率 +10%：吓走来偷吃的麻雀（和驱鸟风车不叠加）。"
+  },
+  "equip_02_3": {
+   "radius": 10,
+   "bonus": 0.1,
+   "note": "周围 10 格（21×21）的作物收获时多收一个的概率 +10%（和稻草人不叠加）。"
+  },
+  "equip_02_1": {
+   "radius": 1,
+   "silver": 0.1,
+   "climbing": true,
+   "note": "紧挨着的 8 格里的攀爬作物（瓜、豆、番茄、葡萄、猕猴桃、牵牛花……）收获时银星以上的概率 +10%。"
+  },
+  "equip_02_2": {
+   "radius": 1,
+   "head_start": 1,
+   "note": "紧挨着的 8 格里新播的种子当天就算长了一天，早一天熟。"
+  },
+  "equip_02_4": {
+   "radius": 1,
+   "refill": true,
+   "note": "拿着水壶对着它就能补满水，不用跑到池塘。"
+  },
+  "equip_02_5": {
+   "radius": 1,
+   "shelter": true,
+   "note": "紧挨着的 8 格里的作物换季不枯萎：不合季节时停着不长，熟了的可以晚些收，能再生的到了自己的季节接着结。"
+  }
+ },
+ "EXTRA_CRAFT": {
+  "star_ring": {
+   "cost": {
+    "ruby": 1,
+    "gold_ore": 5
+   },
+   "yield": 1,
+   "learn": "start"
+  },
+  "regen_fluid": {
+   "cost": {
+    "insect_jelly": 1,
+    "product_04_2": 1
+   },
+   "yield": 1,
+   "learn": "start"
+  }
+ },
+ "EXTRA_DECOR": {
+  "decor_bug_frame": {
+   "name": "虫子标本框",
+   "price": 400,
+   "place": "indoor",
+   "size": [
+    1,
+    1
+   ],
+   "color": "7a6a9a"
+  },
+  "decor_village_painting": {
+   "name": "村庄纪念画",
+   "price": 0,
+   "place": "indoor",
+   "size": [
+    2,
+    1
+   ],
+   "color": "c9b48a",
+   "reward": true
+  },
+  "decor_village_bench": {
+   "name": "村民手工长椅",
+   "price": 0,
+   "place": "outdoor",
+   "size": [
+    1,
+    1
+   ],
+   "color": "9a7448",
+   "reward": true
+  },
+  "decor_memorial_clock": {
+   "name": "乡村纪念座钟",
+   "price": 0,
+   "place": "indoor",
+   "size": [
+    1,
+    1
+   ],
+   "color": "7a5236",
+   "reward": true
+  },
+  "decor_harvest_monument": {
+   "name": "丰收纪念碑",
+   "price": 0,
+   "place": "outdoor",
+   "size": [
+    1,
+    1
+   ],
+   "color": "b8b2a0",
+   "reward": true
+  },
+  "decor_storage": {
+   "name": "储物箱",
+   "price": 0,
+   "place": "indoor",
+   "size": [
+    2,
+    1
+   ],
+   "color": "9a6a3a",
+   "reward": true
+  },
+  "decor_workbench": {
+   "name": "制作台",
+   "price": 0,
+   "place": "indoor",
+   "size": [
+    2,
+    1
+   ],
+   "color": "8a6040",
+   "reward": true
+  }
+ },
+ "DECOR_SIZE_WORDS": [
+  [
+   [
+    "床",
+    "地毯",
+    "毯",
+    "榻"
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  [
+   [
+    "桌",
+    "柜",
+    "架",
+    "沙发",
+    "屏风",
+    "台",
+    "箪笥"
+   ],
+   [
+    2,
+    1
+   ]
+  ]
+ ],
+ "DECOR_RUG_IDS": [
+  "decor_rug"
+ ],
+ "BED_PREFIX": "decor_bed",
+ "DECOR_WALL_IDS": [
+  "furn_06_5",
+  "furn_10_1",
+  "furn_11_5",
+  "furn_12_1",
+  "furn_12_3",
+  "furn_12_4",
+  "furn_13_4",
+  "furn_14_2",
+  "furn_20_2",
+  "furn_11_1",
+  "furn_07_3",
+  "furn_20_1",
+  "decor_bug_frame",
+  "decor_village_painting"
+ ],
+ "PET_TOYS": {
+  "pet_whistle": [
+   "牧羊哨",
+   400
+  ],
+  "pet_harness": [
+   "小背带",
+   600
+  ],
+  "pet_envelope": [
+   "",
+   500
+  ],
+  "pet_sniff_bag": [
+   "",
+   800
+  ]
+ },
+ "UNLOCKS": {
+  "village_duels": "ruin_02",
+  "gu_jar": "ruin_03",
+  "fusion": "ruin_04",
+  "incubator": "ruin_08"
+ },
+ "UNLOCK_NAMES": {
+  "village_duels": "村民斗虫",
+  "gu_jar": "养蛊瓮",
+  "fusion": "融合",
+  "incubator": "古虫复苏箱"
+ },
+ "NPC_GIFTS": {
+  "ahu_welcome": {
+   "npc": "榊怜司",
+   "site": "ahu_insect_shop",
+   "species": "瓢虫",
+   "level": 1,
+   "items": [
+    [
+     "net",
+     1
+    ]
+   ],
+   "insect_kit": true,
+   "insect_bag": "small",
+   "text": "新来的农场主人？网给你，草丛边、石头底下都有虫。这只瓢虫也拿去。还有这个小虫包，随身背着——斗虫只能派虫包里的虫，三格不够用了再来店里换大的。对了，这页纸是你爷爷当年夹在店里的，一直没扔，你拿着。"
+  }
+ },
+ "TRAINER_TIERS": {
+  "amin": 1,
+  "xiaoxue": 2,
+  "ahu": 4,
+  "laojin": 6,
+  "bug_cup": [
+   3,
+   3,
+   5,
+   5,
+   7,
+   7,
+   7
+  ]
+ },
+ "TRAINER_LEAN": {
+  "amin": {
+   "aggression": 0.2,
+   "caution": -0.2,
+   "cunning": -0.2
+  },
+  "bug_cup": [
+   {
+    "aggression": 0.15
+   },
+   {
+    "aggression": 0.15
+   },
+   {
+    "cunning": 0.15
+   },
+   {
+    "cunning": 0.15
+   },
+   {
+    "cunning": 0.2,
+    "patience": 0.1,
+    "tempo": 0.1
+   },
+   {
+    "cunning": 0.2,
+    "patience": 0.1,
+    "tempo": 0.1
+   },
+   {
+    "cunning": 0.2,
+    "patience": 0.1,
+    "tempo": 0.1
+   }
+  ],
+  "trial": {
+   "cunning": 0.1,
+   "tempo": 0.1
+  }
+ },
+ "TRAINERS": {
+  "amin": {
+   "name": "阿明",
+   "title": "斗虫新手",
+   "team": [
+    [
+     "蚂蚁",
+     2
+    ],
+    [
+     "瓢虫",
+     3
+    ]
+   ],
+   "prize": 200
+  },
+  "xiaoxue": {
+   "name": "小雪",
+   "title": "蝴蝶爱好者",
+   "team": [
+    [
+     "凤蝶",
+     6
+    ],
+    [
+     "蜜蜂",
+     7
+    ]
+   ],
+   "prize": 500
+  },
+  "ahu": {
+   "name": "榊怜司",
+   "title": "虫具店老板",
+   "team": [
+    [
+     "螳螂",
+     9
+    ],
+    [
+     "独角仙",
+     10
+    ]
+   ],
+   "prize": 1000
+  },
+  "laojin": {
+   "name": "老金",
+   "title": "斗虫王",
+   "team": [
+    [
+     "胡蜂",
+     13
+    ],
+    [
+     "锹形虫",
+     14
+    ],
+    [
+     "枯叶蝶",
+     14
+    ]
+   ],
+   "prize": 3000
+  },
+  "trial_10": {
+   "name": "考验者·铁甲",
+   "title": "试炼之窟第 10 层",
+   "team": [
+    [
+     "盲眼甲虫",
+     12
+    ],
+    [
+     "灶马",
+     12
+    ],
+    [
+     "金龟子",
+     13
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "rare_egg": 1
+   },
+   "trial": 10
+  },
+  "trial_20": {
+   "name": "考验者·盲丝",
+   "title": "试炼之窟第 20 层",
+   "team": [
+    [
+     "盲蛛",
+     17
+    ],
+    [
+     "盲眼甲虫",
+     18
+    ],
+    [
+     "萤火虫",
+     18
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "amber": 1
+   },
+   "trial": 20
+  },
+  "trial_30": {
+   "name": "考验者·晶刺",
+   "title": "试炼之窟第 30 层",
+   "team": [
+    [
+     "提琴甲",
+     22
+    ],
+    [
+     "螳螂",
+     23
+    ],
+    [
+     "鹿角锹甲",
+     23
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "diamond": 1
+   },
+   "trial": 30
+  },
+  "trial_40": {
+   "name": "考验者·影翅",
+   "title": "试炼之窟第 40 层",
+   "team": [
+    [
+     "冬尺蛾",
+     27
+    ],
+    [
+     "提琴甲",
+     27
+    ],
+    [
+     "胡蜂",
+     28
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "rare_egg": 2
+   },
+   "trial": 40
+  },
+  "trial_50": {
+   "name": "考验者·石牙",
+   "title": "试炼之窟第 50 层",
+   "team": [
+    [
+     "长臂天牛",
+     31
+    ],
+    [
+     "鞭蛛",
+     32
+    ],
+    [
+     "兰花螳螂",
+     32
+    ]
+   ],
+   "prize": 5000,
+   "items": {},
+   "trial": 50
+  },
+  "trial_60": {
+   "name": "考验者·熔心",
+   "title": "试炼之窟第 60 层",
+   "team": [
+    [
+     "熔岩甲",
+     35
+    ],
+    [
+     "霜蝶",
+     35
+    ],
+    [
+     "彩虹吉丁虫",
+     36
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "amber": 2
+   },
+   "trial": 60
+  },
+  "trial_70": {
+   "name": "考验者·幽光",
+   "title": "试炼之窟第 70 层",
+   "team": [
+    [
+     "晶石蝎",
+     39
+    ],
+    [
+     "熔岩甲",
+     39
+    ],
+    [
+     "枯叶蝶",
+     40
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "gold_ingot": 3
+   },
+   "trial": 70
+  },
+  "trial_80": {
+   "name": "考验者·古魂",
+   "title": "试炼之窟第 80 层",
+   "team": [
+    [
+     "霜蝶",
+     42
+    ],
+    [
+     "长戟大兜虫",
+     43
+    ],
+    [
+     "熔岩甲",
+     43
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "diamond": 2
+   },
+   "trial": 80
+  },
+  "trial_90": {
+   "name": "考验者·金辉",
+   "title": "试炼之窟第 90 层",
+   "team": [
+    [
+     "熔岩甲",
+     46
+    ],
+    [
+     "晶石蝎",
+     47
+    ],
+    [
+     "金蝉",
+     47
+    ]
+   ],
+   "prize": 0,
+   "items": {
+    "amber": 3
+   },
+   "trial": 90
+  },
+  "trial_100": {
+   "name": "最后的考验者",
+   "title": "试炼之窟第 100 层",
+   "team": [
+    [
+     "晶石蝎",
+     49
+    ],
+    [
+     "狐火甲",
+     50
+    ],
+    [
+     "金蝉",
+     50
+    ]
+   ],
+   "prize": 10000,
+   "items": {
+    "ruby": 3
+   },
+   "trial": 100
+  },
+  "bug_cup": {
+   "name": "斗虫大会",
+   "title": "初赛小林 · 复赛阿紫 · 决赛老金",
+   "team": [
+    [
+     "蟋蟀",
+     8
+    ],
+    [
+     "红蜻蜓",
+     8
+    ],
+    [
+     "跳蛛",
+     10
+    ],
+    [
+     "胡蜂",
+     10
+    ],
+    [
+     "锹形虫",
+     12
+    ],
+    [
+     "枯叶蝶",
+     12
+    ],
+    [
+     "螳螂",
+     12
+    ]
+   ],
+   "prize": 2500,
+   "festival": true
+  }
+ },
+ "TOOL_ORES": [
+  "copper_ore",
+  "iron_ore",
+  "silver_ore",
+  "gold_ore",
+  "ore_01_5",
+  "ore_02_1"
+ ],
+ "SWING_STAMINA": {
+  "hoe": 2,
+  "axe": 2,
+  "pickaxe": 2,
+  "watering_can": 0,
+  "tool_05_1": 0,
+  "net": 0
+ },
+ "CHARGE_STAMINA": {
+  "hoe": 2,
+  "watering_can": 1
+ },
+ "COOKWARE": {
+  "frying_pan": 1,
+  "steamer": 1,
+  "oven": 2,
+  "clay_pot": 2,
+  "dessert_table": 3
+ },
+ "COOKWARE_WORDS": [
+  [
+   "frying_pan",
+   [
+    "炸",
+    "煎",
+    "炒",
+    "天妇罗",
+    "饺",
+    "可乐饼"
+   ]
+  ],
+  [
+   "steamer",
+   [
+    "蒸"
+   ]
+  ],
+  [
+   "oven",
+   [
+    "焗",
+    "派",
+    "面包",
+    "蛋糕",
+    "泡芙",
+    "饼干",
+    "烤鸡"
+   ]
+  ],
+  [
+   "clay_pot",
+   [
+    "锅",
+    "炖",
+    "煮",
+    "关东煮",
+    "寿喜烧",
+    "杂炊"
+   ]
+  ],
+  [
+   "dessert_table",
+   [
+    "布丁",
+    "团子",
+    "羊羹",
+    "果冻",
+    "大福",
+    "铜锣烧",
+    "蜜豆",
+    "冰淇淋",
+    "馅蜜",
+    "最中"
+   ]
+  ]
+ ],
+ "SWEET_WORDS": [
+  "糖",
+  "蜂蜜",
+  "果酱",
+  "红豆"
+ ],
+ "PROTEIN_WORDS": [
+  "豆腐",
+  "肉"
+ ],
+ "HOUSE_UPGRADES": [
+  {
+   "money": 5000,
+   "items": {
+    "wood": 150
+   }
+  },
+  {
+   "money": 15000,
+   "items": {
+    "wood": 300,
+    "stone": 150,
+    "iron_ore": 20
+   }
+  },
+  {
+   "money": 40000,
+   "items": {
+    "wood": 500,
+    "stone": 300,
+    "gold_ore": 20
+   }
+  }
+ ],
+ "GIFT_ITEMS": [
+  "wood",
+  "fiber",
+  "hay",
+  "insect_jelly"
+ ],
+ "PRACTICE_QUESTS": {
+  "practice_turnips": {
+   "kind": "commission",
+   "days": 7,
+   "needs": {
+    "turnip": 2
+   },
+   "conditions": {},
+   "reward": {
+    "money": 80,
+    "items": {
+     "hay": 1
+    }
+   }
+  },
+  "practice_carp": {
+   "kind": "collection",
+   "days": 336,
+   "needs": {},
+   "conditions": {
+    "fish_species": 1
+   },
+   "reward": {
+    "money": 40,
+    "items": {
+     "bait": 2
+    }
+   }
+  }
+ },
+ "TEMPLE_BASE_ITEMS": [
+  "wood",
+  "stone",
+  "fiber"
+ ],
+ "TEMPLE_REGIONS": [
+  [
+   "ruin_01",
+   "山门",
+   20,
+   15,
+   5,
+   {},
+   100,
+   0
+  ],
+  [
+   "ruin_02",
+   "断阶参道",
+   28,
+   20,
+   7,
+   {},
+   250,
+   0
+  ],
+  [
+   "ruin_03",
+   "拜殿",
+   36,
+   25,
+   9,
+   {
+    "quartz": 3
+   },
+   400,
+   0
+  ],
+  [
+   "ruin_04",
+   "本殿",
+   44,
+   30,
+   11,
+   {
+    "amber": 2
+   },
+   550,
+   10
+  ],
+  [
+   "ruin_05",
+   "西回廊",
+   52,
+   35,
+   13,
+   {
+    "calcite": 10
+   },
+   700,
+   0
+  ],
+  [
+   "ruin_06",
+   "东回廊",
+   60,
+   40,
+   15,
+   {},
+   850,
+   20
+  ],
+  [
+   "ruin_07",
+   "钟楼",
+   68,
+   45,
+   17,
+   {
+    "pyrite": 10
+   },
+   1000,
+   0
+  ],
+  [
+   "ruin_08",
+   "宝物殿",
+   76,
+   50,
+   19,
+   {
+    "moonstone": 1
+   },
+   1150,
+   30
+  ],
+  [
+   "ruin_09",
+   "庭院",
+   84,
+   55,
+   21,
+   {},
+   1300,
+   0
+  ],
+  [
+   "ruin_10",
+   "石灯笼列",
+   92,
+   60,
+   23,
+   {},
+   1450,
+   0
+  ],
+  [
+   "ruin_11",
+   "后山小祠",
+   100,
+   65,
+   25,
+   {
+    "amber": 5,
+    "moonstone": 2
+   },
+   1600,
+   50
+  ]
+ ],
+ "ALTAR_RENAMES": {
+  "night": {
+   "灯笼蛾": "透翅天蛾"
+  }
+ },
+ "ALTARS": [
+  [
+   "grass",
+   "草虫之坛",
+   [
+    "蚂蚁",
+    "瓢虫",
+    "蟋蟀",
+    "东亚飞蝗"
+   ],
+   "捕虫成功率 +10%"
+  ],
+  [
+   "flower",
+   "花虫之坛",
+   [
+    "凤蝶",
+    "蜜蜂",
+    "红蜻蜓",
+    "萤火虫"
+   ],
+   "喂食增加的好感翻倍"
+  ],
+  [
+   "forest",
+   "林虫之坛",
+   [
+    "螳螂",
+    "跳蛛",
+    "蝉",
+    "象鼻虫",
+    "竹节虫"
+   ],
+   "稀有虫卵 ×2"
+  ],
+  [
+   "night",
+   "夜虫之坛",
+   [
+    "独角仙",
+    "锹形虫",
+    "金钟儿",
+    "透翅天蛾"
+   ],
+   "斗虫经验 +50%"
+  ],
+  [
+   "rare",
+   "珍虫之坛",
+   [
+    "枯叶蝶",
+    "胡蜂",
+    "彩虹吉丁虫",
+    "长戟大兜虫",
+    "田鳖"
+   ],
+   "传说虫「金蝉」"
+  ]
+ ],
+ "GREENHOUSE_COST": {
+  "money": 8000,
+  "items": [
+   {
+    "id": "wood",
+    "quantity": 100,
+    "quality_policy": "lowest_first"
+   },
+   {
+    "id": "stone",
+    "quantity": 100,
+    "quality_policy": "lowest_first"
+   },
+   {
+    "id": "iron_ore",
+    "quantity": 10,
+    "quality_policy": "lowest_first"
+   }
+  ]
+ },
+ "SPECIMEN_FRAME": "decor_bug_frame",
+ "OLD_BED_FOOTPRINTS": {
+  "decor_bed": [
+   2,
+   2
+  ],
+  "furn_08_2": [
+   2,
+   2
+  ],
+  "furn_07_5": [
+   1,
+   1
+  ],
+  "furn_f01_04": [
+   2,
+   2
+  ],
+  "furn_f02_05": [
+   2,
+   2
+  ],
+  "furn_f03_04": [
+   2,
+   2
+  ],
+  "furn_f04_04": [
+   2,
+   2
+  ],
+  "furn_f05_04": [
+   2,
+   2
+  ],
+  "furn_f06_04": [
+   2,
+   2
+  ],
+  "furn_f08_04": [
+   2,
+   2
+  ],
+  "furn_f09_04": [
+   2,
+   2
+  ]
+ }
+}

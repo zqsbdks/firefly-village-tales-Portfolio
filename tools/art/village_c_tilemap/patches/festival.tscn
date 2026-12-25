@@ -1,0 +1,68 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://tools/art/map_format/map_patch.gd" id="1_be4do"]
+[ext_resource type="TileSet" path="res://tools/art/map_format/tilesets/ground_data.tres" id="2_mkj6w"]
+[ext_resource type="Texture2D" path="res://assets/map_village_c/spring/bug_ring_h80.png" id="3_wvpkx"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_object.gd" id="4_txtl2"]
+[ext_resource type="Texture2D" path="res://assets/map_village_c/spring/iron_lamp_h258.png" id="5_0x178"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_point.gd" id="6_d5hcq"]
+[ext_resource type="Script" path="res://tools/art/map_format/map_trigger.gd" id="7_f6ie3"]
+
+[node name="节日布置" type="Node2D" unique_id=907004610]
+script = ExtResource("1_be4do")
+patch_name = "节日布置"
+remove = PackedStringArray("摆设/park_bench_h100_2")
+
+[node name="地面数据" type="TileMapLayer" parent="." unique_id=1222536729]
+scale = Vector2(0.25, 0.25)
+tile_map_data = PackedByteArray("AAAsADAAAAAEAAAAAAA3ADAAAAAEAAAAAAA4ADAAAAAEAAAAAAAwADEAAAAEAAAAAAAxADEAAAAEAAAAAAA3ADEAAAAEAAAAAAA=")
+tile_set = ExtResource("2_mkj6w")
+
+[node name="摆设" type="Node2D" parent="." unique_id=274117810]
+y_sort_enabled = true
+
+[node name="节日_斗虫台_0" type="Sprite2D" parent="摆设" unique_id=578356565]
+position = Vector2(848, 768)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("3_wvpkx")
+centered = false
+offset = Vector2(-64, -79)
+script = ExtResource("4_txtl2")
+block = Rect2i(-1, 0, 2, 1)
+leaves = PackedStringArray()
+
+[node name="节日_路灯_1" type="Sprite2D" parent="摆设" unique_id=979080333]
+position = Vector2(808, 768)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_0x178")
+centered = false
+offset = Vector2(-40.5, -257)
+script = ExtResource("4_txtl2")
+block = Rect2i(0, 0, 1, 1)
+leaves = PackedStringArray()
+
+[node name="节日_路灯_2" type="Sprite2D" parent="摆设" unique_id=474728137]
+position = Vector2(888, 768)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("5_0x178")
+centered = false
+offset = Vector2(-40.5, -257)
+script = ExtResource("4_txtl2")
+block = Rect2i(0, 0, 1, 1)
+leaves = PackedStringArray()
+
+[node name="点位" type="Node2D" parent="." unique_id=243957945]
+
+[node name="地点_斗虫台" type="Node2D" parent="点位" unique_id=114016136]
+position = Vector2(848, 777.6)
+script = ExtResource("6_d5hcq")
+point_name = "斗虫大会"
+
+[node name="触发点" type="Node2D" parent="." unique_id=1460314286]
+
+[node name="查看_斗虫台" type="Node2D" parent="触发点" unique_id=2103176634]
+position = Vector2(832, 752)
+script = ExtResource("7_f6ie3")
+kind = "查看"
+size = Vector2i(2, 1)
+text = "斗虫大会报名（暂定）"

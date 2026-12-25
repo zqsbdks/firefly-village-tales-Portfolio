@@ -1,0 +1,805 @@
+{
+  "default_multiplier": 1.4,
+  "door_front": [
+    1.1,
+    2.2
+  ],
+  "door_side": [
+    0.28,
+    2.2
+  ],
+  "targets": {
+    "single_bed": [
+      2,
+      3.4
+    ],
+    "double_bed": [
+      3,
+      3.4
+    ],
+    "chair": [
+      1,
+      1.6
+    ],
+    "armchair": [
+      1.6,
+      1.8
+    ],
+    "sofa": [
+      3,
+      2
+    ],
+    "dining": [
+      2,
+      2.4
+    ],
+    "bookshelf": [
+      2,
+      3
+    ],
+    "wardrobe": [
+      2,
+      3
+    ],
+    "low_cabinet": [
+      2,
+      1.8
+    ],
+    "lamp": [
+      1,
+      2.1
+    ],
+    "tv": [
+      1.9,
+      2.9
+    ],
+    "plant": [
+      1,
+      2
+    ],
+    "fridge": [
+      1,
+      2
+    ],
+    "window": [
+      1.5,
+      1.3
+    ],
+    "shop_shelf": [
+      2,
+      2.6
+    ],
+    "counter": [
+      4,
+      2
+    ],
+    "card_table": [
+      2.4,
+      2.05
+    ],
+    "side_bed": [
+      3.4,
+      2
+    ],
+    "futon": [
+      1.8,
+      3
+    ],
+    "sofa_side": [
+      1.6,
+      3
+    ],
+    "stool": [
+      0.8,
+      0.9
+    ],
+    "cushion": [
+      0.9,
+      0.6
+    ],
+    "low_table": [
+      2,
+      1.4
+    ],
+    "desk": [
+      2,
+      1.8
+    ],
+    "long_dining": [
+      3,
+      2.4
+    ],
+    "long_low": [
+      3,
+      1.6
+    ],
+    "narrow_low": [
+      1.2,
+      1.8
+    ],
+    "bedside": [
+      1,
+      1.4
+    ],
+    "narrow_shelf": [
+      1,
+      3
+    ],
+    "short_shelf": [
+      2,
+      2
+    ],
+    "plant_big": [
+      2,
+      2.8
+    ],
+    "lantern": [
+      0.8,
+      1.2
+    ],
+    "stove": [
+      3,
+      2.2
+    ],
+    "large": [
+      2,
+      2
+    ],
+    "window_narrow": [
+      1,
+      1.4
+    ],
+    "window_tall": [
+      1,
+      1.8
+    ],
+    "window_big": [
+      3,
+      2.2
+    ],
+    "rug_large": [
+      4,
+      3
+    ],
+    "rug_medium": [
+      3,
+      2
+    ],
+    "runner": [
+      3,
+      1.2
+    ],
+    "picture": [
+      2,
+      1.6
+    ],
+    "big_picture": [
+      3,
+      2.2
+    ],
+    "scroll": [
+      1,
+      2
+    ],
+    "small_wall": [
+      1,
+      1
+    ],
+    "shop_fridge": [
+      2,
+      3
+    ],
+    "table_lamp": [
+      0.6,
+      0.9
+    ],
+    "child_bed": [
+      1.6,
+      2.8
+    ],
+    "small_plant": [
+      0.8,
+      1
+    ],
+    "floor_item": [
+      1,
+      1
+    ],
+    "wide_shelf": [
+      3,
+      2.8
+    ],
+    "student_desk": [
+      1,
+      1.4
+    ],
+    "bench_side": [
+      1.3,
+      2.5
+    ],
+    "locker_row": [
+      4,
+      2.8
+    ],
+    "stage": [
+      4,
+      2
+    ],
+    "lectern": [
+      4,
+      2
+    ],
+    "bath_curtain": [
+      2.2,
+      1.9
+    ]
+  },
+  "by_art": {
+    "single_bed": [
+      "sv:f03_04",
+      "sv:f08_04",
+      "npc/ni_f04_grocery_1_2",
+      "sv:f05_04",
+      "sv:f01_04",
+      "sv:f02_05",
+      "sv:f06_04"
+    ],
+    "double_bed": [
+      "npc/ni_g_bedroom_1_1",
+      "sv:f04_04",
+      "sv:f09_04"
+    ],
+    "chair": [
+      "extra/furniture/chair_rattan_down",
+      "extra/furniture/chair_rattan_up",
+      "extra/furniture/chair_rattan_left",
+      "extra/furniture/chair_rattan_right",
+      "extra/furniture/chair_roundback_down",
+      "extra/furniture/chair_roundback_up",
+      "extra/furniture/chair_roundback_left",
+      "extra/furniture/chair_roundback_right",
+      "sv:f04_01_right",
+      "sv:f04_01_left",
+      "sv:f04_01_down",
+      "sv:f04_01_up",
+      "sv:f01_02_up",
+      "sv:f01_02_down",
+      "sv:f01_02_right",
+      "sv:f01_02_left",
+      "seating/wood_chair_up",
+      "extra/furniture/chair_ladder_down",
+      "extra/furniture/chair_ladder_up",
+      "extra/furniture/chair_ladder_left",
+      "extra/furniture/chair_ladder_right",
+      "extra/furniture/chair_cushion_down",
+      "extra/furniture/chair_cushion_up",
+      "extra/furniture/chair_cushion_left",
+      "extra/furniture/chair_cushion_right",
+      "sv:f07_01_right",
+      "sv:f07_01_left",
+      "seating/school_chair_up",
+      "seating/office_chair_down",
+      "sv:f03_01_up"
+    ],
+    "armchair": [
+      "seating/rocking_chair_right",
+      "extra/furniture/armchair_new_down",
+      "extra/furniture/armchair_new_up",
+      "extra/furniture/armchair_new_left",
+      "extra/furniture/armchair_new_right"
+    ],
+    "bookshelf": [
+      "parts_rack_wide",
+      "f_bookshelf",
+      "game_box_shelf",
+      "npc/ni_f02_kuze_1_5",
+      "npc/ni_x_work_1_7",
+      "npc/ni_f01_asakura_1_4",
+      "npc/ni_f16_research_1_3",
+      "npc/ni_x_public_2_6",
+      "npc/ni_x_public_1_5",
+      "npc/ni_f06_clinic_1_1",
+      "npc/ni_f06_clinic_2_2",
+      "npc/ni_f06_clinic_2_3"
+    ],
+    "wardrobe": [
+      "f_wardrobe",
+      "extra/furniture/wardrobe_tansu",
+      "extra/furniture/wardrobe_western",
+      "npc/ni_x_work_1_1",
+      "npc/ni_f11_forester_1_6",
+      "npc/ni_f16_research_1_1",
+      "specimen_cabinet",
+      "npc/ni_x_shop_1_6",
+      "npc/ni_x_public_1_2"
+    ],
+    "low_cabinet": [
+      "extra/furniture/wide_lowcab_drawers_walnut",
+      "extra/furniture/wide_lowcab_drawers_lacquer",
+      "extra/furniture/wide_lowcab_drawers_white",
+      "extra/furniture/wide_lowcab_sliding_bamboo",
+      "extra/furniture/wide_lowcab_sliding_lattice",
+      "extra/furniture/wide_lowcab_sliding_carved",
+      "parts_drawer_cabinet",
+      "f_teacab",
+      "f_cupboard",
+      "seating/dresser",
+      "npc/ni_f15_katayama_1_4",
+      "extra/furniture/wide_lowcab_sliding",
+      "extra/furniture/wide_lowcab_drawers",
+      "f_sink",
+      "extra/furniture/display_table",
+      "extra/shop/endcap_down",
+      "shoe_shelf",
+      "npc/ni_f03_mayor_1_3",
+      "npc/ni_f16_research_1_4",
+      "npc/ni_f16_research_1_5",
+      "npc/ni_x17_t03",
+      "npc/ni_g_entry_1_3",
+      "extra/special/bugshop_grip_display_down",
+      "extra/special/morita_finish_drawers_down",
+      "extra/special/dye_drying_rack_down",
+      "extra/special/ranch_sieve_rack_down",
+      "npc/ni_x_shop_1_1",
+      "dye_jar_shelf",
+      "npc/ni_f08_smithy_1_4",
+      "npc/ni_f12_ranch_2_2",
+      "npc/ni_f09_carpenter_1_4",
+      "extra/special/post_bag_rail_down",
+      "extra/special/hall_scroll_rack_down",
+      "extra/special/onsen_towel_counter_down"
+    ],
+    "lamp": [
+      "npc/ni_f01_asakura_1_5",
+      "npc/ni_f01_asakura_1_7",
+      "npc/ni_g_lamps_1_1",
+      "npc/ni_g_bedroom_1_7",
+      "f_lamp",
+      "extra/furniture/floor_lamp_new"
+    ],
+    "tv": [
+      "f_tv_color",
+      "f_tv_bw"
+    ],
+    "plant": [
+      "f_plant_monstera",
+      "f_plant_moneytree",
+      "f_plant_bamboo",
+      "npc/ni_g_plants_1_1",
+      "f_rubberplant"
+    ],
+    "fridge": [
+      "f_fridge"
+    ],
+    "window": [
+      "window_shoji",
+      "window_glass"
+    ],
+    "dining": [
+      "f_dtable",
+      "extra/furniture/square_table",
+      "seating/restaurant_table",
+      "seating/ranch_table"
+    ],
+    "shop_shelf": [
+      "grocery_shelf_a",
+      "grocery_shelf_b",
+      "bug_shelf",
+      "repair_shelf",
+      "bug_rack",
+      "npc/ni_x_shop_2_1",
+      "npc/ni_x_shop_1_2",
+      "npc/ni_x_shop_1_3",
+      "npc/ni_x_work_1_6",
+      "npc/ni_x_work_1_5",
+      "npc/ni_f12_ranch_2_1",
+      "npc/ni_f09_carpenter_1_1"
+    ],
+    "counter": [
+      "grocery_counter",
+      "bug_counter",
+      "repair_counter",
+      "dye_counter",
+      "ranch_counter",
+      "smith_counter",
+      "carpenter_counter",
+      "restaurant_counter",
+      "clinic_counter",
+      "office_counter",
+      "post_counter",
+      "shrine_counter",
+      "onsen_bath_counter"
+    ],
+    "card_table": [
+      "npc/ni_f15_katayama_1_1"
+    ],
+    "side_bed": [
+      "npc/ni_f11_forester_1_3",
+      "npc/ni_x_shop_1_7"
+    ],
+    "futon": [
+      "npc/ni_g_bedroom_1_4"
+    ],
+    "sofa": [
+      "extra/furniture/sofa3_new_down",
+      "extra/furniture/sofa3_new_up"
+    ],
+    "sofa_side": [
+      "extra/furniture/sofa3_new_left",
+      "extra/furniture/sofa3_new_right"
+    ],
+    "stool": [
+      "seating/ranch_stool",
+      "seating/dresser_stool",
+      "seating/lab_stool",
+      "seating/piano_stool",
+      "seating/restaurant_stool",
+      "seating/restaurant_bar_stool"
+    ],
+    "cushion": [
+      "f_cushion_vermilion",
+      "f_cushion_brown",
+      "f_cushion_check",
+      "f_cushion"
+    ],
+    "low_table": [
+      "extra/furniture/low_table_square",
+      "extra/furniture/low_table_drawer",
+      "extra/furniture/low_table_fold",
+      "extra/furniture/chabudai",
+      "f_lowtable",
+      "npc/ni_f02_kuze_1_7",
+      "seating/tatami_table",
+      "prop_shogi",
+      "npc/ni_f07_kashiwagi_1_4"
+    ],
+    "desk": [
+      "extra/furniture/desk_hutch",
+      "extra/furniture/drafting_table",
+      "extra/furniture/desk_fumizukue",
+      "extra/furniture/writing_desk",
+      "forester_desk",
+      "npc/ni_f10_hamano_1_1",
+      "prop_map_table",
+      "seating/desk_ledger",
+      "seating/desk_route",
+      "seating/desk_puzzle",
+      "seating/lab_desk",
+      "seating/desk_research",
+      "npc/ni_f20_nomura_1_5",
+      "f_blackboard_s",
+      "npc/ni_f08_smithy_1_1",
+      "npc/ni_f09_carpenter_1_3",
+      "shrine_desk",
+      "clinic_exam",
+      "seating/office_desk",
+      "seating/teacher_desk",
+      "extra/special/office_form_desk_down",
+      "npc/ni_f06_clinic_1_3"
+    ],
+    "long_dining": [
+      "extra/furniture/long_dining_table",
+      "repair_bench",
+      "carpenter_bench",
+      "dye_display_table",
+      "ranch_sorting",
+      "npc/ni_f09_carpenter_1_2",
+      "seating/meeting_table",
+      "hall_table"
+    ],
+    "long_low": [
+      "extra/furniture/long_lowcab_tansu",
+      "extra/furniture/long_lowcab_tv",
+      "npc/ni_f17_boat_1_1",
+      "npc/ni_f13_dyework_1_1"
+    ],
+    "narrow_low": [
+      "extra/furniture/narrow_lowcab_glass",
+      "extra/furniture/narrow_lowcab_drawers",
+      "extra/furniture/narrow_lowcab_open",
+      "extra/furniture/narrow_lowcab",
+      "bath_washbasin",
+      "npc/ni_f01_asakura_2_1"
+    ],
+    "bedside": [
+      "npc/ni_g_bedroom_1_5"
+    ],
+    "narrow_shelf": [
+      "parts_rack_narrow",
+      "extra/furniture/narrow_bookshelf",
+      "npc/ni_f14_shared_1_6"
+    ],
+    "short_shelf": [
+      "extra/furniture/low_shelf_doors",
+      "extra/furniture/magazine_rack_slant",
+      "extra/furniture/step_shelf",
+      "parts_rack_low",
+      "extra/furniture/low_bookshelf",
+      "npc/ni_f11_forester_1_4",
+      "npc/ni_f03_mayor_1_5",
+      "extra/shop/rack_double_down",
+      "npc/ni_f01_asakura_1_6",
+      "npc/ni_f16_research_1_6",
+      "npc/ni_f07_kashiwagi_1_6",
+      "npc/ni_f12_ranch_1_2",
+      "npc/ni_f08_smithy_1_5",
+      "npc/ni_f05_restaurant_1_5",
+      "npc/ni_x_public_2_2"
+    ],
+    "plant_big": [
+      "extra/furniture/plant_big_fig",
+      "extra/furniture/plant_big_palm"
+    ],
+    "lantern": [
+      "extra/furniture/lamp_andon",
+      "extra/furniture/paper_lantern_new"
+    ],
+    "stove": [
+      "f_kamado",
+      "f_charcoal",
+      "npc/ni_x_shop_1_4"
+    ],
+    "large": [
+      "parts_crate_stack",
+      "bath_tub_wood",
+      "f_irori",
+      "seating/piano",
+      "npc/ni_f14_shared_1_2",
+      "npc/ni_f07_kashiwagi_1_2",
+      "npc/ni_f06_clinic_2_1",
+      "dye_vats",
+      "forge",
+      "npc/ni_x_shop_2_4",
+      "npc/ni_x_work_2_5"
+    ],
+    "window_narrow": [
+      "window_narrow"
+    ],
+    "window_tall": [
+      "window_tall"
+    ],
+    "window_big": [
+      "window_big"
+    ],
+    "rug_large": [
+      "extra/furniture/rug_big_floral",
+      "iv/rug_persian_big",
+      "extra/furniture/rug_big_kilim"
+    ],
+    "rug_medium": [
+      "iv/rug_round_braided",
+      "iv/rug_round_pink_fluffy",
+      "iv/rug_round_blue_stripe",
+      "npc/ni_x17_rug01",
+      "npc/ni_x17_rug02",
+      "npc/ni_x17_rug03",
+      "npc/ni_x17_rug05",
+      "npc/ni_x17_rug07",
+      "npc/ni_x17_rug08",
+      "npc/ni_x17_rug11",
+      "npc/ni_x17_rug13",
+      "npc/ni_x17_rug14",
+      "npc/ni_x17_rug15",
+      "npc/ni_x17_rug16",
+      "f_rug_rect",
+      "f_rug_round"
+    ],
+    "runner": [
+      "iv/rug_runner_navy_pattern",
+      "iv/rug_runner_redbrown",
+      "npc/ni_g_entry_1_5",
+      "npc/ni_x17_rug04",
+      "npc/ni_x17_rug06",
+      "npc/ni_x17_rug09",
+      "npc/ni_x17_rug10",
+      "npc/ni_x17_rug12",
+      "extra/furniture/rug_runner_stripe",
+      "extra/furniture/rug_runner_navy"
+    ],
+    "picture": [
+      "extra/wall_deco/painting_field",
+      "extra/wall_deco/painting_sea",
+      "extra/wall_deco/photo_family_wide",
+      "extra/wall_deco/wall_shelf_jars",
+      "extra/wall_deco/wall_shelf_books",
+      "npc/ni_f16_research_1_7",
+      "npc/ni_x17_e06",
+      "npc/ni_x17_y01",
+      "npc/ni_f14_shared_1_7",
+      "npc/ni_f18_takahashi_1_5",
+      "npc/ni_x17_t02",
+      "npc/ni_x17_o05",
+      "npc/ni_f20_nomura_1_7",
+      "npc/ni_x17_w06"
+    ],
+    "big_picture": [
+      "extra/wall_deco/painting_big_mountain",
+      "village_map",
+      "notice_board",
+      "kids_drawings"
+    ],
+    "scroll": [
+      "extra/wall_deco/scroll_ink",
+      "extra/wall_deco/scroll_flower",
+      "extra/wall_deco/scroll_crane"
+    ],
+    "small_wall": [
+      "extra/wall_deco/clock_round",
+      "extra/wall_deco/clock_pendulum",
+      "extra/wall_deco/coat_hooks",
+      "extra/wall_deco/hat_rack",
+      "extra/wall_deco/photo_family_small",
+      "extra/wall_deco/calendar_grid",
+      "extra/wall_deco/calendar_scroll",
+      "extra/wall_deco/uchiwa",
+      "extra/wall_deco/omen_mask",
+      "extra/wall_deco/poster",
+      "extra/wall_deco/wall_shelf_small",
+      "extra/special/ranger_leaf_rubbings",
+      "extra/special/shrine_box_lid_knots",
+      "extra/special/hamano_float_board",
+      "extra/special/saegusa_grass_swatch",
+      "npc/ni_x17_o01",
+      "npc/ni_f01_asakura_2_2",
+      "npc/ni_x17_e02",
+      "npc/ni_f05_restaurant_2_5",
+      "npc/ni_x_shop_2_6",
+      "npc/ni_f08_smithy_2_3",
+      "npc/ni_f09_carpenter_2_4",
+      "npc/ni_f13_dyework_1_5",
+      "npc/ni_f13_dyework_1_6",
+      "npc/ni_f12_ranch_2_3",
+      "npc/ni_x17_x09",
+      "eye_chart",
+      "f_wallclock"
+    ],
+    "shop_fridge": [
+      "extra/furniture/fridge_showcase",
+      "npc/ni_x_shop_2_3",
+      "onsen_milk_fridge"
+    ],
+    "table_lamp": [
+      "extra/desk/lamp_oil_hand",
+      "extra/desk/lamp_work_arm",
+      "extra/desk/lamp_kid",
+      "npc/ni_g_lamps_1_4",
+      "npc/ni_g_lamps_1_5",
+      "npc/ni_g_lamps_1_6",
+      "npc/ni_g_lamps_1_7",
+      "extra/desk/table_lamp"
+    ],
+    "child_bed": [
+      "npc/ni_f07_kashiwagi_1_5",
+      "npc/ni_f20_nomura_1_2"
+    ],
+    "floor_item": [
+      "npc/ni_g_books_1_1",
+      "npc/ni_g_books_1_3",
+      "npc/ni_g_kids_1_2",
+      "parts_bin",
+      "f_goldfish",
+      "npc/ni_x17_w04",
+      "npc/ni_x17_e03",
+      "npc/ni_g_entry_1_2",
+      "npc/ni_g_books_1_4",
+      "npc/ni_f03_mayor_1_6",
+      "npc/ni_f08_smithy_1_2",
+      "npc/ni_x_work_2_4",
+      "npc/ni_x_shop_1_5",
+      "npc/ni_x_public_2_3",
+      "npc/ni_x_public_2_4",
+      "npc/ni_x_public_2_5"
+    ],
+    "small_plant": [
+      "npc/ni_g_plants_1_2",
+      "npc/ni_g_plants_1_3",
+      "npc/ni_g_plants_1_5",
+      "npc/ni_g_plants_1_4",
+      "npc/ni_g_books_2_1",
+      "npc/ni_g_kitchen_1_5",
+      "f_bonsai"
+    ],
+    "wide_shelf": [
+      "sorting_shelf"
+    ],
+    "student_desk": [
+      "seating/school_desk_a",
+      "seating/school_desk_b"
+    ],
+    "bench_side": [
+      "onsen_lobby_bench"
+    ],
+    "locker_row": [
+      "onsen_locker_row"
+    ],
+    "stage": [
+      "hall_stage"
+    ],
+    "lectern": [
+      "lectern"
+    ],
+    "bath_curtain": [
+      "onsen_noren_blue",
+      "onsen_noren_red"
+    ]
+  },
+  "multipliers": {
+    "extra/furniture/lamp_pendant_wa": 1.0,
+    "extra/furniture/lamp_pendant_brass": 1.0,
+    "f_plant_corner_three": 1.0,
+    "f_bed": 1.0,
+    "extra/furniture/wide_lowcab_side_left": 1.1,
+    "extra/furniture/wide_lowcab_side_right": 1.1,
+    "extra/furniture/bookcase_side_left": 1.1,
+    "extra/furniture/bookcase_side_right": 1.1,
+    "extra/furniture/cupboard_side_left": 1.3,
+    "extra/furniture/cupboard_side_right": 1.3,
+    "f_rug_rect": 1.6,
+    "f_rug_round": 1.6,
+    "f_kotatsu": 1.3,
+    "f_kamado": 1.3,
+    "f_sink": 1.3,
+    "towel_rack": 1.3,
+    "upgrade/home_stairs_up": 1,
+    "upgrade/home_stairs_down": 1,
+    "门口地垫": 1.3,
+    "extra/desk/abacus": 0.59,
+    "extra/desk/alarm_clock": 0.59,
+    "extra/desk/book_stack": 0.99368,
+    "extra/desk/bowl_chopsticks": 0.59,
+    "extra/desk/bug_cage_small": 0.99368,
+    "extra/desk/candlestick": 0.99368,
+    "extra/desk/candy_jar": 0.59,
+    "extra/desk/cards_scattered": 0.83911,
+    "extra/desk/fruit_bowl": 0.99368,
+    "extra/desk/globe": 0.59,
+    "extra/desk/gramophone": 0.99368,
+    "extra/desk/incense_burner": 0.59,
+    "extra/desk/manuscript": 0.944,
+    "extra/desk/newspaper": 0.99368,
+    "extra/desk/pen_holder": 0.99368,
+    "extra/desk/photo_frame": 0.59,
+    "extra/desk/piggy_bank": 0.59,
+    "extra/desk/radio": 0.99368,
+    "extra/desk/sewing_box": 0.99368,
+    "extra/desk/small_bonsai": 0.99368,
+    "extra/desk/snack_box": 0.59,
+    "extra/desk/stand_mirror": 0.99368,
+    "extra/desk/table_lamp": 0.59,
+    "extra/desk/teapot_cups": 0.99368,
+    "extra/desk/toy_top": 0.59,
+    "extra/desk/vase_flowers": 0.59,
+    "extra/special/chief_cloth_tray": 0.99368,
+    "extra/special/kuno_ridge_tracings": 0.99368,
+    "extra/special/boat_rib_samples": 0.99368,
+    "extra/special/chore_clothespins": 0.97684,
+    "extra/special/onigiri_molds": 0.97684,
+    "extra/special/nomura_paper_pinwheel": 0.97684,
+    "extra/special/asakura_box_pieces_flowers": 0.97684,
+    "extra/special/kashiwagi_bridge_model": 0.97684,
+    "extra/special/research_wing_holder": 0.97684,
+    "npc/ni_x17_y03": 0.66207,
+    "npc/ni_f01_asakura_2_6": 1.09714,
+    "npc/ni_f05_restaurant_2_5": 0.69818,
+    "prop_drawings": 0.68571,
+    "extra/special/repair_screw_tray": 0.92632,
+    "extra/special/kurokawa_earring_stand": 0.92632,
+    "extra/special/hanai_menu_stand": 0.92632,
+    "onsen_indoor_bath": 1.0,
+    "onsen_rock_bath": 1.0,
+    "onsen_wash_station": 1.0,
+    "onsen_bamboo_wall": 1.0,
+    "blackboard": 1.0,
+    "extra/special/school_beam_kit": 1.01053,
+    "extra/special/shrine_token_tray": 1.01053,
+    "extra/special/clinic_clipboard_rack": 1.01053,
+    "prop_paper_dolls": 1.06667,
+    "upgrade/barn_trough_4": 1.0,
+    "upgrade/barn_trough_5": 1.0,
+    "upgrade/barn_stall_fence": 1.0,
+    "upgrade/barn_feed_bin": 1.0,
+    "upgrade/barn_hay": 1.0,
+    "upgrade/barn_buckets": 1.0,
+    "upgrade/barn_tool_rack": 1.0
+  }
+}

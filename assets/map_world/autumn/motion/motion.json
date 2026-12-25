@@ -1,0 +1,2850 @@
+{
+ "house_三枝家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_三枝家.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "晾晒架上的草药干花",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     30,
+     315
+    ],
+    "pivot": [
+     167.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     60,
+     345,
+     330,
+     465
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ },
+ "house_主角的家_旧": {
+  "base": "res://assets/map_world/autumn/parts_base/house_主角的家_旧.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "檐下一串干辣椒",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     354,
+     194
+    ],
+    "pivot": [
+     44.6,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     384,
+     224,
+     409,
+     315
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ },
+ "house_久野家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_久野家.png",
+  "parts": [
+   {
+    "name": "标1",
+    "part": "屋顶小风向标",
+    "type": "标",
+    "kind": "swing",
+    "speed": 0.4,
+    "pos": [
+     194,
+     29
+    ],
+    "pivot": [
+     49.7,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     218,
+     52,
+     262,
+     92
+    ],
+    "fixed": false,
+    "amp": 0.3142
+   },
+   {
+    "name": "灯1",
+    "part": "左檐吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     50,
+     180
+    ],
+    "pivot": [
+     38.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     80,
+     210,
+     100,
+     240
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "右檐吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     245,
+     185
+    ],
+    "pivot": [
+     38.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     275,
+     215,
+     293,
+     245
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "晒1",
+    "part": "窗外晾的皱外套",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     380,
+     195
+    ],
+    "pivot": [
+     49.1,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     410,
+     225,
+     452,
+     305
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ },
+ "house_护林员小屋": {
+  "base": "res://assets/map_world/autumn/parts_base/house_护林员小屋.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "门左吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     45,
+     220
+    ],
+    "pivot": [
+     42.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     75,
+     250,
+     100,
+     290
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "烟1",
+    "part": "烟囱口（程序烟）",
+    "type": "烟",
+    "kind": "smoke",
+    "point": [
+     530,
+     32
+    ]
+   }
+  ]
+ },
+ "house_拜殿": {
+  "base": "res://assets/map_world/autumn/parts_base/house_拜殿.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "左吊灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     215,
+     280
+    ],
+    "pivot": [
+     57.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     245,
+     310,
+     300,
+     400
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "右吊灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     665,
+     280
+    ],
+    "pivot": [
+     57.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     695,
+     310,
+     750,
+     400
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "帘1",
+    "part": "注连绳纸垂",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     365,
+     290
+    ],
+    "pivot": [
+     129.9,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     395,
+     320,
+     600,
+     370
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "旗1",
+    "part": "左幡",
+    "type": "旗",
+    "kind": "cloth",
+    "pos": [
+     -19,
+     271
+    ],
+    "pivot": [
+     48.7,
+     34.0
+    ],
+    "pad": 34,
+    "box": [
+     15,
+     305,
+     50,
+     395
+    ],
+    "fixed": false,
+    "amp": 16.0,
+    "lift": 0.18
+   },
+   {
+    "name": "旗2",
+    "part": "右幡",
+    "type": "旗",
+    "kind": "cloth",
+    "pos": [
+     906,
+     266
+    ],
+    "pivot": [
+     50.9,
+     34.0
+    ],
+    "pad": 34,
+    "box": [
+     940,
+     300,
+     975,
+     395
+    ],
+    "fixed": false,
+    "amp": 16.0,
+    "lift": 0.18
+   },
+   {
+    "name": "水1",
+    "part": "手水钵水面",
+    "type": "水",
+    "kind": "water",
+    "pos": [
+     96,
+     451
+    ],
+    "pivot": [
+     61.5,
+     11.5
+    ],
+    "pad": 4,
+    "box": [
+     100,
+     455,
+     215,
+     470
+    ],
+    "fixed": false,
+    "amp": 1.5,
+    "lift": 0.0
+   }
+  ]
+ },
+ "house_斗虫塔": {
+  "base": "res://assets/map_world/autumn/parts_base/house_斗虫塔.png",
+  "parts": [
+   {
+    "name": "笼1",
+    "part": "三层左虫笼",
+    "type": "笼",
+    "kind": "swing",
+    "pos": [
+     31,
+     126
+    ],
+    "pivot": [
+     45.7,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     55,
+     150,
+     100,
+     205
+    ],
+    "fixed": false,
+    "amp": 0.1047
+   },
+   {
+    "name": "笼2",
+    "part": "三层右虫笼",
+    "type": "笼",
+    "kind": "swing",
+    "pos": [
+     204,
+     131
+    ],
+    "pivot": [
+     41.6,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     228,
+     155,
+     265,
+     205
+    ],
+    "fixed": false,
+    "amp": 0.1047
+   },
+   {
+    "name": "笼3",
+    "part": "二层左虫笼",
+    "type": "笼",
+    "kind": "swing",
+    "pos": [
+     24,
+     261
+    ],
+    "pivot": [
+     43.6,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     48,
+     285,
+     95,
+     335
+    ],
+    "fixed": false,
+    "amp": 0.1047
+   },
+   {
+    "name": "笼4",
+    "part": "二层右虫笼",
+    "type": "笼",
+    "kind": "swing",
+    "pos": [
+     208,
+     261
+    ],
+    "pivot": [
+     46.6,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     232,
+     285,
+     272,
+     335
+    ],
+    "fixed": false,
+    "amp": 0.1047
+   },
+   {
+    "name": "旗1",
+    "part": "三层回廊三角幡",
+    "type": "旗",
+    "kind": "cloth",
+    "pos": [
+     106,
+     176
+    ],
+    "pivot": [
+     54.6,
+     34.0
+    ],
+    "pad": 34,
+    "box": [
+     140,
+     210,
+     180,
+     252
+    ],
+    "fixed": false,
+    "amp": 16.0,
+    "lift": 0.18
+   },
+   {
+    "name": "旗2",
+    "part": "二层回廊三角幡",
+    "type": "旗",
+    "kind": "cloth",
+    "pos": [
+     109,
+     311
+    ],
+    "pivot": [
+     52.0,
+     34.0
+    ],
+    "pad": 34,
+    "box": [
+     143,
+     345,
+     180,
+     385
+    ],
+    "fixed": false,
+    "amp": 16.0,
+    "lift": 0.18
+   },
+   {
+    "name": "灯1",
+    "part": "门左红纸灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     25,
+     392
+    ],
+    "pivot": [
+     41.7,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     55,
+     422,
+     85,
+     455
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "门右红纸灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     198,
+     392
+    ],
+    "pivot": [
+     51.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     228,
+     422,
+     258,
+     455
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯3",
+    "part": "左石灯笼火袋",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     45,
+     448
+    ],
+    "pivot": [
+     41.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     75,
+     478,
+     105,
+     525
+    ],
+    "fixed": false,
+    "amp": 0.0
+   },
+   {
+    "name": "灯4",
+    "part": "右石灯笼火袋",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     182,
+     448
+    ],
+    "pivot": [
+     43.9,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     212,
+     478,
+     242,
+     525
+    ],
+    "fixed": false,
+    "amp": 0.0
+   }
+  ]
+ },
+ "house_朝仓家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_朝仓家.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "门左灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     329,
+     334
+    ],
+    "pivot": [
+     39.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     359,
+     364,
+     380,
+     394
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "门右灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     492,
+     334
+    ],
+    "pivot": [
+     40.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     522,
+     364,
+     543,
+     394
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "帘1",
+    "part": "门上注连绳纸垂",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     353,
+     315
+    ],
+    "pivot": [
+     89.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     383,
+     345,
+     498,
+     388
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   }
+  ]
+ },
+ "house_木工坊": {
+  "base": "res://assets/map_world/autumn/parts_base/house_木工坊.png",
+  "parts": [
+   {
+    "name": "动物1",
+    "part": "屋顶三花猫",
+    "type": "动物",
+    "kind": "cat",
+    "rain": "hide",
+    "foot": [
+     745,
+     219
+    ],
+    "range": [
+     713,
+     777
+    ]
+   },
+   {
+    "name": "晒1",
+    "part": "右墙挂的鲜艳头巾",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     775,
+     315
+    ],
+    "pivot": [
+     63.1,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     805,
+     345,
+     875,
+     470
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "closed1",
+    "part": "打烊（店面关上）",
+    "type": "closed",
+    "kind": "closed",
+    "room": "room_carpenter",
+    "slide": "split",
+    "segments": 2,
+    "doors": [
+     525,
+     378,
+     746,
+     582
+    ],
+    "doors_pos": [
+     200,
+     244
+    ],
+    "pos": [
+     325,
+     134
+    ],
+    "pivot": [
+     0,
+     0
+    ],
+    "box": [
+     325,
+     119,
+     746,
+     582
+    ]
+   }
+  ]
+ },
+ "house_本殿": {
+  "base": "res://assets/map_world/autumn/parts_base/house_本殿.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "左石灯笼火袋",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     25,
+     370
+    ],
+    "pivot": [
+     63.1,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     55,
+     400,
+     105,
+     450
+    ],
+    "fixed": false,
+    "amp": 0.0
+   },
+   {
+    "name": "灯2",
+    "part": "右石灯笼火袋",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     655,
+     370
+    ],
+    "pivot": [
+     48.8,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     685,
+     400,
+     735,
+     450
+    ],
+    "fixed": false,
+    "amp": 0.0
+   },
+   {
+    "name": "帘1",
+    "part": "注连绳纸垂",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     310,
+     375
+    ],
+    "pivot": [
+     89.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     340,
+     405,
+     460,
+     445
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "水1",
+    "part": "左手水钵水面",
+    "type": "水",
+    "kind": "water",
+    "pos": [
+     96,
+     616
+    ],
+    "pivot": [
+     61.5,
+     14.0
+    ],
+    "pad": 4,
+    "box": [
+     100,
+     620,
+     215,
+     640
+    ],
+    "fixed": false,
+    "amp": 1.5,
+    "lift": 0.0
+   },
+   {
+    "name": "水2",
+    "part": "右手水钵水面",
+    "type": "水",
+    "kind": "water",
+    "pos": [
+     571,
+     616
+    ],
+    "pivot": [
+     61.5,
+     14.0
+    ],
+    "pad": 4,
+    "box": [
+     575,
+     620,
+     690,
+     640
+    ],
+    "fixed": false,
+    "amp": 1.5,
+    "lift": 0.0
+   }
+  ]
+ },
+ "house_杂货店": {
+  "base": "res://assets/map_world/autumn/parts_base/house_杂货店.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "屋顶晾衣竿上三件衣服",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     410,
+     -28
+    ],
+    "pivot": [
+     123.4,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     440,
+     2,
+     612,
+     80
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒2",
+    "part": "二楼外墙毛巾",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     588,
+     225
+    ],
+    "pivot": [
+     73.3,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     618,
+     255,
+     690,
+     305
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "笼1",
+    "part": "右墙挂的小竹虫笼",
+    "type": "笼",
+    "kind": "swing",
+    "pos": [
+     656,
+     364
+    ],
+    "pivot": [
+     53.8,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     680,
+     388,
+     730,
+     460
+    ],
+    "fixed": false,
+    "amp": 0.1047
+   },
+   {
+    "name": "closed1",
+    "part": "打烊（店面关上）",
+    "type": "closed",
+    "kind": "closed",
+    "room": "room_grocery",
+    "slide": "drop",
+    "pos": [
+     34,
+     371
+    ],
+    "pivot": [
+     0,
+     0
+    ],
+    "box": [
+     34,
+     371,
+     750,
+     629
+    ]
+   }
+  ]
+ },
+ "house_村务所": {
+  "base": "res://assets/map_world/autumn/parts_base/house_村务所.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "左檐灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     49,
+     222
+    ],
+    "pivot": [
+     40.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     79,
+     252,
+     100,
+     288
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "右檐灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     674,
+     222
+    ],
+    "pivot": [
+     39.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     704,
+     252,
+     724,
+     288
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯3",
+    "part": "门左灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     266,
+     353
+    ],
+    "pivot": [
+     37.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     296,
+     383,
+     311,
+     414
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯4",
+    "part": "门右灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     457,
+     353
+    ],
+    "pivot": [
+     37.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     487,
+     383,
+     503,
+     414
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_村长家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_村长家.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "檐下灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     181,
+     232
+    ],
+    "pivot": [
+     40.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     211,
+     262,
+     232,
+     293
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "晒1",
+    "part": "檐下晾着的布头小袋",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     277,
+     222
+    ],
+    "pivot": [
+     94.8,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     307,
+     252,
+     433,
+     308
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ },
+ "house_柏木家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_柏木家.png",
+  "parts": [
+   {
+    "name": "标1",
+    "part": "屋顶风向标",
+    "type": "标",
+    "kind": "swing",
+    "speed": 0.4,
+    "pos": [
+     211,
+     -24
+    ],
+    "pivot": [
+     45.4,
+     24.0
+    ],
+    "pad": 24,
+    "box": [
+     235,
+     0,
+     345,
+     82
+    ],
+    "fixed": false,
+    "amp": 0.3142
+   },
+   {
+    "name": "灯1",
+    "part": "左墙吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     60,
+     166
+    ],
+    "pivot": [
+     42.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     90,
+     196,
+     117,
+     258
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_汤屋": {
+  "base": "res://assets/map_world/autumn/parts_base/house_汤屋.png",
+  "parts": [
+   {
+    "name": "帘1",
+    "part": "门口温泉暖帘",
+    "type": "帘",
+    "kind": "cloth",
+    "shop_hours": true,
+    "pos": [
+     400,
+     385
+    ],
+    "pivot": [
+     176.6,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     430,
+     415,
+     725,
+     540
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "灯1",
+    "part": "左吊纸灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     330,
+     405
+    ],
+    "pivot": [
+     54.4,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     360,
+     435,
+     410,
+     500
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "右吊纸灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     718,
+     405
+    ],
+    "pivot": [
+     52.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     748,
+     435,
+     798,
+     500
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "水1",
+    "part": "竹管下的水槽水面",
+    "type": "水",
+    "kind": "water",
+    "pos": [
+     828,
+     636
+    ],
+    "pivot": [
+     71.5,
+     19.0
+    ],
+    "pad": 4,
+    "box": [
+     832,
+     640,
+     967,
+     670
+    ],
+    "fixed": false,
+    "amp": 1.5,
+    "lift": 0.0
+   }
+  ]
+ },
+ "house_滨野家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_滨野家.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "屋顶左边鱼干竹帘",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     155,
+     192
+    ],
+    "pivot": [
+     126.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     185,
+     222,
+     380,
+     278
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒2",
+    "part": "屋顶右边鱼干竹帘",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     375,
+     140
+    ],
+    "pivot": [
+     126.2,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     405,
+     170,
+     575,
+     222
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒3",
+    "part": "檐下渔网",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     78,
+     292
+    ],
+    "pivot": [
+     57.7,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     108,
+     322,
+     172,
+     440
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒4",
+    "part": "玻璃浮球网兜",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     145,
+     292
+    ],
+    "pivot": [
+     56.3,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     175,
+     322,
+     225,
+     432
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒5",
+    "part": "绳结一串",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     202,
+     292
+    ],
+    "pivot": [
+     50.1,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     232,
+     322,
+     272,
+     402
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒6",
+    "part": "墙上黄雨衣",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     408,
+     395
+    ],
+    "pivot": [
+     63.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     438,
+     425,
+     505,
+     520
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "帘1",
+    "part": "右窗蓝白窗帘",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     485,
+     315
+    ],
+    "pivot": [
+     119.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     515,
+     345,
+     695,
+     420
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   }
+  ]
+ },
+ "house_灯塔": {
+  "base": "res://assets/map_world/autumn/parts_base/house_灯塔.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "灯室（程序已有 lamp 光）",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     22,
+     75
+    ],
+    "pivot": [
+     68.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     52,
+     105,
+     202,
+     250
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "塔身挂灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     32,
+     285
+    ],
+    "pivot": [
+     39.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     62,
+     315,
+     82,
+     350
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯3",
+    "part": "门边挂灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     7,
+     530
+    ],
+    "pivot": [
+     42.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     37,
+     560,
+     62,
+     610
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_片山家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_片山家.png",
+  "parts": []
+ },
+ "house_研究住处": {
+  "base": "res://assets/map_world/autumn/parts_base/house_研究住处.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "檐下吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     137,
+     192
+    ],
+    "pivot": [
+     40.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     167,
+     222,
+     188,
+     258
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "门左白布灯诱灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     46,
+     237
+    ],
+    "pivot": [
+     52.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     76,
+     267,
+     121,
+     318
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_社务所": {
+  "base": "res://assets/map_world/autumn/parts_base/house_社务所.png",
+  "parts": [
+   {
+    "name": "帘1",
+    "part": "授与窗口上沿纸垂",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     55,
+     195
+    ],
+    "pivot": [
+     140.7,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     85,
+     225,
+     270,
+     250
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "灯1",
+    "part": "窗里圆纸灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     70,
+     200
+    ],
+    "pivot": [
+     45.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     100,
+     230,
+     132,
+     265
+    ],
+    "fixed": false,
+    "amp": 0.0
+   },
+   {
+    "name": "灯2",
+    "part": "檐下铜吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     303,
+     158
+    ],
+    "pivot": [
+     46.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     333,
+     188,
+     365,
+     247
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "帘2",
+    "part": "签挂架上的白签纸",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     50,
+     310
+    ],
+    "pivot": [
+     67.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     80,
+     340,
+     160,
+     385
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "水1",
+    "part": "石水钵水面",
+    "type": "水",
+    "kind": "water",
+    "pos": [
+     431,
+     338
+    ],
+    "pivot": [
+     31.5,
+     13.0
+    ],
+    "pad": 4,
+    "box": [
+     435,
+     342,
+     490,
+     360
+    ],
+    "fixed": false,
+    "amp": 1.5,
+    "lift": 0.0
+   },
+   {
+    "name": "closed1",
+    "part": "打烊（店面关上）",
+    "type": "closed",
+    "kind": "closed",
+    "room": "room_shrine_office",
+    "slide": "slide_left",
+    "segments": 4,
+    "pos": [
+     47,
+     190
+    ],
+    "pivot": [
+     0,
+     0
+    ],
+    "box": [
+     47,
+     190,
+     334,
+     337
+    ]
+   }
+  ]
+ },
+ "house_神乐殿": {
+  "base": "res://assets/map_world/autumn/parts_base/house_神乐殿.png",
+  "parts": [
+   {
+    "name": "帘1",
+    "part": "檐下纸垂一排",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     128,
+     152
+    ],
+    "pivot": [
+     145.4,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     158,
+     182,
+     388,
+     224
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "灯1",
+    "part": "左石灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     6,
+     188
+    ],
+    "pivot": [
+     46.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     36,
+     218,
+     67,
+     279
+    ],
+    "fixed": false,
+    "amp": 0.0
+   },
+   {
+    "name": "灯2",
+    "part": "右石灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     443,
+     188
+    ],
+    "pivot": [
+     47.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     473,
+     218,
+     503,
+     279
+    ],
+    "fixed": false,
+    "amp": 0.0
+   }
+  ]
+ },
+ "house_神官住处": {
+  "base": "res://assets/map_world/autumn/parts_base/house_神官住处.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "檐下晒柿子",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     15,
+     188
+    ],
+    "pivot": [
+     54.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     45,
+     218,
+     93,
+     297
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "晒2",
+    "part": "檐下干果串",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     81,
+     188
+    ],
+    "pivot": [
+     60.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     111,
+     218,
+     172,
+     297
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "帘1",
+    "part": "门上纸垂",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     336,
+     182
+    ],
+    "pivot": [
+     66.2,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     366,
+     212,
+     451,
+     236
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "帘2",
+    "part": "补丁布帘",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     342,
+     218
+    ],
+    "pivot": [
+     81.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     372,
+     248,
+     475,
+     321
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   }
+  ]
+ },
+ "house_织部染织工坊": {
+  "base": "res://assets/map_world/autumn/parts_base/house_织部染织工坊.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "晾布竿上三匹染布",
+    "type": "晒",
+    "kind": "cloth",
+    "pos": [
+     420,
+     235
+    ],
+    "pivot": [
+     124.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     450,
+     265,
+     640,
+     480
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ },
+ "house_维修铺": {
+  "base": "",
+  "parts": [
+   {
+    "name": "closed1",
+    "part": "打烊（店面关上）",
+    "type": "closed",
+    "kind": "closed",
+    "room": "room_repair",
+    "slide": "drop",
+    "door": [
+     287,
+     410
+    ],
+    "pos": [
+     0,
+     57
+    ],
+    "pivot": [
+     0,
+     0
+    ],
+    "box": [
+     0,
+     57,
+     365,
+     346
+    ]
+   }
+  ]
+ },
+ "house_诊所": {
+  "base": "res://assets/map_world/autumn/parts_base/house_诊所.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "门左吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     256,
+     313
+    ],
+    "pivot": [
+     39.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     286,
+     343,
+     306,
+     384
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "门右吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     407,
+     313
+    ],
+    "pivot": [
+     40.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     437,
+     343,
+     458,
+     384
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_邮务站": {
+  "base": "res://assets/map_world/autumn/parts_base/house_邮务站.png",
+  "parts": [
+   {
+    "name": "灯1",
+    "part": "左檐吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     40,
+     197
+    ],
+    "pivot": [
+     40.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     70,
+     227,
+     91,
+     257
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "右檐吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     550,
+     197
+    ],
+    "pivot": [
+     39.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     580,
+     227,
+     600,
+     257
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯3",
+    "part": "门左灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     237,
+     232
+    ],
+    "pivot": [
+     40.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     267,
+     262,
+     288,
+     293
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯4",
+    "part": "门右灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     423,
+     232
+    ],
+    "pivot": [
+     38.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     453,
+     262,
+     470,
+     293
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_野村家": {
+  "base": "res://assets/map_world/autumn/parts_base/house_野村家.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "门边晒的干菜",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     350,
+     255
+    ],
+    "pivot": [
+     44.6,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     380,
+     285,
+     416,
+     385
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ },
+ "house_铁匠铺": {
+  "base": "res://assets/map_world/autumn/parts_base/house_铁匠铺.png",
+  "parts": [
+   {
+    "name": "火1",
+    "part": "炉口火苗",
+    "type": "火",
+    "kind": "fire",
+    "light": {
+     "from": 0.0,
+     "to": 24.0,
+     "color": "#FF8030",
+     "glow": 1.0,
+     "ground": 0.8
+    },
+    "center": [
+     408,
+     487
+    ],
+    "radius": 25.0,
+    "mouth": [
+     408,
+     474
+    ],
+    "box": [
+     383,
+     465,
+     433,
+     510
+    ]
+   },
+   {
+    "name": "烟1",
+    "part": "烟囱口（程序烟）",
+    "type": "烟",
+    "kind": "smoke",
+    "point": [
+     705,
+     85
+    ]
+   },
+   {
+    "name": "closed1",
+    "part": "打烊（店面关上）",
+    "type": "closed",
+    "kind": "closed",
+    "room": "room_smithy",
+    "slide": "split",
+    "segments": 2,
+    "gap": [
+     396,
+     482,
+     405,
+     640
+    ],
+    "gap_until": 23.0,
+    "pos": [
+     279,
+     375
+    ],
+    "pivot": [
+     0,
+     0
+    ],
+    "box": [
+     279,
+     375,
+     497,
+     664
+    ]
+   }
+  ]
+ },
+ "house_集会所": {
+  "base": "",
+  "parts": [
+   {
+    "name": "closed1",
+    "part": "打烊（店面关上）",
+    "type": "closed",
+    "kind": "closed",
+    "room": "room_hall",
+    "slide": "slide_left",
+    "segments": 4,
+    "pos": [
+     142,
+     306
+    ],
+    "pivot": [
+     0,
+     0
+    ],
+    "box": [
+     142,
+     306,
+     523,
+     506
+    ]
+   }
+  ]
+ },
+ "house_青年合租屋": {
+  "base": "res://assets/map_world/autumn/parts_base/house_青年合租屋.png",
+  "parts": [
+   {
+    "name": "晒1",
+    "part": "二楼窗边晾的 T 恤",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     350,
+     185
+    ],
+    "pivot": [
+     75.2,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     380,
+     215,
+     480,
+     285
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "灯1",
+    "part": "右上纸灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     460,
+     165
+    ],
+    "pivot": [
+     42.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     490,
+     195,
+     515,
+     232
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "门上吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     300,
+     320
+    ],
+    "pivot": [
+     47.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     330,
+     350,
+     365,
+     380
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   }
+  ]
+ },
+ "house_餐馆": {
+  "base": "res://assets/map_world/autumn/parts_base/house_餐馆.png",
+  "parts": [
+   {
+    "name": "帘1",
+    "part": "门口暖帘（碗图案）",
+    "type": "帘",
+    "kind": "cloth",
+    "shop_hours": true,
+    "pos": [
+     375,
+     348
+    ],
+    "pivot": [
+     94.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     405,
+     378,
+     535,
+     470
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "灯1",
+    "part": "门边红灯笼",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     525,
+     335
+    ],
+    "pivot": [
+     57.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     555,
+     365,
+     610,
+     465
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "窗里两盏吊灯",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     215,
+     355
+    ],
+    "pivot": [
+     82.0,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     245,
+     385,
+     350,
+     412
+    ],
+    "fixed": false,
+    "amp": 0.0
+   },
+   {
+    "name": "烟1",
+    "part": "烟囱口（程序烟）",
+    "type": "烟",
+    "kind": "smoke",
+    "point": [
+     640,
+     35
+    ]
+   }
+  ]
+ },
+ "house_鱼具摊": {
+  "base": "res://assets/map_world/autumn/parts_base/house_鱼具摊.png",
+  "parts": [
+   {
+    "name": "帘1",
+    "part": "布篷边",
+    "type": "帘",
+    "kind": "cloth",
+    "pos": [
+     -30,
+     30
+    ],
+    "pivot": [
+     238.8,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     0,
+     60,
+     416,
+     105
+    ],
+    "fixed": false,
+    "amp": 14.0,
+    "lift": 0.22
+   },
+   {
+    "name": "晒1",
+    "part": "左挂的蓝布",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     -3,
+     80
+    ],
+    "pivot": [
+     46.9,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     27,
+     110,
+     62,
+     195
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   },
+   {
+    "name": "灯1",
+    "part": "吊灯一",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     137,
+     85
+    ],
+    "pivot": [
+     39.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     167,
+     115,
+     187,
+     145
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "灯2",
+    "part": "吊灯二",
+    "type": "灯",
+    "kind": "swing",
+    "light": {
+     "from": 17.5,
+     "to": 6.0,
+     "color": "#FFA050",
+     "glow": 1.0,
+     "ground": 1.0
+    },
+    "pos": [
+     202,
+     85
+    ],
+    "pivot": [
+     39.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     232,
+     115,
+     252,
+     145
+    ],
+    "fixed": false,
+    "amp": 0.1396
+   },
+   {
+    "name": "晒2",
+    "part": "挂着的渔网",
+    "type": "晒",
+    "kind": "cloth",
+    "rain": "hide",
+    "hours": [
+     6.0,
+     17.0
+    ],
+    "pos": [
+     242,
+     70
+    ],
+    "pivot": [
+     64.5,
+     30.0
+    ],
+    "pad": 30,
+    "box": [
+     272,
+     100,
+     342,
+     170
+    ],
+    "fixed": false,
+    "amp": 12.0,
+    "lift": 0.25
+   }
+  ]
+ }
+}

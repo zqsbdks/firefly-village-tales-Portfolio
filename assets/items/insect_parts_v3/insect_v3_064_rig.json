@@ -1,0 +1,211 @@
+{
+ "note": "草蛉（第三版名单 064）的斗虫骨架，手工逐件看图定：单位是整只图的像素，原点在胸腹交界（整只图的 250,246）。整只图画的是四翅平摊，按整只图写 wings_spread、按蜻蜓类动；前后翅图就是右侧的样子，切件时做成半透明烟灰（翅痣留黄色），整只图只去紫边。整只图里中足大半压在翅下，只露出脚尖，中足的根和朝向按真虫和露出的脚尖定。前足图膝往上弯、整只图里往外弯，前足写 flip_y；后足图膝弯得比整只图大，静止时膝往外撑一些。",
+ "motion": "dragonfly",
+ "wings_spread": true,
+ "whole_origin": [
+  250,
+  246
+ ],
+ "body": 298,
+ "front": 129,
+ "fx_scale": 8,
+ "legs": [
+  "leg_front",
+  "leg_mid",
+  "leg_hind"
+ ],
+ "leg_base": [
+  -26,
+  44,
+  62
+ ],
+ "belly_joints": [
+  [
+   22,
+   -77
+  ],
+  [
+   22,
+   -47
+  ],
+  [
+   20,
+   -19
+  ]
+ ],
+ "parts": {
+  "thorax": {
+   "file": "insect_v3_064_rig_thorax.png",
+   "pivot": [
+    57,
+    236
+   ],
+   "scale": 0.42,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "file": "insect_v3_064_rig_head.png",
+   "pivot": [
+    56,
+    70
+   ],
+   "scale": 0.55,
+   "at": [
+    0,
+    -94
+   ]
+  },
+  "abdomen": {
+   "file": "insect_v3_064_rig_abdomen.png",
+   "pivot": [
+    40,
+    3
+   ],
+   "scale": 0.574,
+   "at": [
+    0,
+    -1
+   ]
+  },
+  "antenna": {
+   "file": "insect_v3_064_rig_antenna.png",
+   "pivot": [
+    8,
+    93
+   ],
+   "tip": [
+    405,
+    3
+   ],
+   "scale": 0.436,
+   "rot": -27.6,
+   "at": [
+    8,
+    -34
+   ]
+  },
+  "elytron": {
+   "file": "insect_v3_064_rig_elytron.png",
+   "pivot": [
+    5,
+    106
+   ],
+   "scale": 0.527,
+   "rot": 7,
+   "at": [
+    19,
+    -40
+   ]
+  },
+  "hindwing": {
+   "file": "insect_v3_064_rig_hindwing.png",
+   "pivot": [
+    5,
+    42
+   ],
+   "scale": 0.64,
+   "rot": 19.9,
+   "at": [
+    19,
+    -12
+   ]
+  },
+  "leg_front": {
+   "file": "insect_v3_064_rig_leg_front.png",
+   "pivot": [
+    4,
+    68
+   ],
+   "knee": [
+    110,
+    8
+   ],
+   "tip": [
+    200,
+    108
+   ],
+   "scale": 0.4,
+   "flip_y": true,
+   "at": [
+    19,
+    -61
+   ]
+  },
+  "leg_mid": {
+   "file": "insect_v3_064_rig_leg_mid.png",
+   "pivot": [
+    4,
+    67
+   ],
+   "knee": [
+    116,
+    5
+   ],
+   "tip": [
+    270,
+    130
+   ],
+   "scale": 0.58,
+   "at": [
+    18,
+    -24
+   ]
+  },
+  "leg_hind": {
+   "file": "insect_v3_064_rig_leg_hind.png",
+   "pivot": [
+    4,
+    91
+   ],
+   "knee": [
+    172,
+    9
+   ],
+   "tip": [
+    364,
+    135
+   ],
+   "scale": 0.55,
+   "at": [
+    14,
+    -2
+   ]
+  },
+  "head_belly": {
+   "file": "insect_v3_064_rig_head_belly.png",
+   "pivot": [
+    74,
+    100
+   ],
+   "scale": 0.42
+  },
+  "thorax_belly": {
+   "file": "insect_v3_064_rig_thorax_belly.png",
+   "pivot": [
+    80,
+    262
+   ],
+   "scale": 0.38,
+   "at": [
+    0,
+    0
+   ]
+  },
+  "abdomen_belly": {
+   "file": "insect_v3_064_rig_abdomen_belly.png",
+   "pivot": [
+    49,
+    3
+   ],
+   "scale": 0.6,
+   "at": [
+    0,
+    -1
+   ]
+  }
+ },
+ "v3_name": "草蛉"
+}
