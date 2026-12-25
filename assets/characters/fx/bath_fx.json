@@ -1,0 +1,30 @@
+{
+ "bath_ripple": {
+  "frames": 4,
+  "frame_px": [
+   96,
+   128
+  ],
+  "water_y": 112,
+  "note": "泡汤水波纹，循环 4 帧；每帧同村民 pose.png 泡汤那格（96×128、水面线 y=112、人在格子正中）；只有椭圆下半弧和左右小浪，画在人前面，上半圈被身体挡住所以不画"
+ },
+ "bath_steam": {
+  "frames": 4,
+  "frame_px": [
+   96,
+   128
+  ],
+  "water_y": 112,
+  "note": "泡汤热气，循环 4 帧；三缕热气从水面线附近往上飘（底边 y≈108），画在人后面或前面都可；同泡汤那格对位"
+ },
+ "bath_splash": {
+  "frames": 4,
+  "frame_px": [
+   96,
+   128
+  ],
+  "water_y": 112,
+  "note": "村民下水、出水时水面荡开的水花，一次放完 4 帧；同泡汤那格对位，水冠在水面线上、波纹在下半弧"
+ },
+ "_note": "2026-11-16（art_work/placeholder_art_20261115/raw/bs_bath.png、bs_splash.png）：尺寸、水面线照村民姿势表泡汤那格（assets/characters/pose_anchors.json 的 bath.water = 112）。"
+}

@@ -1,0 +1,39 @@
+{
+ "note": "床图内像素，cover 和床原图同尺寸、放在床图原点；就是床自己的被子，花纹颜色透视不变，只是上沿翻折边（被口）从 old_fold_row 挪到 fold_row，翻折边以上露出床单；没有鼓包、不扭条纹、不加阴影。叠法：床 → cover → 人 lie_bed.png（头、肩、一只手）。对位：脸中心 head 的 x 对枕头中心 pillows[i] 的 x；人的肩线 chest（lie_bed_anchors.json，格内行号）对 shoulder_line（比翻折边行 fold_row 低 CHEST_UP 行，肩膀压在被口上）。双人床只有一张 cover，一人睡用 pillows[0] 或 [1]、两人睡各用一个枕头，差别只是枕头上几颗头。",
+ "head_to_chest": 28,
+ "chest_up": 1,
+ "beds": {
+  "f01_04": {
+   "name": "单人床（朝仓家二楼低床台）",
+   "art": "res://assets/map_interior/style_variety/f01_04_down_map.png",
+   "pillows": [
+    [
+     68,
+     28
+    ]
+   ],
+   "fold_row": 55,
+   "shoulder_line": 56,
+   "cover": "res://assets/characters/lie_bed_cover_f01_04.png",
+   "old_fold_row": 43
+  },
+  "f04_04": {
+   "name": "双人床（软包床）",
+   "art": "res://assets/map_interior/style_variety/f04_04_down_map.png",
+   "pillows": [
+    [
+     48,
+     40
+    ],
+    [
+     90,
+     40
+    ]
+   ],
+   "fold_row": 67,
+   "shoulder_line": 68,
+   "cover": "res://assets/characters/lie_bed_cover_f04_04.png",
+   "old_fold_row": 50
+  }
+ }
+}

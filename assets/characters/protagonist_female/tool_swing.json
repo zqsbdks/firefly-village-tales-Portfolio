@@ -1,0 +1,2103 @@
+{
+ "scythe": {
+  "sprite": "res://assets/items/tool/tool_05_1_icon.png",
+  "grip": [
+   116,
+   111
+  ],
+  "tip_angle": -131,
+  "length": 136,
+  "scale": 0.15,
+  "rows": {
+   "down": {
+    "hand": [
+     [
+      97,
+      160
+     ],
+     [
+      104,
+      174
+     ],
+     [
+      136,
+      170
+     ]
+    ],
+    "flip": false,
+    "behind": false,
+    "hand_box": 18,
+    "keys": [
+     [
+      207.6,
+      1.0,
+      200.0,
+      1.0
+     ],
+     [
+      200.0,
+      1.0,
+      38.5,
+      1.0
+     ],
+     [
+      38.5,
+      1.0,
+      10.0,
+      1.0
+     ]
+    ]
+   },
+   "up": {
+    "hand": [
+     [
+      146,
+      159
+     ],
+     [
+      94,
+      160
+     ],
+     [
+      87,
+      154
+     ]
+    ],
+    "flip": false,
+    "behind": true,
+    "hand_box": 18,
+    "keys": [
+     [
+      28.4,
+      1.0,
+      20.0,
+      1.0
+     ],
+     [
+      20.0,
+      1.0,
+      -158.5,
+      1.0
+     ],
+     [
+      -158.5,
+      1.0,
+      -190.0,
+      1.0
+     ]
+    ]
+   },
+   "left": {
+    "hand": [
+     [
+      98,
+      120
+     ],
+     [
+      90,
+      135
+     ],
+     [
+      93,
+      164
+     ]
+    ],
+    "flip": false,
+    "behind": false,
+    "hand_box": 18,
+    "keys": [
+     [
+      265.4,
+      1.0,
+      260.0,
+      1.0
+     ],
+     [
+      260.0,
+      1.0,
+      145.25,
+      1.0
+     ],
+     [
+      145.25,
+      1.0,
+      125.0,
+      1.0
+     ]
+    ]
+   },
+   "right": {
+    "hand": [
+     [
+      102,
+      115
+     ],
+     [
+      146,
+      140
+     ],
+     [
+      124,
+      160
+     ]
+    ],
+    "flip": true,
+    "behind": false,
+    "hand_box": 18,
+    "keys": [
+     [
+      -85.4,
+      1.0,
+      -80.0,
+      1.0
+     ],
+     [
+      -80.0,
+      1.0,
+      34.75,
+      1.0
+     ],
+     [
+      34.75,
+      1.0,
+      55.0,
+      1.0
+     ]
+    ]
+   }
+  },
+  "note": "angle 0 朝右、90 朝下；顺时针转（角度变大）的朝右、朝左 flip=true，逆时针的朝下、朝上 flip=false，刃口朝挥的方向"
+ },
+ "hoe": {
+  "sprite": "res://assets/items/tool/views/hoe_side.png",
+  "grip": [
+   70.0,
+   134
+  ],
+  "tip_angle": -90,
+  "length": 158.94039735099338,
+  "scale": 0.09815,
+  "views": {
+   "side": {
+    "sprite": "res://assets/items/tool/views/hoe_side.png",
+    "grip": [
+     70.0,
+     134
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "front": {
+    "sprite": "res://assets/items/tool/views/hoe_front.png",
+    "grip": [
+     40.0,
+     135
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "toward": {
+    "sprite": "res://assets/items/tool/views/hoe_toward.png",
+    "grip": [
+     43.5,
+     9
+    ],
+    "tip_angle": 90,
+    "scale": 1.0
+   }
+  },
+  "rows": {
+   "down": {
+    "hand": [
+     [
+      105,
+      125
+     ],
+     [
+      103,
+      150
+     ],
+     [
+      106,
+      175
+     ],
+     [
+      105,
+      163
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "front",
+      "front"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      -0.9,
+      "front",
+      "toward"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -1.0,
+      "toward",
+      "toward"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -0.7,
+      "toward",
+      "toward"
+     ]
+    ]
+   },
+   "right": {
+    "hand": [
+     [
+      113,
+      116
+     ],
+     [
+      142,
+      148
+     ],
+     [
+      138,
+      173
+     ],
+     [
+      127,
+      153
+     ]
+    ],
+    "flip": true,
+    "keys": [
+     [
+      -115,
+      1,
+      -125,
+      1
+     ],
+     [
+      -125,
+      1,
+      -8,
+      1
+     ],
+     [
+      -8,
+      1,
+      -8,
+      1
+     ],
+     [
+      -8,
+      1,
+      -30,
+      1
+     ]
+    ]
+   },
+   "up": {
+    "behind": true,
+    "hand": [
+     [
+      150,
+      120
+     ],
+     [
+      138,
+      131
+     ],
+     [
+      113,
+      179
+     ],
+     [
+      107,
+      161
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "toward",
+      "toward"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      0.3,
+      "toward",
+      "toward"
+     ],
+     [
+      -95,
+      0.3,
+      -95,
+      0.3,
+      "toward",
+      "toward"
+     ],
+     [
+      -95,
+      0.3,
+      -95,
+      0.5,
+      "toward",
+      "toward"
+     ]
+    ]
+   },
+   "left": {
+    "hand": [
+     [
+      128,
+      121
+     ],
+     [
+      91,
+      150
+     ],
+     [
+      96,
+      173
+     ],
+     [
+      97,
+      157
+     ]
+    ],
+    "flip": false,
+    "keys": [
+     [
+      -65,
+      1,
+      -55,
+      1
+     ],
+     [
+      -55,
+      1,
+      -172,
+      1
+     ],
+     [
+      -172,
+      1,
+      -172,
+      1
+     ],
+     [
+      -172,
+      1,
+      -150,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "pickaxe": {
+  "sprite": "res://assets/items/tool/views/pickaxe_side.png",
+  "grip": [
+   78.0,
+   138
+  ],
+  "tip_angle": -90,
+  "length": 163.9344262295082,
+  "scale": 0.09516,
+  "views": {
+   "side": {
+    "sprite": "res://assets/items/tool/views/pickaxe_side.png",
+    "grip": [
+     78.0,
+     138
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "front": {
+    "sprite": "res://assets/items/tool/views/pickaxe_front.png",
+    "grip": [
+     47.5,
+     139
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "toward": {
+    "sprite": "res://assets/items/tool/views/pickaxe_toward1.png",
+    "grip": [
+     66.0,
+     11
+    ],
+    "tip_angle": 90,
+    "scale": 1.0
+   },
+   "edge": {
+    "sprite": "res://assets/items/tool/views/pickaxe_front3.png",
+    "grip": [
+     65.5,
+     138
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "point": {
+    "sprite": "res://assets/items/tool/views/pickaxe_point.png",
+    "grip": [
+     32.5,
+     166
+    ],
+    "tip_angle": -90,
+    "scale": 0.84
+   },
+   "point_back": {
+    "sprite": "res://assets/items/tool/views/pickaxe_point_back.png",
+    "grip": [
+     44.5,
+     166
+    ],
+    "tip_angle": -90,
+    "scale": 0.84
+   }
+  },
+  "rows": {
+   "down": {
+    "hand": [
+     [
+      105,
+      125
+     ],
+     [
+      103,
+      150
+     ],
+     [
+      106,
+      175
+     ],
+     [
+      105,
+      163
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "point",
+      "point"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      -0.9,
+      "point",
+      "toward"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -1.0,
+      "toward",
+      "toward"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -0.7,
+      "toward",
+      "toward"
+     ]
+    ]
+   },
+   "right": {
+    "hand": [
+     [
+      113,
+      116
+     ],
+     [
+      142,
+      148
+     ],
+     [
+      138,
+      173
+     ],
+     [
+      127,
+      153
+     ]
+    ],
+    "flip": true,
+    "keys": [
+     [
+      -115,
+      1,
+      -125,
+      1
+     ],
+     [
+      -125,
+      1,
+      -12,
+      1
+     ],
+     [
+      -12,
+      1,
+      -12,
+      1
+     ],
+     [
+      -12,
+      1,
+      -37,
+      1
+     ]
+    ]
+   },
+   "up": {
+    "behind": true,
+    "hand": [
+     [
+      150,
+      120
+     ],
+     [
+      138,
+      131
+     ],
+     [
+      113,
+      179
+     ],
+     [
+      107,
+      161
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "point_back",
+      "point_back"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      0.3,
+      "point_back",
+      "point_back"
+     ],
+     [
+      -95,
+      0.3,
+      -95,
+      0.3,
+      "point_back",
+      "point_back"
+     ],
+     [
+      -95,
+      0.3,
+      -95,
+      0.5,
+      "point_back",
+      "point_back"
+     ]
+    ]
+   },
+   "left": {
+    "hand": [
+     [
+      128,
+      121
+     ],
+     [
+      91,
+      150
+     ],
+     [
+      96,
+      173
+     ],
+     [
+      97,
+      157
+     ]
+    ],
+    "flip": false,
+    "keys": [
+     [
+      -65,
+      1,
+      -55,
+      1
+     ],
+     [
+      -55,
+      1,
+      -168,
+      1
+     ],
+     [
+      -168,
+      1,
+      -168,
+      1
+     ],
+     [
+      -168,
+      1,
+      -143,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "axe": {
+  "sprite": "res://assets/items/tool/views/axe_front.png",
+  "grip": [
+   65.5,
+   171
+  ],
+  "tip_angle": -90,
+  "length": 163.9344262295082,
+  "scale": 0.09516,
+  "views": {
+   "face_l": {
+    "sprite": "res://assets/items/tool/views/axe_front.png",
+    "grip": [
+     65.5,
+     171
+    ],
+    "tip_angle": -90,
+    "scale": 0.8359
+   },
+   "face_r": {
+    "sprite": "res://assets/items/tool/views/axe_back.png",
+    "grip": [
+     20.0,
+     170
+    ],
+    "tip_angle": -90,
+    "scale": 0.8359
+   },
+   "edge": {
+    "sprite": "res://assets/items/tool/views/axe_edge.png",
+    "grip": [
+     21.0,
+     170
+    ],
+    "tip_angle": -90,
+    "scale": 0.8359
+   },
+   "edge_down": {
+    "sprite": "res://assets/items/tool/views/axe_strike.png",
+    "grip": [
+     26.5,
+     12
+    ],
+    "tip_angle": 90,
+    "scale": 0.8359
+   },
+   "poll": {
+    "sprite": "res://assets/items/tool/views/axe_poll.png",
+    "grip": [
+     21.5,
+     171
+    ],
+    "tip_angle": -90,
+    "scale": 0.8359
+   }
+  },
+  "rows": {
+   "down": {
+    "hand": [
+     [
+      105,
+      125
+     ],
+     [
+      103,
+      150
+     ],
+     [
+      106,
+      175
+     ],
+     [
+      105,
+      163
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "edge",
+      "edge"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      -0.9,
+      "edge",
+      "edge_down"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -1.0,
+      "edge_down",
+      "edge_down"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -0.7,
+      "edge_down",
+      "edge_down"
+     ]
+    ]
+   },
+   "right": {
+    "hand": [
+     [
+      113,
+      116
+     ],
+     [
+      142,
+      148
+     ],
+     [
+      138,
+      173
+     ],
+     [
+      127,
+      153
+     ]
+    ],
+    "flip": true,
+    "keys": [
+     [
+      -115,
+      1,
+      -125,
+      1,
+      "face_l",
+      "face_l"
+     ],
+     [
+      -125,
+      1,
+      -12,
+      1,
+      "face_l",
+      "face_l"
+     ],
+     [
+      -12,
+      1,
+      -12,
+      1,
+      "face_l",
+      "face_l"
+     ],
+     [
+      -12,
+      1,
+      -37,
+      1,
+      "face_l",
+      "face_l"
+     ]
+    ]
+   },
+   "up": {
+    "behind": true,
+    "hand": [
+     [
+      150,
+      120
+     ],
+     [
+      138,
+      131
+     ],
+     [
+      113,
+      179
+     ],
+     [
+      107,
+      161
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "poll",
+      "poll"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      0.3,
+      "poll",
+      "poll"
+     ],
+     [
+      -95,
+      0.3,
+      -95,
+      0.3,
+      "poll",
+      "poll"
+     ],
+     [
+      -95,
+      0.3,
+      -95,
+      0.5,
+      "poll",
+      "poll"
+     ]
+    ]
+   },
+   "left": {
+    "hand": [
+     [
+      128,
+      121
+     ],
+     [
+      91,
+      150
+     ],
+     [
+      96,
+      173
+     ],
+     [
+      97,
+      157
+     ]
+    ],
+    "flip": false,
+    "keys": [
+     [
+      -65,
+      1,
+      -55,
+      1,
+      "face_l",
+      "face_l"
+     ],
+     [
+      -55,
+      1,
+      -168,
+      1,
+      "face_l",
+      "face_l"
+     ],
+     [
+      -168,
+      1,
+      -168,
+      1,
+      "face_l",
+      "face_l"
+     ],
+     [
+      -168,
+      1,
+      -143,
+      1,
+      "face_l",
+      "face_l"
+     ]
+    ]
+   }
+  }
+ },
+ "watering_can": {
+  "sprite": "res://assets/items/tool/views/can_side.png",
+  "grip": [
+   111.0,
+   4
+  ],
+  "tip_angle": 90,
+  "length": 158,
+  "scale": 0.0475,
+  "views": {
+   "side": {
+    "sprite": "res://assets/items/tool/views/can_side.png",
+    "grip": [
+     111.0,
+     4
+    ],
+    "tip_angle": 90,
+    "scale": 1.0,
+    "spout": [
+     3,
+     86
+    ]
+   },
+   "pour": {
+    "sprite": "res://assets/items/tool/views/can_pour.png",
+    "grip": [
+     84.0,
+     4
+    ],
+    "tip_angle": 90,
+    "scale": 1.0,
+    "spout": [
+     3,
+     125
+    ]
+   },
+   "front": {
+    "sprite": "res://assets/items/tool/views/can_front.png",
+    "grip": [
+     56.0,
+     4
+    ],
+    "tip_angle": 90,
+    "scale": 1.0,
+    "spout": [
+     56,
+     99
+    ]
+   },
+   "back": {
+    "sprite": "res://assets/items/tool/views/can_back.png",
+    "grip": [
+     56.0,
+     4
+    ],
+    "tip_angle": 90,
+    "scale": 1.0,
+    "spout": [
+     56,
+     100
+    ]
+   }
+  },
+  "rows": {
+   "down": {
+    "hand": [
+     [
+      96,
+      149
+     ],
+     [
+      99,
+      159
+     ],
+     [
+      98,
+      164
+     ],
+     [
+      100,
+      158
+     ]
+    ],
+    "hand_box": 16,
+    "keys": [
+     [
+      90,
+      1,
+      90,
+      1,
+      "front",
+      "front"
+     ],
+     [
+      90,
+      1,
+      90,
+      0.92,
+      "front",
+      "front"
+     ],
+     [
+      90,
+      0.92,
+      90,
+      0.92,
+      "front",
+      "front"
+     ],
+     [
+      90,
+      0.92,
+      90,
+      1,
+      "front",
+      "front"
+     ]
+    ]
+   },
+   "up": {
+    "hand": [
+     [
+      129,
+      168
+     ],
+     [
+      133,
+      146
+     ],
+     [
+      133,
+      155
+     ],
+     [
+      130,
+      149
+     ]
+    ],
+    "behind": true,
+    "keys": [
+     [
+      90,
+      1,
+      90,
+      1,
+      "back",
+      "back"
+     ],
+     [
+      90,
+      1,
+      90,
+      0.92,
+      "back",
+      "back"
+     ],
+     [
+      90,
+      0.92,
+      90,
+      0.92,
+      "back",
+      "back"
+     ],
+     [
+      90,
+      0.92,
+      90,
+      1,
+      "back",
+      "back"
+     ]
+    ]
+   },
+   "left": {
+    "hand": [
+     [
+      94,
+      138
+     ],
+     [
+      92,
+      143
+     ],
+     [
+      95,
+      155
+     ],
+     [
+      97,
+      145
+     ]
+    ],
+    "hand_box": 16,
+    "keys": [
+     [
+      90,
+      1,
+      90,
+      1,
+      "side",
+      "side"
+     ],
+     [
+      90,
+      1,
+      100,
+      1,
+      "side",
+      "pour"
+     ],
+     [
+      100,
+      1,
+      100,
+      1,
+      "pour",
+      "pour"
+     ],
+     [
+      100,
+      1,
+      90,
+      1,
+      "pour",
+      "side"
+     ]
+    ]
+   },
+   "right": {
+    "hand": [
+     [
+      120,
+      141
+     ],
+     [
+      129,
+      145
+     ],
+     [
+      125,
+      159
+     ],
+     [
+      108,
+      150
+     ]
+    ],
+    "flip": true,
+    "hand_box": 16,
+    "keys": [
+     [
+      90,
+      1,
+      90,
+      1,
+      "side",
+      "side"
+     ],
+     [
+      90,
+      1,
+      80,
+      1,
+      "side",
+      "pour"
+     ],
+     [
+      80,
+      1,
+      80,
+      1,
+      "pour",
+      "pour"
+     ],
+     [
+      80,
+      1,
+      90,
+      1,
+      "pour",
+      "side"
+     ]
+    ]
+   }
+  }
+ },
+ "net": {
+  "sprite": "res://assets/items/tool/views/net_side.png",
+  "grip": [
+   56.5,
+   250
+  ],
+  "tip_angle": -90,
+  "length": 287,
+  "scale": 0.061,
+  "views": {
+   "side": {
+    "sprite": "res://assets/items/tool/views/net_side.png",
+    "grip": [
+     56.5,
+     250
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "edge": {
+    "sprite": "res://assets/items/tool/views/net_edge.png",
+    "grip": [
+     16.0,
+     250
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "cover": {
+    "sprite": "res://assets/items/tool/views/net_cover.png",
+    "grip": [
+     184.2,
+     25.3
+    ],
+    "tip_angle": 119.9,
+    "scale": 0.993
+   },
+   "back": {
+    "sprite": "res://assets/items/tool/views/net_back.png",
+    "grip": [
+     56.5,
+     250
+    ],
+    "tip_angle": -90,
+    "scale": 1.0
+   },
+   "cover_up": {
+    "sprite": "res://assets/items/tool/views/net_cover_up.png",
+    "grip": [
+     68,
+     310
+    ],
+    "tip_angle": -90,
+    "scale": 0.993
+   }
+  },
+  "rows": {
+   "down": {
+    "hand": [
+     [
+      105,
+      125
+     ],
+     [
+      103,
+      150
+     ],
+     [
+      106,
+      175
+     ],
+     [
+      105,
+      163
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "side",
+      "side"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      -0.9,
+      "side",
+      "cover"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -1.0,
+      "cover",
+      "cover"
+     ],
+     [
+      -95,
+      -1.0,
+      -95,
+      -0.8,
+      "cover",
+      "cover"
+     ]
+    ]
+   },
+   "right": {
+    "hand": [
+     [
+      113,
+      116
+     ],
+     [
+      142,
+      148
+     ],
+     [
+      138,
+      173
+     ],
+     [
+      127,
+      153
+     ]
+    ],
+    "flip": true,
+    "keys": [
+     [
+      -115,
+      1,
+      -125,
+      1,
+      "side",
+      "side"
+     ],
+     [
+      -125,
+      1,
+      -8,
+      1,
+      "side",
+      "edge"
+     ],
+     [
+      -8,
+      1,
+      -8,
+      1,
+      "edge",
+      "edge"
+     ],
+     [
+      -8,
+      1,
+      -30,
+      1,
+      "edge",
+      "edge"
+     ]
+    ]
+   },
+   "up": {
+    "behind": true,
+    "hand": [
+     [
+      150,
+      120
+     ],
+     [
+      138,
+      131
+     ],
+     [
+      113,
+      179
+     ],
+     [
+      107,
+      161
+     ]
+    ],
+    "keys": [
+     [
+      -95,
+      0.9,
+      -95,
+      1.0,
+      "back",
+      "back"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      1.0,
+      "back",
+      "cover_up"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      1.0,
+      "cover_up",
+      "cover_up"
+     ],
+     [
+      -95,
+      1.0,
+      -95,
+      1.0,
+      "cover_up",
+      "cover_up"
+     ]
+    ]
+   },
+   "left": {
+    "hand": [
+     [
+      128,
+      121
+     ],
+     [
+      91,
+      150
+     ],
+     [
+      96,
+      173
+     ],
+     [
+      97,
+      157
+     ]
+    ],
+    "flip": false,
+    "keys": [
+     [
+      -65,
+      1,
+      -55,
+      1,
+      "side",
+      "side"
+     ],
+     [
+      -55,
+      1,
+      -172,
+      1,
+      "side",
+      "edge"
+     ],
+     [
+      -172,
+      1,
+      -172,
+      1,
+      "edge",
+      "edge"
+     ],
+     [
+      -172,
+      1,
+      -150,
+      1,
+      "edge",
+      "edge"
+     ]
+    ]
+   }
+  }
+ },
+ "rod": {
+  "sprite": "res://assets/items/tool/views/rod_bamboo_straight.png",
+  "grip": [
+   8.5,
+   155
+  ],
+  "tip_angle": -90,
+  "length": 172,
+  "scale": 0.157,
+  "views": {
+   "straight_bamboo": {
+    "sprite": "res://assets/items/tool/views/rod_bamboo_straight.png",
+    "grip": [
+     8.5,
+     155
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     5.3,
+     1
+    ]
+   },
+   "bent_bamboo": {
+    "sprite": "res://assets/items/tool/views/rod_bamboo_bent.png",
+    "grip": [
+     7.5,
+     141
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     125,
+     19
+    ]
+   },
+   "straight_wa": {
+    "sprite": "res://assets/items/tool/views/rod_wa_straight.png",
+    "grip": [
+     7.5,
+     156
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     7.7,
+     1
+    ]
+   },
+   "bent_wa": {
+    "sprite": "res://assets/items/tool/views/rod_wa_bent.png",
+    "grip": [
+     7.5,
+     145
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     132,
+     31
+    ]
+   },
+   "straight_glass": {
+    "sprite": "res://assets/items/tool/views/rod_glass_straight.png",
+    "grip": [
+     8.0,
+     157
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     8.7,
+     1
+    ]
+   },
+   "bent_glass": {
+    "sprite": "res://assets/items/tool/views/rod_glass_bent.png",
+    "grip": [
+     8.0,
+     146
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     130,
+     25
+    ]
+   },
+   "straight_carbon": {
+    "sprite": "res://assets/items/tool/views/rod_carbon_straight.png",
+    "grip": [
+     8.0,
+     158
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     9.0,
+     1
+    ]
+   },
+   "bent_carbon": {
+    "sprite": "res://assets/items/tool/views/rod_carbon_bent.png",
+    "grip": [
+     8.0,
+     147
+    ],
+    "tip_angle": -90,
+    "scale": 1.0,
+    "tip": [
+     128,
+     25
+    ]
+   }
+  },
+  "rows": {
+   "fishcast/down": {
+    "hand": [
+     [
+      112,
+      159
+     ],
+     [
+      104,
+      144
+     ],
+     [
+      115,
+      130
+     ],
+     [
+      117,
+      154
+     ]
+    ],
+    "keys": [
+     [
+      -23.9,
+      0.7,
+      -23.9,
+      0.7,
+      "straight",
+      "straight"
+     ],
+     [
+      -68.7,
+      1.0,
+      -68.7,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      34.3,
+      0.7,
+      34.3,
+      0.7,
+      "straight",
+      "straight"
+     ],
+     [
+      52.6,
+      0.741,
+      52.6,
+      0.741,
+      "straight",
+      "straight"
+     ]
+    ],
+    "flip": false,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishcast/up": {
+    "hand": [
+     [
+      125,
+      138
+     ],
+     [
+      129,
+      131
+     ],
+     [
+      135,
+      134
+     ],
+     [
+      127,
+      148
+     ]
+    ],
+    "keys": [
+     [
+      -62.3,
+      1.0,
+      -62.3,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -2.3,
+      0.85,
+      -2.3,
+      0.85,
+      "straight",
+      "straight"
+     ],
+     [
+      -59.6,
+      1.0,
+      -59.6,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -55.1,
+      1.0,
+      -55.1,
+      1.0,
+      "straight",
+      "straight"
+     ]
+    ],
+    "flip": false,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishcast/left": {
+    "hand": [
+     [
+      100,
+      153
+     ],
+     [
+      100,
+      116
+     ],
+     [
+      84,
+      132
+     ],
+     [
+      92,
+      146
+     ]
+    ],
+    "keys": [
+     [
+      -120,
+      1.0,
+      -120,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -30,
+      1.0,
+      -30,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -145,
+      1.0,
+      -145,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -160,
+      1.0,
+      -160,
+      1.0,
+      "straight",
+      "straight"
+     ]
+    ],
+    "flip": true,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishcast/right": {
+    "hand": [
+     [
+      124,
+      153
+     ],
+     [
+      116,
+      131
+     ],
+     [
+      140,
+      131
+     ],
+     [
+      127,
+      148
+     ]
+    ],
+    "keys": [
+     [
+      -60,
+      1.0,
+      -60,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -150,
+      1.0,
+      -150,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -35,
+      1.0,
+      -35,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -20,
+      1.0,
+      -20,
+      1.0,
+      "straight",
+      "straight"
+     ]
+    ],
+    "flip": false,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishwait/down": {
+    "hand": [
+     [
+      118,
+      160
+     ],
+     [
+      112,
+      154
+     ],
+     [
+      111,
+      155
+     ],
+     [
+      115,
+      150
+     ]
+    ],
+    "keys": [
+     [
+      52.6,
+      0.741,
+      52.6,
+      0.741,
+      "straight",
+      "straight"
+     ],
+     [
+      -50.5,
+      0.708,
+      -50.5,
+      0.708,
+      "straight",
+      "straight"
+     ],
+     [
+      28.8,
+      0.7,
+      28.8,
+      0.7,
+      "straight",
+      "straight"
+     ],
+     [
+      41.9,
+      0.7,
+      41.9,
+      0.7,
+      "straight",
+      "straight"
+     ]
+    ],
+    "flip": false,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishwait/up": {
+    "hand": [
+     [
+      101,
+      148
+     ],
+     [
+      128,
+      137
+     ],
+     [
+      136,
+      147
+     ],
+     [
+      136,
+      153
+     ]
+    ],
+    "keys": [
+     [
+      -55.1,
+      1.0,
+      -55.1,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -61.2,
+      1.0,
+      -61.2,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -60.2,
+      1.0,
+      -60.2,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -58.4,
+      1.0,
+      -58.4,
+      1.0,
+      "straight",
+      "straight"
+     ]
+    ],
+    "flip": false,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishwait/left": {
+    "hand": [
+     [
+      96,
+      151
+     ],
+     [
+      94,
+      143
+     ],
+     [
+      83,
+      148
+     ],
+     [
+      86,
+      145
+     ]
+    ],
+    "keys": [
+     [
+      -160,
+      1.0,
+      -160,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -102,
+      1.0,
+      -102,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -142,
+      1.0,
+      -142,
+      1.0,
+      "bent",
+      "bent"
+     ],
+     [
+      -150,
+      1.0,
+      -150,
+      1.0,
+      "bent",
+      "bent"
+     ]
+    ],
+    "flip": true,
+    "hand_box": 16,
+    "behind": false
+   },
+   "fishwait/right": {
+    "hand": [
+     [
+      125,
+      149
+     ],
+     [
+      131,
+      143
+     ],
+     [
+      136,
+      149
+     ],
+     [
+      130,
+      145
+     ]
+    ],
+    "keys": [
+     [
+      -20,
+      1.0,
+      -20,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -78,
+      1.0,
+      -78,
+      1.0,
+      "straight",
+      "straight"
+     ],
+     [
+      -38,
+      1.0,
+      -38,
+      1.0,
+      "bent",
+      "bent"
+     ],
+     [
+      -30,
+      1.0,
+      -30,
+      1.0,
+      "bent",
+      "bent"
+     ]
+    ],
+    "flip": false,
+    "hand_box": 16,
+    "behind": false
+   }
+  }
+ }
+}
